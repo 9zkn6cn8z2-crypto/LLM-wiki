@@ -221,3 +221,18 @@
 ## [2026-11-28] note & slide | 產出 2026-11-28 全球金融市場日報與 11 頁深度漏斗簡報
 - 嚴格依據 `wiki/` 既有條目萃取產出 `notes/11-28-daily-report.md`，全篇每一論點皆標註 `[條目名稱](../wiki/xxx.html)` 來源標籤，並於文末附上待擴充外部參考文獻與 Ingest 指令。
 - 產出 11 頁宏觀到微觀深度漏斗大綱 `slides/drafts/11-28-daily-report-slides.md` 及 Reveal.js + MathJax 網頁簡報 `slides/html/11-28-daily-report-slides.html`（含封面深色金融背景圖、頁內雙標籤、三張深色內嵌 SVG 圖表【跨資產修復與航空燃油 72% 信用破產對照、2027 AI 主計總處 1.11 兆出口 vs 華爾街降檔雙軌矛盾、台股 11/25–27 守年線與外資賣超遞減軌跡】及具類型標註之 `.callout` 見解卡片）。
+
+## [2026-11-29] ingest | 匯入 2026-11-29 五大類 7 篇財經新聞（含 AI 國際焦點盲盒）
+- 執行 `scripts/fetch_candidates.py` 產出 `raw/candidates_11-29.json`（共 54 則候選新聞），依 `AGENTS.md` 第 5.5 節標準自主遴選 7 篇核心文章存檔至 `raw/`：
+  1. 美國總經與政策：`united-fidelity-bank-seizure-fed-jobs-inflation-2026-11-29.md`
+  2. 台股大盤與核心半導體：`tw-nuclear-referendum-passed-semis-power-2026-11-29.md`
+  3. 台股大盤與核心半導體：`tw-semi-trio-nov30-briefing-se-asia-kyc-2026-11-29.md`
+  4. 前瞻科技與台廠供應鏈：`google-mediatek-tpu-v10-hbm5-base-die-emib-t-2026-11-29.md`
+  5. 前瞻科技與台廠供應鏈：`us-ai-data-center-construction-labor-crunch-texas-2026-11-29.md`
+  6. 國際匯市與大宗避險資產：`opec-plus-brent-95-kospi-116-bust-wlfi-crash-2026-11-29.md`
+  7. 🔮 AI 焦點盲盒：`blindbox-iran-starlink-us-forces-spacex-reseller-halt-2026-11-29.md`
+- 編譯產出對應 7 篇 `wiki/*.html` 頁面（含 MathJax LaTeX 公式渲染、標準語意標籤與跨日／跨條目雙向交叉連結），並更新 `index.html` 首頁目錄與最新日報簡報連結。
+
+## [2026-11-29] note & slide | 產出 2026-11-29 全球金融市場日報與 11 頁深度漏斗簡報
+- 嚴格依據 `wiki/` 既有條目萃取產出 `notes/11-29-daily-report.md`，全篇每一論點皆標註 `[條目名稱](../wiki/xxx.html)` 來源標籤，並於文末附上待擴充外部參考文獻與 Ingest 指令。
+- 產出 11 頁宏觀到微觀深度漏斗大綱 `slides/drafts/11-29-daily-report-slides.md` 及 Reveal.js + MathJax 網頁簡報 `slides/html/11-29-daily-report-slides.html`（含封面深色金融背景圖、頁內雙標籤、三張深色內嵌 SVG 圖表【美國 United Fidelity Bank 31% 處置損失 vs 12/04 非農、亞太台韓半導體動能與外資結構對照、半導體千金三雄 Q3 創高 vs 東南亞 KYC 合規風險】及具類型標註之 `.callout` 見解卡片）。
