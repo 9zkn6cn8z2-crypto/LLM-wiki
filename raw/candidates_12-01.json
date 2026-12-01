@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-01T08:30:17.753078+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Netflix taps seasoned WBD execs for new film label",
+      "published_at": "2026-12-01T04:58:36+08:00",
+      "summary": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
+      "url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
+      "published_at": "2026-12-01T08:11:38+08:00",
+      "summary": "Markets are looking ahead to data on job openings and manufacturing orders.",
+      "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "S. Korea Exports Extend Robust Growth Despite AI Market Rout",
+      "published_at": "2026-12-01T08:02:08+08:00",
+      "summary": "South Korea’s exports continued to post strong gains in November, driven by resilient global demand for semiconductors even as growing concerns over the sustainability of artificial intelligence investment have roiled financial markets.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/south-korea-exports-extend-robust-growth-despite-ai-market-rout"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks - Reuters",
+      "published_at": "2026-12-01T07:51:41+08:00",
+      "summary": "Wall Street ends up, led by rebounding Alphabet, other AI stocks Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+      "published_at": "2026-12-01T07:39:36+08:00",
+      "summary": "Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services.",
+      "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Food Sends UK Shop Price Inflation to 33-Month High, BRC Says",
+      "published_at": "2026-12-01T08:01:00+08:00",
+      "summary": "Prices in British shops rose at the fastest pace in nearly three years as the impact of the Middle East conflict fed through to grocery shelves.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/food-sends-uk-shop-price-inflation-to-33-month-high-brc-says"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "US judge delays execution of Fort Hood shooter Nidal Hasan - Reuters",
+      "published_at": "2026-12-01T07:42:10+08:00",
+      "summary": "US judge delays execution of Fort Hood shooter Nidal Hasan Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "CNBC's The China Connection newsletter: World after Nvidia",
+      "published_at": "2026-12-01T07:00:01+08:00",
+      "summary": "China's artificial intelligence companies now have greater urgency to adhere to Beijing's self-sufficiency push.",
+      "url": "https://www.cnbc.com/2026/11/30/cnbcs-the-china-connection-newsletter-world-after-nvidia.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Japan’s Firms Boost Spending as Takaichi Pushes Investment",
+      "published_at": "2026-12-01T07:57:22+08:00",
+      "summary": "Japan’s biggest companies stepped up capital spending in the third quarter as Prime Minister Sanae Takaichi pushes for greater investment in strategic sectors ranging from semiconductors to artificial intelligence.",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/japan-s-firms-boost-spending-as-takaichi-pushes-investment-drive"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Trump, Board of Peace officials meet on Gaza plan, says source - Reuters",
+      "published_at": "2026-12-01T07:27:13+08:00",
+      "summary": "Trump, Board of Peace officials meet on Gaza plan, says source Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS2dCdkh3Z1QtX3Z1VmE0dWdncFR2U2x5elNrSzNDaE5Cel94U2lSNXc5QVVldFozVmJJaXVMV3BBS0lYM21QNG5CcUp1c2NJLTBqNXNFb3UxRmxXcTZzWnVoa1paZjBrTi1FNFZla3JQTGxCaW1NSWhvRGJkbDVEazIzd2JfQmdqSnA3Mmw1RTU0MlREdERHLTktWXY?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "遠傳金雞 數聯資安登興櫃 每股65元",
+      "published_at": "2026-12-01T01:13:15+08:00",
+      "summary": "遠傳電信旗下數聯資安今（1）日以每股參考價65元登錄興櫃。數聯資安深耕資安產業逾20年，2025年營收9.48億元、年增28%；稅後純益9,436萬元，每股純益5.11元。今年上半年營收4.35億元，稅後純益3,938萬元，每股純益2.07元，本季是各項專案入帳旺季，營運持續看俏。",
+      "url": "https://money.udn.com/money/story/11074/9911764"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "法人看台股恐慌賣壓化解 後市緊盯黃仁勳國會質詢",
+      "published_at": "2026-12-01T08:00:43+08:00",
+      "summary": "台股昨天大漲1811.47點，收在41119.55點，成功收復4萬點大關及年線約39705點。法人看台股恐慌性賣壓已化解...",
+      "url": "https://money.udn.com/money/story/5612/9912100"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Watch Nvidia's Huang to Face Congress This Week - Bloomberg.com",
+      "published_at": "2026-12-01T08:26:27+08:00",
+      "summary": "Watch Nvidia's Huang to Face Congress This Week Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdGJ5SC1EX1RHbXJYQzIzSUNkOHZxVWJPRkdCR1lNUUlqTm1wVTh0YW1MUDFTNmRDdEszSW1ILUJHUWpRcEhtMHJsbWM5bHhRWUQ4aWg0MzBaRF9JdGxsVy15ZnBwMzUwQUo2VkNxVUdZR0pFcmYyZjhRSGhKZWZUUWUzRTRqclBZVThIVW9XbGMwdUJLYkN0UHVFSQ?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "科嶠買桃園土地廠房",
+      "published_at": "2026-12-01T00:16:53+08:00",
+      "summary": "科嶠（4542）昨（30）日公告，董事會決議以3.1億元，向非關係人千豐貿易取得桃園市龜山區兔子坑段三筆土地與廠房等相關廠務設施，因應長期營運擴產所需。",
+      "url": "https://money.udn.com/money/story/11074/9911559"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "馬斯克合成 AI 巨獸 SpaceX 合併特斯拉快了 鴻海、緯創等利多",
+      "published_at": "2026-12-01T02:43:26+08:00",
+      "summary": "億萬富豪馬斯克旗下SpaceX和特斯拉合併案，傳最快有望今年底前定案，若成局，將是史上最大規模企業合併案。新公司是全球第一個同時具備AI基建、算力、低軌衛星與火箭、機器人、電動／自駕車，涵蓋上游AI基建、算力、太空AI到終端實體AI應用的AI巨獸。",
+      "url": "https://money.udn.com/money/story/5612/9911862"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia Just Rehired Jensen Huang as CEO. Here's What Warren Buffett Says About Integrity in Management. - The Motley Fool",
+      "published_at": "2026-12-01T08:05:00+08:00",
+      "summary": "Nvidia Just Rehired Jensen Huang as CEO. Here's What Warren Buffett Says About Integrity in Management. The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdU4tTXFrMEllYzNtZ2hvenJOZjd2elV6cDBqdTBhc05tTjcyUEJjX28wMU0tYmtMVVFBSEx1TlRmb0ZJeFN2NHA1OGFvY2YxbzAwNXNJOXZjaGUzc2E0R2czZHg2NzU4RjBqYlBNc1psUi1hVmpabjRiT0xiQzhaS1ZpMi1LUUlxYVFLajBVQWFpajNrcTVhNVBsZEFZOGVkVTd0XzZROUE2LThNUU1DNGk2WjdtYkhLY3FUQ1ZPT0RUWnRNZVF4TFpjM3M2cHRmX1d0WF9BVGNzWjAx?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "佳宸12/1登興櫃 參考價千元價創紀錄",
+      "published_at": "2026-12-01T00:13:09+08:00",
+      "summary": "半導體濕式清洗設備廠佳宸（7975）今（1）日將以千元的每股參考價登錄興櫃，創興櫃參考價新高紀錄。佳宸在手訂單能見度已至2027年第4季，明年營運成長樂觀。",
+      "url": "https://money.udn.com/money/story/11074/9911533"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "SpaceX 將併特斯拉 台系太陽能廠重回C位",
+      "published_at": "2026-12-01T02:40:20+08:00",
+      "summary": "億萬富豪馬斯克旗下SpaceX與特斯拉合併案，引發市場高度關注，業界目光普遍聚焦「SpaceX賦能特斯拉比較多」，惟特斯拉有SpaceX當下必要的獨門技術：電池儲能與太陽能相關資源，是馬斯克達成太空AI夢想不可或缺的要素。",
+      "url": "https://money.udn.com/money/story/5612/9911876"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "GOP Senator Set to Grill Nvidia CEO Says Jensen Huang Has ‘No Credibility’ - Newsweek",
+      "published_at": "2026-12-01T07:56:00+08:00",
+      "summary": "GOP Senator Set to Grill Nvidia CEO Says Jensen Huang Has ‘No Credibility’ Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNENNa0l6bjExaUpRdm1KeDc2YS1USE5ZVHlhWHIzaDVOVG9uQlQ5RElqTlZnNzBreXduNk5YZkJiaDBaODNHOHJTa2NXZ1BmTmY4WnAxU2JlaW1LX1lDQTBNWmI2TWxaNjI2aUE5djJTaEFkMGVtXzFIdkxZU2tZWWxOX0wwV1E?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "仁寶小金雞 普達系統12月下旬掛牌上櫃",
+      "published_at": "2026-12-01T00:12:17+08:00",
+      "summary": "仁寶電腦旗下小金雞、端點銷售系統供應商普達系統（6599）將於今（1）日舉辦業績發表會，市場預計，該公司將於12月下旬掛牌上櫃。",
+      "url": "https://money.udn.com/money/story/11074/9911534"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "三星電機拒絕降價！MLCC 轉賣方市場 國巨、華新科等受惠",
+      "published_at": "2026-12-01T02:20:05+08:00",
+      "summary": "全球被動元件積層陶瓷電容（MLCC）二哥南韓三星電機傳出回絕一家全球科技大廠的降價要求，是三星電機成立以來，首度在與科技巨頭議價時占上風。",
+      "url": "https://money.udn.com/money/story/5612/9911827"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nov. 30: Congress Questions Nvidia CEO Jensen Huang; And, Can Israel Break Its Political Deadlock? - NBC News",
+      "published_at": "2026-12-01T07:52:09+08:00",
+      "summary": "Nov. 30: Congress Questions Nvidia CEO Jensen Huang; And, Can Israel Break Its Political Deadlock? NBC News",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa1dNaXZ3SThDS0RzeDcxaHl5M3I3UTIwTjREdkdOZ3g4ZDVOWHJMZ2NhQlU5OFF2aThLTnY0Q2JfY2lBcG9lcFhFVncyOGZrcGVHMzR0WHlaYXByTUNtNkxpczV3Zm1VeWgtb1JXRmlTRDBDTUJSQ2p4U3lEbkk2Q1pvZ1FLb2ZlVl9USlNfSnJBbjgtYlh0NWxlcGtjX1QtY0NWTHZIenF3N3dYM2ZiQjRGYmF0TmlIQWRucGJXaW0wdzUyN3F1MnI3UF9OTXRVM0E?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "AI 衝擊管理階層，矽谷改寫升遷與職稱規則",
+      "published_at": "2026-12-01T08:30:03+08:00",
+      "summary": "生成式 AI 原本被認為最先衝擊資淺新人的工作，現在也開始衝擊連結高層與第一線的中階主管。《日本經濟新聞》報導 […]",
+      "url": "https://technews.tw/2026/12/01/who-wants-to-be-an-engineering-manager-anyway/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "published_at": "2026-12-01T05:17:40+08:00",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "強化安全防護，Anthropic 延後下一代 AI 模型訓練",
+      "published_at": "2026-12-01T08:25:34+08:00",
+      "summary": "人工智慧（AI）巨擘 Anthropic 執行長阿莫迪今天表示，公司已經延遲下一代 AI 模型的預訓練（pre […]",
+      "url": "https://technews.tw/2026/12/01/anthropic-openai-ceos-call-for-reining-in-advanced-ai-systems/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+      "published_at": "2026-12-01T06:34:10+08:00",
+      "summary": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
+      "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "published_at": "2026-12-01T04:09:28+08:00",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "蘋果 11/30 停止支援 eMudhra emSign TLS 憑證，果粉恐無法存取某些網站",
+      "published_at": "2026-12-01T08:20:34+08:00",
+      "summary": "週一（11/30）早上，Apple 裝置使用者可能會發現自己經常瀏覽的網站無法順利載入，這是因為 eMudhr […]",
+      "url": "https://infosecu.technews.tw/2026/12/01/if-a-website-you-rely-on-suddenly-stops-working-on-monday-this-might-be-why/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+      "published_at": "2026-12-01T06:02:52+08:00",
+      "summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
+      "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "published_at": "2026-12-01T01:00:00+08:00",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "美股 AI 類 IPO 巨浪超越庫藏股吸收量，恐預告跌勢",
+      "published_at": "2026-12-01T08:15:28+08:00",
+      "summary": "多年來美國企業購買庫藏股往往能扮演吸收賣壓角色，為股市提供支撐；但如此情況正因近來幾件人工智慧（AI）相關超大 […]",
+      "url": "https://finance.technews.tw/2026/12/01/giant-ai-stock-listings-undercut-key-source-of-support-for-us-stocks/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+      "published_at": "2026-12-01T05:16:20+08:00",
+      "summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Google backtracks on controversial AI training policy",
+      "published_at": "2026-12-01T00:44:41+08:00",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "Nomadic 擴張「高壓線感應充電」無人機隊獲 600 萬美元挹注，搶攻電網巡檢商機",
+      "published_at": "2026-12-01T08:10:47+08:00",
+      "summary": "德國慕尼黑科技新創 Nomadic 近日正式公開旗下「NOMAD」四旋翼無人機，展現顛覆傳統的電網巡檢技術。該 […]",
+      "url": "https://technews.tw/2026/12/01/nomad-drone-power-grid-inspection/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Brent falls nearly 19% in November as Gulf oil exports rise - Nation Thailand",
+      "published_at": "2026-12-01T08:12:00+08:00",
+      "summary": "Brent falls nearly 19% in November as Gulf oil exports rise Nation Thailand",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2QXVuVHJZRHRHNnRqN0YwUFM3aVd3V1B5Mk5KM2swUWl5Q0dXdDNMdHpZOW56Y0xmbXcyTlgwMVNYRGNyOXE1aVVad0VNaE5PUGh6Q0p4YXFROXFMRWpV?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Gold Holds Drop as Rate-Hike Bets Offset Equity-Driven Recovery",
+      "published_at": "2026-12-01T08:02:18+08:00",
+      "summary": "Gold held a moderate decline as a boost from an ongoing equities rally lost steam, with traders looking ahead to US jobs data that will shape the Federal Reserve’s interest-rate path beyond December.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/gold-holds-drop-as-rate-hike-bets-offset-equity-driven-recovery"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "November Commodities Slump: Global Oil Prices Halt Five-Week Rally, LME Copper Posts Worst Month in Nearly 15 Years - BigGo Finance",
+      "published_at": "2026-12-01T07:25:00+08:00",
+      "summary": "November Commodities Slump: Global Oil Prices Halt Five-Week Rally, LME Copper Posts Worst Month in Nearly 15 Years BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKdEVjeFJlalVPc2lMaWRtdTlTVWg1ckUtb0ktNXBLazJOcmdIcnV5Y2VFM3NiYk0zYkMwTnhVUEN1SUZra1ctTVg2bGNvRXVXa01lc3FYZ2hlM0JSbTVRTGlRanlZNGxIcTI3TVZ3ZnZwcnc2ZkE?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Stock Rescue Efforts in Asia Face Questions Over Staying Power",
+      "published_at": "2026-12-01T07:58:29+08:00",
+      "summary": "A wave of market rescue measures across Asia has spurred a knee-jerk rebound in stocks from South Korea to China, yet investors are questioning whether the support is too little, too late to restore lasting confidence.",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/stock-rescue-efforts-in-asia-face-questions-over-staying-power"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold loses ground below $3,650 on stronger US Dollar, Fed rate-hike bets - FXStreet",
+      "published_at": "2026-12-01T07:21:59+08:00",
+      "summary": "Gold loses ground below $3,650 on stronger US Dollar, Fed rate-hike bets FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNTByb3pRTnRLNU5FcEl6YTQ0MXZZTjc3RFRUdkJ0Ni1vbkgtaUZkWnZpa3dBazZUbDlXVkd4T1VHYzk0TnU0b2ZNRDY2dmpyYXk3YzQ0ZkIwWlF0bDMxcWJSYl9YZnZ3SXhZcGk5a1dQNzFRdW9qU0lKUWl0bTRyX1B6clMxZVdkNl9VMWZTVWZxMWoxcTgzMER2NU1xbUROQ21lZGlnYmtwM0lVUXZDRkU2MA?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
+      "published_at": "2026-12-01T07:27:29+08:00",
+      "summary": "The rebound in Anthropic shares changes everything for the AI trade, CNBC's Jim Cramer said Monday.",
+      "url": "https://www.cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "S&P Dow Jones to Cut Tightly Held Indonesian Stocks From Indexes",
+      "published_at": "2026-12-01T07:19:31+08:00",
+      "summary": "S&P Dow Jones Indices will delete Indonesian stocks with high shareholder concentration from its gauges as the Southeast Asian nation steps up efforts to improve ownership transparency and stave off a potential market downgrade.",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/s-p-dow-jones-to-cut-tightly-held-indonesian-stocks-from-indexes"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia - Reuters",
+      "published_at": "2026-12-01T07:06:40+08:00",
+      "summary": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 1",
+      "published_at": "2026-12-01T07:01:29+08:00",
+      "summary": "Oil steadied after posting its first monthly drop since June, as a continued recovery in Middle East exports raised the possibility of a global supply glut.",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/latest-oil-market-news-and-analysis-for-dec-1"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Big Oil Turns Electricity Supplier to Big Tech - Crude Oil Prices Today | OilPrice.com",
+      "published_at": "2026-12-01T07:00:00+08:00",
+      "summary": "Big Oil Turns Electricity Supplier to Big Tech Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPanpyeFBtVTg4TC02S3V6T09GaEl6NVFuMkpvUjRMR3dVelFlaWZVSzFBbVRtZWRYZHk0aGhnRGpfN2dtYmtTMGgyRHFzbzBjWU03bmRwNExoNnJVanNIWkxSTXZLOExBbXUwUUZMYTVUQmpsTDhpc0tidG1JNGllTUJOOVJGUy1CMHotQzR5VFNLNlA1TERWZVdPWnBTbTjSAZ8BQVVfeXFMT2p6cnhQbVU4OEwtNkt1ek9PRmhJejVRbjJKb1I0TEd3VXpRZWlmVUsxQW1UbWVkWGR5NGhoZ0RqXzdnbWJrUzBoMkRxc28wY1lNN25kcDRMaDZyVWpzSFpMUk12SzhMQW11MFFGTGE1VEJqbEw4aXNLYnRtSTRpZU1CTjlSRlMtQjB6LUM0eVRTSzZQNUxEVmVXT1pwU204?oc=5"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader – live",
+      "published_at": "2026-12-01T08:02:39+08:00",
+      "summary": "Progressive senator from Maryland is running for Senate majority leader against Chuck Schumer Sign up for the Breaking News US email Ahead of Melania Trump’s event welcoming children adopted from foster care and military children later today, the press pool today got a preview of the first lady’s...",
+      "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
+      "published_at": "2026-12-01T07:34:17+08:00",
+      "summary": "Trump officials move to appeal ruling in case of Nidal Hasan, convicted of killing 13 people in 2009 attack A federal judge in Kansas has ordered a halt in the pending execution of Nidal Hasan, the former US army major sentenced to death for murdering 13 people in a 2009 gun rampage, postponing f...",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Dezi Freeman: eight people arrested in three states over alleged help to slain fugitive, police say",
+      "published_at": "2026-12-01T07:11:29+08:00",
+      "summary": "Arrests made in Victoria, NSW and Western Australia, after seven-month search for cop-killer ended in his death in police shooting in March Get our breaking news email , free app or daily news podcast Eight people have been arrested for allegedly assisting Porepunkah shooter Dezi Freeman during h...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/01/dezi-freeman-investigation-eight-people-arrested-wa-nsw-victoria-ntwnfb"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Jess Wilson’s pledge to scrap First Nations treaty will not save costs, former commissioner says",
+      "published_at": "2026-12-01T07:00:06+08:00",
+      "summary": "Gellung Warl co-chairs request to meet Victoria’s new Liberal premier, who plans to repeal the body and other treaty reforms within 100 days Get our breaking news email , free app or daily news podcast Victoria’s inaugural treaty commissioner is holding out hope the incoming Coalition government...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/01/victoria-election-jess-wilson-pledge-to-scrap-first-nations-treaty-ntwnfb"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Thomas Noguchi, controversial coroner who performed autopsies on Marilyn Monroe and RFK, dies aged 99",
+      "published_at": "2026-12-01T06:33:55+08:00",
+      "summary": "Chief medical examiner was candid about celebrity deaths he handled, such as those of Sharon Tate and Natalie Wood Dr Thomas Noguchi, the coroner who performed the autopsies of Marilyn Monroe, Robert F Kennedy and Sharon Tate and Natalie Wood during his controversial years as chief medical examin...",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/thomas-noguchi-coroner-dies-marilyn-monroe-rfk"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Powell takes aim at Gove’s legacy with sweeping changes to education in England",
+      "published_at": "2026-12-01T06:23:38+08:00",
+      "summary": "The education secretary’s proposals have garnered criticism amid fears they will reverse some recent successes in the Pisa international rankings In proposing the biggest changes to the English curriculum in over a decade, Lucy Powell has one particular predecessor in her sights. “Michael Gove wa...",
+      "url": "https://www.theguardian.com/education/2026/nov/30/powell-education-curriculum-analysis-gove-legacy"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Gas giant releases millions of kilograms of carcinogenic air pollutant into atmosphere near Darwin",
+      "published_at": "2026-12-01T06:00:05+08:00",
+      "summary": "Equipment designed to stop benzene from being released from Inpex liquefied natural gas plant was switched off, analysis finds Get our breaking news email , free app or daily news podcast Millions of kilograms of a carcinogenic air pollutant have been released untreated into the atmosphere near D...",
+      "url": "https://www.theguardian.com/environment/2026/dec/01/gas-giant-releases-millions-of-kilograms-of-carcinogenic-air-pollutant-into-atmosphere-near-darwin"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Criminal inquiry into Post Office Horizon scandal has identified 15 key suspects",
+      "published_at": "2026-12-01T06:00:05+08:00",
+      "summary": "Officer heading investigation says his 135-strong team is determined to secure ‘successful prosecutions’ The criminal inquiry into the Post Office Horizon IT scandal is focusing on 15 suspects, a dozen of whom have been interviewed at least once under caution, according to the officer in charge....",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/30/criminal-inquiry-post-office-horizon-scandal-suspects"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
+      "published_at": "2026-12-01T05:23:57+08:00",
+      "summary": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deteriorating business environment that makes...",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Greens to back Labor’s EU trade deal after a decade of talks with trading bloc",
+      "published_at": "2026-12-01T04:54:51+08:00",
+      "summary": "Under the agreement 98% of Australia’s goods exported to the EU will be duty-free Get our daily political email , free app or daily news podcast The Greens will help the Albanese government secure its $10bn-a-year free trade deal with the European Union next year after the Coalition’s infighting...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal"
+    }
+  ]
+}

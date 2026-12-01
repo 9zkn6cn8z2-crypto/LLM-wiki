@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-11-30 全球金融市場日報 — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css">
+  <link rel="stylesheet" href="../../assets/slides.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ 第 1 頁｜封面與今日定調 ═══ -->
+      <section class="title-slide bg-overlay"
+               data-background-image="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80"
+               data-background-color="#0b1120"
+               data-background-opacity="0.35">
+        <h1>2026-11-30 全球金融市場日報</h1>
+        <p class="subtitle">美股週線創三年最佳仍月線收黑 × 特斯拉×SpaceX 傳逼近 3.2 兆合併 × OPEC+ 延後 2027 基準與金價測 $3,689.87 × 蘋果傳包下台積電 A14（2029 衝 9.9 兆）× GTC DC 推 DSX POD 鴻海進補 × 黃仁勳迎國會拷問 × 西班牙右翼變天盲盒</p>
+        <p class="meta" style="margin-top:1.2em">依據筆記：notes/11-30-daily-report.md ｜ 嚴格 100% 萃取自 wiki/ 今日 7 篇新條目</p>
+        <aside class="notes">本週是年末決定 2027 年市場定價的超級關鍵週：GTC DC（11/30–12/03）、黃仁勳國會聽證（12/01–03）、12/04 美國非農報告與台積電亞利桑那典禮齊聚同一週。</aside>
+      </section>
+
+      <!-- ═══ 第 2 頁｜宏觀定價（1/2）：美股週線報復反彈 vs 11 月月線仍黑 × 非農與 Tesla×SpaceX 3.2 兆合併 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（1/2）｜美股週線大彈仍月線收黑 × 12/04 非農與 Tesla×SpaceX 3.2 兆合併</h2>
+        <ul>
+          <li>
+            <strong>週線創 2022–2025 來最佳卻仍月線收黑，12/04 非農定調 12/09 FOMC 升息</strong>：上週道瓊 <strong>+5.7%</strong>（2022/10 來最佳）、S&amp;P 500 <strong>+5.7%</strong>（2025/04 來最佳）、那指 <strong>+6.7%</strong>、輝達飆 <strong>+20%</strong>（2023 年來最佳），惟 11 月迄今三大指數月線仍黑（<strong>那指 -5%、S&amp;P -4%、道瓊 -2%</strong>）；FactSet 估 12/04 非農新增 <strong>85,000 人</strong>，若過熱將鎖定 12/09 升息綠燈。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC Live]</a> <a href="../../wiki/us-market-rally-nfp-tesla-spacex-merger-2026-11-30.html">[Wiki]</a> <a href="../../wiki/united-fidelity-bank-seizure-fed-jobs-inflation-2026-11-29.html">[FDIC/非農 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>《WSJ》爆 Tesla 與 SpaceX 逼近全股票合併（合計逾 3.2 兆美元）</strong>：雙方各自市值均突破 <strong>$1.6 兆</strong>，最快 <strong>2026 年底或 2027 年初</strong>完成合併；近 3 個月 Tesla 上漲 <strong>+15%</strong>、SpaceX 回跌 <strong>-5%</strong>。
+            <span class="supplement">🔗 來源：<a href="../../wiki/us-market-rally-nfp-tesla-spacex-merger-2026-11-30.html">[Wiki]</a> <a href="../../wiki/spacex-fcc-1m-orbital-ai-satellites-starmind-2026-11-26.html">[Starmind 衛星 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 1: 美股週線反彈 vs 11 月月線收黑與總經催化對照 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="美股週線反彈與 11 月月線累積表現對照">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">美股 11 月底結構撕裂：上週暴力修復 vs 月線仍處負報酬（靜待 12/04 非農）</text>
+          <rect x="28" y="44" width="420" height="120" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="1.5" />
+          <text x="45" y="70" fill="#34d399" font-size="15" font-weight="700">上週單週強彈（科技與輝達領軍）</text>
+          <text x="45" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">那指 +6.7% ｜ 道瓊 +5.7% ｜ S&amp;P +5.7%</text>
+          <text x="45" y="124" fill="#e2e8f0" font-size="14">S&amp;P 科技 +7.5% ｜ 輝達單週 +20%（2023 來最大）</text>
+          <text x="45" y="148" fill="#94a3b8" font-size="13.5">亞盤週一開高：日經 +1.12% ｜ Kospi +2.38%</text>
+          <rect x="466" y="44" width="386" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="483" y="70" fill="#fbbf24" font-size="15" font-weight="700">11 月月線累積 &amp; 本週雙重變數</text>
+          <text x="483" y="98" fill="#fca5a5" font-size="15.5" font-weight="700">月線仍黑：那指 -5% ｜ S&amp;P -4% ｜ 道瓊 -2%</text>
+          <text x="483" y="124" fill="#e2e8f0" font-size="14">12/04 非農共識：+8.5 萬（FactSet）/ +9.0 萬（彭博）</text>
+          <text x="483" y="148" fill="#fde047" font-size="13.5">Tesla×SpaceX 逼近全股票合併（合計 &gt;$3.2 兆）</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜跨日對照］</strong>美股週線強彈有助台股選後開盤穩守 39,300–40,000 點區間，但 12/04 非農決定 12/09 升息節奏前，權值股仍受 ±1.5% 區間震盪；Tesla×SpaceX 合併傳聞可望短線激勵台系車電與 LEO 衛星族群 +1%–3%。
+        </div>
+        <aside class="notes">美股上週雖然大漲，但月線仍然全黑；市場真正緊盯的是 12/04 非農就業是否強到把 12/09 升息與 2027 鷹派預期鎖死。</aside>
+      </section>
+
+      <!-- ═══ 第 3 頁｜宏觀定價（2/2）：OPEC+ 凍產 Q1 但伊拉克爭議延後 2027 基準、金價測 $3,689.87 與韓股救市 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>二、宏觀定價（2/2）｜OPEC+ 延後 2027 基準、金價測 $3,689.87 與韓股 20 兆救市基金</h2>
+        <ul>
+          <li>
+            <strong>OPEC+ 11/29 凍產 Q1 2027，伊拉克（MSC 490 萬桶）反彈迫使 2027 基準延至明年 6/6</strong>：雖延續現行產量至 2027 Q1，但伊拉克獲哈薩克聲援抗議獨立產能評估過低，導致 2027 年長期基準推遲至 <strong>2027/06/06</strong> 再審；會後 <strong>1 月 Brent 報 $95.00–$95.44</strong>（2 月 <strong>$90.56–$90.84</strong>）、<strong>WTI 報 $83.08–$83.20</strong>。
+            <span class="supplement">🔗 來源：<a href="../../wiki/opec-plus-q1-freeze-gold-3689-kospi-rescue-2026-11-30.html">[Wiki]</a> <a href="../../wiki/opec-plus-brent-95-kospi-116-bust-wlfi-crash-2026-11-29.html">[11/29 會前 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>黃金自 $3,427 強彈測試 $3,689.87–$3,700 頸線；南韓研議倍增救市基金至 20 兆韓元</strong>：現貨金自 15 個月低點 <strong>$3,427</strong> 強彈上測 <strong>$3,689.87</strong>（突破 $3,700 看 21 日均線 <strong>$3,833</strong>，支撐 <strong>$3,500</strong>）；南韓五大金控擬把 <strong>10.76 兆韓元（$80 億）</strong> 平準基金翻倍至 <strong>20 兆韓元（~$150 億）</strong>，激勵 Kospi 彈升 <strong>+2.38%</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.bloomberg.com/news/articles/2026-11-29/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data" target="_blank" rel="noopener">[Bloomberg Gold]</a> <a href="https://www.bloomberg.com/news/articles/2026-11-30/south-korean-stocks-climb-on-potential-doubling-of-rescue-fund" target="_blank" rel="noopener">[Bloomberg Korea]</a> <a href="../../wiki/opec-plus-q1-freeze-gold-3689-kospi-rescue-2026-11-30.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導與量化影響</strong>：$$\text{OPEC+ 延後 2027 基準（伊拉克爭議）} \longrightarrow \text{Brent 守 \$90–95 撐能源通膨} \longrightarrow \text{金價待非農衝 \$3,689.87，南韓 \$150 億護盤穩住亞太融資斷頭}$$
+            <span class="supplement">📊 台股量化影響：油價站於 $90–95 未急衝百元舒緩航空／傳產急跌壓力；南韓 150 億美元平準基金穩住亞太資金情緒，有利外資對台股賣超持續收斂。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜驗證指標］</strong>OPEC+ 把最敏感的 2027 年配額爭議踢到明年 6 月，短期穩住油價但埋下產能超採裂痕；緊盯 12/04 非農決定 DXY 與黃金能否實質突破 $3,700 心理關卡。
+        </div>
+        <aside class="notes">南韓針對外資撤資 1,150 億美元端出 150 億美元平準基金倍增計畫，與台灣國安基金及禁空令形成亞太半導體股市的政策保護雙鏡像。</aside>
+      </section>
+
+      <!-- ═══ 第 4 頁｜全球科技與美股主線（1/2）：黃仁勳迎國會雙線拷問，上海爆 GB300 融資文件 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（1/2）｜黃仁勳 12/01–03 迎國會拷問，上海爆 GB300 融資文件</h2>
+        <ul>
+          <li>
+            <strong>黃仁勳 12/01 眾院閉門詢問、12/03 參院聽證會，川普「貝比魯斯論」力挺 vs 分析師警示</strong>：兩黨議員將追問輝達與中美關係、敏感資訊外洩及晶片走私掌握度；川普 11/29 將黃仁勳比作洋基傳奇 <strong>貝比魯斯（Babe Ruth）</strong> 表態力挺，惟 Zacks 策略師 John Blank 警告若揭露更多流中細節恐衝擊整體半導體股，Dan Ives 亦點出 GPU 原材料高度依賴中國的循環風險。
+            <span class="supplement">🔗 來源：<a href="https://technews.tw/2026/11/30/jensen-huang-congressional-grilling-trump-support-analysts-wish-lawmakers-luck/" target="_blank" rel="noopener">[TechNews / MoneyDJ]</a> <a href="../../wiki/jensen-huang-capitol-hill-us-chip-curbs-2026-11-30.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>彭博爆上海「長三角計畫」現 GB300 NVL72（RMB 9,600 萬）與 GB200 融資文件</strong>：該上海中心與 <strong>黃樂（Alice Huang）</strong> 有關，曾被新加坡 <strong>Megaspeed</strong> 形容為旗下最大資料中心，其中 GB300 NVL72 與 GB200 分別見於人民幣 <strong>9,600 萬元</strong>與 <strong>9,000 萬元</strong>融資文件。
+            <span class="supplement">🔗 來源：<a href="../../wiki/jensen-huang-capitol-hill-us-chip-curbs-2026-11-30.html">[Wiki]</a> <a href="../../wiki/blindbox-pentagon-dpa-vance-alice-huang-270m-china-2026-11-26.html">[2.7 億抵押網 Wiki]</a> <a href="../../wiki/us-bis-blacklists-megaspeed-chip-smuggling-taiwan-kyc-2026-11-24.html">[Megaspeed 黑名單 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導與量化影響</strong>：$$\text{上海 GB300 融資曝光＋12/01–03 聽證} \longrightarrow \text{國會嚴審轉運漏洞與《晶片安全法》} \longrightarrow \text{東南亞伺服器 ODM 續受合規檢驗波動}$$
+            <span class="supplement">📊 台股量化影響：若聽證未引爆新全面禁令，對台積電代工影響 ±1% 屬可控；但若國會加速推動硬體追蹤立法，東南亞比重高 ODM 恐再承 2%–4% 短線波動。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照］</strong>上海長三角計畫 RMB 9,600 萬／9,000 萬融資文件，把前日「Megaspeed 實體清單 → 黃樂家族 2.7 億美元抵押網 → 陳俊聖東南亞 KYC 警訊」正式串接為國會聽證核心證據鏈。
+        </div>
+        <aside class="notes">川普雖替黃仁勳背書，但上海 GB300 NVL72 融資文件讓國會兩黨鷹派在 12/01–03 聽證會手握更具體的質詢焦點。</aside>
+      </section>
+
+      <!-- ═══ 第 5 頁｜全球科技與美股主線（2/2）：BIS 東南亞禁令＋反蒸餾雙管齊下，美中 AI 差距擴至 2027 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、全球科技主線（2/2）｜BIS 封鎖東南亞＋反蒸餾圍堵，美中前瞻 AI 差距看擴至 2027</h2>
+        <ul>
+          <li>
+            <strong>BIS 東南亞 Neocloud 禁令＋OpenAI／Anthropic 反蒸餾，重創中國前瞻模型時程</strong>：CNBC 引述 Futurum Group 指出，BIS 新規直接切斷中企租用東南亞輝達算力之主要繞道渠道，已導致 <strong>Z.AI 規劃的 3 兆參數（3-trillion-parameter）旗艦模型延宕</strong>、<strong>Moonshot</strong> 開發週期拉長；反蒸餾措施更使中國小型開源模型失去向上學習來源，預期 <strong>2027 年</strong>美中頂尖 AI 差距擴大。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html" target="_blank" rel="noopener">[CNBC Tech]</a> <a href="../../wiki/jensen-huang-capitol-hill-us-chip-curbs-2026-11-30.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>雙軌分化：前瞻多模態／代理式受阻 vs 巨頭庫存與開源推論撐場</strong>：Counterpoint 分析師 Neil Shah 指出，阿里巴巴、騰訊、字節跳動憑 GPU 庫存與自研推論晶片，及華為昇騰（Ascend）產能爬坡，可維持文字、寫碼與開源權重成本優勢；惟需 <strong>數萬顆高速互連 HBM GPU</strong> 的多模態、代理式與物理 AI 訓練將遭重大挫敗。
+            <span class="supplement">🔗 來源：<a href="../../wiki/jensen-huang-capitol-hill-us-chip-curbs-2026-11-30.html">[Wiki]</a> <a href="../../wiki/bis-us-ai-chip-curbs-southeast-asia-data-centers-2026-11-22.html">[BIS 管制 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導與量化影響</strong>：$$\text{BIS 封殺算力租賃＋反蒸餾} \longrightarrow \text{中企 3 兆參數訓練延宕至 2027} \longrightarrow \text{美系 CSP 為擴大代差維持高階 GPU／Rubin Ultra 剛性採購}$$
+            <span class="supplement">📊 台股量化影響：雖壓縮東南亞灰色算力採購（二線組裝折價 ~3%），但鎖定美系 CSP 對台積電先進製程與 800G／1.6T CPO 的長期剛性訂單能見度（+3%–5%）。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜多空情境］</strong>美國用「算力硬封鎖＋模型反蒸餾」兩把剪刀拉大 2027 技術代差，等於確保美系雲端巨頭（微軟／Google／Meta／AWS）在先進晶片與高頻高速網通的軍備投入不會輕易踩煞車。
+        </div>
+        <aside class="notes">注意分析師區分的重點：中國小型開源與推論模型短期不會消失，真正受限的是 3 兆參數以上、需要數萬顆頂規 HBM GPU 互連的代理式與物理 AI 訓練。</aside>
+      </section>
+
+      <!-- ═══ 第 6 頁｜台廠供應鏈落地（1/3）：蘋果跳過 A16 成台積電 A14 首發，2029 年衝 9.9 兆營收 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、台廠供應鏈落地（1/3）｜蘋果包下台積電 A14 首發產能，2029 年挑戰 9.9 兆元營收</h2>
+        <ul>
+          <li>
+            <strong>蘋果傳跳過 A16 直攻 A14（2028 H2 量產），中科 25 廠首批產能預訂一空</strong>：台積電 2025 財報 <strong>輝達營收占比 19%</strong>（2024 年 12%）曾超車 <strong>蘋果 17%</strong>，今年 Q3 北美客戶占比更飆至 <strong>79%</strong>；蘋果搶下 A14 首發有望於 2028 後重奪頭號客戶。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9909646" target="_blank" rel="noopener">[經濟日報 A14]</a> <a href="https://money.udn.com/money/story/5612/9909640" target="_blank" rel="noopener">[經濟日報 9.9 兆]</a> <a href="../../wiki/tsmc-a14-apple-first-customer-2029-revenue-2026-11-30.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 2: 台積電 2nm–A14 全球擴產與美廠占比路線圖 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="台積電全球擴產路線與 2029 年 9.9 兆營收藍圖">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">台積電全球擴產藍圖：2029 年挑戰 3,000 億美元（約新台幣 9.9 兆元）年營收</text>
+          <rect x="28" y="44" width="404" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="45" y="70" fill="#38bdf8" font-size="15" font-weight="700">台灣大本營：5 座 2nm 廠放量 ＋ A14 首發</text>
+          <text x="45" y="98" fill="#f8fafc" font-size="15.5" font-weight="700">2nm 產能 2026–28 CAGR 高達 70%</text>
+          <text x="45" y="124" fill="#e2e8f0" font-size="14">今年同時放量：新竹 2 座＋高雄 3 座（台南增建 3nm）</text>
+          <text x="45" y="148" fill="#6ee7b7" font-size="13.5">中科 Fab 25 A14（2028 H2）：蘋果跳過 A16 包下首發</text>
+          <rect x="450" y="44" width="402" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="467" y="70" fill="#fbbf24" font-size="15" font-weight="700">美國亞利桑那（12/04 典禮）：先進製程占比階梯</text>
+          <text x="467" y="98" fill="#fde047" font-size="15.5" font-weight="700">2027 年 10% → 2029 年 20% → 2031+ ~30%</text>
+          <text x="467" y="124" fill="#e2e8f0" font-size="14">Fab1 (4nm 已量產) ｜ Fab2 (3nm 27H2) ｜ Fab3 (2nm 28年)</text>
+          <text x="467" y="148" fill="#94a3b8" font-size="13.5">魏哲家示警：美廠面臨缺工與空污法規，30% 達標難度高</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜台股量化影響］</strong>呼應 12/04 川普亞利桑那典禮與 232 關稅談判——美廠占比提升至 20% 可緩解地緣關稅壓力，同時台灣掌握 A14 首發與 70% CAGR 2nm 產能，支撐台積電與設備廠務鏈 +2%–4% 評價底氣。
+        </div>
+        <aside class="notes">魏哲家坦言美國廠達 30% 難度高，直接呼應昨日德州缺工新聞，再次印證台灣本土晶圓製造聚落的無可取代性。</aside>
+      </section>
+
+      <!-- ═══ 第 7 頁｜台廠供應鏈落地（2/3）：輝達 GTC DC 今登場！力推貨櫃式 DSX POD 破解電工荒 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>六、台廠供應鏈落地（2/3）｜GTC DC 力推貨櫃式「DSX POD」，鴻海積極量產破解電工荒</h2>
+        <ul>
+          <li>
+            <strong>GTC DC（11/30–12/03）華府登場：副總裁 Ian Buck 12/01 開幕演說向民主黨遞「說帖」</strong>：因應黃仁勳出席國會聽證，Ian Buck 將主講《全端平台：加速美國創新、產業與經濟成長》，直面民主黨藉 AI 用電收緊基建規模之質疑，並聚焦 Rubin Ultra 與銅互連。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9909663" target="_blank" rel="noopener">[經濟日報 GTC DC]</a> <a href="../../wiki/nvidia-gtc-dc-dsx-pod-hon-hai-2026-11-30.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>貨櫃式運算系統「DSX POD（Compute Container）」重塑交付邏輯，鴻海（2317）量產搶市</strong>：將運算節點、機內布線與液冷系統在<strong>工廠製造端預先整合</strong>，運抵場址即可快速接電部署，大幅減少現場土建與電氣施工時間（鴻海為主力協力廠，重電東元亦受惠）。
+            <span class="supplement">🔗 來源：<a href="../../wiki/nvidia-gtc-dc-dsx-pod-hon-hai-2026-11-30.html">[Wiki]</a> <a href="../../wiki/us-ai-data-center-construction-labor-crunch-texas-2026-11-29.html">[德州電工荒 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導與量化影響</strong>：$$\text{德州 3 倍薪資電工荒＋用電審查} \longrightarrow \text{輝達 GTC DC 推預製貨櫃式 DSX POD} \longrightarrow \text{鴻海（2317）與台系預製機電液冷鏈搶攻整櫃整合溢價}$$
+            <span class="supplement">📊 台股量化影響：工廠預製貨櫃化交付直接對沖北美現場驗收遞延風險，有望為鴻海、台達電及重電液冷供應鏈帶來 +3%–5% 結構性接單利多。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照］</strong>昨日我們由德州 Abilene 3 倍高薪搶電工推論「CSP 將被迫加速預製電力與整機櫃工廠整合外包」；今日輝達 GTC DC 隨即端出鴻海量產的貨櫃式 DSX POD，邏輯完全閉環驗證。
+        </div>
+        <aside class="notes">DSX POD 的商業核心就是把原本要在美國高薪搶電工做的機電與液冷管線，全部搬進台灣或組裝廠的標準化產線一次做完。</aside>
+      </section>
+
+      <!-- ═══ 第 8 頁｜台廠供應鏈落地（3/3）：台股攻 5 萬點「3+1 變數」與 12x 前瞻 P/E、10 兆盈餘考驗 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>七、台廠供應鏈落地（3/3）｜台股攻 5 萬點「3+1 變數」未解：12x 前瞻 P/E vs 10 兆盈餘</h2>
+        <ul>
+          <li>
+            <strong>「3+1 變數」僅解領導權危機，利率、ROI 與監管三大逆風猶存</strong>：台股 11 天內自 36,000 點強彈回 40,000 點，惟 <strong>Fed 12 月升息機率仍 &gt;90%</strong>、CSP 現金流回報與美中監管皆未解，林啟超估 2026 盈餘 <strong>7.8–7.9 兆元</strong>、2027 年 <strong>+30% 衝 10 兆元</strong>；彭博統計 11/23 低點前瞻 P/E 僅 <strong>12 倍</strong>（低於 5 年均值 <strong>15.26 倍</strong>），反彈後折價收斂轉入「慢牛」。
+            <span class="supplement">🔗 來源：<a href="https://finance.technews.tw/2026/11/30/can-taiwan-stock-market-reach-50000-again/" target="_blank" rel="noopener">[TechNews / 商周]</a> <a href="../../wiki/tw-taiex-50k-valuation-variables-2026-11-30.html">[Wiki]</a> <a href="../../wiki/tw-semi-trio-nov30-briefing-se-asia-kyc-2026-11-29.html">[千金三雄 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 3: 台股 3+1 變數與前瞻 P/E vs 10 兆盈餘支撐 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="台股 3+1 變數與前瞻本益比支撐架構">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">台股「快牛轉慢牛」定價矩陣：高利率壓縮倍數上限 vs 2027 年 10 兆元盈餘撐下檔</text>
+          <rect x="28" y="44" width="404" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="45" y="70" fill="#fca5a5" font-size="15" font-weight="700">壓抑倍數三大未解變數（僅解黃仁勳回歸）</text>
+          <text x="45" y="98" fill="#e2e8f0" font-size="14">1. 利率折現：12 月升息機率 &gt;90% 壓縮 P/E 上限</text>
+          <text x="45" y="124" fill="#e2e8f0" font-size="14">2. AI ROI：CSP 數千億美元支出變現仍待驗證</text>
+          <text x="45" y="148" fill="#e2e8f0" font-size="14">3. 監管風險：國會聽證與東南亞 KYC 審查</text>
+          <rect x="450" y="44" width="402" height="120" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="1.5" />
+          <text x="467" y="70" fill="#34d399" font-size="15" font-weight="700">基本面下檔保護（林啟超／彭博數據）</text>
+          <text x="467" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">上市櫃獲利：2026 7.8–7.9 兆 → 2027 10 兆 (+30%)</text>
+          <text x="467" y="124" fill="#e2e8f0" font-size="14">前瞻 P/E：11/23 低檔 12x vs 5 年均值 15.26x</text>
+          <text x="467" y="148" fill="#94a3b8" font-size="13.5">野村建議：無融資者保留 50%–60% 核心部位分批布局</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜多空情境］</strong>$$\text{12x–15.26x 本益比區間＋2027 獲利 +30\%} \longrightarrow \text{大盤轉向 38,500–42,000 點慢牛，資金向年增 40\%–50\% 測試／先進封裝集中}$$
+        </div>
+        <aside class="notes">在聯準會高利率壓縮估值倍數下，只有 2027 年真正交出 30% 至 50% 獲利成長的企業才能推升股價，無實績純題材股將持續去泡沫。</aside>
+      </section>
+
+      <!-- ═══ 第 9 頁｜🔮 AI 焦點盲盒（1/2）：西班牙大選右翼聯盟過半變天 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.10">
+        <h2>八、🔮 AI 焦點盲盒（1/2）｜西班牙大選右翼聯盟過半變天：極右翼 Vox 首度叩關內閣</h2>
+        <ul>
+          <li>
+            <strong>入選理由：歐元區第四大國創 1982 年來最高投票率變天，極右翼首度逼近入閣打破防火牆</strong>：11/29 提前大選投票率衝上 <strong>78%–79%</strong>，中右翼 <strong>人民黨（PP，132–134 席）</strong> 與極右翼 <strong>呼聲黨（Vox，52–53 席，較 2023 年 33 席大增）</strong> 合計拿下 <strong>184–187 席</strong>（過半門檻 176 席），終結桑切斯（PSOE 115–116 席）8 年左翼執政。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe" target="_blank" rel="noopener">[The Guardian]</a> <a href="https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html" target="_blank" rel="noopener">[CNBC Spain]</a> <a href="../../wiki/blindbox-spain-rightwing-victory-eu-shockwaves-2026-11-30.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>核心事實與量化規模：高通膨民怨、AI 機房能源鬆綁與美西關係重排</strong>：
+            <ul>
+              <li><strong>經濟悖論與民怨</strong>：雖 Q3 GDP 年增 <strong>2.7%</strong>（歐元區 1.3% 兩倍），但 10 月通膨飆 <strong>4.9%</strong>（11 月 <strong>4.1%</strong>）、十年房價倍增，選前 <strong>66%</strong> 民眾給桑切斯不及格。</li>
+              <li><strong>核電與資料中心鬆綁＋外交轉向</strong>：PP 主張 <strong>延長核電壽命</strong>、放寬氣候規範並 <strong>廢除對大型併網資料中心課以嚴苛綠電比例的行政令</strong>；外交可望擺脫桑切斯抗美親中路線靠攏華府（美對西 12 個月 FDI 倍增至 <strong>116 億歐元</strong>）。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="../../wiki/blindbox-spain-rightwing-victory-eu-shockwaves-2026-11-30.html">[Wiki]</a> <a href="../../wiki/tw-nuclear-referendum-passed-semis-power-2026-11-29.html">[台灣非核公投 Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 I/II｜系統脆弱性］</strong>這是西班牙後佛朗哥時代首度有極右翼政黨準備入閣；對外測試歐洲主流右派與極右派的合流底線，對內則把「核電延役＋資料中心併網鬆綁」推上歐陸主流議程。
+        </div>
+        <aside class="notes">注意西班牙即使 Q3 GDP 成長達 2.7%，仍被 4.9% 通膨與十年翻倍的房價拉下執政黨，這對所有面臨物價民怨的歐美執政者都是強烈警訊。</aside>
+      </section>
+
+      <!-- ═══ 第 10 頁｜🔮 AI 焦點盲盒（2/2）：西班牙變天跨市場外溢風險矩陣與情境推演 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>九、🔮 AI 焦點盲盒（2/2）｜西班牙變天跨市場外溢矩陣：歐債利差、核電復興與歐美中經貿情境</h2>
+        <ul>
+          <li>
+            <strong>三大跨市場外溢風險（Tail Risk Matrix）</strong>：
+            <ul>
+              <li><strong>1. 歐陸防火牆崩解與主權債利差擴闊</strong>：預演 2027 年 <strong>法國（勒龐）</strong> 與波蘭大選風險；接續昨日 <strong>標普降法國 A+ 展望負向</strong> 與 ECB 偏鷹訊號，歐元區法／西／義對德債利差與歐元波動升溫。</li>
+              <li><strong>2. 全球 AI 資料中心「核電延役＋鬆綁綠電」跨洲合流</strong>：西班牙 PP 鬆綁核電與機房綠電強制令，與昨日 <strong>台灣廢除非核公投 743 萬票過關</strong> 同步反映 AI 算力電網飢渴正壓倒單純減碳指標。</li>
+              <li><strong>3. 歐中經貿轉冷與勞動力逆風</strong>：ECFR 料西班牙對中政策轉向對齊歐盟／華府（壓抑中企南歐投資），但 Vox 反移民政策恐衝擊支撐西班牙 2.7% 成長的外來勞工供給。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="../../wiki/blindbox-spain-rightwing-victory-eu-shockwaves-2026-11-30.html">[Wiki]</a> <a href="../../wiki/us-black-friday-spending-wall-street-rally-ecb-france-2026-11-28.html">[標普降法國展望 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{西班牙 PP+Vox 過半（184–187 席）} \longrightarrow \text{歐洲防火牆鬆動（劍指 2027 法波）＋馬德里靠攏華府} \longrightarrow \text{歐債利差與歐中摩擦升溫，同時鬆綁核電與 AI 機房併網}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 II/II｜情境分析］</strong>基準情境（PP 穩住歐盟財政規範、僅予 Vox 有限部會）：歐債利差微擴 &lt;15 bps，全球核能／電網基建鬆綁題材對台廠重電／核能檢測鏈偏多（+1%–2%）。極端情境（Vox 強推反移民與反歐盟條款引爆歐盟凍結復甦基金）：推升美元 DXY 走強並壓抑亞幣與新興市場風險偏好 1%–2%。
+        </div>
+        <aside class="notes">從台北的非核公投到馬德里的核電延役與資料中心併網鬆綁，AI 時代的電力現實正在改寫全球能源政策。</aside>
+      </section>
+
+      <!-- ═══ 第 11 頁｜短線催化劑雷達 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>十、短線催化劑雷達（Catalysts）｜11/30 月線與法說、12/01–03 聽證＋GTC DC、12/04 非農與亞利桑那典禮</h2>
+        <ul>
+          <li>
+            <strong>11/30（一）台股選後開盤、千金三雄法說、GTC DC 開幕 &amp; 11 月月線收盤</strong>
+            <span class="supplement">📌 核心指標：非核公投後重電／核電股反應、精測／印能／弘塑 2027 展望、那指能否收斂 -5% 月線跌幅及外資對台積電連 12 賣是否反轉。</span>
+            <span class="supplement">📊 台股量化影響：A14 搶單與韓股 150 億救市穩盤，台股挑戰 39,600–40,000 點區間，高階測試／先進封裝族群相對強勢 +2%–5%。</span>
+          </li>
+          <li>
+            <strong>12/01（二）– 12/03（四）黃仁勳國會雙線聽證 &amp; Ian Buck GTC DC 開幕演說</strong>
+            <span class="supplement">📌 核心指標：眾院閉門／參院聽證對上海 GB300 融資、Megaspeed 與東南亞 KYC 質詢尺度；Ian Buck 揭曉 DSX POD 與 Rubin Ultra 規格。</span>
+            <span class="supplement">📊 台股量化影響：DSX POD 帶動鴻海（2317）與預製機電液冷鏈 +2%–4% 催化；東南亞比重高 ODM 續防 2%–4% 合規折價。</span>
+          </li>
+          <li>
+            <strong>12/04（五）美國 11 月非農報告 &amp; 川普赴台積電亞利桑那典禮 &amp; 12/09 FOMC</strong>
+            <span class="supplement">📌 核心指標：非農共識 <strong>+8.5 萬（FactSet）／+9.0 萬（Bloomberg）</strong> 決定 12/09 升息與黃金衝擊 <strong>$3,689.87–$3,700</strong>；川普同台魏哲家緊盯 232 條款態度。</span>
+            <span class="supplement">📊 台股量化影響：若非農溫和且 232 關稅釋利多，台積電與廠務設備鏈有望迎 +3%–6% 估值修復。</span>
+          </li>
+          <li>
+            <strong>12 月初西班牙 PP–Vox 組閣談判 &amp; 南韓 20 兆韓元平準基金拍板</strong>
+            <span class="supplement">📌 核心指標：歐元區法／西公債利差走向，以及南韓五大金控平準基金正式注資進度與亞太外資回補動向。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜驗證指標］</strong>本週五（12/04）同時匯集「美國 11 月非農就業」與「川普赴台積電亞利桑那典禮」兩大決定性事件，建議採「核心部位 50%–60%＋高階測試／封裝／DSX POD 預製鏈＋重電防禦」均衡布局。
+        </div>
+        <aside class="notes">經歷 11 月的劇烈修正與反彈後，本週 12/01–12/04 的聽證、GTC DC、非農與亞利桑那典禮將共同為 2026 年底與 2027 年初的資產定價定錨。</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'fade',
+      width: 1200,
+      height: 720,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 1.5,
+      center: false
+    });
+  </script>
+</body>
+</html>

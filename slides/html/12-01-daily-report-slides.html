@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-01 全球金融市場日報 — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css">
+  <link rel="stylesheet" href="../../assets/slides.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ 第 1 頁｜封面與今日定調 ═══ -->
+      <section class="title-slide bg-overlay"
+               data-background-image="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80"
+               data-background-color="#0b1120"
+               data-background-opacity="0.35">
+        <h1>2026-12-01 全球金融市場日報</h1>
+        <p class="subtitle">S&amp;P 500 連三月收黑撞上 12/09 升息定價 × 11 月商品崩跌（布蘭特跌 19%、銅創 15 年最慘、金破 $3,650）× Anthropic 飆破百元延後預訓練 × 美警告中國 6 新規與黃仁勳聽證分裂 × 台股飆 1,811 點收復四萬一 × MLCC 賣方市場 × Inpex LNG 盲盒</p>
+        <p class="meta" style="margin-top:1.2em">依據筆記：notes/12-01-daily-report.md ｜ 嚴格 100% 萃取自 wiki/ 今日 7 篇新條目</p>
+        <aside class="notes">今日是 12 月首個交易日，盤面同時交織「11 月去槓桿封關清算」與「12/01–04 黃仁勳國會聽證＋JOLTS／非農密集催化」的關鍵轉折點。</aside>
+      </section>
+
+      <!-- ═══ 第 2 頁｜宏觀定價（1/2）：美股 S&P 500 連三月收黑、輝達月摔 25% 與 12/09 升息 25 bps 定價 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（1/2）｜S&amp;P 500 連三月收黑（-3.1%）、輝達月摔 25% 與 12/09 升息 1 碼定價</h2>
+        <ul>
+          <li>
+            <strong>11/30 單日收紅難救月線連三黑，網安族群集體暴衝</strong>：那指 <strong>+1.45%（24,479.21）</strong>、S&amp;P 500 <strong>+0.65%（7,344.73）</strong>、道瓊 <strong>+0.10%（50,823.73）</strong>、費半 <strong>+2.74%（9,438.71）</strong>；Alphabet 勁揚 <strong>&gt;7%</strong>、Cloudflare <strong>近 +12%</strong>、PANW <strong>+10%</strong>、CrowdStrike <strong>+8.3%</strong>、台積電 ADR <strong>+3.4%（$365.37）</strong>。惟 11 月結算 <strong>S&amp;P 500 累跌 3.1%（連三月收黑）</strong>、那指 <strong>-3.8%</strong>、道瓊 <strong>-1.8%</strong>，<strong>輝達單月重挫 25%</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC Live]</a> <a href="../../wiki/us-market-nov-loss-fed-hike-jobs-2026-12-01.html">[Wiki]</a> <a href="../../wiki/us-market-rally-nfp-tesla-spacex-merger-2026-11-30.html">[11/30 美股 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>市場高度定價 12/09 FOMC 升息 25 bps，本週緊盯 JOLTS／ISM／非農與黃仁勳聽證</strong>：12/01 期指微紅（NQ +0.3%、ES +0.3%、YM +0.2%），亞盤日經 +0.25%、Kospi +0.98%；CIBC 策略師 Ian Pollick 示警黃仁勳週二起國會聽證難獲友善對待，恐牽動大盤波動。
+            <span class="supplement">🔗 來源：<a href="../../wiki/us-market-nov-loss-fed-hike-jobs-2026-12-01.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 1: 11 月美股月線連三黑 vs 11/30 反彈與本週催化 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="11 月美股月線連三黑與 11 月底板塊輪動對照">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">11 月封關結構：S&amp;P 500 連三個月收黑 vs 11/30 網安與 AI 軟體強勢輪動</text>
+          <rect x="28" y="44" width="414" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="45" y="70" fill="#fca5a5" font-size="15" font-weight="700">11 月全月績效結算（跨資產去槓桿）</text>
+          <text x="45" y="98" fill="#f87171" font-size="15.5" font-weight="700">S&amp;P -3.1%（連3黑）｜ 那指 -3.8% ｜ 道瓊 -1.8%</text>
+          <text x="45" y="124" fill="#e2e8f0" font-size="14">輝達（NVDA）11 月單月重挫 -25%（涉中諜案拖累）</text>
+          <text x="45" y="148" fill="#94a3b8" font-size="13.5">Fed 12/09 FOMC：市場高度定價升息 1 碼（+25 bps）</text>
+          <rect x="460" y="44" width="392" height="120" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="1.5" />
+          <text x="477" y="70" fill="#34d399" font-size="15" font-weight="700">11/30 尾盤輪動修復 &amp; 12/01–04 數據</text>
+          <text x="477" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">Cloudflare +12% ｜ PANW +10% ｜ CRWD +8.3%</text>
+          <text x="477" y="124" fill="#e2e8f0" font-size="14">GOOGL &gt;+7% ｜ 費半 +2.74% ｜ 台積電 ADR +3.4%</text>
+          <text x="477" y="148" fill="#fde047" font-size="13.5">12/01 JOLTS＋ISM PMI ｜ 12/04 非農（+8.5–9.0 萬）</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜跨日對照］</strong>費半 +2.74% 與台積電 ADR +3.4%（$365.37）有助台股開盤穩守 41,000 點，但 12/09 升息 25 bps 定價壓抑本益比擴張，估權值股維持 ±1.5% 震盪，資金優先向網安軟體、漲價零組件與先進製程集中。
+        </div>
+        <aside class="notes">注意網安股 Cloudflare (+12%)、PANW (+10%)、CrowdStrike (+8.3%) 暴衝，反映 Cloud One 遭駭與黎曼猜想證明後市場對 AI 資安防禦的急迫重估。</aside>
+      </section>
+
+      <!-- ═══ 第 3 頁｜宏觀定價（2/2）：11 月大宗商品崩跌——布蘭特跌近 19%、LME 銅創 15 年最慘、DXY 衝 104.5 壓金價破 $3,650 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>二、宏觀定價（2/2）｜11 月商品全面崩跌：布蘭特跌近 19%、LME 銅創 15 年最慘、金價破 $3,650</h2>
+        <ul>
+          <li>
+            <strong>原油終結五連漲月線急殺：布蘭特月跌近 19%、WTI 月跌約 21%</strong>：波斯灣與俄羅斯出口強勁復甦，大幅回吐 10 月突破 <strong>$110/桶</strong> 的戰爭溢價；11/30 <strong>WTI 報 $82.74/桶</strong>、<strong>布蘭特守 $95–$96/桶</strong>，路透報導 <strong>伊拉克否認打算暫停 OPEC 會籍</strong>。
+            <span class="supplement">🔗 來源：<a href="../../wiki/november-commodities-slump-oil-19pct-copper-15yr-low-gold-3650-2026-12-01.html">[Wiki]</a> <a href="../../wiki/opec-plus-q1-freeze-gold-3689-kospi-rescue-2026-11-30.html">[11/30 OPEC+ Wiki]</a></span>
+          </li>
+          <li>
+            <strong>LME 銅創 2011 年來近 15 年最慘單月；DXY 衝 104.50 壓金價跌破 $3,650</strong>：庫存攀升、強勢美元、保證金追繳平倉及 AI 基建 Capex 疑慮重創工業金屬，<strong>LME 銅</strong> 自 9 月高點回檔 ~18%–19% 跌破 $12,000（報 <strong>$12,094–$12,311/噸</strong>）；現貨金衝 $3,700 遇阻，受 <strong>DXY 飆向 20 個月高位 ~104.50</strong> 與升息定價壓抑跌破 $3,650（12/01 報 <strong>$3,625–$3,635</strong>）。
+            <span class="supplement">🔗 來源：<a href="../../wiki/november-commodities-slump-oil-19pct-copper-15yr-low-gold-3650-2026-12-01.html">[Wiki]</a> <a href="../../wiki/dollar-storm-longest-winning-run-gold-steadies-oil-2026-11-27.html">[美元風暴 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 2: 11 月大宗商品跨資產清算矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="11 月大宗商品全面修正與美元強勢矩陣">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">11 月商品大清算：DXY 強衝 104.50＋供給回升，油銅金同步回吐戰爭與基建溢價</text>
+          <rect x="28" y="44" width="268" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fbbf24" font-size="15" font-weight="700">原油：戰爭溢價回吐</text>
+          <text x="42" y="98" fill="#fca5a5" font-size="15.5" font-weight="700">Brent -19% ｜ WTI -21%</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">WTI $82.74 ｜ Brent $95–96</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">伊拉克否認退會＋波灣出口增</text>
+          <rect x="310" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="324" y="70" fill="#fca5a5" font-size="15" font-weight="700">LME 銅：15 年最慘單月</text>
+          <text x="324" y="98" fill="#f87171" font-size="15.5" font-weight="700">自 9 月高點回檔 ~18–19%</text>
+          <text x="324" y="124" fill="#e2e8f0" font-size="14">跌破 $12,000（$12,094–$12,311）</text>
+          <text x="324" y="148" fill="#94a3b8" font-size="13.5">庫存升＋追繳平倉＋AI Capex 疑慮</text>
+          <rect x="600" y="44" width="252" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="614" y="70" fill="#38bdf8" font-size="15" font-weight="700">黃金 vs 強勢美元</text>
+          <text x="614" y="98" fill="#fde047" font-size="15.5" font-weight="700">金價 $3,625–$3,635</text>
+          <text x="614" y="124" fill="#e2e8f0" font-size="14">DXY 衝 20 月高點 ~104.50</text>
+          <text x="614" y="148" fill="#94a3b8" font-size="13.5">衝 $3,700 失敗回測 $3,565 支撐</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜跨日對照］</strong>原油月跌 19%–21% 緩解台灣輸入性通膨，對航空與航運／塑化毛利形成 +1%–2% 喘息空間；但 LME 銅創 2011 年來最慘單月，短線將對銅箔基板（CCL）與電線電纜族群報價帶來 -1.5%–3% 評價壓力。
+        </div>
+        <aside class="notes">昨日我們追蹤黃金測試 $3,689.87–$3,700 頸線壓力，今日隨月底美元飆向 104.50 而確認遇阻回落；同時要留意銅價崩跌是否預示實體經濟放緩。</aside>
+      </section>
+
+      <!-- ═══ 第 4 頁｜全球科技主線（1/3）：Anthropic 延後預訓練 6 週至 1 月、股價飆 15.86% 首破百元 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（1/3）｜Anthropic 延後預訓練 6 週至明年 1 月，股價飆 15.86% 首破百元</h2>
+        <ul>
+          <li>
+            <strong>ANT 狂飆 15.86%（+$14.57）收 $106.45，徹底擺脫跌破 $83 IPO 價陰霾</strong>：Anthropic 上市以來首度收破 $100 大關並創掛牌新高，完全稀釋市值逼近 <strong>2 兆美元</strong>；Jim Cramer 直言該股反彈「改變了整個 AI 交易敘事」，帶動純 AI 模型商與雲端生態信心回溫。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html" target="_blank" rel="noopener">[CNBC Tech]</a> <a href="https://www.cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html" target="_blank" rel="noopener">[CNBC Cramer]</a> <a href="../../wiki/anthropic-delays-pretraining-106-rally-ai-legislation-2026-12-01.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>主動延後下一代模型預訓練至少 6 週至 1 月，提出「60–90 天控制棒」五大立法原則</strong>：執行長 Dario Amodei 宣布延後預訓練強化對齊與安全（剛推出 Claude Fable 5.2／Mythos 5.2），並趕在 <strong>1 月民主黨接掌國會</strong> 前提案防堵遞迴自我改進（RSI）之 <strong>60–90 天等待期</strong>（內部試行 <strong>14 天</strong>）及第三方駐廠評估；OpenAI Sam Altman 同日響應建立超級智慧安全防護。
+            <span class="supplement">🔗 來源：<a href="https://technews.tw/2026/12/01/anthropic-openai-ceos-call-for-reining-in-advanced-ai-systems/" target="_blank" rel="noopener">[TechNews／中央社]</a> <a href="../../wiki/anthropic-breaks-83-ipo-price-insider-sales-2026-11-25.html">[破發前情 Wiki]</a> <a href="../../wiki/openai-proposes-perplexity-compute-caps-ai-safety-2026-11-24.html">[困惑度上限 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導與量化影響</strong>：$$\text{主動延後預訓練 6 週＋五大立法原則} \longrightarrow \text{化解模型失控與監管突襲恐慌，ANT 飆 15.86\% 破百元} \longrightarrow \text{前沿訓練短線平滑化，紅隊測試與推論合規算力需求升}$$
+            <span class="supplement">📊 台股量化影響：Anthropic 重返百元有效對沖市場對 CSP AI 變現（ROI）的疑慮，支撐台系 AI 伺服器 ODM 與 ASIC 族群 +1.5%–3% 評價修復；6 週預訓練後移對台積電 2027 全年晶圓總量影響 &lt;1%。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照］</strong>從上週跌破 $83 承銷價引發「純 AI 模型廠破滅論」，到今日飆破 $106.45 並主動倡議安全立法，Anthropic 與 OpenAI 正聯手在 1 月民主黨國會上任前搶下監管定義權。
+        </div>
+        <aside class="notes">注意「控制棒」等待期的深層含義：前沿模型廠主動拉高合規門檻，實際上也在墊高後進競爭者的追趕成本。</aside>
+      </section>
+
+      <!-- ═══ 第 5 頁｜全球科技主線（2/3）：美三大部會聯手警告中國 6 新規威脅半導體 IP 與供應鏈撤離 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、全球科技主線（2/3）｜美三大部會警告中國 6 新規：阻撤離供應鏈、扣資產與威脅半導體 IP</h2>
+        <ul>
+          <li>
+            <strong>國務院、國土安全部（DHS）與 USTR 11/30 聯合發布《中國商業風險警告》</strong>：直指北京自今年 5 月川普訪中前後頒布的 <strong>六項新法令（six new decrees）</strong> 已「根本改變營商環境」，警告所有涉中企業皆應高度戒備。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html" target="_blank" rel="noopener">[CNBC]</a> <a href="https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/us-china-business-advisory-semi-ip-huang-house-intel-2026-12-01.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>北京 6 新規四大殺傷條款（正值 12 月中旬邁阿密 G20 川習會前兩週）</strong>：
+            <ul>
+              <li><strong>阻撓供應鏈外移與扣押資產</strong>：處罰阻止外企將供應鏈遷出中國；若外企遵守美國出口管制或制裁，其中國境內資產與產品恐遭報復性查封扣押。</li>
+              <li><strong>出入境禁令與無效化半導體 IP</strong>：對高管／員工祭出出入境禁令（exit bans），並建立新法律機制<strong>使半導體設計智慧財產權保護失效（invalidate semiconductor IP）</strong>。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="../../wiki/us-china-business-advisory-semi-ip-huang-house-intel-2026-12-01.html">[Wiki]</a> <a href="../../wiki/us-bis-blacklists-megaspeed-chip-smuggling-taiwan-kyc-2026-11-24.html">[Megaspeed 黑名單 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導與量化影響</strong>：$$\text{北京 6 新規（扣資產／阻撤離／威脅半導體 IP）＋美警告} \longrightarrow \text{美企與台廠陷「美中雙邊合規悖論」} \longrightarrow \text{加速非中產能擴張與 IP 隔離}$$
+            <span class="supplement">📊 台股量化影響：對保留大陸廠區／研發團隊之台系 IC 設計與組裝廠構成中長線脫鉤成本（-1%–2%）；相對強化台灣本土與美／日據點比重高之晶圓代工、設備廠務護城河（+1%–3%）。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜驗證指標］</strong>一邊是川普預定 12 月中旬於邁阿密 Doral G20 接待習近平，一邊是美三大部會聯手發布嚴厲中國風險警告——顯示華府國安／商務體系對「晶片與供應鏈安全」的防堵並未因元首外交而鬆手。
+        </div>
+        <aside class="notes">北京這 6 項法令最棘手之處在於把企業夾在中間：不遵守美國 BIS 會被美方列黑名單，遵守美國 BIS 則在中國面臨資產扣押與 IP 失效風險。</aside>
+      </section>
+
+      <!-- ═══ 第 6 頁｜全球科技主線（3/3）：12/01 黃仁勳宣誓質詢波瀾——眾院情報委遭排除引爆兩黨衝突 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、全球科技主線（3/3）｜12/01 黃仁勳宣誓質詢再生波瀾：眾院情報委遭排除引爆兩黨衝突</h2>
+        <ul>
+          <li>
+            <strong>眾院情報委員會主席與民主黨首席遭排除 12/01 黃仁勳筆錄問詢，引爆兩黨互轟</strong>：情報委民主黨首席 <strong>Jim Himes</strong> 揭露主席 <strong>Rick Crawford（R-Ark.）</strong> 缺席 12/01 對黃仁勳（及 12/02 對輝達法務長 <strong>Tim Teter</strong>）之問詢，僅餘 <strong>外交事務委員會</strong> 與 <strong>中國問題特別委員會</strong> 四位議員在場。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html" target="_blank" rel="noopener">[CNBC Congress]</a> <a href="../../wiki/us-china-business-advisory-semi-ip-huang-house-intel-2026-12-01.html">[Wiki]</a> <a href="../../wiki/jensen-huang-capitol-hill-us-chip-curbs-2026-11-30.html">[11/30 國會拷問 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>仍須宣誓作證（under oath），惟民主黨預告 2027 年 1 月掌權後全面清算</strong>：少數黨領袖 <strong>Hakeem Jeffries</strong> 痛批 GOP「掩蓋醜聞」，外交委澄清黃仁勳 12/01 仍須宣誓；GOP 稱情報委另行處理涉及 CIA 查核 <strong>黃樂（Alice Huang）</strong> 是否涉諜的機密訊問，但民主黨已誓言明年接掌國會後繼續深挖（黃仁勳並維持 <strong>12/03 參院銀行委員會公開聽證</strong>）。
+            <span class="supplement">🔗 來源：<a href="../../wiki/us-china-business-advisory-semi-ip-huang-house-intel-2026-12-01.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導與量化影響</strong>：$$\text{情報委退出 12/01 公開／非機密質詢} \longrightarrow \text{短線降低即刻衝擊，但 12/03 參院公開聽證＋2027 民主黨清算壓力猶存} \longrightarrow \text{半導體維持合規波動}$$
+            <span class="supplement">📊 台股量化影響：眾院情報委暫時不在場內有利緩和今明兩日台股與費半恐慌折價，但 12/03 參院聽證登場前，東南亞伺服器 ODM 仍易承 ±2%–3% 短線震盪。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照］</strong>延續昨日「上海長三角計畫 RMB 9,600 萬 GB300 融資曝光＋川普比喻貝比魯斯」，今日眾院情報委缺席爭議雖替黃仁勳爭取到短線緩衝，卻也讓明年 1 月民主黨主導的新一輪國會調查火藥味更濃。
+        </div>
+        <aside class="notes">注意 12/01 眾院問詢依然是「under oath（宣誓作證）」，任何不實陳述都構成偽證風險，而真正的政治風暴高潮將落在 12/03 參議院公開聽證與 2027 年 1 月。</aside>
+      </section>
+
+      <!-- ═══ 第 7 頁｜台廠供應鏈落地（1/2）：台股大漲 1,811 點收 41,119 點收復年線，外資轉買 342.87 億 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>六、台廠供應鏈落地（1/2）｜台股飆漲 1,811 點收復 41,119 點與年線，外資終止連 10 賣轉買 342 億</h2>
+        <ul>
+          <li>
+            <strong>11/30 創史上第 4 大單日漲點，放量 9,955.97 億元收復四萬點與年線（~39,705 點）</strong>：九合一選後不確定性消除疊加 MSCI 季度調整生效，加權指數大漲 <strong>1,811.47 點（+4.61%）收 41,119.55 點</strong>；權王 <strong>台積電（2330）強漲 100 元（+4.58%）收 2,280 元</strong>（隔夜 ADR 續漲 <strong>3.4% 至 $365.37</strong>），聯發科、台達電、日月光投控齊揚。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9912100" target="_blank" rel="noopener">[經濟日報／中央社]</a> <a href="../../wiki/tw-stock-reclaims-41k-foreign-buying-huang-hearing-2026-12-01.html">[Wiki]</a> <a href="../../wiki/tw-taiex-50k-valuation-variables-2026-11-30.html">[5 萬點變數 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>外資籌碼正式反轉，惟法人緊盯 12/01–03 黃仁勳國會質詢</strong>：外資終止連續 10 日賣超轉為淨買超 <strong>342.87 億元</strong>，並結束對台積電連續 12 日賣超、回補 <strong>3,664 張</strong>。永豐金投顧指短線恐慌賣壓已化解，但上周台指期一週內觸及漲跌停，後市仍須防 12/01–03 出口合規與東南亞機房許可限制帶來評價承壓。
+            <span class="supplement">🔗 來源：<a href="../../wiki/tw-stock-reclaims-41k-foreign-buying-huang-hearing-2026-12-01.html">[Wiki]</a> <a href="../../wiki/tsmc-a14-apple-first-customer-2029-revenue-2026-11-30.html">[台積電 A14 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導與量化影響</strong>：$$\text{選後消除變數＋MSCI 調整＋外資回補 342.87 億} \longrightarrow \text{大盤收復 41,119 與年線} \longrightarrow \text{進入 12/01–04 聽證與非農基本面換手}$$
+            <span class="supplement">📊 台股量化影響：外資終止連 10 賣配合 ADR +3.4%，短線有望支撐指數於 40,500–41,500 點區間震盪築底；「慢牛」格局下資金聚焦具 2027 實質獲利成長族群。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照］</strong>精準兌現昨日我們推論的「外資賣超收斂反轉點」——外資單日大買 342.87 億、終止台積電連 12 賣，宣告上週斷頭恐慌最壞階段結束，但三大總經／監管變數仍在 12/01–09 密集考驗。
+        </div>
+        <aside class="notes">41,119 點一口氣收復年線（約 39,705 點）與四萬點大關，成交值近兆元（9,955.97 億），顯示法人資金確實有承接意願。</aside>
+      </section>
+
+      <!-- ═══ 第 8 頁｜台廠供應鏈落地（2/2）：三星電機首度拒降價確立 MLCC 賣方市場，國巨與華新科受惠 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>七、台廠供應鏈落地（2/2）｜三星電機首度拒降價確立 MLCC 賣方市場，國巨與華新科受惠</h2>
+        <ul>
+          <li>
+            <strong>記憶體占 HP BOM 飆至 40% 引發砍價，反撞上 MLCC 40 週交期與賣方市場</strong>：全球 MLCC 二哥 <strong>三星電機（市占 22%–24%）</strong> 創社首度拒絶科技大廠降價並敲定 <strong>2027 Q1 漲價</strong>；三星擬將明年 <strong>60% 產能鎖定 50 家長約客戶</strong>（總值 6–7 兆韓元），<strong>TrendForce</strong> 估 Q4 消費性 MLCC 漲 <strong>25%–30%</strong>、AI 伺服器用漲 <strong>10%–20%</strong>。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9911827" target="_blank" rel="noopener">[經濟日報 MLCC]</a> <a href="../../wiki/samsung-em-mlcc-sellers-market-yageo-walsin-2026-12-01.html">[Wiki]</a> <a href="../../wiki/phison-nand-flash-ai-growth-2026-11-20.html">[群聯記憶體 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 3: MLCC 賣方市場傳導鏈與台廠受惠數據 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="MLCC 賣方市場傳導鏈與台廠國巨華新科受惠數據">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">MLCC 歷史性定價權反轉：記憶體漲價擠壓 OEM → AI 拉長交期至 40 週 → 台廠迎漲價轉單</text>
+          <rect x="28" y="44" width="404" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="45" y="70" fill="#fbbf24" font-size="15" font-weight="700">上游排擠 × 三星電機確立賣方市場</text>
+          <text x="45" y="98" fill="#fde047" font-size="15.5" font-weight="700">HP 記憶體 BOM：年初 15–18% → Q4 飆 40%</text>
+          <text x="45" y="124" fill="#e2e8f0" font-size="14">AI 高階 MLCC 交期：12 週 → 40 週（60% 產能鎖長約）</text>
+          <text x="45" y="148" fill="#fca5a5" font-size="13.5">TrendForce Q4 漲幅：消費性 +25–30% ｜ AI 用 +10–20%</text>
+          <rect x="450" y="44" width="402" height="120" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="1.5" />
+          <text x="467" y="70" fill="#34d399" font-size="15" font-weight="700">台系被動元件雙雄實績（11/30 全面噴出）</text>
+          <text x="467" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">國巨（2327）：稼動率 &gt;95%（11/30 漲逾 8%）</text>
+          <text x="467" y="124" fill="#e2e8f0" font-size="14">國巨規劃 2027 擴產 10–15%（最快 Q2 開出）</text>
+          <text x="467" y="148" fill="#6ee7b7" font-size="13.5">華新科（2492）：B/B 值飆 1.8、能見度半年（與禾伸堂漲停）</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜多空情境］</strong>$$\text{AI 40 週交期＋三星 2027 Q1 漲價＋國巨 &gt;95\% 稼動／華新科 B/B 1.8} \longrightarrow \text{支撐台系被動元件 2027 毛利率擴張 +2–4 pp}$$
+        </div>
+        <aside class="notes">記憶體漲到占 HP 零件成本四成，OEM 廠想向 MLCC 砍價卻踢到鐵板，證明 AI 伺服器高容值電容已形成比預期更深的產能排擠。</aside>
+      </section>
+
+      <!-- ═══ 第 9 頁｜🔮 AI 焦點盲盒（1/2）：日本 Inpex 澳洲達爾文 LNG 廠七年 56% 時間直排致癌苯 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.10">
+        <h2>八、🔮 AI 焦點盲盒（1/2）｜日本 Inpex 澳洲達爾文 LNG 廠七年 56% 時間直排百萬公斤致癌苯</h2>
+        <ul>
+          <li>
+            <strong>入選理由：繼澳洲通過 20% 國內天然氣保留法後，再爆旗艦 LNG 出口廠刑事檢控，雙向威脅台日氣源</strong>：就在四天前澳洲國會通過「20% 國內天然氣保留法案」後，日本能源巨頭 <strong>Inpex</strong> 旗下達爾文 <strong>Ichthys LNG 廠</strong> 12/01 遭揭發關閉毒氣焚化設備直排致癌苯，並正面臨北領地環保署（NT EPA）刑事起訴。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/environment/2026/dec/01/gas-giant-releases-millions-of-kilograms-of-carcinogenic-air-pollutant-into-atmosphere-near-darwin" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-inpex-ichthys-lng-darwin-benzene-scandal-2026-12-01.html">[Wiki]</a> <a href="../../wiki/blindbox-australia-20pct-gas-reservation-asian-lng-taiwan-2026-11-27.html">[澳洲 20% 留氣 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>核心事實與量化規模：7 年 56% 離線直排（2023–24 達 86%–97%），NT EPA 要求 99.5% 運作率</strong>：
+            <ul>
+              <li><strong>長期熱排空</strong>：2019/07–2026/06 期間兩座酸氣焚化爐於製程期間 <strong>56% 時間離線</strong>（2023–24 惡化至 <strong>86% 與 97%</strong>），直排 <strong>數百萬公斤</strong> 致癌苯；ACF 11 月連三日以紅外線氣體成像拍下實證。</li>
+              <li><strong>執法轉向</strong>：NT EPA 今年 <strong>7 月</strong> 審查明定最佳實務須達 <strong>99.5% 運作率</strong>，並於 <strong>8 月正式提起刑事檢控</strong>（追究 2019–2024 年嚴重低報排放）。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="../../wiki/blindbox-inpex-ichthys-lng-darwin-benzene-scandal-2026-12-01.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 I/II｜系統脆弱性］</strong>既有執照竟允許焚化爐離線無時數與排放上限；一旦 NT EPA 依 99.5% 標準強制整改或勒令限產，這座由日本 Inpex 主導的旗艦出口廠恐出現非計畫性供給縮減。
+        </div>
+        <aside class="notes">這篇環境調查報導與 11/27 澳洲 20% 留氣法案及 11/29 台灣廢除非核公投構成高度關聯：亞太半導體的短期氣電依賴度依然非常脆弱。</aside>
+      </section>
+
+      <!-- ═══ 第 10 頁｜🔮 AI 焦點盲盒（2/2）：澳洲 LNG 環保＋留氣法雙重夾擊——台日氣電與晶圓廠電價外溢矩陣 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>九、🔮 AI 焦點盲盒（2/2）｜澳洲 LNG 雙重夾擊外溢矩陣：無視油價跌 19%，威脅台日晶圓廠電價</h2>
+        <ul>
+          <li>
+            <strong>三大跨市場外溢風險（Tail Risk Matrix）</strong>：
+            <ul>
+              <li><strong>1. 澳洲 LNG「法規＋環保」雙重供給收緊</strong>：若法院判令限期達標 99.5% 焚化爐可用率並引發產線降載停修，疊加 <strong>20% 國內留氣法案</strong>，將直接抽緊東北亞 JKM LNG 現貨池。</li>
+              <li><strong>2. 台日基載電力與半導體電價曝險</strong>：日本 <strong>40%</strong>、台灣 <strong>約 33%</strong> 之 LNG 依賴澳洲進口；台灣雖剛通過 <a href="../../wiki/tw-nuclear-referendum-passed-semis-power-2026-11-29.html">廢除非核公投</a>，但核三 2028 年前尚無法即時補位，氣價跳升將直接衝擊晶圓廠與 AI 機房電力成本。</li>
+              <li><strong>3. 跨國能源基建 ESG 融資溢價升溫</strong>：歐日金融機構收緊亞太 LNG 專案放款與保險標準，墊高長期合約氣價底線。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="../../wiki/blindbox-inpex-ichthys-lng-darwin-benzene-scandal-2026-12-01.html">[Wiki]</a> <a href="../../wiki/tw-nuclear-referendum-passed-semis-power-2026-11-29.html">[非核公投 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{Ichthys 刑事檢控（56\% 離線）＋澳洲 20\% 留氣法} \longrightarrow \text{抽緊亞太 LNG 現貨} \longrightarrow \text{獨立於原油月跌 19\% 之外，推升台日 2027 工業與晶圓電價風險}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 II/II｜情境分析］</strong>基準情境（Inpex 繳罰款並於不停產下分階段修復）：對台日實質供給影響 &lt;2%，維持局部合規溢價。極端情境（NT EPA 勒令降載停修以達 99.5% 標準）：恐推高 2027 亞太氣電燃料與台廠晶圓製造邊際電力成本 +1%–3%，強化重電與儲能電網題材韌性。
+        </div>
+        <aside class="notes">注意不要因為 11 月布蘭特原油暴跌近 19% 就以為能源無憂：台灣與日本的核心風險在「天然氣 LNG 與區域供電韌性」，這點與全球原油供給過剩是兩條平行線。</aside>
+      </section>
+
+      <!-- ═══ 第 11 頁｜短線催化劑雷達 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>十、短線催化劑雷達（Catalysts）｜12/01 JOLTS／眾院聽證、12/03 參院聽證、12/04 非農與亞利桑那典禮、12/09 FOMC</h2>
+        <ul>
+          <li>
+            <strong>12/01（二）美國 JOLTS 職位空缺、ISM 製造業 PMI &amp; 黃仁勳眾院宣誓閉門問詢</strong>
+            <span class="supplement">📌 核心指標：JOLTS／ISM 檢驗 DXY（~104.50）與黃金 <strong>$3,625–$3,650</strong> 支撐；觀察外交委與中國委對上海 GB300 融資與 Megaspeed 問詢尺度。</span>
+            <span class="supplement">📊 台股量化影響：情報委未直接進場加上 ADR +3.4%，支撐台股於 40,800–41,500 點區間換手，被動元件（國巨／華新科）與網安／先進製程領先。</span>
+          </li>
+          <li>
+            <strong>12/02（三）輝達法務長 Tim Teter 眾院問詢 &amp; 12/03（四）黃仁勳參院銀行委員會公開聽證</strong>
+            <span class="supplement">📌 核心指標：《晶片安全法》追蹤條款、東南亞 Neocloud 許可執行細節，以及 2027 年 1 月民主黨接管國會後的追查預告。</span>
+            <span class="supplement">📊 台股量化影響：東南亞伺服器 ODM 仍須防範 ±2%–3% 合規消息波動，台灣本土封裝與零組件廠受影響較輕。</span>
+          </li>
+          <li>
+            <strong>12/04（五）美國 11 月非農報告 &amp; 台積電亞利桑那擴建典禮 &amp; 12/09 FOMC（升息 25 bps）</strong>
+            <span class="supplement">📌 核心指標：非農（共識 +8.5 至 +9.0 萬）定調 12/09 升息後之 2027 終點利率；川普同台魏哲家牽動 232 條款關稅態度。</span>
+          </li>
+          <li>
+            <strong>12 月中旬邁阿密 G20 川習會 &amp; 2027/01 民主黨國會上任／Anthropic 重啟預訓練／MLCC Q1 漲價</strong>
+            <span class="supplement">📌 核心指標：追蹤北京 6 新規是否出現雙邊緩和、60–90 天 AI 安全等待期立法與三星電機 Q1 MLCC 調價落地。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜驗證指標］</strong>台股外資終止連 10 賣站回 41,119 點，但在 12/03 參院聽證與 12/04 非農＋亞利桑那典禮齊發前，建議聚焦「台積電先進製程＋MLCC 賣方市場受惠股＋電網防禦」，避開中國設廠單一曝險與東南亞高合規風險鏈。
+        </div>
+        <aside class="notes">12 月第 1 週的密集催化將一次性為美債利率、輝達合規、以及台股能否站穩四萬一提供最終裁決。</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'fade',
+      width: 1200,
+      height: 720,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 1.5,
+      center: false
+    });
+  </script>
+</body>
+</html>
