@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-02T08:30:11.759551+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+      "published_at": "2026-12-02T02:16:10+08:00",
+      "summary": "Even with concerns about the economy, consumers continued to spend at high levels during the promotional period of Black Friday through Cyber Monday this year.",
+      "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "S&P 500 futures are flat after stocks begin December on a positive note: Live updates",
+      "published_at": "2026-12-02T08:10:54+08:00",
+      "summary": "The three major averages rose in Tuesday's trading as stocks linked to artificial intelligence climbed to start the new month.",
+      "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Irish Fiscal Policy Comparable to Game of Jenga, Watchdog Warns",
+      "published_at": "2026-12-02T08:01:00+08:00",
+      "summary": "Rapid rises in Irish government spending, coupled with a narrowing tax base, leave the public finances reliant on a small number of multinational companies, the nation’s fiscal watchdog has warned.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/irish-fiscal-policy-comparable-to-game-of-jenga-watchdog-warns"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "BP granted license for offshore gas exploration in Venezuela - Reuters",
+      "published_at": "2026-12-02T07:48:31+08:00",
+      "summary": "BP granted license for offshore gas exploration in Venezuela Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeFRQTE52MjUxVFAwMzNQTXFURHVvUTBkS2FfbTNjU0huVXJLS2U2LTMxNW9XV2tRRjJRYmI3eWR2QVBiUHVsRXZMVkNEYTBRTzhrc1dNWTduYlpoOEozcnVMVWkxNkI0a3hfWEhoNlR2VHlOLWxXNmdIRk10M3Q1djdzZmJHaW9tbk14VGFzTURzeWFzalVMMWRETllOSjVVbk8wcXJXYWQwSUxHQ0Vrd3pINU5EVm5yYXB1bXpDeWdwaVZBRnc?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
+      "published_at": "2026-12-02T00:30:18+08:00",
+      "summary": "It comes two weeks after Trump withdrew the nomination of Heidi Overton for FDA commissioner due to insufficient support among Senate Republicans.",
+      "url": "https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+      "published_at": "2026-12-02T08:04:27+08:00",
+      "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "South Korea Inflation Still Sticky Even as BOK Stays Hawkish",
+      "published_at": "2026-12-02T07:00:00+08:00",
+      "summary": "South Korea’s inflation remained elevated in November, highlighting the challenge for policymakers seeking to rein in persistent price pressures and backing the case for the central bank to maintain its restrictive policy stance.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/south-korea-inflation-stays-sticky-despite-bok-s-tightening-bias"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96 - Reuters",
+      "published_at": "2026-12-02T07:46:50+08:00",
+      "summary": "Warren Buffett, investing titan who appealed to the masses, dies at 96 Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazVtUmdVX21SUkZxUzBrb096M2hMMUFwNk5fV29maElLSENEakZPZ0RNUy16UG1jcVo4QlZqcXA2bDhnZVdBSDNvOUVzUkoyelRiRkpCUFJ4TzMtZTZrRGRMRVJYQ2V2U2swWXVwSDdxYWc5Zkk3MTNSX1lUaFJGZzUyYWFmSlU2c0U2dng0aXAwQW8wcW5WQTd4NXNZbGsxSmYwN1Q3WnczaFFEanpKMklacXI?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+      "published_at": "2026-12-01T23:07:46+08:00",
+      "summary": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford.",
+      "url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
+      "published_at": "2026-12-02T07:49:38+08:00",
+      "summary": "A new \"Invest America Fund\" will let donors pledge smaller amounts, which will be pooled and distributed to eligible Trump Account holders.",
+      "url": "https://www.cnbc.com/2026/12/01/trump-account-invest-america-fund.html"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "凱基證券輔導騰勢掛牌上櫃 深化人用與寵物保健布局",
+      "published_at": "2026-12-02T07:58:25+08:00",
+      "summary": "凱基證券主辦輔導的人用與寵物保健品牌公司騰勢（7889）12月1日正式上櫃掛牌，成為櫃買中心第900家上櫃企業，為台灣資本市場寫下重要里程碑，也展現凱基證券卓越的承銷輔導實力。",
+      "url": "https://money.udn.com/money/story/11074/9914510"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "主動統一台股增長ETF預計配息0.47元 掛牌後首次縮水",
+      "published_at": "2026-12-02T08:12:27+08:00",
+      "summary": "熱門主動式ETF統一台股增長（00981A）最新發出收益分配公告，每受益權單位預估配發新台幣0.47元，較前1季的0.6...",
+      "url": "https://money.udn.com/money/story/5612/9914540"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia Executive Who Had Affair With Huang Is On Leave - WSJ",
+      "published_at": "2026-12-02T08:04:00+08:00",
+      "summary": "Nvidia Executive Who Had Affair With Huang Is On Leave WSJ",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmlUdWxDVVpFRkh4aWRiOF9xU2JyWXFuemZPYmFraEZsZTRQRC0zaFY4ZFdRRHk4akhsUl9nUXdJS1hnNFFvV1ptVjhCb2NVOUh2cFdPcFZCZkdMLTJrTnNEYnoxNjI5bGVsSEprZF9RM2tPbGgyRlpZS1IzZEZidzRHbHVZTFVNQ0ZUTXZuZTFZZmwzeGpZ?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "凱基證券輔導普達系統上櫃 看好智慧零售升級與歐洲市場成長動能",
+      "published_at": "2026-12-02T07:55:07+08:00",
+      "summary": "凱基證券主辦輔導的普達系統（6599）申請股票上櫃案，已完成相關上櫃程序，普達深耕POS終端設備、自助服務設備（Kiosk）、商用顯示器（Display）及工業電腦等智慧零售設備領域多年，憑藉完整產品線、歐洲市場布局及集團資源優勢，建立穩固市場地位，預計於12月底正式掛牌上櫃。",
+      "url": "https://money.udn.com/money/story/11074/9914504"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "費半漲4.71% 投顧：台股觀察量能與AI股輪動",
+      "published_at": "2026-12-02T08:00:55+08:00",
+      "summary": "美股科技股回升，費城半導體指數上漲4.71%，輝達漲2.7%、台積電ADR漲3.54%，台指期夜盤上漲743點；輝達執行...",
+      "url": "https://money.udn.com/money/story/5612/9914521"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia CEO Jensen Huang testifies on Capitol Hill - NBC News",
+      "published_at": "2026-12-02T08:02:50+08:00",
+      "summary": "Nvidia CEO Jensen Huang testifies on Capitol Hill NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVWtKei1qRzYtMHFjNHJZbWhndkpPUDloNmJNOHA2MjdSQmNjOE1BdFY2SXQxVThnMVZuZGpEUVB4ODNpLUxVU0l0Y0hvYmk1bUVyTHVSRGxRWVI2RDdlWmVSTWpsdVJnQXpzbkN6N0IxVWphLVBCZlczRUlBN0pWSzB6VmFrMjdqQmoxRk5uNHE2WjFhTGxuZ1hoVEVhUC1hTGFyQ2F2QUQ?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "信驊深化封測鏈合作 攜手矽格打造專屬測試產線",
+      "published_at": "2026-12-02T00:08:30+08:00",
+      "summary": "股王信驊（5274）昨（1）日宣布深化供應鏈合作，已與日月光集團簽署封裝產能長期合約，並強化與矽格合作，共同打造專屬系統級測試（SLT）產線。因應2027年AI資料中心建置需求，公司透過提前備料、預訂產能及工程協作，確保新世代晶片穩定供貨。",
+      "url": "https://money.udn.com/money/story/11074/9913843"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "AI 明年上太空！輝達、SpaceX 重磅合作 台鏈跟著起飛",
+      "published_at": "2026-12-02T04:00:09+08:00",
+      "summary": "輝達昨（1）日在年底壓軸盛會GTC DC期間宣布，攜手億萬富豪馬斯克旗下SpaceX揮軍太空AI商機。輝達透露，已開發出一套專為外太空設計的AI運算平台，將於明年搭上SpaceX的火箭，發射進入軌道，將運算能力拓展至地球之外。",
+      "url": "https://money.udn.com/money/story/5612/9914217"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "What’s the big deal with Nvidia? - wng.org",
+      "published_at": "2026-12-02T07:39:00+08:00",
+      "summary": "What’s the big deal with Nvidia? wng.org",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KcnhOUWptTmllV2dfV3FsY29vSEg2Rl84bVEtN0VQN0VzN05qTjVwTFJyWUpObGIyMGpfemJJR1B5emZvQ1UzSmVYbVcxbmM3M2ZxNHpwNE1FVVU0Qkx0UjQ2OHBZNERma3lDSG8zbnp4VzJO?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "安碁資訊今年拚成長",
+      "published_at": "2026-12-01T23:59:46+08:00",
+      "summary": "安碁資訊（6690）昨（1）日舉辦資安講堂，總經理吳乙南表示，今年前三季業績較去年同期成長近13%，本季是傳統旺季，目前公司有大量專案等待驗收，樂觀今年業績成長二位數無虞，主要動能來自系統整合（SI）大型設備採購專案。",
+      "url": "https://money.udn.com/money/story/11074/9913864"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "輝達布局 AI 工廠 力推貨櫃式運算系統 DSX POD 獨家釋單鴻海",
+      "published_at": "2026-12-02T03:58:17+08:00",
+      "summary": "輝達昨（1）日於年底壓軸盛會GTC DC期間宣布，力推貨櫃式AI運算系統DSX POD，重要夥伴鴻海將於美國德州率先採用並生產DSX POD參考設計的模組化AI工廠貨櫃，相關產品預計明年初推出，為鴻海後續AI業務再添動能。",
+      "url": "https://money.udn.com/money/story/5612/9914220"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia CEO Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy - The Washington Post",
+      "published_at": "2026-12-02T07:32:31+08:00",
+      "summary": "Nvidia CEO Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRTRTblBDZG9ibmNDNzZnTVNNM0lId052Q3p0WkNoNS04R3BwVHpqaF9nVWpIUlZ6RHdQZGxMcUQxenlWZlA0STJaWEx4anpOVkZ3SkJIMVVLTzhkaHhDS3MzbWdYNE9TYXpOc0NsVUplZ1BvX0hCY21kQjdSQ0xPb1lBQVVYUGlQOVdOZU5sVWZoN3FIbjR3LW5RTFhFOVhNNGVka1paajBXd1E1YVJSdmZsMA?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "德國汽車製造業再受打擊，福特結束當地近 1 世紀業務",
+      "published_at": "2026-12-02T08:25:46+08:00",
+      "summary": "美國車廠福特（Ford）1 日宣布，計劃 2028 年 6 月底前關閉在德國的最後一座汽車製造廠，結束在當地近 […]",
+      "url": "https://technews.tw/2026/12/02/ford-to-end-auto-production-in-germany-in-mid-2028/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+      "published_at": "2026-12-02T07:53:46+08:00",
+      "summary": "Cerebras and Nvidia announced a partnership Tuesday to combine both companies' hardware through Nvidia's Dynamo software system.",
+      "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "published_at": "2026-12-02T07:45:58+08:00",
+      "summary": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure.",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "商用無人機改變非洲多國政府軍與叛軍對抗的空優天平",
+      "published_at": "2026-12-02T08:20:25+08:00",
+      "summary": "過去非洲各國的反抗軍與政府軍之間最大的差距，往往是政府軍雖然只擁有為數不多的戰機、直升機，但畢竟是唯一擁有的一 […]",
+      "url": "https://technews.tw/2026/12/02/african-insurgents-take-war-to-the-skies-with-off-the-shelf-drones/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
+      "published_at": "2026-12-02T07:14:34+08:00",
+      "summary": "Ukrainian-American groups are urging the FCC to deny a SpaceX plan to acquire valuable spectrum licenses for Starlink Mobile in the U.S.",
+      "url": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "published_at": "2026-12-02T07:25:16+08:00",
+      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "美國封堵中國海外算力後門，肯定新加坡配合晶片出口新規",
+      "published_at": "2026-12-02T08:15:52+08:00",
+      "summary": "一名美國官員 1 日表示，華府對新加坡配合人工智慧（AI）晶片出口規定的作為予以肯定，希望這個城市國家在處理敏 […]",
+      "url": "https://technews.tw/2026/12/02/us-says-singapore-can-shape-standard-for-trusted-ai-data-centres/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+      "published_at": "2026-12-02T07:04:20+08:00",
+      "summary": "The bill is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence.",
+      "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "published_at": "2026-12-02T05:31:12+08:00",
+      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "輝達、超微入股，英國量子錯誤修正新創 Riverlane 估值破 12 億美元",
+      "published_at": "2026-12-02T08:10:35+08:00",
+      "summary": "英國量子運算新創 Riverlane 於 11 月 30 日宣布完成 1.4 億美元 D 輪募資，估值突破 1 […]",
+      "url": "https://finance.technews.tw/2026/12/02/nvidia-amd-back-riverlane-quantum-error-correction-mints-a-1-2-billion-unicorn/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+      "published_at": "2026-12-02T06:40:46+08:00",
+      "summary": "The nearly daylong Outlook outage will result in credits for affected clients, as Microsoft faces emerging competition in productivity software.",
+      "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "published_at": "2026-12-02T05:21:29+08:00",
+      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "US Dollar in Beast Mode as Kiwi Cracks Historical Support - FOREX.com",
+      "published_at": "2026-12-02T07:39:12+08:00",
+      "summary": "US Dollar in Beast Mode as Kiwi Cracks Historical Support FOREX.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORV9CeTNaYlozM0R0c0lRZnlqME8tMFB2RkUyT1lpd3Z4WWN3N2hITUhGUDlJVV84ZnZNMmJ5eF9zbEgwbjNUWERxMVRMTVFVYi1ORWVZcUFZaFZoMjluMHdCNFNkd01ud1lXMkd6WF9YR3lTNVR0TElMenhZUVlEcVhabHRWdHctLWVDeHlFR1ZuNV9QUUoyLVBLOTJVanE3TmlySGpvaw?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Reflecting on Warren Buffett’s Investing Legacy",
+      "published_at": "2026-12-02T08:08:53+08:00",
+      "summary": "Bloomberg's Sunny Bangia discusses Warren Buffett's legacy and says Warren Buffett inspired investors worldwide as both an investing icon and a mentor. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/reflecting-on-warren-buffett-s-investing-legacy-video"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Dollar-Yen Climbs Into 160 Range as U.S. Job Openings, Construction Spending Beat Forecasts; 10-Year Treasury Yield Breaching 5% Accelerates Dollar Buying - BigGo Finance",
+      "published_at": "2026-12-02T07:05:00+08:00",
+      "summary": "Dollar-Yen Climbs Into 160 Range as U.S. Job Openings, Construction Spending Beat Forecasts; 10-Year Treasury Yield Breaching 5% Accelerates Dollar Buying BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11Y2pMTFpSVGI0NHNpb1ZVbURjU1NqQnJPVTBVTTlDLUVaaldzY0kzQ1I0RzBJYjFrNGQyLVZyZ3RZdHFuaXRWSHJZQWQxamFwN3o1VFdwTUxITmdGWUMyejl1QXNRcktKS3lfcTh1N3RVTGJBd0E?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High",
+      "published_at": "2026-12-02T08:06:09+08:00",
+      "summary": "Gold held losses as strong US jobs data pushed the dollar and Treasury yields higher, affirming bets for an interest-rate hike by the Federal Reserve next week.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-holds-drop-as-strong-us-jobs-data-keeps-rate-hike-bets-high"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Oil on Water vs. Oil on Land: Hormuz Flows Tracked | GOS - globaloilshock.com",
+      "published_at": "2026-12-02T07:03:20+08:00",
+      "summary": "Oil on Water vs. Oil on Land: Hormuz Flows Tracked | GOS globaloilshock.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NUWNhQWt1b3Z4aFVmVUN5dUduTi1zbTZNLVNhWndGTWJfd0RJVVRUVXRtV3ZJRF9ySUo5R3JmdmNRYUxiQkpiN3dDXy1jUUJLcDJ0V25lWFYtdFVhYjZULXQzOEZSVnZpMlk0?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Amazon showcases its AI prowess. Plus, why Cardinal Health is having its worst day of 2026",
+      "published_at": "2026-12-02T07:50:32+08:00",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/01/amazon-showcases-its-ai-prowess-plus-why-cardinal-health-is-having-its-worst-day-of-2026.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "A $4 Billion Market With A Few Stocks Is Asia’s Second Best",
+      "published_at": "2026-12-02T08:00:19+08:00",
+      "summary": "Cambodian stocks have risen from obscurity to become one of Asia’s top performers this year, in a rally driven by retail investor demand and thin liquidity that characterizes a frontier market.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/a-4-billion-market-with-a-few-stocks-is-asia-s-second-best"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "U.S. crude stockpiles fell 1.2M barrels last week, API says (USO:NYSEARCA) - Seeking Alpha",
+      "published_at": "2026-12-02T07:02:40+08:00",
+      "summary": "U.S. crude stockpiles fell 1.2M barrels last week, API says (USO:NYSEARCA) Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTFZWVh3c3JMNVYyRFk4Y0s5QUxDUzhod0Z2Y2FMNTQ4dE82Tk53cVVENDBVRWt3S2h1VHNyenQ4UkxyWXNpRFBuWnMwYjBkSmFWWnp4ZVlicTR1RS1lcG9KUHpUZi1tS19WNHlJWE9MVF9UbXVJU19fZzBMUnJjVFZld3JSb19STUxvM09FNnVYa1NWdUJHSkhlNA?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Superstar Investor Warren Buffett Dies Aged 96",
+      "published_at": "2026-12-02T07:38:08+08:00",
+      "summary": "Warren Buffett, the superstar investor who became a billionaire many times over and a folk hero to stock pickers everywhere, has died aged 96. He died on Tuesday though no cause was given, according to a statement from Berkshire Hathaway. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-01/superstar-investor-warren-buffett-dies-aged-96-video"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold retreats toward $3,600 as yields rise, silver holds gains amid Wall Street rally - Kitco PM Report - Kitco",
+      "published_at": "2026-12-02T06:46:58+08:00",
+      "summary": "Gold retreats toward $3,600 as yields rise, silver holds gains amid Wall Street rally - Kitco PM Report Kitco",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNWdlOU5jR2ZfcjB4NHQyYjh2eHNqdXNDWVJaclRUZXlSQmE1V2REb1dqc21QbURiQ2pqZXhMXzhJQUFyeC1EUzZfY3A5UnFBZjh1MWZRMWZ0cTRCZGQtYXpzdE1rcFptUHRSNnYtMUxvNzBQUlBWY3ZaVzh6TW5WZ3VJc0FwN284Sm9XMkJWV3N4ZnlWUlkyOUdQN1BXdlJLWHlnenV1N3cxZmxVd3ZlVmJYTTZNLU9yMEtr?oc=5"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+      "published_at": "2026-12-02T08:06:02+08:00",
+      "summary": "‘Oracle of Omaha’, who led Berkshire Hathaway investment firm for over 50 years, died ‘peacefully’, son Howard says Warren Buffett, the famed investor and philanthropist, died Tuesday aged 96, Berkshire Hathaway announced in a statement. He died “peacefully”, the statement said. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – live",
+      "published_at": "2026-12-02T08:01:54+08:00",
+      "summary": "Mike Johnson says bill, championed by Donald Trump, will fix ‘broken’ federal permitting; vote passes 249 to 176, including 46 Democrats who voted with Republicans US House votes to pass sweeping reforms of federal permitting rules Sign up for the Breaking News US email As Chuck Schumer and Chris...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Wave of ‘homelessness tycoons’ making millions from housing crisis in England, report finds",
+      "published_at": "2026-12-02T08:01:15+08:00",
+      "summary": "Councils spent £768m in a year with intermediary companies renting properties from landlords to house homeless people Soaring demand for temporary accommodation (TA) has spawned a wave of “homelessness tycoons” making millions by acting as middlemen between councils and landlords, a report has fo...",
+      "url": "https://www.theguardian.com/society/2026/dec/02/homelessness-tycoons-making-millions-housing-crisis-england-report"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Young people furious after Democrats pick Schumer as majority leader: ‘A vote for the status quo’",
+      "published_at": "2026-12-02T07:51:15+08:00",
+      "summary": "Political groups argue that decision ‘is a rejection’ of young voters and ‘dismissed mandate voters gave to Democrats’ Chuck Schumer easily won re-election as his party’s leader in the Senate on Tuesday, fueling frustration among young and progressive voters who helped deliver Democrats a histori...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/chuck-schumer-democrats-young-voters"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Dezi Freeman hid in NSW caves and was helped by multiple people during time on the run, court hears",
+      "published_at": "2026-12-02T07:50:22+08:00",
+      "summary": "Eight people from three states face charges related to perverting the course of justice and supporting the slain killer Dezi Freeman hid in the Wombeyan caves, about 250km south-west of Sydney, for several months after murdering two police officers, a court has heard, among details about the help...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/02/group-facing-court-dezi-freeman-alleged-support-ntwnfb"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Powerful storm pummels southern California with extreme rainfall and flooding; at least one person presumed dead – live",
+      "published_at": "2026-12-02T07:38:16+08:00",
+      "summary": "A 72-year-old man who went missing after a debris flow swept through his residence in Ventura county is presumed dead, officials told ABC 7 Powerful storm threatens ‘significant flooding’ across southern California The Los Angeles Unified Schools district said in a statement on Monday that that i...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Lawyers release audio call after Georgia teen shot and killed by police",
+      "published_at": "2026-12-02T07:15:36+08:00",
+      "summary": "FaceTime audio captures aftermath of Tyrie Howse’s killing as family attorneys push for release of bodycam footage Attorneys for the family of a 16-year-old honors student shot dead by police in Georgia released on Tuesday a recording of a call capturing the officers’ conversation in the immediat...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/georgia-teen-killed-police-audio"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Channel 4 withdraws Huw Edwards documentary",
+      "published_at": "2026-12-02T06:45:55+08:00",
+      "summary": "Channel pulls programme shortly before broadcast after ‘unprecedented representations’ by child abuse survivors and campaigners Late retreat on Huw Edwards documentary will not spare Channel 4 bosses hard questions Channel 4 was thrown into crisis after a last-minute decision to pull its controve...",
+      "url": "https://www.theguardian.com/media/2026/dec/01/channel-4-withdraws-huw-edwards-documentary"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Sandra Bullock, Anthony Hopkins and more pay tribute to Michael Caine: ‘He was a god in my house’",
+      "published_at": "2026-12-02T05:38:42+08:00",
+      "summary": "Andrew Lloyd Webber, Mia Farrow and the Muppets remember celebrated British actor, who has died aged 93 Peter Bradshaw on how Caine turned his charisma into an unmistakable movie brand Michael Caine – A life in pictures Michael Caine obituary Tributes have poured in for Michael Caine , the legend...",
+      "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-tributes"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal",
+      "published_at": "2026-12-02T03:30:34+08:00",
+      "summary": "US president says he’s on ‘same wavelength’ as Gadi Eisenkot, who moves closer to replacing Netanyahu as PM Donald Trump said he and Gadi Eisenkot were “on the same wavelength” during their first direct talks as the Israeli opposition leader grew close to sealing a coalition and replacing Benjami...",
+      "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>輝達結盟勁敵 Cerebras 股價飆漲 17%：Dynamo 軟體串聯 Blackwell／Vera Rubin 預填充與 WSE 解碼重塑 AI 推論分工（2026-12-02） — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav">
+      <a href="../index.html" class="site-title">LLM 研究知識庫</a>
+      <a href="../index.html">返回索引</a>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <h1>輝達結盟勁敵 Cerebras 股價飆漲 17%：Dynamo 軟體串聯 Blackwell／Vera Rubin 預填充與 WSE 解碼重塑 AI 推論分工（2026-12-02）</h1>
+      <p class="meta">最後更新：2026-12-02 ｜ 資料來源：raw/cerebras-nvidia-dynamo-inference-partnership-2026-12-02.md</p>
+
+      <section>
+        <h2>核心概念與市場定調</h2>
+        <p>
+          輝達（Nvidia）於 12/01 GTC DC 大會再拋震撼彈，宣布與昔日 AI 晶片競爭對手 <strong>Cerebras</strong> 簽署多年期 AI 推論策略合作協議，激勵近期破發的 <strong>Cerebras 股價單日狂飆 17%</strong>、輝達同步收漲 <strong>2.79%</strong>（<a href="https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html" target="_blank" rel="noopener">CNBC</a>）。雙方透過輝達開源調度軟體 <strong>Dynamo</strong>，首創「輝達 GPU 負責提示詞預填充（Prefill）＋ Cerebras 晶圓級系統負責極低延遲 Token 生成（Decode）」的異質推論架構，鎖定最大化每百萬瓦（MW）電力之 Token 產出率。
+        </p>
+      </section>
+
+      <section>
+        <h2>核心事實與量化數據</h2>
+        <ul>
+          <li><strong>市場即時定價與策略目的</strong>：
+            <ul>
+              <li><strong>股價反應</strong>：Cerebras 股價 12/01 飆漲 <strong>17%</strong>（大幅修復過去幾週跌破 IPO 承銷價之頹勢），輝達漲 <strong>2.79%</strong>。</li>
+              <li><strong>算力電力效率革命</strong>：輝達副總裁 Ian Buck 指出，AI Agent 工作負載正急遽推升「長上下文、極低延遲（long-context, extremely low-latency）」推論需求；Cerebras 執行長 Andrew Feldman 強調雙方核心指標在於提升<strong>「每百萬瓦電力產出的 Token 數量（tokens per megawatt）」</strong>。</li>
+            </ul>
+          </li>
+          <li><strong>Dynamo 異質推論分工與兩階段硬體落地路徑</strong>：
+            <ul>
+              <li><strong>軟硬分工架構</strong>：透過輝達開源軟體 <strong>Dynamo</strong> 協調異質叢集——<strong>輝達系統執行提示詞處理（prompt processing / Prefill）</strong>，<strong>Cerebras 系統執行高速 Token 生成（token generation / Decode）</strong>，機房營運商可依即時負載彈性調配 GPU 資源。</li>
+              <li><strong>階段一（2026 年底上線）</strong>：整合工作流今年內即將於 Cerebras Cloud 推出並已在資料中心展開部署，首批把輝達 <strong>Blackwell</strong> 機櫃導入 Cerebras 資料中心。</li>
+              <li><strong>階段二（2027 年升級）</strong>：明年計畫把輝達下一代 <strong>Vera Rubin</strong> 晶片與 <strong>Cerebras CS-4、CS-5</strong> 晶圓級系統深度整合，搶攻科學探索、電商零售、金融研究與軟體開發 Agent 市場。</li>
+            </ul>
+          </li>
+          <li><strong>機房建設瓶頸警訊</strong>：
+            <ul>
+              <li>Cerebras 執行長 Feldman 同日向 CNBC 坦承，目前公司在資料中心實際建設進度上<strong>「落後原定時程（behind schedule）」</strong>，再次印證北美電力與工程施工瓶頸。</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>因果傳導鏈推論</h2>
+        <p>
+          $$\text{AI Agent 長上下文低延遲推論爆發} \longrightarrow \text{Dynamo 軟體整合 Blackwell／Rubin（Prefill）＋ Cerebras CS-4/5（Decode）} \longrightarrow \text{最大化每 MW 電力產出並鞏固輝達軟體調度霸權，利多台積電先進製程與電源散熱鏈}$$
+        </p>
+      </section>
+
+      <section>
+        <h2>知識庫連貫與衝突</h2>
+        <p>
+          此次結盟極具戰略意義：面對 <a href="google-mediatek-tpu-v10-hbm5-base-die-emib-t-2026-11-29.html">Google 攜手聯發科開發 TPU v10</a> 搶食推論效率與自主 ASIC 市場，輝達選擇開放 Dynamo 軟體把競爭對手 Cerebras 納入自家推論生態，一方面回應 <a href="anthropic-launches-claude-ship-autonomous-pr-agents-2026-11-24.html">Claude Ship 等自主代理造成的邊際推論 Token 暴增</a>，另一方面在 <a href="us-ai-data-center-construction-labor-crunch-texas-2026-11-29.html">美國機房電工短缺 34.9 萬人導致建置落後</a> 的現實限制下（Feldman 亦親證建置落後），全力擠出每 MW 電力的最高推論經濟效益。對台灣而言，無論輝達 Blackwell/Vera Rubin 抑或 Cerebras 晶圓級引擎皆仰賴台積電先進製程與高功率電源散熱生態。
+        </p>
+      </section>
+
+      <section>
+        <h2>短線催化劑</h2>
+        <ul>
+          <li><strong>2026 年底 Cerebras Cloud 首波 Blackwell＋Dynamo 混合推論服務上線</strong>。</li>
+          <li><strong>2027 年輝達 Vera Rubin 與 Cerebras CS-4／CS-5 整合系統商業化進展</strong>。</li>
+        </ul>
+      </section>
+
+      <section class="related-links">
+        <h2>相關條目</h2>
+        <ul>
+          <li><a href="nvidia-spacex-kyber-galaxy-19b-orbital-chips-2026-12-02.html">輝達攜手 SpaceX 推 Kyber Galaxy 太空算力平台：年耗 190 億美元晶片（2026-12-02）</a></li>
+          <li><a href="google-mediatek-tpu-v10-hbm5-base-die-emib-t-2026-11-29.html">Google 攜手聯發科開發第 10 代 TPU「Quillfish」（2026-11-29）</a></li>
+          <li><a href="us-ai-data-center-construction-labor-crunch-texas-2026-11-29.html">美國 AI 資料中心建置潮引爆熟練技工荒，全美缺 34.9 萬人（2026-11-29）</a></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>LLM 研究知識庫 · 基於純 HTML / CSS 建置</p>
+  </footer>
+</body>
+</html>

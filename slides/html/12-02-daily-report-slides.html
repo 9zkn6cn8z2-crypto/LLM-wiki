@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-02 全球金融市場日報 — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css">
+  <link rel="stylesheet" href="../../assets/slides.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ 第 1 頁｜封面與今日定調 ═══ -->
+      <section class="title-slide bg-overlay"
+               data-background-image="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80"
+               data-background-color="#0b1120"
+               data-background-opacity="0.35">
+        <h1>2026-12-02 全球金融市場日報</h1>
+        <p class="subtitle">10 年期美債殖利率突破 5%（JOLTS 774 萬＋ISM 55.4）撞上「股神」巴菲特 96 歲辭世 × 日圓貶破 160、金價測 $3,605 與油價彈至 $87–$95 × 輝達×SpaceX「Kyber Galaxy」年耗 $190 億晶片與結盟 Cerebras 飆 17% × 台股連四紅收 41,540 點破兆成交 × 信驊簽日月光／矽格長約 × 以色列艾森科特週四倒閣納坦雅胡盲盒</p>
+        <p class="meta" style="margin-top:1.2em">依據筆記：notes/12-02-daily-report.md ｜ 嚴格 100% 萃取自 wiki/ 今日 7 篇新條目</p>
+        <aside class="notes">今日盤面呈現極致對撞：科技基本面由 GTC DC 太空算力、Cerebras 推論聯盟與輝達 CFO 喊明年 +75% 強勢領漲，但利率分母端 10Y 美債正式突破 5% 並引爆日圓破 160，外加「股神」巴菲特辭世與以色列週四國會倒閣表決。</aside>
+      </section>
+
+      <!-- ═══ 第 2 頁｜宏觀定價（1/3）：美股 12 月開門紅 vs JOLTS 774 萬＋ISM 55.4 推升 10Y 殖利率突破 5% ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（1/3）｜美股費半飆 4.71% 開門紅，惟 JOLTS 774 萬＋ISM 55.4 推升 10Y 美債破 5%</h2>
+        <ul>
+          <li>
+            <strong>12/01 美股全面收紅（費半 +4.71%），惟 S&amp;P 500 仍處自 10 月高點回檔 12% 區間</strong>：那指 <strong>+1.3%（24,800.05）</strong>、S&amp;P 500 <strong>+0.8%（7,404.20）</strong>、道瓊 <strong>+0.2%（50,935.33，連 6 紅）</strong>、費半 <strong>+4.71%（9,883.19）</strong>；輝達漲 <strong>2.7%</strong>（連三紅），惟 CNBC 提醒大盤仍陷技術修正陰霾。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC Live]</a> <a href="../../wiki/us-market-10y-yield-5pct-jolts-buffett-2026-12-02.html">[Wiki]</a> <a href="../../wiki/us-market-nov-loss-fed-hike-jobs-2026-12-01.html">[12/01 美股 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>JOLTS 774 萬（估 744 萬）＋ ISM 55.4（估 55.0）推升 10 年期殖利率突破 5%（~5.05%）</strong>：10 月職位空缺創 2024 年 5 月新高、ISM 連 11 月擴張（就業 54.2、價格支付 70.2）；Piper Sandler 分析師 Craig Johnson 警告未來 24 個月 10Y 恐衝 <strong>6.25%–6.5%</strong>，半導體股已入熊市結構並面臨倍數壓縮。
+            <span class="supplement">🔗 來源：<a href="../../wiki/us-market-10y-yield-5pct-jolts-buffett-2026-12-02.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 1: 美股 12 月開門紅 vs 10Y 美債破 5% 估值壓力 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="12 月開門紅美股漲勢與 10Y 殖利率破 5% 估值角力">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/01 美股定價矛盾：AI 分子端強彈 vs 利率分母端 10Y 殖利率破 5%</text>
+          <rect x="28" y="44" width="408" height="120" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="1.5" />
+          <text x="45" y="70" fill="#34d399" font-size="15" font-weight="700">美股 12/01 收盤反彈（費半領軍）</text>
+          <text x="45" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">費半 +4.71% (9,883) ｜ 那指 +1.3% (24,800)</text>
+          <text x="45" y="124" fill="#e2e8f0" font-size="14">S&amp;P +0.8% (7,404) ｜ 道瓊 +0.2%（連 6 紅）</text>
+          <text x="45" y="148" fill="#94a3b8" font-size="13.5">輝達 +2.7%（連 3 紅）｜ S&amp;P 仍距 10 月高點 -12%</text>
+          <rect x="454" y="44" width="398" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="471" y="70" fill="#fca5a5" font-size="15" font-weight="700">宏觀過熱數據 × 無風險利率跳升</text>
+          <text x="471" y="98" fill="#f87171" font-size="15.5" font-weight="700">10Y 殖利率破 5%（~5.05%）</text>
+          <text x="471" y="124" fill="#e2e8f0" font-size="14">10 月 JOLTS 774 萬（估 744 萬）｜ ISM 55.4（估 55.0）</text>
+          <text x="471" y="148" fill="#fde047" font-size="13.5">Piper Sandler 警訊：24 月內恐見 6.25%–6.5%</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜跨日對照］</strong>費半 +4.71% 推升台指期夜盤大漲 743 點，短線有利指數強攻 42,000 點；但 10Y 殖利率破 5% 將把高估值無獲利題材股壓抑 -2%–3%，資金聚焦低前瞻 P/E（~12x）與具實質訂單能見度之台廠權值與設備測試鏈。
+        </div>
+        <aside class="notes">注意「分子端（AI 營收與需求）」與「分母端（10Y 殖利率突破 5%）」的背離正在擴大，本週五 12/04 非農報告將決定殖利率能否止穩或上衝 5.25%。</aside>
+      </section>
+
+      <!-- ═══ 第 3 頁｜宏觀定價（2/3）：「股神」巴菲特 96 歲辭世（$1.2 兆波克夏接班）× 亞盤開高與南韓 CPI 2.7% ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>二、宏觀定價（2/3）｜「股神」巴菲特 96 歲辭世（$1.2 兆波克夏接班）× 南韓 CPI 降至 2.7%</h2>
+        <ul>
+          <li>
+            <strong>波克夏海瑟威宣布「奧馬哈先知」華倫・巴菲特辭世，享壽 96 歲</strong>：波克夏週二收盤市值達 <strong>1.2 兆美元</strong>，巴菲特個人淨資產約 <strong>1,580–1,600 億美元</strong>，執掌逾半世紀創造近 <strong>20%</strong> 年化複合成長率（1965 年投入 $100 現值逾 $400 萬）。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html" target="_blank" rel="noopener">[CNBC Obituary]</a> <a href="../../wiki/us-market-10y-yield-5pct-jolts-buffett-2026-12-02.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>接班與股權處置安排透明化，避免立即賣壓</strong>：巴菲特已於 2025 年底卸任 CEO 交棒 <strong>Greg Abel</strong>、2026 年 9 月卸任董事長交棒長子 <strong>Howard Buffett</strong>；今年 7 月加速慈善捐贈計畫，擬於 <strong>2034 年前</strong> 將剩餘持股全數捐予四家家族基金會（累計已捐逾 600 億、2026 感恩節年捐贈升至 55 億美元），且遺囑資產足以支應現金遺贈與稅賦，無須強制拋股。
+            <span class="supplement">🔗 來源：<a href="../../wiki/us-market-10y-yield-5pct-jolts-buffett-2026-12-02.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>12/02 亞盤開高、南韓 11 月 CPI 意外降至 2.7%（7 個月新低）</strong>：日經 225 漲 <strong>1.28%</strong>、Kospi 飆漲 <strong>2.66%</strong>；南韓 11 月 CPI 年增 <strong>2.7%</strong>（低於預估 2.85%，月減 0.3%），緩解南韓央行鷹派緊縮焦慮。
+            <span class="supplement">🔗 來源：<a href="../../wiki/us-market-10y-yield-5pct-jolts-buffett-2026-12-02.html">[Wiki]</a> <a href="../../wiki/opec-plus-q1-freeze-gold-3689-kospi-rescue-2026-11-30.html">[南韓救市基金 Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜結構評估］</strong>波克夏接班制度早已落地，預期短線僅對價值股與美股金融情緒產生 ±0.5%–1% 波動，不會引發系統性拋售；惟長期須追蹤後巴菲特時代波克夏龐大現金部位與日本五大商社／美債部位之資本配置走向。
+        </div>
+        <aside class="notes">巴菲特在 2025 年底卸任 CEO、今年 9 月卸任董事長，治理交接相當平順，但市場仍將關注 Greg Abel 上台後波克夏是否調整庫藏股或股息政策。</aside>
+      </section>
+
+      <!-- ═══ 第 4 頁｜宏觀定價（3/3）：日圓貶破 160 大關、金價回測 $3,605 與原油強彈逾 4% ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、宏觀定價（3/3）｜10Y 美債破 5% 引爆日圓破 160、金價測 $3,605；荷姆茲風險推升油價逾 4%</h2>
+        <ul>
+          <li>
+            <strong>USD/JPY 衝破 160 心理防線最高觸及 160.90，東京干預警報升至最高</strong>：美債殖利率破 5.05% 拉大美日利差，美元進入「野獸模式」壓抑日圓創今年 7 月來新低、紐幣破歷史支撐；在 Fed（12/09）與日銀（BoJ）12 月決策前，日本財務省進場阻貶警戒急升。
+            <span class="supplement">🔗 來源：<a href="../../wiki/usdjpy-160-gold-3605-oil-87-yields-5pct-2026-12-02.html">[Wiki]</a> <a href="../../wiki/us-q3-gdp-revision-trump-probe-fed-hike-2026-11-27.html">[東京 CPI 2.9% Wiki]</a></span>
+          </li>
+          <li>
+            <strong>黃金回測 $3,605.40 美元、白銀守 $43.04；油價單日強彈逾 4%–5%</strong>：高利率墊高持金成本，金價下測 $3,600（區間 $3,587.20–$3,677.20），白銀守穩 <strong>$43.04–$43.14</strong>；API 庫存降 <strong>120 萬桶</strong> 疊加荷姆茲海峽油輪摩擦，推升 <strong>WTI 彈回 $87–$88</strong>、<strong>布蘭特重返 $95</strong>。
+            <span class="supplement">🔗 來源：<a href="../../wiki/usdjpy-160-gold-3605-oil-87-yields-5pct-2026-12-02.html">[Wiki]</a> <a href="../../wiki/november-commodities-slump-oil-19pct-copper-15yr-low-gold-3650-2026-12-01.html">[11 月商品崩跌 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 2: 10Y 殖利率破 5% 跨資產定價衝擊矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="10 年期美債殖利率破 5% 下之匯市與商品再定價">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/01 跨資產再定價：10Y 破 5.05% 引爆匯金承壓 vs 荷姆茲風險點火油價強彈</text>
+          <rect x="28" y="44" width="268" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">外匯：日圓破 160 紅線</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">USD/JPY 觸 160.90</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">7 月來新低 ｜ NZD 破歷史支撐</text>
+          <text x="42" y="148" fill="#fde047" font-size="13.5">東京干預警報＋BoJ 12 月升息壓力</text>
+          <rect x="310" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="324" y="70" fill="#38bdf8" font-size="15" font-weight="700">貴金屬：金測關卡 vs 銀撐盤</text>
+          <text x="324" y="98" fill="#fde047" font-size="15.5" font-weight="700">金價 $3,605.40 ｜ 銀 $43.04</text>
+          <text x="324" y="124" fill="#e2e8f0" font-size="14">金日內區間 $3,587–$3,677</text>
+          <text x="324" y="148" fill="#94a3b8" font-size="13.5">殖利率 5.05% 壓金、科技漲勢撐銀</text>
+          <rect x="600" y="44" width="252" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="614" y="70" fill="#fbbf24" font-size="15" font-weight="700">原油：單日強彈 &gt;4%–5%</text>
+          <text x="614" y="98" fill="#fcd34d" font-size="15.5" font-weight="700">WTI $87–88 ｜ Brent $95</text>
+          <text x="614" y="124" fill="#e2e8f0" font-size="14">API 美國原油庫存降 120 萬桶</text>
+          <text x="614" y="148" fill="#fca5a5" font-size="13.5">荷姆茲油輪風險點燃空頭回補</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜跨日對照］</strong>日圓貶破 160 短線有利台灣工具機與半導體設備進口採購成本，但若引爆日本財務省干預或 BoJ 鷹派升息，需防範 1–2 天套利交易平倉波動（±1%–2%）；油價彈回 $87–$95 則壓縮航空股昨剛浮現的毛利空間 -1%。
+        </div>
+        <aside class="notes">注意商品市場的劇烈擺盪：昨天 WTI 才跌至 $82.74（11 月跌 21%），今天立刻因 API 降庫存 120 萬桶與荷姆茲油輪風險反彈 4%–5% 至 $87–$88。</aside>
+      </section>
+
+      <!-- ═══ 第 5 頁｜全球科技主線（1/2）：輝達×SpaceX「Kyber Galaxy」2027 升空，年耗 $190 億晶片 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.10">
+        <h2>四、全球科技主線（1/2）｜輝達×SpaceX「Kyber Galaxy」2027 升空：年耗 $190 億晶片與債務衝突</h2>
+        <ul>
+          <li>
+            <strong>GTC DC 發布「Kyber Galaxy」太空超級電腦，預計 2027 Q3 搭 Starship 升空</strong>：取代 Vera Rubin Space-1，重 <strong>0.5 噸</strong>、體積僅地面機櫃 <strong>1/3</strong>、功耗 <strong>220 kW</strong>，搭載 <strong>72 顆 Vera Rubin GPU</strong>＋<strong>36（TechCrunch）／32（經濟日報）顆 Vera CPU</strong>，具抗輻射無排線自修復設計；先行於德州 Cameron County 地面燒機篩選。
+            <span class="supplement">🔗 來源：<a href="https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/" target="_blank" rel="noopener">[TechCrunch]</a> <a href="https://money.udn.com/money/story/5612/9914217" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/nvidia-spacex-kyber-galaxy-19b-orbital-chips-2026-12-02.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>1 GW/年部署對應年耗 $190 億晶片，惟 FCC「強制燒毀令」撞擊 $440 億債務抵押</strong>：單套晶片約 <strong>$400 萬</strong>（地面 NVL72 約 $780 萬）；2027 年底達 1 GW/年（4,500 顆衛星）年耗 <strong>$190 億晶片</strong>（100 萬顆 Starmind 總值 <strong>$4 兆</strong>；Jefferies 估 2030 達 4.1 GW 占全球 13%）。FCC 駁回免除離軌燒毀申請，使衛星晶片無法回收作為 $400–$440 億美元債務擔保。
+            <span class="supplement">🔗 來源：<a href="../../wiki/nvidia-spacex-kyber-galaxy-19b-orbital-chips-2026-12-02.html">[Wiki]</a> <a href="../../wiki/spacex-goldman-apollo-44b-bonds-nvidia-ai-chips-2026-11-22.html">[SpaceX 440 億發債 Wiki]</a> <a href="../../wiki/spacex-fcc-1m-orbital-ai-satellites-starmind-2026-11-26.html">[100 萬顆衛星 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導與台廠受惠</strong>：$$\text{Kyber Galaxy 2027 Q3 升空（1 GW/年 = \$190 億晶片）} \longrightarrow \text{太空太陽能打破地面電網瓶頸} \longrightarrow \text{鴻海等五大 ODM ＋ 昇達科／華通迎長線訂單}$$
+            <span class="supplement">📊 台股量化影響：低軌衛星核心零組件（昇達科／華通）與 AI 伺服器 ODM（鴻海／廣達／緯創）迎 +1.5%–3% 評價催化；2027 實質營收貢獻仍視 Q3 首飛良率而定。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照｜觀點衝突標記］</strong>完美解釋為何 11/22 SpaceX 440 億美元 Saturn SPV 債券明訂「禁止升空、限地面運行」——因為 FCC 堅持壽命結束必須大氣層燒毀，導致軌道晶片無法作為資產抵押債權人之實物追索標的。
+        </div>
+        <aside class="notes">留意兩家媒體對 Vera CPU 數量的細微差異（TechCrunch 36 顆 vs 經濟日報 32 顆），已依規範雙邊標註待官方白皮書確認。</aside>
+      </section>
+
+      <!-- ═══ 第 6 頁｜全球科技主線（2/2）：輝達結盟勁敵 Cerebras 飆 17%，Dynamo 異質拆解 Prefill／Decode ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、全球科技主線（2/2）｜輝達結盟勁敵 Cerebras 飆 17%：Dynamo 軟體重塑推論分工</h2>
+        <ul>
+          <li>
+            <strong>昔日晶片對手攜手搶攻 Agent 推論市場，Cerebras 單日飆漲 17%、輝達漲 2.79%</strong>：面對 AI Agent 帶動「長上下文、極低延遲」推論爆發，雙方簽署多年期策略結盟（大幅修復 Cerebras 破發跌勢），目標共同提升<strong>「每百萬瓦電力產出 Token 數（tokens per megawatt）」</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html" target="_blank" rel="noopener">[CNBC Tech]</a> <a href="../../wiki/cerebras-nvidia-dynamo-inference-partnership-2026-12-02.html">[Wiki]</a> <a href="../../wiki/anthropic-launches-claude-ship-autonomous-pr-agents-2026-11-24.html">[Claude Ship Wiki]</a></span>
+          </li>
+          <li>
+            <strong>Dynamo 拆解 Prefill／Decode 架構與兩階段整合，惟坦承機房建置落後</strong>：
+            <ul>
+              <li><strong>軟硬分工</strong>：藉輝達開源 <strong>Dynamo</strong> 軟體，由 <strong>輝達 GPU 處理 Prefill（提示詞處理）</strong>、<strong>Cerebras WSE 處理 Decode（Token 生成）</strong>；今年底先將 <strong>Blackwell</strong> 機櫃導入 Cerebras Cloud，明年整合 <strong>Vera Rubin ＋ Cerebras CS-4／CS-5</strong>。</li>
+              <li><strong>實體瓶頸</strong>：Cerebras 執行長 Andrew Feldman 坦承目前資料中心建設進度<strong>「落後原定時程」</strong>，再次印證北美電力與施工缺口。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="../../wiki/cerebras-nvidia-dynamo-inference-partnership-2026-12-02.html">[Wiki]</a> <a href="../../wiki/us-ai-data-center-construction-labor-crunch-texas-2026-11-29.html">[德州缺電工 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導與量化影響</strong>：$$\text{Dynamo 整合 GPU（Prefill）＋ WSE（Decode）} \longrightarrow \text{提升每 MW 推論效率並固化輝達軟體護城河} \longrightarrow \text{對沖 TPU v10 威脅，利多台積電先進製程與電源散熱}$$
+            <span class="supplement">📊 台股量化影響：無論 Blackwell/Rubin 抑或 Cerebras 晶圓級晶片均由台積電代工，強化先進製程與高效散熱電源廠 +1%–2% 評價支撐；機房建置落後亦利多預製型貨櫃電源廠。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照］</strong>繼 11/29 Google 聯手聯發科開發 TPU v10 搶食推論效率後，輝達選擇「把競爭者納為 Dynamo 生態夥伴」——與昨日 Anthropic 延後預訓練同步宣告 AI 競爭重心從單純拼參數轉向「每瓦推論經濟學」。
+        </div>
+        <aside class="notes">Andrew Feldman 親口證實機房建設「behind schedule」，再度驗證前日德州缺 34.9 萬建築技工、以及昨日 GTC DC 推出預製化 DSX POD 的產業邏輯。</aside>
+      </section>
+
+      <!-- ═══ 第 7 頁｜台廠供應鏈落地（1/2）：台股連四紅收 41,540 點破兆成交（夜盤 +743 點）× 輝達 CFO 喊 +75% ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>六、台廠供應鏈落地（1/2）｜台股連四紅收 41,540 點破兆成交（夜盤 +743 點）× 輝達 CFO 喊 +75%</h2>
+        <ul>
+          <li>
+            <strong>12/01 台股放量 1 兆 131 億元收 41,540.04 點（+420.49 點），台指期夜盤續飆 743 點</strong>：台股寫下連四紅，三大法人合計買超 <strong>265.44 億元</strong>，成交值回歸 20 日均量水準；隔夜費半大漲 4.71%、<strong>台積電 ADR 上漲 3.54%</strong>，凱基投顧指量能維持即可望延續短多走勢。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9914521" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-stock-41540-sox-471-huang-hill-testimony-2026-12-02.html">[Wiki]</a> <a href="../../wiki/tw-stock-reclaims-41k-foreign-buying-huang-hearing-2026-12-01.html">[12/01 台股 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>輝達 CFO 喊明年營收 +75% 回擊見頂論；黃仁勳完成眾院閉門宣誓作證</strong>：輝達財務長 Colette Kress 於瑞銀大會看好 <strong>2027 年營收成長 75%</strong>、需求仍大於供給且「無數據顯示未來 2 年 AI Capex 見頂」；黃仁勳 12/01 眾院閉門約談（under oath）否認轉運管制晶片或認為黃樂為中國間諜，市場下步緊盯 <strong>12/03 參院公開聽證</strong>。
+            <span class="supplement">🔗 來源：<a href="../../wiki/tw-stock-41540-sox-471-huang-hill-testimony-2026-12-02.html">[Wiki]</a> <a href="../../wiki/jensen-huang-return-2027-ai-slowdown-credit-risks-2026-11-28.html">[2027 降檔論 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導與量化影響</strong>：$$\text{輝達 CFO 指引 +75\% ＋ 眾院閉門安全過關 ＋ 台積電 ADR +3.54\%} \longrightarrow \text{夜盤 +743 點推升台股挑戰 42,000 點} \longrightarrow \text{量能維持兆元有利 AI 輪動}$$
+            <span class="supplement">📊 台股量化影響：夜盤 +743 點預示今日開盤跳空挑戰 42,000–42,300 點區間，但 10Y 殖利率破 5% 與 12/03 參院公開聽證前，高檔易出現 ±1%–1.5% 震盪換手。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜驗證指標］</strong>輝達 CFO 給出「明年營收 +75%、Capex 兩年未見頂」與先前高盛預警「2027 AI Capex 自 20%+ 降檔」形成正面交鋒，後續驗證指標為 12 月台股權值鏈營收與明日（12/03）黃仁勳參院聽證表現。
+        </div>
+        <aside class="notes">台股成交值回到 1.013 兆且三大法人買超 265 億，搭配夜盤 +743 點，顯示 11 月底的斷頭恐慌已經結束。</aside>
+      </section>
+
+      <!-- ═══ 第 8 頁｜台廠供應鏈落地（2/2）：股王信驊（+87.7%）簽日月光長約、攜手矽格打造 AST2700 專屬 SLT 產線 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>七、台廠供應鏈落地（2/2）｜股王信驊（+87.7%）簽日月光長約、攜手矽格建 AST2700 專屬 SLT 產線</h2>
+        <ul>
+          <li>
+            <strong>前 10 月營收 138.34 億元（+87.7% YoY），綁定台灣在地封測產能備戰 2027 AI 機櫃潮</strong>：股王 <strong>信驊（5274）</strong> 12/01 宣布與 <strong>日月光集團（ASE）簽署封裝產能長期合約（LTA）</strong>，並與 <strong>矽格（6257）擴充高階 FT 機台及量身打造專屬系統級測試（SLT）產線</strong>，支應 <strong>AST2700</strong>、PRoT 與橋接／I/O 晶片放量需求。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/11074/9913843" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/aspeed-ase-sigurd-slt-packaging-ast2700-2026-12-02.html">[Wiki]</a> <a href="../../wiki/tw-semi-trio-nov30-briefing-se-asia-kyc-2026-11-29.html">[千金三雄 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 3: 台廠「地面 SLT 封測長約 × 太空衛星算力」雙軌成長實績 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="台廠 AI 供應鏈地面封測長約與太空算力雙軌架構">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">台廠 AI 雙軌實績落地：高階 SLT 封測產能長約 × 太空／低軌衛星增量藍海</text>
+          <rect x="28" y="44" width="408" height="120" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="1.5" />
+          <text x="45" y="70" fill="#34d399" font-size="15" font-weight="700">地面剛性瓶頸｜信驊 × 日月光 × 矽格</text>
+          <text x="45" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">信驊 1–10 月營收：138.34 億（+87.7% YoY）</text>
+          <text x="45" y="124" fill="#e2e8f0" font-size="14">日月光：簽封裝 LTA ｜ 矽格：擴 FT＋專屬 SLT 產線</text>
+          <text x="45" y="148" fill="#94a3b8" font-size="13.5">單機櫃擴展：AST2700 BMC＋PRoT＋橋接＋I/O 晶片</text>
+          <rect x="454" y="44" width="398" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="471" y="70" fill="#38bdf8" font-size="15" font-weight="700">太空增量藍海｜Kyber Galaxy（2027 Q3）</text>
+          <text x="471" y="98" fill="#fde047" font-size="15.5" font-weight="700">1 GW/年目標：年耗 $190 億晶片（4,500 顆）</text>
+          <text x="471" y="124" fill="#e2e8f0" font-size="14">規格：72 Rubin GPU＋32/36 Vera CPU（220 kW）</text>
+          <text x="471" y="148" fill="#6ee7b7" font-size="13.5">台鏈：鴻海/廣達/緯創/仁寶/英業達＋昇達科/華通</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜多空情境］</strong>$$\text{信驊 +87.7\% 業績背書＋AST2700 測試時長跳升} \longrightarrow \text{提升矽格（6257）與日月光（3711）2027 高階測試與封裝稼動率 +3–5 pp}$$
+        </div>
+        <aside class="notes">BMC 與系統級測試（SLT）是觀察 AI 伺服器機櫃真實出貨最扎實的領先指標，信驊提前包下矽格專屬產線與日月光長約，直接打臉 AI 需求萎縮論。</aside>
+      </section>
+
+      <!-- ═══ 第 9 頁｜🔮 AI 焦點盲盒（1/2）：以色列艾森科特鎖定 48+19 席拚週四（12/03）倒閣納坦雅胡 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>八、🔮 AI 焦點盲盒（1/2）｜以色列艾森科特鎖定 48+19 席拚週四倒閣納坦雅胡，川普稱「同頻」</h2>
+        <ul>
+          <li>
+            <strong>入選理由：原油剛急彈逾 4% 與美債 10Y 破 5% 關口，中東和平／戰爭轉折點 48 小時內揭曉</strong>：就在全球市場聚焦 GTC DC 與巴菲特辭世之際，以色列反對派領袖 <strong>Gadi Eisenkot</strong> 距離在國會推翻總理納坦雅胡僅差臨門一腳，且美國總統川普證實雙方「同頻」並已暫阻對伊朗新打擊。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-israel-eisenkot-coalition-netanyahu-iran-2026-12-02.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>核心事實與席次量化：48 席核心＋19 席安全網＝67 席過半，最快 12/03（週四）表決</strong>：
+            <ul>
+              <li><strong>組閣進度</strong>：前參謀總長 Eisenkot 與 Bennett、Lapid 敲定內閣職位，手握 <strong>48 席</strong>＋阿拉伯政黨 <strong>19 席</strong>安全網（合計 <strong>67/120 席</strong>），現正遊說極端正統猶太教派倒戈，拚最快 <strong>本週四（12/03）</strong> 送交國會投票。</li>
+              <li><strong>對伊朗降溫信號</strong>：美媒揭露川普上週駁回納坦雅胡對伊朗發動新空襲請求（「須先確定誰才是新政府」），Eisenkot 亦主張新政府就任前不應對伊發起新攻勢。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="../../wiki/blindbox-israel-eisenkot-coalition-netanyahu-iran-2026-12-02.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 I/II｜政治脆弱性］</strong>雖然席次數學已過半，但納坦雅胡在失權前最後 48 小時勢必全力策反極端正統派與分散聯盟；因此週四國會表決結果將直接裁決「中東降溫」或「臨門升級」。
+        </div>
+        <aside class="notes">注意這是標準的「低關注、高外溢」盲盒：一旦納坦雅胡在週四被和平拉下馬，荷姆茲海峽的戰爭溢價會迅速撤出，進而舒緩美債 5% 的二次通膨壓力。</aside>
+      </section>
+
+      <!-- ═══ 第 10 頁｜🔮 AI 焦點盲盒（2/2）：中東 48 小時分水嶺外溢矩陣——油價、美債 5% 與亞太航運風險 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>九、🔮 AI 焦點盲盒（2/2）｜中東 48 小時分水嶺外溢矩陣：荷姆茲油氣、美債 5% 與台股情境</h2>
+        <ul>
+          <li>
+            <strong>三大跨市場外溢風險矩陣（Tail Risk Matrix）</strong>：
+            <ul>
+              <li><strong>1. 基準降溫情境（Eisenkot 週四順利組閣、暫停攻伊）</strong>：荷姆茲油輪風險溢價消退，<strong>WTI／Brent（$87–$95）回吐戰爭溢價</strong>，緩和 10Y 美債（5.05%）再通膨壓力，台灣航空與塑化下游成本壓力緩解。</li>
+              <li><strong>2. 極端尾部情境（最後 48 小時倒閣生變或擦槍走火）</strong>：若納坦雅胡策反成功或以突發軍事摩擦打破局面，<strong>布蘭特恐急衝破 $100</strong>、黃金重返 $3,700+，並觸發 12/09 FOMC 更鷹派定價。</li>
+              <li><strong>3. 亞太雙重能源夾擊</strong>：中東航道戰時保費波動疊加昨日 <a href="../../wiki/blindbox-inpex-ichthys-lng-darwin-benzene-scandal-2026-12-01.html">Inpex 澳洲達爾文 LNG 廠致癌苯訴訟</a>，讓亞太 LNG 與航運報價維持事件驅動跳升風險。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="../../wiki/blindbox-israel-eisenkot-coalition-netanyahu-iran-2026-12-02.html">[Wiki]</a> <a href="../../wiki/usdjpy-160-gold-3605-oil-87-yields-5pct-2026-12-02.html">[金油匯市 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{12/03 以色列國會投票（48+19 席倒閣）} \longrightarrow \text{決定川普「暫阻攻伊」窗口能否延續} \longrightarrow \text{重定價荷姆茲油價（\$87–95）與美 10Y 殖利率（5.05\%）}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 II/II｜情境分析］</strong>基準情境（政權和平交替、不對伊開火）：油價回落 3%–5%，有助緩解台股高利率折價壓力，航空與半導體成本同步受惠。極端情境（表決破局或衝突升級）：油價跳漲 &gt;8%，貨櫃／油輪運價與能源通膨題材短線急漲，高估值成長股承壓 -2%–3%。
+        </div>
+        <aside class="notes">把今天 12/02 的以色列新聞與昨天的 Inpex 澳洲 LNG 盲盒合起來看，台灣能源與航運板塊正處於「東（澳洲氣源）＋西（荷姆茲航道）」雙向事件驅動之中。</aside>
+      </section>
+
+      <!-- ═══ 第 11 頁｜短線催化劑雷達 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>十、短線催化劑雷達（Catalysts）｜12/02 ADP／EIA、12/03 黃仁勳參院＋以色列投票、12/04 非農＋亞利桑那典禮</h2>
+        <ul>
+          <li>
+            <strong>12/02（三）台股消化夜盤 +743 點、美國 11 月 ADP 就業（估 +7.5 萬）、EIA 庫存 &amp; Salesforce／Snowflake 財報</strong>
+            <span class="supplement">📌 核心指標：ADP 就業與企業軟體財報檢驗 10Y 殖利率（5.05%）、USD/JPY（160.90）日本財務省干預警戒及黃金 $3,600 支撐。</span>
+            <span class="supplement">📊 台股量化影響：夜盤 +743 點推升早盤挑戰 42,000 點，惟成交值須守穩 1 兆元水準以防高檔獲利回吐。</span>
+          </li>
+          <li>
+            <strong>12/03（四）黃仁勳參議院銀行委員會公開聽證 &amp; 以色列國會（Knesset）倒閣表決</strong>
+            <span class="supplement">📌 核心指標：參院公開問詢對 Megaspeed 與《晶片安全法》態度；以色列 48+19 席聯盟能否順利取代納坦雅胡並穩住荷姆茲油價。</span>
+            <span class="supplement">📊 台股量化影響：雙重政治事件裁決日——若聽證過關且以國和平換屆，台股權值與低軌衛星／封測鏈有望延續 +1.5%–3% 多頭動能。</span>
+          </li>
+          <li>
+            <strong>12/04（五）美國 11 月非農報告（NFP） &amp; 台積電亞利桑那擴建典禮 &amp; 12/09 FOMC 決議</strong>
+            <span class="supplement">📌 核心指標：非農數據定調 12/09 升息 25 bps 後之 2027 利率終點；川普與魏哲家同台亞利桑那典禮牽動美國半導體關稅（232 條款）訊號。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜驗證指標］</strong>短期台股技術面由夜盤 +743 點與信驊／輝達 CFO 樂觀指引主導，但總經端美債 10Y 破 5% 與日圓破 160 警報已響；操作上宜聚焦具真實產能長約之「先進製程＋SLT 封測（日月光／矽格）＋低軌衛星實質供應鏈」，嚴控高估值槓桿部位。
+        </div>
+        <aside class="notes">12/03（週四）堪稱本週最大雙重政治裁決日（黃仁勳參院聽證＋以色列國會表決），緊接著 12/04（週五）非農與台積電亞利桑那典禮登場。</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'fade',
+      width: 1200,
+      height: 720,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 1.5,
+      center: false
+    });
+  </script>
+</body>
+</html>
