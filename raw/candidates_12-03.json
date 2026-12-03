@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-03T08:30:15.691800+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+      "published_at": "2026-12-03T06:18:49+08:00",
+      "summary": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
+      "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Nvidia lawyer Tim Teter contradicted CEO Jensen Huang in testimony, Rep. Mast says",
+      "published_at": "2026-12-03T08:22:34+08:00",
+      "summary": "Huang, the embattled CEO of the company at the forefront of the global AI race, is scheduled to publicly testify before the Senate banking committee Thursday.",
+      "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Japan Real Estate Slump Makes Beaten-Down Sector Look Cheap",
+      "published_at": "2026-12-03T07:52:55+08:00",
+      "summary": "Japanese real estate stocks stand to benefit as an excessive slump makes one of the nation’s worst-performing sectors look cheap given the value of their property holdings and robust earnings.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/japan-real-estate-slump-makes-beaten-down-sector-look-cheap"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "US appeals court allows execution of Fort Hood shooter to proceed - Reuters",
+      "published_at": "2026-12-03T07:32:49+08:00",
+      "summary": "US appeals court allows execution of Fort Hood shooter to proceed Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOWI5SGt1QU9jdmtMT2l0dnhTUWlxN082LS1zemYweGtJY3VuRlVGRnF5Vl9pWFREdVNoWFE2VUZWcGZpbkhNb2h0dVZHOWIzUzVXeEdmS1VOV3FOYS0zVDNVbk0yYXNMeXFrTi1FeHNqbkNmUkVkX1ZpVVFqbGxEMGdnUzdPaUxfNlRUNUViQWdSc1RJcVlLdVFaRm5ndUNkYnJXZERPMkowQldBQlRjR0ZB?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
+      "published_at": "2026-12-03T03:07:17+08:00",
+      "summary": "Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. carriers to pick an internet provider.",
+      "url": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Stock futures slide after Dow extends gains for a seventh day: Live updates",
+      "published_at": "2026-12-03T08:13:10+08:00",
+      "summary": "November's highly anticipated jobs report is due on Friday.",
+      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Australia Power Prices May Rise 20% by 2036 If Renewables Stall",
+      "published_at": "2026-12-03T07:03:26+08:00",
+      "summary": "Australian electricity prices could rise 20% in a decade if delays to renewable energy, storage and transmission leave the grid short of supply as demand increases and aging coal plants retire.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/australia-power-prices-may-rise-20-by-2036-if-renewables-stall"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says - Reuters",
+      "published_at": "2026-12-03T07:00:47+08:00",
+      "summary": "Canada taking Trump's threat of new tariffs seriously, negotiator says Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTE1NTXA5SWczTWNnUTRfdGFkZ05zYWQ2bmtMTjlYTlQ4TUY5VHpsWk92blFacFFlN3hVQ0gwVXNnQTNlU2ROWFUycTNHbUJ5bjJnTHQ3R2ZyQUpKZmRIa2lDSmY4SDhmSmc1d19VMkFxeEw0ZXljRm5kd21teE1ZWG1OQlFDM1NwZDJ6QWRjOHc3WVZ1djN5Nm95TncwVHNHOEc2S2N4MDRrY1BsVndESnBvNHpiRzV0Zmc?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Macy's stock drops 15% as guidance underwhelms Wall Street",
+      "published_at": "2026-12-03T01:39:37+08:00",
+      "summary": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
+      "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Inside India newsletter: Why frontier AI won’t break India’s IT industry",
+      "published_at": "2026-12-03T08:06:16+08:00",
+      "summary": "The conflict between AI labs wanting to maximize token bills and services companies trying to lower the costs could work in favor of Indian IT companies.",
+      "url": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "博大11月營收月增1%",
+      "published_at": "2026-12-03T00:43:15+08:00",
+      "summary": "利基型電源廠博大（8109）昨（2）日公告11月營收2.12億元，月增1.8%，年增50.8%，為同期新高，主要受惠醫療、交通軌道及工業等三大等應用驅動。",
+      "url": "https://money.udn.com/money/story/11074/9916336"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "台指期夜盤上漲 法人：輝達晶片轉運中國發展受矚",
+      "published_at": "2026-12-03T08:00:40+08:00",
+      "summary": "美股主要指數漲跌互見，道瓊工業指數上漲321.99點，費城半導體指數下挫256.39點。台積電美國存託憑證（ADR）下跌...",
+      "url": "https://money.udn.com/money/story/5612/9916974"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia's \"bulldog\" lawyer ran $10 million lobbying push for chip sales to China, overruling national security concerns - CBS News",
+      "published_at": "2026-12-03T08:08:00+08:00",
+      "summary": "Nvidia's \"bulldog\" lawyer ran $10 million lobbying push for chip sales to China, overruling national security concerns CBS News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvVWRvOHV2UnJ4cUJWNk5EZ0g3aUdQQjhPUkFaRkR0MTV2U3g4ZHMzdlg1NTNOR2RqTjBTSmNFejdLRnQ3X2NXbE1uamtJZ3dOdHZGLU5CWEd3eEM1OXIyanZoUmktaFJLQVE0VThOUWxZcUNmWWxTbnQzNVo?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "耐特11月營收月增24%",
+      "published_at": "2026-12-03T00:43:02+08:00",
+      "summary": "高性能複合材料廠耐特（8058）昨（2）日公布11月合併營收3.13億元，月增24.3%，年增41.93%；前11月合併營收27.01億元，年增20.64% 。",
+      "url": "https://money.udn.com/money/story/11074/9916335"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "輝達協力廠資金壓力沉重 十大伺服器廠有九家前三季自由現金流為負",
+      "published_at": "2026-12-03T04:08:03+08:00",
+      "summary": "日經新聞報導，輝達協力廠的資金壓力愈來愈重，在十大AI伺服器供應商中，有九家今年前三季累計自由現金流為負，包括鴻海、緯創、緯穎、和碩、英業達等大廠赫然在列；十家業者第3季存貨更都升至多年高點。",
+      "url": "https://money.udn.com/money/story/5612/9916602"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia executive who allegedly had affair with Jensen Huang is on leave - The Washington Post",
+      "published_at": "2026-12-03T07:57:40+08:00",
+      "summary": "Nvidia executive who allegedly had affair with Jensen Huang is on leave The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ3p5Yk9YdDNJTmtEUGNPX3EwX21Ec0ZOVzR4THk3cUZReERnNExUcmhBQ0NXdm9CTG5iQ0RGeV9SRWp4ZW9lcTVjNnV2QWFUOU1kNzcxWEFWbk9CbWNjdllUeGYxRU9JWnROa2EzVV9odEl3RldGNTRlb1ZQTG5KRnF3VVlQOXdJb2JWX19CNXhFZ3FaRUxEOXdNWGwza245X2RPY1lpRG4tanpTbGhCZXVkcUdMdmJsSDlGeFFoQQ?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "千附打入大型封測廠供應鏈 旗下千附精密明年半導體業績拚雙位數成長",
+      "published_at": "2026-12-02T23:11:32+08:00",
+      "summary": "千附集團雙箭齊發，搶進先進封裝新戰場。千附（8383）成功打入國內大型封測廠供應鏈，將陸續啟動新建工程案；千附精密正與國際封測大廠洽談大單，明年半導體營收可望雙位數成長，母子雙貴由前段製程搶進後段封測。",
+      "url": "https://money.udn.com/money/story/11074/9916365"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "輝達新運算平台問世 技嘉、仁寶跟著推出應對產品",
+      "published_at": "2026-12-03T04:04:52+08:00",
+      "summary": "輝達年底盛會GTC DC火力續開，繼宣布攜手SpaceX衝刺太空資料中心，與鴻海合作AI工廠貨櫃後，昨（2）日再推出最新Vera RTX PRO伺服器，標榜是一款全新運算平台，專為加速企業知識存取及代理工作所需的專用工具打造，台廠技嘉、仁寶隨即推出應對產品，搶頭香。",
+      "url": "https://money.udn.com/money/story/5612/9916612"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "群益金鼎證券主辦華芸科技上櫃 12月3日起競拍12月8日起申購",
+      "published_at": "2026-12-02T18:58:55+08:00",
+      "summary": "群益金鼎證券主辦華芸科技（7801）初次上櫃案，預定於12月18日上櫃掛牌，預計大股東及經營團隊配合強制及自願集保之股權比重近七成。這次上櫃前公開承銷張數為2,225仟股，其中1,700張於12月3日至12月7日展開競價拍賣，競拍底價為每股40元，以價高者優先得標，每人最高得標張數合計不超過222張(仟股)，預定12月9日辧理開標；另於12月8日至12月10日辦理公開申購，並預定12月14日公開抽籤。",
+      "url": "https://money.udn.com/money/story/11074/9916243"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "生醫業下一個十年怎麼走？生策會提出五大策略 搶攻全球市場",
+      "published_at": "2026-12-03T03:25:17+08:00",
+      "summary": "台灣生醫產業啟動未來十年全球布局大計。生策會昨（2）日發布策略白皮書，揭櫫五大策略、三階段發展藍圖，將由頂尖醫師領軍，串聯科技及生醫大廠組成疾病解決方案聯盟，帶動台灣生醫產業從單一產品出口，邁向整套醫療解決方案輸出。",
+      "url": "https://money.udn.com/money/story/5612/9916655"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia Could Learn A Few Things From Berkshire Hathaway’s Succession Planning - Barron's",
+      "published_at": "2026-12-03T07:49:00+08:00",
+      "summary": "Nvidia Could Learn A Few Things From Berkshire Hathaway’s Succession Planning Barron's",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPckhtZ3A3ODRXRTRMNnduNTIyYThVaERINm5XY21VTjJiREZIaE80OGxpQWlsLUhTdXBjRjU3dE9vb2JKbVZ1djhYbG05OW1iZ2RDR2FtbmJGakllTnY3Y0RDMlFaU2VlUTdJTlZQQW9YVWNYOHdVcllNSW14Z0FSbXRpVDNhcGlRUW82Zy1qTWk?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "湯石照明營收／11月8,597萬元 月增31.7%、年增28.7%",
+      "published_at": "2026-12-02T17:20:55+08:00",
+      "summary": "湯石照明（4972）2日公布11月合併營收8,597萬元，月增31.76%，年增28.73%，繳出年月雙增表現；累計今年前十一月合併營收達8.93億元，年增10.3%。",
+      "url": "https://money.udn.com/money/story/11074/9916079"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "2027 年供應鏈最大風險不在關稅，而在企業自己的資料品質",
+      "published_at": "2026-12-03T08:30:15+08:00",
+      "summary": "全球供應鏈正同時承受關稅、地緣政治不確定性、通膨與貿易路線變動等壓力，但最新業界觀點指出，到了 2027 年， […]",
+      "url": "https://technews.tw/2026/12/03/the-biggest-supply-chain-threat-in-2027-wont-be-tariffs-itll-be-bad-data%e2%80%8b/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "published_at": "2026-12-03T04:46:53+08:00",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "美國務卿：若輝達晶片流入中國，須追究責任",
+      "published_at": "2026-12-03T08:25:38+08:00",
+      "summary": "美國國務卿盧比歐（Marco Rubio）2 日表示，若發現輝達（Nvidia）先進晶片違反出口限制，被轉運至 […]",
+      "url": "https://technews.tw/2026/12/03/rubio-vows-accountability-if-china-received-nvidia-chips/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+      "published_at": "2026-12-03T07:16:08+08:00",
+      "summary": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
+      "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "published_at": "2026-12-03T03:29:16+08:00",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "NVIDIA 宣布與夥伴美光、台積電、鴻海、緯創等擴大美國製造規模",
+      "published_at": "2026-12-03T08:20:18+08:00",
+      "summary": "輝達（）NVIDIA 1 日宣布與供應鏈夥伴合作擴大在美國的運算系統及零組件生產規模，創造新的製造業工作機會。 […]",
+      "url": "https://finance.technews.tw/2026/12/03/nvidia-expands-us-manufacturing-micron-tsmc-foxconn-wistron/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+      "published_at": "2026-12-03T07:09:21+08:00",
+      "summary": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
+      "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "published_at": "2026-12-03T01:02:00+08:00",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "重返 GTC 妙語如珠，黃仁勳自嘲「兩週沒見到輝達」引爆笑聲",
+      "published_at": "2026-12-03T08:15:41+08:00",
+      "summary": "輝達公司（Nvidia）執行長黃仁勳今天意外現身在公司於華盛頓特區舉辦的 GTC 大會。他在講台上調侃自己被撤 […]",
+      "url": "https://technews.tw/2026/12/03/huang-jokes-about-his-ouster-on-stage-from-gtc-dc/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+      "published_at": "2026-12-03T06:41:51+08:00",
+      "summary": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "published_at": "2026-12-03T00:55:23+08:00",
+      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "蘋果前晶片大將創辦 Nuvacore 募資逾 2 億美元、估值飆破 22 億美元，加速打造 AI 時代新世代 CPU",
+      "published_at": "2026-12-03T08:10:07+08:00",
+      "summary": "AI 晶片新創 Nuvacore 11 月 30 日宣布，完成超過 2 億美元的 A 輪融資，投後估值突破 2 […]",
+      "url": "https://technews.tw/2026/12/03/nuvacore-chip-startup-secures-funding/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Will Oil Prices Keep Rising in December 2026? - Yahoo Finance",
+      "published_at": "2026-12-03T08:02:00+08:00",
+      "summary": "Will Oil Prices Keep Rising in December 2026? Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSjFZRS04RHpwNlE0Z1pxMXJUa1p4dUc1UXF0MXlkUFo0bElMcFZGR2JUM3UxMGdWTTN6dG9wSmYzaVF6TlE5LWl6c3hZYlVWN3JkaUhJX1VEMjlqb3ZsQ3ExMGk3Y0Z3U3hXN1Q2dC1UTmhjc1pYdU0zTEJ1MUVBc0FQSmVtWi1RdmljRVl6RWpSZw?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "FTC and states sue to block Cintas' $5.5 billion acquisition of uniform rival UniFirst",
+      "published_at": "2026-12-03T08:24:36+08:00",
+      "summary": "The US Federal Trade Commission and a group of states sued on Wednesday to block Cintas' ​$5.5 billion acquisition of smaller rival UniFirst.",
+      "url": "https://www.cnbc.com/2026/12/03/ftc-and-states-sue-to-block-cintas-5point5-billion-acquisition-of-uniform-rival-unifirst.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Gold Holds Gain After Soft US Jobs Data Eases Downward Pressure",
+      "published_at": "2026-12-03T08:13:25+08:00",
+      "summary": "Gold held a gain as weaker-than-expected US labor data eased some worries about further Federal Reserve interest-rate hikes, ahead of another key jobs report later this week.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-after-soft-us-jobs-data-eases-downward-pressure"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Oil Extends Two-Day Gain on Report of Intensified Hormuz Clashes - Bloomberg.com",
+      "published_at": "2026-12-03T07:50:33+08:00",
+      "summary": "Oil Extends Two-Day Gain on Report of Intensified Hormuz Clashes Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWlM5aExlSkk5NG4za0xZZUdjaXhYSGVNZjFHdWxfUFFWMVVfQU1XTDI2TGt6eUZFTEhvSEVoNzc5OXZfVDhyTVJwb0NZbTVuMV8yUzJxT3dBX3lmSWxtWm9laDFSNjFFcDVyVFBlT1ZHZWFZeV90SEl4cEJ5Rmp3cklsS2tpMWVGWWRRcS1aa09rQW1kY2FPTGp1aGo?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Bank of Canada Too Hawkish As Tariffs Hit, RBC’s Lascelles Says",
+      "published_at": "2026-12-03T08:10:04+08:00",
+      "summary": "The Bank of Canada is raising interest rates “a bit more than they need to” amid signs of weakness in an economy facing US tariffs, RBC Global Asset Management Chief Economist Eric Lascelles said, a week ahead of the central bank’s final rate decision of 2026.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/bank-of-canada-too-hawkish-as-tariffs-hit-rbc-s-lascelles-says"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap - Bloomberg.com",
+      "published_at": "2026-12-03T07:20:07+08:00",
+      "summary": "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGVtZDNhX2dKb01pcmpEOGhoalg5aUoyNGZBZDZDQUlFb3ZxdDhHS3lKc1RRNERtbS1qTjNvdEI0TnlwRFhmdHlHZUZXcGtBWDdtQ3dWbldQSHJUMVV5bWc5bnNWWkxDNmp4MXNYa1d6Q1VBNFdtNzVhREtGNW9zUXViWHNTb090eWRqWmN2MTJJRnFkQXc?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Canadian Banks Report Strong Earnings",
+      "published_at": "2026-12-03T08:02:44+08:00",
+      "summary": "Canadian banks continue to turn in strong earnings reports. Christine Dobby, Canada finance reporter for Bloomberg News, talks about the sector's outlook at Bay Street Edition Live in Toronto, an exclusive event for Bloomberg.com subscribers. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/canadian-banks-report-strong-earnings-video"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "U.S. crude oil inventories rose for the fourth consecutive week, while the Strategic Petroleum Reserve fell to its lowest level since 1982. - 富途牛牛",
+      "published_at": "2026-12-03T07:11:54+08:00",
+      "summary": "U.S. crude oil inventories rose for the fourth consecutive week, while the Strategic Petroleum Reserve fell to its lowest level since 1982. 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYnBXeUdnS2xUUVNiakRJeHNKaXhRc0MyNmlzM3ZNeXlzVTI2U2VBdFc4OGs5eVFUREk5LUF4SDBseDVkLWI0YWZSTFAyb3g4eFl1eF93RWFXajJIbldodXhlQllTWENhUjV4Skx4VU5LcXNKNzEzZ29Yelh4OHg5eTl1Q0xBRl8xV3RNQUJ5QnlZN2hiWk9xZ3A0Vmx4NFh3WnNiTVltSQ?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "China Bond Redemption Drives Fund Losses, Record ETF Outflows",
+      "published_at": "2026-12-03T08:00:00+08:00",
+      "summary": "A selloff in Chinese corporate bonds has triggered record redemptions at some funds, rattling the wealth management industry.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-bond-redemption-drives-fund-losses-record-etf-outflows"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Venezuela's Opposition Vows to Attract $200 Billion Energy Investment - Crude Oil Prices Today | OilPrice.com",
+      "published_at": "2026-12-03T07:00:00+08:00",
+      "summary": "Venezuela's Opposition Vows to Attract $200 Billion Energy Investment Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVXhyNlBmTGIzcGZiZmplTFZHMDNPWnB6Q0lKdXl5OXVyc3JIRnJtNXFENk5laDc1MkljMFV3QkFUeGc0RFZJTEVZMnFSSXA1R0V1alljaWhkeXVjUFN1TktqYy1ZSWpJNlRiRkpCT3QzQnBvR19PUGFyLVlBX0pJNFNkMURHYUI1emlZZnZxN0toTGlwdG9xV2sxSms4WFMtUmV2VGlTTVZ3MDktSVdmSktnVlDSAbQBQVVfeXFMTVV4cjZQZkxiM3BmYmZqZUxWRzAzT1pwekNJSnV5eTl1cnNySEZybTVxRDZOZWg3NTJJYzBVd0JBVHhnNERWSUxFWTJxUklwNUdFdWpZY2loZHl1Y1BTdU5LamMtWUlqSTZUYkZKQk90M0Jwb0dfT1Bhci1ZQV9KSTRTZDFER2FCNXppWWZ2cTdLaExpcHRvcVdrMUprOFhTLVJldlRpU01WdzA5LUlXZkpLZ1ZQ?oc=5"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – live",
+      "published_at": "2026-12-03T08:10:39+08:00",
+      "summary": "Todd Blanche tells Fox News Nvidia not investigated for illegal sale of chips; Jensen Huang will publicly testify about his affair with an alleged Chinese spy Sign up for the Breaking News US email Howard Lutnick, the US commerce secretary, has agreed to sit before lawmakers on the Senate banking...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Universities in England face £1.4bn loss amid fall in foreign students, regulator says",
+      "published_at": "2026-12-03T08:01:36+08:00",
+      "summary": "Office for Students says at least 15 institutions have ‘acute financial concerns’ as income from international fees declines Universities are facing a £1.4bn hole in their budgets this year because of a slump in fees from international students, according to a forecast from England’s higher educa...",
+      "url": "https://www.theguardian.com/education/2026/dec/03/universities-england-14bn-loss-fall-international-students-ofs"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Ibrahim Mahama tops annual art power list for second consecutive year",
+      "published_at": "2026-12-03T08:01:35+08:00",
+      "summary": "Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist The Ghanaian artist Ibrahim Mahama has been named the most influential figure in the art world for the second year in a row in ArtReview magazine’s annual power l...",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Shabana Mahmood’s asylum overhaul will embed ‘chaos and misery’, warns refugee charity",
+      "published_at": "2026-12-03T08:01:35+08:00",
+      "summary": "Refugee Council says new system will leave applicants facing repeated status checks and cost taxpayer nearly £1bn over next decade Shabana Mahmood’s latest asylum plans will embed “chaos and misery” into the system and could cost the taxpayer nearly £1bn over 10 years, the UK’s largest refugee ch...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/03/shabana-mahmood-uk-asylum-chaos-misery-refugee-charity"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "NHS could offer Wegovy to patients in England with serious fatty liver disease",
+      "published_at": "2026-12-03T08:01:35+08:00",
+      "summary": "GLP-1 approved for metabolic dysfunction-associated steatohepatitis (MASH) and could be used to treat 60,000 patients a year More than 60,000 patients a year in England with serious fatty liver disease could be treated with Wegovy on the NHS, officials announced. Wegovy is a prescription GLP-1 us...",
+      "url": "https://www.theguardian.com/science/2026/dec/03/nhs-wegovy-england-fatty-liver-disease-mash"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Prince Harry reportedly denied taxpayer-funded UK police protection",
+      "published_at": "2026-12-03T07:52:09+08:00",
+      "summary": "Home Office understood to have deemed Duke of Sussex’s current level of protection to be ‘proportionate’ The Duke of Sussex has reportedly been denied taxpayer-funded police protection. The level of protection Prince Harry, 42, currently receives after his return to the UK is understood to have b...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/02/prince-harry-denied-taxpayer-funded-uk-police-protection-duke-sussex"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv",
+      "published_at": "2026-12-03T07:48:51+08:00",
+      "summary": "Orchestra member killed hours after Moscow again calls on western diplomats to leave Ukrainian capital A Russian drone damaged the German embassy in Kyiv and the Ukrainian National Opera building, killing a member of the orchestra, hours after Moscow again called on western diplomats to evacuate...",
+      "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Tories withdraw amendment threatening to scupper Northern Ireland Troubles legislation",
+      "published_at": "2026-12-03T07:37:39+08:00",
+      "summary": "Last-minute retreat clears way for government’s flagship Northern Ireland legacy bill to proceed Conservative peers have backed down at the last minute on what had been condemned as a threat to effectively derail the government’s flagship Northern Ireland legacy bill. A potential constitutional c...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/02/tories-withdraw-amendment-threatening-to-scupper-northern-ireland-troubles-legislation"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "‘Real food on children’s plates’: RFK Jr proposes new standards for US school lunches",
+      "published_at": "2026-12-03T07:31:34+08:00",
+      "summary": "Health secretary and USDA seek more protein, less sugar and fewer ultra-processed foods in overhaul of 9bn meals Donald Trump’s administration has proposed new nutritional standards for school meals that would encourage more protein, stricter limits on added sugar and fewer highly processed foods...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/rfk-jr-trump-school-meals-guidelines"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "David Hore awarded Victoria Cross for entering ‘intense enemy fire’ in Afghanistan to reach wounded soldier",
+      "published_at": "2026-12-03T07:30:57+08:00",
+      "summary": "Just six people have received the Victoria Cross for Australia since the award was created in 1991 Get our breaking news email , free app or daily news podcast David Hore has been named the latest recipient of the Victoria Cross, Australia’s highest military honour, for “the most conspicuous acts...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/david-hore-awarded-victoria-cross-afghanistan-soldier"
+    }
+  ]
+}

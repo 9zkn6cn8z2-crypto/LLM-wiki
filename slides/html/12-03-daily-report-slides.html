@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-03 全球金融市場日報 — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css">
+  <link rel="stylesheet" href="../../assets/slides.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ 第 1 頁｜封面與今日定調 ═══ -->
+      <section class="title-slide bg-overlay"
+               data-background-image="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80"
+               data-background-color="#0b1120"
+               data-background-opacity="0.35">
+        <h1>2026-12-03 全球金融市場日報</h1>
+        <p class="subtitle">美股道瓊連 7 紅撞上那指／費半轉跌、11 月 ADP +7.6 萬與 12/09 升息機率 92% × 美國 SPR 墜至 1982 年來最低 2.705 億桶、荷姆茲撐油價與金價彈返 $3,655 × 黃仁勳 12 小時作證認晶片轉運中國與法務長證詞矛盾（台股巨震 1,771 點收 41,252 點）× 十大 AI 伺服器廠九家 FCF 為負 × 輝達 5,000 億美國製造 × Salesforce 盤後摔 10% × 俄襲基輔德使館暨北約防空裂痕盲盒</p>
+        <p class="meta" style="margin-top:1.2em">依據筆記：notes/12-03-daily-report.md ｜ 嚴格 100% 萃取自 wiki/ 今日 7 篇新條目</p>
+        <aside class="notes">今日市場由「華府合規風暴＋供應鏈營運資金擠壓＋能源緩衝見底」三重主線交織：黃仁勳與法務長 Tim Teter 的證詞落差將聽證戰線拉長至 12/17，九大 AI 伺服器廠前三季 FCF 轉負揭露管制重審對台鏈現金流的實質衝擊，而美國 SPR 創 1982 年來最低則放大中東與黑海地緣風險溢價。</aside>
+      </section>
+
+      <!-- ═══ 第 2 頁｜宏觀定價（1/2）：美股道瓊連 7 紅 vs 那指／費半轉跌、ADP +7.6 萬與 12/09 升息 92% ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（1/2）｜道瓊連 7 紅但那指／費半轉跌，11 月 ADP 增 7.6 萬、12/09 升息機率 92%</h2>
+        <ul>
+          <li>
+            <strong>12/02 美股防禦與科技輪動分化，期指與軟體盤後承壓</strong>：道瓊 <strong>+321.99 點（+0.63%）收 51,257.32</strong>（連 7 紅，2025/05 來最長，Amgen／UnitedHealth 領漲）；S&amp;P 500 <strong>-2.94 點（-0.04%）收 7,401.26</strong>；那指 <strong>-111.04 點（-0.45%）收 24,689.01</strong>；費半 <strong>-256.39 點（-2.59%）</strong>、輝達跌 <strong>3%</strong>。期指續跌 0.3%–0.4%，惟 12/03 亞盤日經 +0.59%、Kospi +0.74%。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC Live]</a> <a href="../../wiki/us-market-dow-7day-streak-adp-fomc-2026-12-03.html">[Wiki]</a> <a href="../../wiki/us-market-10y-yield-5pct-jolts-buffett-2026-12-02.html">[12/02 美債破 5% Wiki]</a></span>
+          </li>
+          <li>
+            <strong>11 月 ADP 增 7.6 萬稍緩恐慌，惟 10Y 殖利率站 5% 上方、12/09 升息機率 92%</strong>：ADP 貼近共識（估 7.5 萬），22V Research 策略師 Dennis DeBusschere 警示 12/04 非農失業率（估 <strong>4.1%</strong>）若下降將引爆殖利率急揚壓股（利率現處 3.75%–4.00%）。
+            <span class="supplement">🔗 來源：<a href="../../wiki/us-market-dow-7day-streak-adp-fomc-2026-12-03.html">[Wiki]</a> <a href="../../wiki/us-market-nov-loss-fed-hike-jobs-2026-12-01.html">[12/01 FOMC 定價 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 1: 12/02 美股防禦與科技輪動 + 12/09 升息 92% 壓力 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="美股道瓊連 7 紅與費半回檔及 12/09 FOMC 升息機率對照">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/02 美股結構裂痕：防禦權值推升道瓊連 7 紅 vs 費半回吐與 92% 升息壓頂</text>
+          <rect x="28" y="44" width="408" height="120" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="1.5" />
+          <text x="45" y="70" fill="#34d399" font-size="15" font-weight="700">資金轉進防禦 vs 科技半導體承壓</text>
+          <text x="45" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">道瓊 +0.63%（51,257｜連 7 紅）</text>
+          <text x="45" y="124" fill="#fca5a5" font-size="14.5">費半 -2.59%（-256 點）｜ 那指 -0.45%</text>
+          <text x="45" y="148" fill="#94a3b8" font-size="13.5">輝達 -3% ｜ Salesforce &amp; AEO 盤後各重挫 10%</text>
+          <rect x="454" y="44" width="398" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="471" y="70" fill="#fbbf24" font-size="15" font-weight="700">就業降溫訊號 × 貨幣緊縮天花板</text>
+          <text x="471" y="98" fill="#fde047" font-size="15.5" font-weight="700">12/09 FOMC 升息 1 碼機率：92%</text>
+          <text x="471" y="124" fill="#e2e8f0" font-size="14">11 月 ADP：+7.6 萬（溫和）｜ 10Y 殖利率 &gt;5%</text>
+          <text x="471" y="148" fill="#fca5a5" font-size="13.5">12/04 非農關鍵門檻：失業率共識 4.1%</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜跨日對照］</strong>費半 -2.59% 疊加美股科技與軟體回吐，壓抑台股高估值 AI 題材短線震盪 -1%–2%；資金結構呼應道瓊醫療／防禦連 7 紅邏輯，短線輪動至高股息、金融防禦及具長約護城河之權值股。
+        </div>
+        <aside class="notes">昨日 JOLTS 774 萬引發 10Y 破 5% 後，今日 ADP +7.6 萬雖然稍緩恐慌，但市場仍鎖死 12/09 升息 25 bps（92%），週五非農 4.1% 失業率是最後關卡。</aside>
+      </section>
+
+      <!-- ═══ 第 3 頁｜宏觀定價（2/2）：SPR 跌至 1982 年來最低、荷姆茲撐油價與金價彈返 $3,655 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>二、宏觀定價（2/2）｜美戰略石油儲備（SPR）創 1982 年最低、荷姆茲撐油價；ADP 偏軟助金價彈返 $3,655</h2>
+        <ul>
+          <li>
+            <strong>EIA 公布美國 SPR 單週減 300 萬桶至 2.70458 億桶（1982 年 8 月來新低），荷姆茲衝突撐油價連二紅</strong>：本年參與 1.72 億桶國際協調釋油後，美國平抑油價彈藥幾近見底；儘管商業原油庫存連 4 週上升，荷姆茲油輪遇襲／觸雷風險仍推升 <strong>Brent $95–$96</strong>、<strong>WTI $86–$87</strong>。
+            <span class="supplement">🔗 來源：<a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxNWlM5aExlSkk5NG4za0xZZUdjaXhYSGVNZjFHdWxfUFFWMVVfQU1XTDI2TGt6eUZFTEhvSEVoNzc5OXZfVDhyTVJwb0NZbTVuMV8yUzJxT3dBX3lmSWxtWm9laDFSNjFFcDVyVFBlT1ZHZWFZeV90SEl4cEJ5Rmp3cklsS2tpMWVGWWRRcS1aa09rQW1kY2FPTGp1aGo?oc=5" target="_blank" rel="noopener">[Bloomberg Oil]</a> <a href="../../wiki/spr-1982-low-oil-hormuz-gold-jobs-2026-12-03.html">[Wiki]</a> <a href="../../wiki/blindbox-israel-eisenkot-coalition-netanyahu-iran-2026-12-02.html">[以色列倒閣 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>ADP 偏軟撐金價彈返 $3,645–$3,665／盎司；DXY 守 104.8、USD/JPY 續站 160 上方</strong>：就業數據放緩舒緩極端升息焦慮，金價自 $3,600 防線強彈逾 1%；但 DXY 仍盤旋 21 個月高位 <strong>104.70–104.85</strong>，日圓測試 <strong>160.9–161</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.bloomberg.com/news/articles/2026/12/03/gold-holds-gain-after-soft-us-jobs-data-eases-downward-pressure" target="_blank" rel="noopener">[Bloomberg Gold]</a> <a href="../../wiki/spr-1982-low-oil-hormuz-gold-jobs-2026-12-03.html">[Wiki]</a> <a href="../../wiki/usdjpy-160-gold-3605-oil-87-yields-5pct-2026-12-02.html">[12/02 日圓破 160 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 2: SPR 44 年低點與荷姆茲油價／金價／匯市定價 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="美國 SPR 創 1982 年新低與跨大宗及匯市定價矩陣">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/03 能源緩衝墊耗盡 × 避險資產對撞：SPR 44 年新低 vs 黃金彈守 $3,655</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fbbf24" font-size="15" font-weight="700">原油：SPR 見底 × 荷姆茲風險</text>
+          <text x="42" y="98" fill="#fcd34d" font-size="15.5" font-weight="700">SPR 2.705 億桶（1982 新低）</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">Brent $95–96 ｜ WTI $86–87</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">商業庫存連 4 升不敵海峽衝突</text>
+          <rect x="318" y="44" width="268" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="332" y="70" fill="#38bdf8" font-size="15" font-weight="700">黃金：ADP 偏軟強彈 &gt;1%</text>
+          <text x="332" y="98" fill="#fde047" font-size="15.5" font-weight="700">現貨金 $3,645–$3,665</text>
+          <text x="332" y="124" fill="#e2e8f0" font-size="14">成功守住 $3,600／$3,565 支撐</text>
+          <text x="332" y="148" fill="#94a3b8" font-size="13.5">仍受 12/09 FOMC 升息陰影壓抑</text>
+          <rect x="600" y="44" width="252" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="614" y="70" fill="#fca5a5" font-size="15" font-weight="700">匯市：強美元壓日圓 160+</text>
+          <text x="614" y="98" fill="#f87171" font-size="15.5" font-weight="700">DXY 104.8 ｜ JPY 160+</text>
+          <text x="614" y="124" fill="#e2e8f0" font-size="14">近 21 個月高位 ｜ 美日利差高懸</text>
+          <text x="614" y="148" fill="#fde047" font-size="13.5">日本財務省實質干預警戒維持</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜跨日對照］</strong>美國 SPR 跌至 2.705 億桶代表已無拋儲緩衝，若今日以色列國會表決或黑海航道生變，油價破 $100 將直接擠壓台股航空與化纖下游毛利 -1.5%–2.5%，塑化上游與航運則獲事件性支撐 +2%–4%。
+        </div>
+        <aside class="notes">SPR 單週再減 300 萬桶至 1982 年 8 月以來最低，這是最容易被市場忽略的宏觀脆弱點：過去幾次油價飆漲靠白宮釋油壓下來，現在彈藥庫已經接近見底。</aside>
+      </section>
+
+      <!-- ═══ 第 4 頁｜全球科技與美股主線（1/2）：黃仁勳 12 小時閉門作證認轉運、Teter 證詞矛盾 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（1/2）｜黃仁勳認晶片轉運中國、法務長證詞矛盾與 12 月聽證馬拉松</h2>
+        <ul>
+          <li>
+            <strong>12 小時閉門宣誓改口承認晶片轉運，惟對 Megaspeed $133 億合約頻答「不記得」</strong>：黃仁勳推翻 2025 年否認說詞，承認部分晶片曾轉運中國，但對銷量、子公司與盡調頻稱「不記得」（外委會主席 Brian Mast 批「蓄意裝盲」、中國委主席 Moolenaar 批「天真」、國務卿盧比歐揚言究責）；黃亦認副總統 JD Vance 曾電洽董事會促其復職，並曾於中國把敏感手機／電腦單獨留給黃樂。
+            <span class="supplement">🔗 來源：<a href="https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/" target="_blank" rel="noopener">[TechCrunch]</a> <a href="../../wiki/tw-stock-41252-huang-china-chip-diversion-2026-12-03.html">[Wiki]</a> <a href="../../wiki/blindbox-republicans-break-trump-huang-smuggling-subpoena-2026-11-24.html">[120 億走私調查 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>法務長 Tim Teter 週三證詞直接矛盾黃仁勳，國會聽證馬拉松延燒至 12/17</strong>：Mast 證實 Teter 回答坦率且在多處直接矛盾黃仁勳（黃前日屢將合規責任歸諸 Teter）；雖司法部稱輝達未受刑事調查，但 <strong>12/03 黃參院公開聽證 → 12/09 眾院情報委 → 12/10 BIS 次長 Kessler → 12/17 商務部長 Lutnick 公開聽證</strong> 接踵而至。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html" target="_blank" rel="noopener">[CNBC Teter]</a> <a href="https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html" target="_blank" rel="noopener">[CNBC Lutnick]</a> <a href="../../wiki/tw-stock-41252-huang-china-chip-diversion-2026-12-03.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{黃認轉運＋Teter 證詞矛盾} \longrightarrow \text{12/03–12/17 跨院聽證馬拉松＋2027 公開追查} \longrightarrow \text{壓抑輝達（-3\%）／台積電 ADR（-2.04\%）評價上限}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜驗證指標］</strong>黃仁勳 10 月對彭博稱已清點 Megaspeed 每一顆 GPU，國會卻稱「不記得」；加上法務長 Teter 證詞直接與其矛盾，今日（12/03）參院公開聽證直播若無法清楚交代合規邊界，恐引發外資進一步調高輝達合規折價。
+        </div>
+        <aside class="notes">注意時間表拉長：不只是今天 12/03 的參院公開聽證，12/09 眾院情報委、12/10 BIS 次長、12/17 商務部長 Lutnick 全部要上陣，12 月政治雜音不會立刻消失。</aside>
+      </section>
+
+      <!-- ═══ 第 5 頁｜全球科技主線（2/2）：Salesforce Q4 財測遜色盤後重挫 10% ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、全球科技主線（2/2）｜Salesforce Q4 財測與 cRPO 雙遜盤後重挫 10%，軟體 AI 變現滯後</h2>
+        <ul>
+          <li>
+            <strong>Q3 FY27 實績優於共識，但 Q4 營收／EPS／cRPO 與 FCF 全面遜色，盤後暴跌 10%</strong>：
+            <ul>
+              <li><strong>Q3 實績</strong>：調整後 EPS <strong>$4.14</strong>（估 $3.44）、營收 <strong>$116.3 億（+13% YoY）</strong>（估 $114.7 億），惟 <strong>FCF 僅 $14.7 億</strong>（遠遜估 $19.4 億，短少 24%）。</li>
+              <li><strong>Q4 指引失色</strong>：營收估 <strong>$121.4–$122.9 億（+8%–10% YoY）</strong>（遜估 $123.4 億，匯損約 $5,000 萬）、EPS 估 <strong>$3.39–$3.41</strong>（遜估 $3.55）、<strong>cRPO 僅估 +9%</strong>（遜估 11%）；YTD 已跌 <strong>27%</strong>（vs S&amp;P +8%）。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html" target="_blank" rel="noopener">[CNBC CRM]</a> <a href="../../wiki/salesforce-q3-fy27-guidance-miss-10pct-drop-chatgptforce-2026-12-03.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>砸近百億美元併購並推 ChatGPTforce，凸顯傳統 SaaS 轉型壓力</strong>：完成 <strong>$36 億</strong> 收購 Fin（Intercom）、擬 <strong>$56.6 億</strong> 收購 Braze，並推串接 OpenAI 語音與工作流之 <strong>ChatGPTforce</strong>（亦已接 Anthropic Claude 與 Copilot）。
+            <span class="supplement">🔗 來源：<a href="../../wiki/salesforce-q3-fy27-guidance-miss-10pct-drop-chatgptforce-2026-12-03.html">[Wiki]</a> <a href="../../wiki/anthropic-delays-pretraining-106-rally-ai-legislation-2026-12-01.html">[Anthropic 百元 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{Q4 營收增速降至 8–10\% ＋ cRPO 9\% ＋ FCF -24\%} \longrightarrow \text{CRM 盤後重挫 10\%} \longrightarrow \text{強化「上游硬體高成長 vs 應用層變現滯後」估值分化}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照｜估值分歧］</strong>昨日輝達 CFO 才喊 2027 營收 +75%、Capex 兩年未見頂，今日指標企業軟體 Salesforce 卻交出 8%–10% 成長指引並大砸 $92.6 億併購補成長，短線將壓抑台股軟體資服族群 -1%–2% 評價。
+        </div>
+        <aside class="notes">Salesforce 的重點不在 Q3 打敗預期，而在 cRPO（已簽約未認列營收）增速跌破雙位數（9% vs 11%）與自由現金流大幅不及預期。</aside>
+      </section>
+
+      <!-- ═══ 第 6 頁｜台廠供應鏈落地（1/3）：台股巨震 1,771 點收 41,252 點與籌碼換手 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、台廠供應鏈落地（1/3）｜台股巨震 1,771 點收 41,252 點（夜盤 +277 點）與籌碼換手</h2>
+        <ul>
+          <li>
+            <strong>12/02 台股早盤衝 42,655 點後翻黑收 41,252.01 點（-288.03 點 / -0.69%），震幅 1,771 點</strong>：
+            <ul>
+              <li>早盤反應前夜 +743 點躍上 <strong>42,655.36 點</strong>，惟獲利賣壓與聽證雜音出籠下探 <strong>40,884.15 點</strong>，成交值 <strong>9,919.32 億元</strong>（維持高檔換手）。</li>
+              <li><strong>三大法人合計賣超 10.61 億元</strong>：外資轉小賣 <strong>2.67 億</strong>、自營商賣 <strong>56.95 億</strong>、投信買超 <strong>49.01 億</strong>；外資台指期淨空單呈現微幅減碼。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9916974" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-stock-41252-huang-china-chip-diversion-2026-12-03.html">[Wiki]</a> <a href="../../wiki/tw-stock-41540-sox-471-huang-hill-testimony-2026-12-02.html">[12/02 台股 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>隔夜美股 ADR 與夜盤分歧：台積電 ADR -2.04% vs 台指期夜盤 +277 點</strong>：費半下跌 2.59% 壓抑權值 ADR，但夜盤低接買盤支撐反彈 +277 點，預示今日大盤於 41,000–41,800 點高檔箱型震盪。
+            <span class="supplement">🔗 來源：<a href="../../wiki/tw-stock-41252-huang-china-chip-diversion-2026-12-03.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{42,655 點獲利了結＋華府證詞矛盾} \longrightarrow \text{振幅 1,771 點爆 9,919 億換手} \longrightarrow \text{投信買超與夜盤 +277 點守住 41,000 點整數關口}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜多空情境］</strong>多方情境：若今晚（12/03）黃仁勳參院公開聽證過關且守穩 41,000 點，有望再戰 42,000–42,655 點。空方情境：若聽證再爆新違規或週五失業率下降推升殖利率，恐回測年線與 40,000–40,500 點區間（-2%–3%）。
+        </div>
+        <aside class="notes">注意 12/02 外資現貨僅微幅賣超 2.67 億且期貨空單減碼，代表真正倒貨的是短線自營商與高檔獲利調節盤，尚未出現系統性外資撤離。</aside>
+      </section>
+
+      <!-- ═══ 第 7 頁｜台廠供應鏈落地（2/3）：十大 AI 伺服器廠九家前三季 FCF 為負！ ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>六、台廠供應鏈落地（2/3）｜十大 AI 伺服器廠九家 FCF 為負、存貨最高飆 272%！預付款擠壓 Neocloud</h2>
+        <ul>
+          <li>
+            <strong>日經統計十大輝達 AI 伺服器廠（9 台廠＋美超微），九家前三季累計 FCF 為負，僅廣達為正</strong>：鴻海、美超微、緯創負值規模最大（屬備料佔款而非虧損）；Q3 存貨全數創多年新高，對比去年 Q1 <strong>美超微 +272%+、技嘉 +264%+</strong>，<strong>鴻海僅增 43%</strong> 為十家最小。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9916602" target="_blank" rel="noopener">[經濟日報／日經]</a> <a href="../../wiki/nvidia-server-odm-negative-fcf-inventory-surge-2026-12-03.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>已核准舊單須重審 $\ge 8$ 週（含獨立 CPA 查核），ODM 改收 50%–100% 預付款轉嫁 Neocloud 風險</strong>：部分東南亞訂單仍無法重審，迫使供應商要求全額或半額預付，直接加劇高槓桿 Neocloud 周轉壓力。
+            <span class="supplement">🔗 來源：<a href="../../wiki/nvidia-server-odm-negative-fcf-inventory-surge-2026-12-03.html">[Wiki]</a> <a href="../../wiki/sp-nvidia-credit-downgrade-review-ai-cds-surge-2026-11-26.html">[CoreWeave CDS Wiki]</a> <a href="../../wiki/nvidia-pauses-se-asia-shipments-b300-gpu-selloff-2026-11-27.html">[東南亞停貨 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 3: 十大 AI 伺服器 ODM 現金流與存貨分化對照 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="十大輝達 AI 伺服器供應商自由現金流與存貨分化對照">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">十大 AI 伺服器廠體質分化：9 家前三季 FCF 為負，合規 8 週重審逼出 50%–100% 預付款</text>
+          <rect x="28" y="44" width="408" height="120" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="1.5" />
+          <text x="45" y="70" fill="#34d399" font-size="15" font-weight="700">財務韌性領先組｜現金流與庫存控管</text>
+          <text x="45" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">廣達：10 家唯一 1–3Q 累計 FCF 為正</text>
+          <text x="45" y="124" fill="#e2e8f0" font-size="14">鴻海：Q3 存貨僅 +43%（十家增幅最小）</text>
+          <text x="45" y="148" fill="#94a3b8" font-size="13.5">鴻海強調本業現金流足以支應 Capex 與股利</text>
+          <rect x="454" y="44" width="398" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="471" y="70" fill="#fca5a5" font-size="15" font-weight="700">庫存暴增與合規卡關傳導壓力</text>
+          <text x="471" y="98" fill="#f87171" font-size="15.5" font-weight="700">美超微存貨 +272% ｜ 技嘉 +264%</text>
+          <text x="471" y="124" fill="#e2e8f0" font-size="14">舊單重審 $\ge$8 週＋獨立 CPA 稽核＋東南亞卡關</text>
+          <text x="471" y="148" fill="#fde047" font-size="13.5">ODM 索 50%–100% 預付款 $\rightarrow$ 擠壓 Neocloud</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜多空情境］</strong>$$\text{合規重審 } \ge 8 \text{ 週＋高存貨墊款} \longrightarrow \text{資金轉進「唯一正 FCF 廣達／低庫存增幅鴻海」(+1\%–3\%)} \text{，壓抑高存貨彈性二線廠 (-1.5\%–3\%)}$$
+        </div>
+        <aside class="notes">這張圖把過去兩週的地緣合規新聞（東南亞禁運、KYC、8 週重審）直接量化成台廠資產負債表上的現金流與存貨壓力，選股必須看 FCF 與存貨控管。</aside>
+      </section>
+
+      <!-- ═══ 第 8 頁｜台廠供應鏈落地（3/3）：輝達動員 5,000 億美國製造（鴻海 DSX POD 14 天部署） ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>七、台廠供應鏈落地（3/3）｜輝達 5,000 億美國製造：鴻海 DSX POD 14 天快裝 × 台積電／緯創／IBEW</h2>
+        <ul>
+          <li>
+            <strong>總值 5,000 億美元美國基建生產計畫（2026 創逾 30 萬職缺），台廠大軍全面落地</strong>：
+            <ul>
+              <li><strong>鴻海（2317）</strong>：休斯頓廠率先量產 <strong>Vera Rubin DSX POD</strong> 貨櫃（2027 年初推出），出廠完成整合測試、<strong>現場最快 14 天部署</strong>。</li>
+              <li><strong>台積電（2330）＆緯創（3231）</strong>：台積電亞利桑那前三座廠創 <strong>6,000 個</strong> 職缺（Amkor 園區 3,500+ 人）；緯創德州沃思堡廠創 <strong>500+ 個</strong> 職缺；<strong>美光</strong> 投資 &gt;$2,500 億（9 萬+ 職缺）、<strong>德儀</strong> &gt;$600 億（6 萬+ 職缺）、<strong>康寧</strong> 3,000+ 光學職缺。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="https://finance.technews.tw/2026/12/03/nvidia-expands-us-manufacturing-micron-tsmc-foxconn-wistron/" target="_blank" rel="noopener">[TechNews]</a> <a href="../../wiki/nvidia-us-manufacturing-dsx-pod-tsmc-foxconn-wistron-2026-12-03.html">[Wiki]</a> <a href="../../wiki/nvidia-gtc-dc-dsx-pod-hon-hai-2026-11-30.html">[GTC DC DSX POD Wiki]</a></span>
+          </li>
+          <li>
+            <strong>IBEW 首年培訓 6,000 電工破解北美施工荒，同步鋪墊 12/04 亞利桑那典禮與 232 關稅籌碼</strong>：推出兩項液冷電力認證並與國際電工兄弟會第 26 分會培訓 6,000 名電工＋2,400 名學徒，直接應對北美缺 34.9 萬建商技工瓶頸。
+            <span class="supplement">🔗 來源：<a href="../../wiki/nvidia-us-manufacturing-dsx-pod-tsmc-foxconn-wistron-2026-12-03.html">[Wiki]</a> <a href="../../wiki/us-ai-data-center-construction-labor-crunch-texas-2026-11-29.html">[德州電工荒 Wiki]</a> <a href="../../wiki/tsmc-arizona-expansion-ceremony-trump-dec4-2026-11-26.html">[12/04 亞利桑那典禮 Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照｜政經避險］</strong>輝達在聽證週高調盤點 $5,000 億美國製造與 30 萬職缺，既能於今日（12/03）參院聽證對沖國安質疑，亦為明日（12/04）川普親臨台積電亞利桑那典禮及台灣爭取 232 條款零關稅配額提供最強談判背書。
+        </div>
+        <aside class="notes">注意鴻海 DSX POD 的具體落地數字：德州休斯頓生產、14 天現場部署、2027 年初交付，這會大幅縮短北美客戶從建廠到認列算力營收的週期。</aside>
+      </section>
+
+      <!-- ═══ 第 9 頁｜🔮 AI 焦點盲盒（1/2）：俄襲基輔德使館與北約防空裂痕 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>八、🔮 AI 焦點盲盒（1/2）｜俄襲基輔震損德國大使館，852 架無人機互轟引爆北約防空裂痕</h2>
+        <ul>
+          <li>
+            <strong>入選理由：西方使館區連兩日遭襲＋北約前線國與德國爆發防空紅線公開分歧</strong>：正當市場聚焦華府科技聽證之際，俄軍在警告西方外交官撤離後空襲基輔震損 <strong>德國大使館</strong>（前一日波及英國官邸），且布魯塞爾北約會議罕見出現「波美默許烏國領空攔截 vs 德國拒越界」的策略分裂。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-russia-kyiv-german-embassy-nato-air-defense-2026-12-03.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>核心事實與量化規模：852 架無人機單夜反擊與黑海貨輪遇襲急增</strong>：
+            <ul>
+              <li>俄襲基輔歷史中心與哈爾科夫致至少 <strong>8 死 34 傷</strong>（國家歌劇院 80 歲樂手喪生）；烏軍同步反擊 Rostec 坦波夫火藥廠與亞速港，俄稱單夜擊落 <strong>852 架</strong> 無人機。</li>
+              <li><strong>NATO 分裂</strong>：德國外長 Wadephul 拒跨界攔截；美盧比歐稱盟國自保「不具爭議」；<strong>羅馬尼亞（614 公里邊界）</strong> 警告羅保外海貨輪遇襲激增，烏克蘭愛國者攔截彈新一批數量仍待審批。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="../../wiki/blindbox-russia-kyiv-german-embassy-nato-air-defense-2026-12-03.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 I/II｜政治脆弱性］</strong>美國務卿盧比歐首次對個別北約國「於烏克蘭領空自行攔截俄飛彈」開綠燈，意味波蘭與羅馬尼亞可能繞開德國阻力採取單邊防空行動，令北約東翼衝突升級門檻驟降。
+        </div>
+        <aside class="notes">單夜 852 架無人機與接連波及英德駐基輔大使館，標誌著俄烏空戰已經跨越外交與北約邊境的心理防線。</aside>
+      </section>
+
+      <!-- ═══ 第 10 頁｜🔮 AI 焦點盲盒（2/2）：黑海×荷姆茲雙航道保費與歐盟財政撕裂外溢矩陣 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>九、🔮 AI 焦點盲盒（2/2）｜黑海×荷姆茲雙航道風險與歐盟財政撕裂外溢矩陣</h2>
+        <ul>
+          <li>
+            <strong>三大跨市場外溢風險矩陣（Tail Risk Matrix）</strong>：
+            <ul>
+              <li><strong>1. 雙航道油運保費共振</strong>：黑海貨輪遇襲激增＋俄港口煉油廠受創，疊加 <strong>美國 SPR 跌至 1982 年新低（2.705 億桶）與荷姆茲衝突</strong>，共築 Brent $95+ 底部與海運保費跳升風險。</li>
+              <li><strong>2. 歐洲軍費與主權債赤字惡化</strong>：德國拒集體出手迫使東歐前線國自購防空系統，進一步擴大歐元區舉債供給，共振標普調降法國負向展望與 ECB 鷹派升息壓力。</li>
+              <li><strong>3. 無人機與防空軍工消耗戰</strong>：單夜 852 架消耗規模強化歐美亞防空雷達、攔截彈與反無人機產業長線剛性需求。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="../../wiki/blindbox-russia-kyiv-german-embassy-nato-air-defense-2026-12-03.html">[Wiki]</a> <a href="../../wiki/spr-1982-low-oil-hormuz-gold-jobs-2026-12-03.html">[SPR 1982 新低 Wiki]</a> <a href="../../wiki/us-black-friday-spending-wall-street-rally-ecb-france-2026-11-28.html">[法債負向展望 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{基輔德使館受損＋黑海貨輪遇襲＋NATO 裂痕} \longrightarrow \text{歐元區防空軍費舉債↑} \longrightarrow \text{與荷姆茲＋SPR 見底共同墊高能源與通膨尾部風險}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 II/II｜情境分析］</strong>基準情境（北約批愛國者增援但未越界開火）：Brent 維持 $90–$96 區間，軍工與散裝航運維持強勢 +1.5%–3%。極端情境（波蘭單邊攔截擦槍走火或黑海航道封鎖）：油價衝破 $100、歐元走貶與歐債利差擴張，壓抑全球風險偏好 -2%–3%。
+        </div>
+        <aside class="notes">把黑海航道與中東荷姆茲、美國 SPR 見底串聯起來看，能源與航運板塊正是當今市場最便宜的「雙重地緣尾部風險對沖」。</aside>
+      </section>
+
+      <!-- ═══ 第 11 頁｜短線催化劑雷達 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>十、短線催化劑雷達（Catalysts）｜12/03 黃仁勳參院＋以色列投票、12/04 非農＋亞利桑那典禮、12/09–17 連環聽證</h2>
+        <ul>
+          <li>
+            <strong>12/03（四）黃仁勳參院銀行委員會公開聽證 &amp; 以色列國會倒閣表決 &amp; 北約外長會議公報</strong>
+            <span class="supplement">📌 核心指標：黃仁勳對 Megaspeed $133 億合約與法務長 Teter 證詞矛盾之公開回應；以色列 48+19 席倒閣成敗與荷姆茲溢價；北約防空軍援結論。</span>
+            <span class="supplement">📊 台股量化影響：雙重政治與地緣裁決日——若聽證未爆新違規且以國和平組閣，AI 權值有望止穩反彈 +1.5%–2.5%；反之能源與防禦股領漲。</span>
+          </li>
+          <li>
+            <strong>12/04（五）美國 11 月非農報告（失業率估 4.1%）&amp; 台積電亞利桑那擴建典禮</strong>
+            <span class="supplement">📌 核心指標：失業率若低於 4.1% 恐推升 10Y 殖利率衝 5.25%+ 與引爆日本財務省干預日圓（160+）；川普與魏哲家同台典禮釋出 232 關稅豁免風向。</span>
+          </li>
+          <li>
+            <strong>12/09（三）FOMC 決議（92% 升息 1 碼）＋ 黃仁勳眾院情報委 ／ 12/10 Kessler ／ 12/17 Lutnick 聽證</strong>
+            <span class="supplement">📌 核心指標：Fed 利率路徑終點與 12 月連環出口管制聽證對台系 ODM 8 週重審及 50%–100% 預付款機制之紓解程度。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜驗證指標］</strong>輝達積極動員 $5,000 億美國製造政績（鴻海 DSX POD 14 天快裝），但華府聽證戰線已拉長至 12/17 且 ODM 營運現金流明顯受創；短線配置宜鎖定「唯一正 FCF 廣達／低存貨增幅鴻海＋在地美國製造受惠鏈」，搭配適度能源／軍工尾部避險。
+        </div>
+        <aside class="notes">未來 48 小時從今晚的黃仁勳參院公開聽證、以色列倒閣表決到明晚的非農與台積電亞利桑那典禮，幾乎決定 12 月上半月的全球定價方向。</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'fade',
+      width: 1200,
+      height: 720,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 1.5,
+      center: false
+    });
+  </script>
+</body>
+</html>
