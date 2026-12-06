@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-05 全球金融市場日報 — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css">
+  <link rel="stylesheet" href="../../assets/slides.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ 第 1 頁｜封面與今日定調 ═══ -->
+      <section class="title-slide bg-overlay"
+               data-background-image="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80"
+               data-background-color="#0b1120"
+               data-background-opacity="0.35">
+        <h1>2026-12-05 全球金融市場日報</h1>
+        <p class="subtitle">美國 11 月非農意外減少 6,000 人（休閒餐旅 1940 年來首見非衰退年減）疊加 OpenAI Q4 營收停滯 $500 億（遜目標 20%、Neocloud 摔 10%–12%）與輝達遞交 NT 10-Q 坦承內控重大缺失暨國會證詞矛盾（NVDA 暴跌 7.8%、費半跌 5.35%、VIX 飆 17.39%）× 美元回落 104.86、10Y 美債回測 5.01% 助黃金 V 轉站穩 $3,700+，油價無視荷姆茲風險跌向 Brent $91.63／WTI $83.15、比特幣失守 $5 萬迎量子升級賽跑 × 台股重挫 1,079 點失守 4.1 萬（外資持股台積電降至 68% 創 2005 來低，惟聯亞 +202%、雙鴻 +71%、信驊 +150% 齊創新高）× 台積電鳳凰城 Fab21 P5 動土對美投資擴至 2,650 億美元（蘋果／AMD／博通／高通當面搶產能）× 美軍 F-16 荷姆茲海峽附近墜毀暨無人艇（Saronic Corsair）二度救援盲盒</p>
+        <p class="meta" style="margin-top:1.2em">依據筆記：notes/12-05-daily-report.md ｜ 嚴格 100% 萃取自 wiki/ 今日 7 篇新條目</p>
+        <aside class="notes">12/04 是典型的「宏觀利率降溫（非農 -6,000 拉低 10Y 美債至 5.01%）仍救不了 AI 商業化與公司治理裂痕（輝達 NT 10-Q 內控重大缺失＋OpenAI 營收停滯 $500 億）」之雙重定價修正日；反觀台積電鳳凰城 P5 動土四大巨頭搶產能與聯亞／雙鴻／信驊 11 月營收創高，呈現實體需求與金融籌碼的極端剪刀差。</aside>
+      </section>
+
+      <!-- ═══ 第 2 頁｜宏觀定價（1/2）：11 月非農 -6,000、休閒業現 1940 年代來首見非衰退年減與美股全黑 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（1/2）｜11 月非農意外 -6,000（休閒業 1940 年來首見非衰退年減），費半重挫 5.35%</h2>
+        <ul>
+          <li>
+            <strong>11 月非農就業轉負（-6,000 人），前兩月合計下修 7.8 萬、休閒餐旅業劇減 31,000 人</strong>：BLS 12/04 公布非農 <strong>-6,000 人</strong>（遠遜共識 +8.6 萬至 +9 萬），9 月下修至 +3,000、10 月下修至 +144,000；<strong>休閒餐旅業單月減 31,000 人</strong>，邁向 <strong>1940 年代以來首見非衰退年度萎縮</strong>。失業率因勞參率下降微降至 <strong>4.0%</strong>，時薪年增 <strong>+3.0%</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.bloomberg.com/news/articles/2026-12-04/us-leisure-jobs-set-for-first-non-recession-drop-since-1940s" target="_blank" rel="noopener">[Bloomberg Economics]</a> <a href="../../wiki/us-macro-nov-nfp-minus-6k-leisure-drop-markets-selloff-2026-12-05.html">[Wiki]</a> <a href="../../wiki/us-market-dow-snaps-streak-claims-181k-nfp-fomc-2026-12-04.html">[12/04 初領 18.1 萬 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>10Y 美債回測 5.01% 排除 50 bps 升息，惟 AI 雙重利空拖累費半跌破萬點</strong>：10Y 殖利率自 5.07%+ 滑落至 <strong>5.00%–5.01%</strong>，CME FedWatch 仍鎖定 <strong>12/09 升息 25 bps</strong>（排除 50 bps）；美股道瓊 <strong>-0.77%（50,760.79）</strong>、S&amp;P <strong>-1.47%（7,297.07）</strong>、那指 <strong>-2.37%（24,186.78）</strong>、費半 <strong>-5.35%（9,467.52）</strong>、VIX 飆 <strong>+17.39%（21.67）</strong>。
+            <span class="supplement">🔗 來源：<a href="../../wiki/us-macro-nov-nfp-minus-6k-leisure-drop-markets-selloff-2026-12-05.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 1: 11月非農爆冷 -6,000 vs 12/04 美股四大指數重挫與 Fed 利率定價 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="11月非農意外減少 6000 人與 12/04 美股重挫對照">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/04 宏觀剪刀差：11 月非農意外轉負壓低殖利率 $\rightarrow$ 仍難抵 AI 雙重利空重創科技股</text>
+          <rect x="28" y="44" width="408" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="45" y="70" fill="#38bdf8" font-size="15" font-weight="700">勞動市場急轉降溫 × 殖利率回落</text>
+          <text x="45" y="98" fill="#fde047" font-size="15.5" font-weight="700">11 月非農 -6,000（預期 +8.6~9 萬）</text>
+          <text x="45" y="124" fill="#e2e8f0" font-size="14">休閒餐旅 -31,000（1940 來首見）｜ 前兩月下修 7.8 萬</text>
+          <text x="45" y="148" fill="#6ee7b7" font-size="13.5">10Y 美債回測 5.00%–5.01% ｜ 排除 12/09 升 2 碼</text>
+          <rect x="454" y="44" width="398" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="471" y="70" fill="#fca5a5" font-size="15" font-weight="700">AI 治理＋變現雙殺引爆美股拋售</text>
+          <text x="471" y="98" fill="#f87171" font-size="15.5" font-weight="700">費半 -5.35%（9,467.52）｜ NVDA -7.8%</text>
+          <text x="471" y="124" fill="#e2e8f0" font-size="14">那指 -2.37%（24,187）｜ S&amp;P -1.47%（7,297）</text>
+          <text x="471" y="148" fill="#fca5a5" font-size="13.5">道瓊 -0.77%（50,761）｜ VIX +17.39% 至 21.67</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜跨日對照］</strong>昨日初領失業金 18.1 萬與今日非農 -6,000 形成劇烈反轉，10Y 殖利率回落至 5.01% 原應支撐科技估值，但因費半摔 5.35%、NVDA 跌 7.8%，短線將外溢壓抑台股 AI 權值股承壓 -1.5%–2.5%。
+        </div>
+        <aside class="notes">注意這是 24 小時內的數據反轉：前天初領失業金 18.1 萬創 1969 年新低，今天非農卻負成長 6,000 人且 9、10 月合計下修 7.8 萬人。利率確實退了一步（5.07%→5.01%），但輝達延遲 10-Q 與 OpenAI 營收停滯主導了科技拋售。</aside>
+      </section>
+
+      <!-- ═══ 第 3 頁｜宏觀定價（2/2）：美元回落 104.86 助黃金 V 轉站穩 $3,700+；油價續跌、BTC 貫破 $5 萬 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>二、宏觀定價（2/2）｜美元退至 104.86 助黃金站穩 $3,700+；油價無視荷姆茲續跌、BTC 貫破 $5 萬</h2>
+        <ul>
+          <li>
+            <strong>黃金早盤測 $3,650 下方後 V 轉站穩 $3,700+，日圓自 161.48 回穩</strong>：非農爆冷拉低 <strong>DXY 美元 -0.2% 至 104.86</strong>、<strong>USD/JPY</strong> 自 <strong>161.48</strong> 回吐至 <strong>160 中段</strong>；現貨金盤中強彈 <strong>+1.6%–2%</strong> 收復 <strong>$3,700+（交投 $3,729–$3,790+，前日 Comex $3,770.90）</strong>。
+            <span class="supplement">🔗 來源：<a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUsybXZZMmlWR3dZVU1wUUZDcXZoNEdETmRYOXRfRHphcEtFcE42QUdaVEl3RHR5WmxmVnNnWmtIRzhpYjkzb1J6OUl5YTlVdEc1cmtEUEJyUFA5RlFXWHR1NmNfc3FIdGJhWURGN1BkSGw5UmJmX0V2TGNfa0Joc1BQQlhua3A5ZjFlVGQzMGlUcmpfNFIwVzVlZjBxTElUQVN4YzdnQVAzZzFSREtEOQ?oc=5" target="_blank" rel="noopener">[Seeking Alpha Gold]</a> <a href="../../wiki/gold-rebounds-3700-oil-slides-jobs-miss-bitcoin-quantum-2026-12-05.html">[Wiki]</a> <a href="../../wiki/gold-above-3700-oil-slides-ai-crypto-rout-2026-12-04.html">[12/04 黃金破 $3,700 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>原油無視荷姆茲襲擊跌向 $83/$91，比特幣破 $5 萬迎「BIP-360 抗量子升級治理賽跑」</strong>：需求擔憂與庫存壓低 <strong>WTI 收跌 -1.43% 報 $83.15</strong>、<strong>Brent 跌 ~1.4% 報 $91.63</strong>；延續 NSA／白宮後量子警報，<strong>BTC 盤中破 $5 萬低見 $49,340（全日 $48k–$51k）</strong>，社區面臨推動 <strong>BIP-360</strong> 硬分叉升級之共識考驗。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html" target="_blank" rel="noopener">[CNBC Bitcoin]</a> <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNS21LN3l5c0p3R1IxazhyR21iUEpHbm8yQUNKUC1fM3V3YnJUYjR6SGxWc2o3d2JwOWR5SDRIU1ExS21yc0N0ZVRiWXFXZ0hrUEV3VWEzOGNydm9WTXJORmt0ZjNlX2lsRE11N2VmR1k5MVlpWGZmTG9Kc1FmdjVCWl9rb05Cbkd2dksybkpfaDRtb1RQYXc4ZmJrV1BYV1NDQUk5ZXBMZ05zSG1LdlE?oc=5" target="_blank" rel="noopener">[FXEmpire Oil]</a> <a href="../../wiki/gold-rebounds-3700-oil-slides-jobs-miss-bitcoin-quantum-2026-12-05.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 2: 12/04 跨資產避險大輪動矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="12/04 黃金反彈站穩 3700、油價續跌與比特幣破 5 萬矩陣">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/04 跨資產定價矩陣：非農降溫＋量子逃命 $\rightarrow$ 黃金穩站 $3,700+ vs 原油與加密幣連跌</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fbbf24" font-size="15" font-weight="700">黃金：V 轉強彈站穩 $3,700+</text>
+          <text x="42" y="98" fill="#fde047" font-size="15.5" font-weight="700">漲 1.6%–2%（$3,729–$3,790+）</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">早盤測 &lt;$3,650 後強彈收復</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">DXY 104.86 ｜ JPY 160 中段</text>
+          <rect x="318" y="44" width="268" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="332" y="70" fill="#fca5a5" font-size="15" font-weight="700">比特幣：失守 5 萬心理防線</text>
+          <text x="332" y="98" fill="#f87171" font-size="15.5" font-weight="700">盤中低見 $49,340（2024 來低）</text>
+          <text x="332" y="124" fill="#e2e8f0" font-size="14">全日震盪 $48,000–$51,000</text>
+          <text x="332" y="148" fill="#fca5a5" font-size="13.5">面臨 BIP-360 抗量子治理賽跑</text>
+          <rect x="600" y="44" width="252" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="614" y="70" fill="#38bdf8" font-size="15" font-weight="700">原油：無視荷姆茲連二日下跌</text>
+          <text x="614" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">WTI $83.15（-1.43%）</text>
+          <text x="614" y="124" fill="#e2e8f0" font-size="14">Brent $91.63（約 -1.4%）</text>
+          <text x="614" y="148" fill="#94a3b8" font-size="13.5">庫存與需求降溫壓過戰場襲擊</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨資產輪動｜台股量化影響］</strong>油價續跌至 $83.15/$91.63 續減輕台灣航空、航運燃料成本 +1%–2%；美元跌回 104.86、日圓脫離 161.48 亦舒緩新台幣與亞幣貶值壓力；黃金站穩 $3,700+ 支撐貴金屬防禦鏈 +1%–2%。
+        </div>
+        <aside class="notes">比特幣已經連續兩天暴跌並跌破 5 萬美元整數關卡（低見 $49,340），CNBC 分析指出真正的難題不是明天量子電腦就會破解比特幣，而是去中心化社群推動 BIP-360 升級並處置舊錢包的共識極度緩慢。</aside>
+      </section>
+
+      <!-- ═══ 第 4 頁｜全球科技與美股主線（1/2）：輝達遞交 NT 10-Q 坦承內控重大缺失與證詞矛盾 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（1/2）｜輝達延後繳交 NT 10-Q 坦承「內控重大缺失」，點名 Ajay Puri／美超微與重審台灣出貨合規</h2>
+        <ul>
+          <li>
+            <strong>申請 5 天寬限期延交 10-Q，罕見承認「高層未樹立正確典範」並撤回 FY26 10-K 內控信賴</strong>：輝達 12/04 傍晚向 SEC 遞交 <strong>Form NT 10-Q</strong>，披露財務報告內控（ICFR）重大缺失及未申報高管關係；審計委員會判定既有內控及追溯至 FY26 10-K 部分結論 <strong>不可繼續信賴</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html" target="_blank" rel="noopener">[CNBC 10-Q]</a> <a href="../../wiki/nvidia-delays-10q-material-weakness-puri-house-transcript-2026-12-05.html">[Wiki]</a> <a href="../../wiki/sp-nvidia-credit-downgrade-review-ai-cds-surge-2026-11-26.html">[標普降評觀察 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>獨立調查點名 Ajay Puri／美超微與「重審台灣出貨合規」，直接打臉 12/01 宣誓筆錄（NVDA -7.8%）</strong>：董事會追查前業務主管 <strong>Ajay K. Puri</strong> 與前美超微高層（配偶 Cenly Chen）關係，並 <strong>重審經台灣出貨受管制產品出口合規性</strong>；眾院同日公開 12/01 筆錄顯示黃仁勳宣誓稱 Puri 僅為「退休含飴弄孫」、否認利益衝突，且其 DOE <strong>「Q 級」核安許可已於 11 月中旬終止</strong>（12/10 將赴眾院情報委閉門作證）。<strong>NVDA 暴跌 -7.8%（$138.81）、SMCI 跌 -5.4%</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html" target="_blank" rel="noopener">[CNBC Transcript]</a> <a href="https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/" target="_blank" rel="noopener">[TechCrunch]</a> <a href="../../wiki/nvidia-delays-10q-material-weakness-puri-house-transcript-2026-12-05.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照｜台廠 ODM 衝擊］</strong>昨日黃仁勳才在參院歸咎「ODM 供應鏈外洩」，24 小時後輝達 SEC 申報書卻承認是公司「高層未樹立正確典範」並正式點名 <strong>重審台灣轉運出口合規性</strong>；結合前日九家 AI 伺服器廠 FCF 轉負與 8 週重審，台系 AI 伺服器鏈短線面臨驗收遞延與估值壓縮 -2%–4%。
+        </div>
+        <aside class="notes">注意這是今日美股最致命的單一企業風暴：不只是延遲 10-Q 五天，而是審計委員會直接宣布 FY26 10-K 既有內控結論不可再信賴，且 SEC 檔案寫出正在調查 Jay Puri 與美超微高層關係，直接與黃仁勳三天前在國會宣誓作證的說法正面衝撞。</aside>
+      </section>
+
+      <!-- ═══ 第 5 頁｜全球科技與美股主線（2/2）：OpenAI Q4 年化營收停滯 $500 億（遜目標 20%）引爆 Neocloud 與晶片股拋售 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、全球科技主線（2/2）｜OpenAI Q4 年化營收停滯 $500 億（遜目標 20%）引爆 Neocloud 與晶片股拋售</h2>
+        <ul>
+          <li>
+            <strong>WSJ 揭露 OpenAI 營收季內停滯，GPT-6.2 反響平淡＋計費瑕疵威脅 2027 年 IPO 估值</strong>：截至 11 月底年化營收徘徊於 <strong>500 億美元</strong>（幾乎持平兩個月前），<strong>落後內部 Q4 目標近 20%</strong>，同時遭 Anthropic 分食企業客群並仰賴廣告變現補血。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html" target="_blank" rel="noopener">[CNBC WSJ]</a> <a href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/" target="_blank" rel="noopener">[TechCrunch]</a> <a href="../../wiki/openai-q4-revenue-50b-miss-neoclouds-chip-plunge-2026-12-05.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>$224 億算力長約信任危機：Neocloud 暴跌 10%–12%、晶片權值全面跳水</strong>：OpenAI 僅對 <strong>CoreWeave</strong> 即負有 <strong>224 億美元</strong> 算力合約，營收失速引爆 CoreWeave、Nebius、IREN 重挫 <strong>10%–12%</strong>，並拖累博通、AMD、ARM、Marvell 齊跌。
+            <span class="supplement">🔗 來源：<a href="../../wiki/openai-q4-revenue-50b-miss-neoclouds-chip-plunge-2026-12-05.html">[Wiki]</a> <a href="../../wiki/ai-gpu-rental-prices-b200-backstop-china-curbs-2026-12-04.html">[B200 與 $1,180 億背書 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 3: AI 變現斷層傳導矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="OpenAI 營收停滯 500 億與 Neocloud 及晶片鏈傳導矩陣">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">AI 變現剪刀差引爆連鎖殺盤：上層模型營收停滯 $\rightarrow$ 擊穿高槓桿 Neocloud 與晶片估值</text>
+          <rect x="28" y="44" width="265" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fbbf24" font-size="15" font-weight="700">1. 模型層：OpenAI 失速</text>
+          <text x="42" y="98" fill="#fde047" font-size="15.5" font-weight="700">年化 $500 億（遜目標 20%）</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">GPT-6.2 平淡＋計費瑕疵</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">對照 OpenRouter 均價 -83%</text>
+          <rect x="308" y="44" width="275" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="322" y="70" fill="#fca5a5" font-size="15" font-weight="700">2. 算力層：Neocloud 償債警戒</text>
+          <text x="322" y="98" fill="#f87171" font-size="15.5" font-weight="700">CoreWeave/Nebius/IREN -10~12%</text>
+          <text x="322" y="124" fill="#e2e8f0" font-size="14">CoreWeave 綁定 $224 億合約</text>
+          <text x="322" y="148" fill="#fca5a5" font-size="13.5">CDS 1,314 bps ＋ 輝達 $1,180 億背書</text>
+          <rect x="598" y="44" width="254" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="612" y="70" fill="#38bdf8" font-size="15" font-weight="700">3. 硬體層：晶片股同步重定價</text>
+          <text x="612" y="98" fill="#f87171" font-size="15.5" font-weight="700">費半 -5.35% ｜ NVDA -7.8%</text>
+          <text x="612" y="124" fill="#e2e8f0" font-size="14">AVGO、AMD、ARM、MRVL 齊挫</text>
+          <text x="612" y="148" fill="#94a3b8" font-size="13.5">考驗 2027 年 CSP Capex 續航</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜觀點衝突標記］</strong>昨日 B200 現貨租金 $8.92/時（9 個月回本）看似排除硬體泡沫，但今日 OpenAI 營收停滯 $500 億立即提醒市場：只要頂層大模型變現未能加速，下層高達數百億美元的租賃長約與輝達 $1,180 億算力擔保就存在時間錯配風險。
+        </div>
+        <aside class="notes">注意模型廠已經出現兩極分化：Anthropic 在 12/01 站上 $106.45，而 OpenAI 則因 GPT-6.2 反響平淡與計費問題陷入 $500 億年化停滯，這讓重壓 OpenAI 合約（$224 億）的 CoreWeave 成為最大空頭標靶。</aside>
+      </section>
+
+      <!-- ═══ 第 6 頁｜台廠供應鏈落地（1/3）：台積電鳳凰城 P5 動土對美投資擴至 2,650 億、四大巨頭搶產能 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、台廠供應鏈落地（1/3）｜台積電鳳凰城 Fab21 P5 動土擴至 2,650 億美元，蘋果／AMD／博通／高通當面搶產能</h2>
+        <ul>
+          <li>
+            <strong>追加 1,000 億將美國總投資推升至 2,650 億美元（涵蓋 N4/N3/N2/A14 與先進封裝），四大巨頭同台喊缺晶圓</strong>：12/04 川普總統、商務部長盧特尼克出席 P5 動土典禮（規劃 12 座晶圓與封裝廠；川普口誤喊 3,650 億，官方澄清為 <strong>2,650 億</strong>）。蘋果 <strong>Tim Cook</strong>、AMD <strong>Lisa Su</strong>、博通 <strong>陳福陽</strong> 與高通 <strong>Cristiano Amon</strong> 齊喊要更多產能；<strong>魏哲家</strong> 直言「已無更多晶圓可分」。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9921408" target="_blank" rel="noopener">[經濟日報 搶產能]</a> <a href="https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/tsmc-arizona-fab21-p5-265b-trump-apple-amd-broadcom-2026-12-05.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>台灣本土「擴廠排擠效應」同步實證：台北雙星完工延後至 2029 年</strong>：宏匯集團許崑泰 12/04 證實，受台積電全台擴廠吸納營建工程師、工班與建材影響，原訂 2027 年底完工之台北雙星被迫延後一至兩年至 <strong>2029 年</strong>。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9921403" target="_blank" rel="noopener">[經濟日報 魏哲家]</a> <a href="../../wiki/tsmc-arizona-fab21-p5-265b-trump-apple-amd-broadcom-2026-12-05.html">[Wiki]</a> <a href="../../wiki/tsmc-a14-apple-first-customer-2029-revenue-2026-11-30.html">[A14 藍圖 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{對美投資擴至 \$2,650 億（納 A14 與先進封裝）＋四大巨頭當面搶單} \longrightarrow \text{鞏固 232 關稅豁免籌碼} \longrightarrow \text{實證先進製程剛性缺貨，支撐廠務／設備中長線動能}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜跨日對照］</strong>實體晶圓廠產能極度吃緊（甚至擠出台北雙星兩年工期）直接反駁 AI 全面崩盤論，對台積電長期護城河與半導體廠務／無塵室／先進封裝設備鏈提供 +1.5%–3% 中長線估值支撐，惟仍須留意海外折舊與毛利稀釋。
+        </div>
+        <aside class="notes">現場畫面非常有象徵性：蘋果、AMD、博通、高通四位 CEO／董事長排排站對著魏哲家要產能，而台灣國內連台北雙星都因為台積電擴廠缺工延到 2029 年，這證明先進製程的實體瓶頸比金融市場想像的更硬。</aside>
+      </section>
+
+      <!-- ═══ 第 7 頁｜台廠供應鏈落地（2/3）：台股重挫 1,079 點失守 4.1 萬、外資持股台積電降至 68% ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>六、台廠供應鏈落地（2/3）｜台股摔 1,079 點失守 4.1 萬、外資持股台積電降至 68%（2005 來低）vs 期空減碼</h2>
+        <ul>
+          <li>
+            <strong>12/04 台股帶量跌 1,079.63 點（-2.57%）收 40,963.46 點，外資賣超 412.18 億卻回補期空 3,102 口</strong>：成交放大至 <strong>8,795.64 億</strong>，三大法人賣超 <strong>411.47 億</strong>（投信逆勢買 <strong>+49.93 億</strong>）；外資台指期淨空單減 <strong>3,102 口</strong> 至 <strong>103,586 口</strong>，12/04 <strong>夜盤巨震逾 800 點後仍翻紅收 40,698 點（+16 點）</strong>。
+            <span class="supplement">🔗 來源：<a href="../../wiki/tw-stock-40963-tsmc-foreign-68pct-ai-supply-chain-revenue-2026-12-05.html">[Wiki]</a> <a href="../../wiki/tw-stock-42043-sox-10k-tsmc-adr-institutional-buy-2026-12-04.html">[12/04 台股 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>外資持股台積電降至 ~68%（12/02 見 67.59%，創 2005 年來最低），ADR 溢價縮至 7%–9%</strong>：12/04 台積電收 <strong>2,260 元（-55 元 / -2.38%）</strong>、外資賣 6,848 張；主因美出口管制、AI 降溫與 MSCI 新興市場權重破 <strong>15%</strong> 觸及基金單一持股上限被動減持。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9921241" target="_blank" rel="noopener">[經濟日報 外資持股 68%]</a> <a href="../../wiki/tw-stock-40963-tsmc-foreign-68pct-ai-supply-chain-revenue-2026-12-05.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{MSCI 15\% 權重上限＋出口管制逼外資被動減持台積電至 68\%} \longrightarrow \text{大盤失守 4.1 萬} \longrightarrow \text{惟期空減 3,102 口＋夜盤收紅 40,698 點顯現低檔護盤承接}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［量價判斷｜下週一開盤情境］</strong>外資現貨大賣卻同步減碼期指空單 3,102 口且夜盤扛住美股 -5.35% 費半跌勢收紅 40,698 點；下週一（12/07）測試 <strong>40,500–40,700 點</strong> 支撐，若守穩有望形成短線縮腳（波動估 -1.5%–2.5%）。
+        </div>
+        <aside class="notes">外資持股台積電降到 68% 看似悲觀，但其中一部分是 MSCI 權重超過 15% 的制度性被動調節；看多派指出台積電獲利還在往上修、預估本益比反而往下掉，形成長線估值護城河。</aside>
+      </section>
+
+      <!-- ═══ 第 8 頁｜台廠供應鏈落地（3/3）：聯亞、雙鴻、信驊 11 月營收齊創新高，立端 B/B>1.5 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>七、台廠供應鏈落地（3/3）｜基本面逆勢噴出！聯亞（+202%）、雙鴻（+71%）、信驊（+150%）11 月營收創高，立端 B/B&gt;1.5</h2>
+        <ul>
+          <li>
+            <strong>AI 光通訊、液冷散熱與 BMC 伺服器晶片 11 月實績全面改寫歷史紀錄</strong>：
+            <ul>
+              <li><strong>聯亞（3081，光通訊磊晶）</strong>：11 月營收 <strong>6.36 億（+11.55% MoM、+202.44% YoY）</strong> 首破 6 億、連 11 個月創高，受惠 800G/1.6T 與 CW 雷射需求。</li>
+              <li><strong>雙鴻（3324，AI 液冷散熱）</strong>：11 月營收 <strong>41.86 億（+24.1% MoM、+71.32% YoY）</strong> 首破 40 億創高，受惠水冷分歧管、CSP ASIC 與 Vera Rubin 放量。</li>
+              <li><strong>信驊（5274，伺服器 BMC）</strong>：11 月營收 <strong>21.06 億（+3.79% MoM、+150.69% YoY）</strong> 再創單月歷史新高。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/11074/9920969" target="_blank" rel="noopener">[經濟日報 聯亞]</a> <a href="https://money.udn.com/money/story/11074/9920904" target="_blank" rel="noopener">[經濟日報 雙鴻]</a> <a href="https://money.udn.com/money/story/11074/9920894" target="_blank" rel="noopener">[經濟日報 信驊]</a> <a href="../../wiki/tw-stock-40963-tsmc-foreign-68pct-ai-supply-chain-revenue-2026-12-05.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>工業網安立端（6245）接單 B/B 值逾 1.5–1.6，AI Agent 網攻＋CRA＋PQC 推升換機潮</strong>：12/04 法說預估 2027 年營收高雙位數成長（連二日漲停收 97.4 元），直接落地昨日美股 PQC 資安主線。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/11074/9921037" target="_blank" rel="noopener">[經濟日報 立端]</a> <a href="../../wiki/mediatek-ayar-labs-tsmc-coupe-optical-asic-2026-12-04.html">[COUPE 光互連 Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照｜台股結構分化］</strong>美股因 OpenAI 營收與輝達內控殺估值，但台廠實際交貨的光通訊（聯亞）、液冷（雙鴻）、BMC（信驊）與 PQC 網安（立端）11 月營收及接單全數創高，預期資金將於震盪中持續向該四大實績次族群收斂 +2%–4%。
+        </div>
+        <aside class="notes">這四家公司的數字非常硬：聯亞連續 11 個月創高年增 202%、雙鴻單月破 40 億年增 71%、信驊 21 億年增 150%、立端 B/B 大於 1.5，完美對沖美股軟體與治理層的雜音。</aside>
+      </section>
+
+      <!-- ═══ 第 9 頁｜🔮 AI 焦點盲盒（1/2）：美軍 F-16 荷姆茲海峽附近墜毀，無人艇 Saronic Corsair 救援 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>八、🔮 AI 焦點盲盒（1/2）｜美軍 F-16 荷姆茲海峽附近墜毀，自主無人艇（Saronic Corsair）二度實戰救援</h2>
+        <ul>
+          <li>
+            <strong>入選理由：油市「地緣脫敏」與海峽戰場升溫的危險背離</strong>：同日國際油價因非農疲弱與過剩預期跌向 WTI $83.15／Brent $91.63，然一架美國空軍 <strong>F-16 戰機</strong> 卻在承載全球五分之一原油與卡達 LNG 的 <strong>荷姆茲海峽</strong> 附近墜毀，揭露「能源咽喉尾部風險遭低估」與「自主海事載具實戰加速」兩大非典型訊號。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-us-f16-crash-strait-of-hormuz-drone-boat-rescue-2026-12-05.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>核心事實：敵火擊落 vs 機械故障待查，Saronic Corsair 無人艇二度戰區救回飛官</strong>：
+            <ul>
+              <li>12/04 F-16 於荷姆茲附近墜毀，飛官彈射落海後由美國國防科技商 <strong>Saronic 研製之「Corsair」自主無人水面艦艇（drone boat）</strong> 率先完成海上接應，再由空軍 CSAR 接回（川普證實飛官狀況良好）。</li>
+              <li>此為美軍在伊朗衝突期間 <strong>第二次出動無人艇成功營救戰區落海飛官</strong>；初步回報曾指向敵方火力擊落可能，五角大廈正調查確切肇因。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="../../wiki/blindbox-us-f16-crash-strait-of-hormuz-drone-boat-rescue-2026-12-05.html">[Wiki]</a> <a href="../../wiki/spr-1982-low-oil-hormuz-gold-jobs-2026-12-03.html">[SPR 1982 新低 Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 I/II｜不對稱定價］</strong>在美國戰略石油儲備（SPR）僅剩 1982 年來最低之 2.705 億桶的脆弱緩衝下，原油期貨對荷姆茲衝突出現罕見脫敏，使任何「敵火擊落確認」都具備極高不對稱反彈風險。
+        </div>
+        <aside class="notes">注意這是今年美軍在伊朗衝突期間第二次用 Saronic 的無人水面艦艇把落海飛官救回來，代表自主無人船艦已經從偵察跟自殺艇，正式進入前線高危搜救與護航階段。</aside>
+      </section>
+
+      <!-- ═══ 第 10 頁｜🔮 AI 焦點盲盒（2/2）：荷姆茲錯價風險、台灣 LNG 雙源脆弱度與無人海事軍工外溢矩陣 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>九、🔮 AI 焦點盲盒（2/2）｜荷姆茲低庫存錯價、台灣 LNG 雙源夾擊與無人海事軍工外溢矩陣</h2>
+        <ul>
+          <li>
+            <strong>三大跨市場外溢風險矩陣（Tail Risk Matrix）</strong>：
+            <ul>
+              <li><strong>1. 油輪保費暴漲與低庫存空頭回補</strong>：若五角大廈初判確認 F-16 遭伊朗防空火力擊落並觸發報復升級，疊加 2.705 億桶 SPR 44 年低點，油價恐瞬間扭轉跌勢。</li>
+              <li><strong>2. 台灣 LNG 雙源脆弱度（卡達＋澳洲）警戒</strong>：台灣約 25%–30% LNG 經荷姆茲自卡達進口，疊加 <strong>澳洲 20% 國內天然氣保留法案（衝擊約 1/3 來源）</strong>，將推高台灣發電成本與晶圓廠電價壓力。</li>
+              <li><strong>3. 無人載具（USV／UAV）與抗干擾通訊加速列裝</strong>：Saronic Corsair 二度立功催化美軍與印太盟友自主無人艦隊採購，利多台廠無人載具與軍工網通鏈。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="../../wiki/blindbox-us-f16-crash-strait-of-hormuz-drone-boat-rescue-2026-12-05.html">[Wiki]</a> <a href="../../wiki/blindbox-australia-20pct-gas-reservation-asian-lng-taiwan-2026-11-27.html">[澳洲 LNG 保留 Wiki]</a> <a href="../../wiki/blindbox-iran-starlink-us-forces-spacex-reseller-halt-2026-11-29.html">[伊朗星鏈衝突 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{F-16 荷姆茲墜毀（待查敵火）＋ Corsair 無人艇救援} \longrightarrow \text{低庫存油市錯價反撲風險＋自主海事列裝} \longrightarrow \text{台灣 LNG 雙源警戒與軍工無人載具鏈催化}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 II/II｜情境分析］</strong>基準情境（調查判定機械故障）：油價續隨庫存與需求回落至 WTI $80 區間，僅強化軍工無人船長線題材（+1%–2%）。極端情境（確認敵火擊落＋海峽襲擊升級）：油價與運價急彈 +5%–10%，連動亞洲 LNG 氣價與通膨預期抬頭。
+        </div>
+        <aside class="notes">把中東卡達（25–30%）跟上週澳洲 20% 國內保留法（約 33%）合併來看，台灣超過一半的天然氣進口同時暴露在政策與地緣風險下，這是晶圓廠電價韌性不可忽視的長線灰犀牛。</aside>
+      </section>
+
+      <!-- ═══ 第 11 頁｜短線催化劑雷達 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>十、短線催化劑雷達（Catalysts）｜12/07 夜盤複委託、12/09 FOMC 與輝達 10-Q 補交、12/10 情委聽證</h2>
+        <ul>
+          <li>
+            <strong>12/07（週一）台股開盤測試 40,500–40,700 點支撐 ＆ 美股延長夜盤複委託上路（台北 10:00）</strong>
+            <span class="supplement">📌 核心指標：夜盤收紅 40,698 點低檔承接力能否消化費半 -5.35% 與 NVDA -7.8%；另追蹤 12/10 前台灣上市櫃 11 月營收全數公告。</span>
+            <span class="supplement">📊 台股量化影響：若 40,500 守穩且外資期空續減，光通訊／液冷／BMC／PQC 網安有望領先止穩反彈 +1.5%–3%。</span>
+          </li>
+          <li>
+            <strong>12/09（週三）Fed FOMC 利率決議（25 bps 升息與 2027/01 指引）＆ 輝達 10-Q 5 天寬限期到期補交</strong>
+            <span class="supplement">📌 核心指標：非農 -6,000 後 Fed 是否釋出 1 月暫停升息訊號，以及輝達正式 10-Q 會計師查核揭露與台灣出口審查細節。</span>
+          </li>
+          <li>
+            <strong>12/10 黃仁勳眾院情委閉門聽證 ＋ Kessler 聽證 ／ 12/14 主動式 ETF 期貨（00981A、00991A）／ 12/17 Lutnick 聽證</strong>
+            <span class="supplement">📌 核心指標：DOE Q 級許可中止追查、232 條款半導體配額談判，以及五角大廈未來數日公布 F-16 荷姆茲失事初判報告。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜配置指南］</strong>宏觀「10Y 美債回測 5.01%＋台積電 P5 搶產能＋台廠 AI 零組件 11 月營收創高」與「OpenAI 營收停滯＋輝達 NT 10-Q 內控危機」形成劇烈拉扯；短線防禦聚焦實績創高之光通訊／液冷／BMC／PQC 網安、黃金防禦與軍工無人載具鏈，避開高槓桿 Neocloud 曝險。
+        </div>
+        <aside class="notes">下週從 12/07 台股開盤測試 40,500–40,700 點開始，一直到 12/09 FOMC 與輝達 10-Q 5 天寬限期到期、12/10 黃仁勳出席眾院情報委閉門聽證與 11 月 CPI，幾乎天天都是關鍵定價催化劑。</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'fade',
+      width: 1200,
+      height: 720,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 1.5,
+      center: false
+    });
+  </script>
+</body>
+</html>

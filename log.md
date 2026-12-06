@@ -299,3 +299,52 @@
 ## [2026-12-03] note & slide | 產出 2026-12-03 全球金融市場日報與 11 頁深度漏斗簡報
 - 嚴格依據 `wiki/` 既有條目萃取產出 `notes/12-03-daily-report.md`，全篇每一論點皆標註 `[條目名稱](../wiki/xxx.html)` 來源標籤，並於文末附上待擴充外部參考文獻與 Ingest 指令。
 - 產出 11 頁宏觀到微觀深度漏斗大綱 `slides/drafts/12-03-daily-report-slides.md` 及 Reveal.js + MathJax 網頁簡報 `slides/html/12-03-daily-report-slides.html`（含封面深色金融背景圖、頁內雙標籤、三張深色內嵌 SVG 圖表【12/02 美股防禦輪動 vs 升息 92% 利率壓力、SPR 44 年新低 vs 荷姆茲油價與黃金／美元匯市定價矩陣、十大 AI 伺服器 ODM 財務韌性與存貨分化對照】及具類型標註之 `.callout` 見解卡片）。
+
+
+## [2026-12-04] ingest | 匯入 2026-12-04 五大類 7 篇財經新聞（含 AI 國際焦點盲盒）
+- 執行 `scripts/fetch_candidates.py` 產出 `raw/candidates_12-04.json`（共 54 則候選新聞），依 `AGENTS.md` 第 5.5 節標準自主遴選 7 篇核心文章存檔至 `raw/`：
+  1. 美國總經與政策：`us-market-dow-snaps-streak-claims-181k-nfp-fomc-2026-12-04.md`
+  2. 台股大盤與核心半導體：`tw-stock-42043-sox-10k-tsmc-adr-institutional-buy-2026-12-04.md`
+  3. 台股大盤與核心半導體：`mediatek-ayar-labs-tsmc-coupe-optical-asic-2026-12-04.md`
+  4. 前瞻科技與台廠供應鏈：`renesas-buys-sharp-kameyama-fab2-ai-semis-2026-12-04.md`
+  5. 前瞻科技與台廠供應鏈：`ai-gpu-rental-prices-b200-backstop-china-curbs-2026-12-04.md`
+  6. 國際匯市與大宗避險資產：`gold-above-3700-oil-slides-ai-crypto-rout-2026-12-04.md`
+  7. 🔮 AI 焦點盲盒：`blindbox-huang-senate-felony-threat-supply-chain-leakages-2026-12-04.md`
+- 編譯產出對應 7 篇 `wiki/*.html` 頁面（含 MathJax LaTeX 公式渲染、標準語意標籤與跨日／跨條目雙向交叉連結），並更新 `index.html` 首頁目錄與最新日報簡報連結。
+
+## [2026-12-04] note & slide | 產出 2026-12-04 全球金融市場日報與 11 頁深度漏斗簡報
+- 嚴格依據 `wiki/` 既有條目萃取產出 `notes/12-04-daily-report.md`，全篇每一論點皆標註 `[條目名稱](../wiki/xxx.html)` 來源標籤，並於文末附上待擴充外部參考文獻與 Ingest 指令。
+- 產出 11 頁宏觀到微觀深度漏斗大綱 `slides/drafts/12-04-daily-report-slides.md` 及 Reveal.js + MathJax 網頁簡報 `slides/html/12-04-daily-report-slides.html`（含封面深色金融背景圖、頁內雙標籤、三張深色內嵌 SVG 圖表【12/03 美股結構反轉 vs 初領 18.1 萬與升息路徑、AI 破密屠殺加密幣 vs 黃金破 $3,700 與油價／日圓矩陣、B200 現貨租金指數 vs $1,180 億表外背書對照】及具類型標註之 `.callout` 見解卡片）。
+
+
+## [2026-12-05] ingest | 匯入 2026-12-05 五大類 7 篇財經新聞（含 AI 國際焦點盲盒）
+- 執行 `scripts/fetch_candidates.py` 產出 `raw/candidates_12-05.json`（共 54 則候選新聞），依 `AGENTS.md` 第 5.5 節標準自主遴選 7 篇核心文章存檔至 `raw/`：
+  1. 美國總經與政策：`us-macro-nov-nfp-minus-6k-leisure-drop-markets-selloff-2026-12-05.md`
+  2. 台股大盤與核心半導體：`tsmc-arizona-fab21-p5-265b-trump-apple-amd-broadcom-2026-12-05.md`
+  3. 台股大盤與核心半導體：`tw-stock-40963-tsmc-foreign-68pct-ai-supply-chain-revenue-2026-12-05.md`
+  4. 前瞻科技與台廠供應鏈：`nvidia-delays-10q-material-weakness-puri-house-transcript-2026-12-05.md`
+  5. 前瞻科技與台廠供應鏈：`openai-q4-revenue-50b-miss-neoclouds-chip-plunge-2026-12-05.md`
+  6. 國際匯市與大宗避險資產：`gold-rebounds-3700-oil-slides-jobs-miss-bitcoin-quantum-2026-12-05.md`
+  7. 🔮 AI 焦點盲盒：`blindbox-us-f16-crash-strait-of-hormuz-drone-boat-rescue-2026-12-05.md`
+- 編譯產出對應 7 篇 `wiki/*.html` 頁面（含 MathJax LaTeX 公式渲染、標準語意標籤與跨日／跨條目雙向交叉連結），並更新 `index.html` 首頁目錄與最新日報簡報連結。
+
+## [2026-12-05] note & slide | 產出 2026-12-05 全球金融市場日報與 11 頁深度漏斗簡報
+- 嚴格依據 `wiki/` 既有條目萃取產出 `notes/12-05-daily-report.md`，全篇每一論點皆標註 `[條目名稱](../wiki/xxx.html)` 來源標籤，並於文末附上待擴充外部參考文獻與 Ingest 指令。
+- 產出 11 頁宏觀到微觀深度漏斗大綱 `slides/drafts/12-05-daily-report-slides.md` 及 Reveal.js + MathJax 網頁簡報 `slides/html/12-05-daily-report-slides.html`（含封面深色金融背景圖、頁內雙標籤、三張深色內嵌 SVG 圖表【11 月非農爆冷 -6,000 與 12/04 美股重挫對照、跨資產定價矩陣：黃金站穩 $3,700+ vs BTC 破 $5 萬 vs 油價續跌、AI 變現剪刀差：OpenAI $500 億停滯與 Neocloud／晶片鏈傳導矩陣】及具類型標註之 `.callout` 見解卡片）。
+
+
+## [2026-12-06] ingest | 匯入 2026-12-06 五大類 7 篇財經新聞（含 AI 國際焦點盲盒）
+- 執行 `scripts/fetch_candidates.py` 產出 `raw/candidates_12-06.json`（共 54 則候選新聞），依 `AGENTS.md` 第 5.5 節標準自主遴選 7 篇核心文章存檔至 `raw/`：
+  1. 美國總經與政策：`fed-boc-year-end-rate-hikes-fomc-2026-12-06.md`
+  2. 台股大盤與核心半導體：`nvidia-partner-vstecs-china-state-pla-links-2026-12-06.md`
+  3. 台股大盤與核心半導體：`us-export-curbs-foxconn-quanta-limited-impact-2026-12-06.md`
+  4. 前瞻科技與台廠供應鏈：`umc-revenue-high-stock-halved-2027-transition-2026-12-06.md`
+  5. 前瞻科技與台廠供應鏈：`ai-cryptography-flaws-openai-anthropic-pqc-2027-2026-12-06.md`
+  6. 國際匯市與大宗避險資產：`hormuz-five-oil-tankers-fire-irgc-energy-risk-2026-12-06.md`
+  7. 🔮 AI 焦點盲盒：`blindbox-pakistan-reko-diq-copper-gold-mine-attack-2026-12-06.md`
+- 編譯產出對應 7 篇 `wiki/*.html` 頁面（含 MathJax LaTeX 公式渲染、標準語意標籤與跨日／跨條目雙向交叉連結），並更新 `index.html` 首頁目錄與最新日報簡報連結。
+
+## [2026-12-06] note & slide | 產出 2026-12-06 全球金融市場日報與 11 頁深度漏斗簡報
+- 嚴格依據 `wiki/` 既有條目萃取產出 `notes/12-06-daily-report.md`，全篇每一論點皆標註 `[條目名稱](../wiki/xxx.html)` 來源標籤，並於文末附上待擴充外部參考文獻與 Ingest 指令。
+- 產出 11 頁宏觀到微觀深度漏斗大綱 `slides/drafts/12-06-daily-report-slides.md` 及 Reveal.js + MathJax 網頁簡報 `slides/html/12-06-daily-report-slides.html`（含封面深色金融背景圖、頁內雙標籤、五張深色內嵌 SVG 圖表【12/09 美加央行雙重緊縮路徑、低 SPR 撞上荷姆茲 5 油輪爆炸起火、BTC 三日量子連環崩跌破 $4.1 萬 vs 九巨頭 PQC 2027 H1、BIS 三大出口管制組別與鴻海／廣達分化矩陣、巴基斯坦 Reko Diq 銅金礦恐襲外溢路徑】及具類型標註之 `.callout` 見解卡片）。
+

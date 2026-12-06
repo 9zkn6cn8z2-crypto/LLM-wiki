@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-06 全球金融市場日報 — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css">
+  <link rel="stylesheet" href="../../assets/slides.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ 第 1 頁｜封面與今日定調 ═══ -->
+      <section class="title-slide bg-overlay"
+               data-background-image="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80"
+               data-background-color="#0b1120"
+               data-background-opacity="0.35">
+        <h1>2026-12-06 全球金融市場日報</h1>
+        <p class="subtitle">美加央行 12/09 料同步升息 1 碼（Fed 至 4.00%–4.25%、BoC 至 2.75%）啟動年底緊縮潮 × 荷姆茲海峽突發 5 艘油輪爆炸起火暨富查伊拉襲擊（極端驗證低 SPR 錯價風險）× OpenAI／Anthropic 證實 AI 發現 RSA／ECC 數學弱點並結盟九巨頭加速 2027 H1 遷移 PQC，比特幣暴跌近 14% 貫破 $4.1 萬（月腰斬 50%）× CBS 揭輝達東南亞核心夥伴偉仕佳杰具中資國企董事、PLA 學歷與 4 黑名單中企關聯 vs BIS 三組新規估對鴻海／廣達影響有限 × 聯電（2303）前 10 月營收 2,292 億創次高但股價腰斬考驗 2027 轉型 × 巴基斯坦雷科迪克（Reko Diq）世界級銅金礦區恐襲劫持盲盒</p>
+        <p class="meta" style="margin-top:1.2em">依據筆記：notes/12-06-daily-report.md ｜ 嚴格 100% 萃取自 wiki/ 今日 7 篇新條目</p>
+        <aside class="notes">週末三大系統性衝擊交織：12/09 美加央行同日升息 25 bps 啟動年底緊縮、荷姆茲 5 油輪爆炸起火驗證低 SPR 錯價風險、九大巨頭加速 2027 H1 遷移 PQC 引爆比特幣月腰斬貫破 $4.1 萬；台廠方面則聚焦 BIS 三組新規對鴻海／廣達「影響有限」澄清能否對沖偉仕佳杰 PLA 通路醜聞與聯電 2027 轉型考驗。</aside>
+      </section>
+
+      <!-- ═══ 第 2 頁｜宏觀定價（1/2）：美加央行 12/09 料同步升息 1 碼啟動年底緊縮潮 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（1/2）｜美加央行 12/09 料同步升息 1 碼啟動年底緊縮潮，抗通膨優先於非農單月負成長</h2>
+        <ul>
+          <li>
+            <strong>聯準會（Fed）12/09 料升息 25 bps 至 4.00%–4.25%</strong>：儘管 11 月非農就業意外減少 <strong>-6,000 人</strong>（前兩月下修 7.8 萬、排除 50 bps 激進升息），面對黏性核心通膨（核心 PCE 3.3%）與能源風險，市場仍壓倒性預期 Fed 12/09 升息 1 碼，且投行已將 <strong>2027 年初連續緊縮</strong> 納入情境（10Y 殖利率守 <strong>5.00%–5.01%</strong>）。
+            <span class="supplement">🔗 來源：<a href="https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes" target="_blank" rel="noopener">[Bloomberg Economics]</a> <a href="../../wiki/fed-boc-year-end-rate-hikes-fomc-2026-12-06.html">[Wiki]</a> <a href="../../wiki/us-macro-nov-nfp-minus-6k-leisure-drop-markets-selloff-2026-12-05.html">[11 月非農 -6,000 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>加拿大央行（BoC）連二升同步緊縮至 2.75%</strong>：繼 <strong>10/28 升息至 2.50%</strong> 後，BoC 料於 12/09 再升 <strong>25 bps 至 2.75%</strong>（進入中性區間），壓制 <strong>3.1%</strong> 整體 CPI（能源轉嫁）與強勁 Q3 GDP，並與 Fed 維持利差步調。
+            <span class="supplement">🔗 來源：<a href="../../wiki/fed-boc-year-end-rate-hikes-fomc-2026-12-06.html">[Wiki]</a> <a href="../../wiki/rba-rate-hike-minutes-2026-11-17.html">[RBA 升息 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 1: 12/09 美加雙央行年底緊縮路徑對照 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="12月9日聯準會與加拿大央行雙重升息路徑對照">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/09 全球央行年底緊縮雙箭齊發：黏性通膨壓過非農單月降溫</text>
+          <rect x="28" y="44" width="408" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="45" y="70" fill="#38bdf8" font-size="15" font-weight="700">美國聯準會（Fed FOMC）</text>
+          <text x="45" y="98" fill="#fde047" font-size="15.5" font-weight="700">12/09 估升息 25 bps → 4.00%–4.25%</text>
+          <text x="45" y="124" fill="#e2e8f0" font-size="14">核心 PCE 3.3% 黏性高 ｜ 10Y 殖利率 5.01%</text>
+          <text x="45" y="148" fill="#94a3b8" font-size="13.5">11 月非農 -6,000 僅排除 50 bps，未阻升息</text>
+          <rect x="454" y="44" width="398" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="471" y="70" fill="#fbbf24" font-size="15" font-weight="700">加拿大央行（Bank of Canada）</text>
+          <text x="471" y="98" fill="#fde047" font-size="15.5" font-weight="700">12/09 估連二升 25 bps → 2.75%</text>
+          <text x="471" y="124" fill="#e2e8f0" font-size="14">10/28 已升至 2.50% ｜ 整體 CPI 3.1%</text>
+          <text x="471" y="148" fill="#94a3b8" font-size="13.5">同步對齊 Fed 利差，防範能源通膨外溢</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜台股量化影響估算］</strong>非農負成長（-6,000）未能阻止 12/09 美加同步升息定價，無風險利率 5% 底線延續高估值壓力，短線壓抑台灣高 P/E 成長股本益比空間約 -1%–2%，資金持續偏好高殖利率與實績創高股。
+        </div>
+        <aside class="notes">注意這是 12 月 9 日同一天的雙央行重磅決定：Fed 升息至 4.00%–4.25%、BoC 連兩次升息至 2.75%，加上前幾週澳洲 RBA 4.85%、南韓 3.25% 與 ECB 鷹派表態，全球確實進入年底再緊縮週期。</aside>
+      </section>
+
+      <!-- ═══ 第 3 頁｜宏觀定價（2/2）：荷姆茲 5 油輪爆炸起火＋富查伊拉襲擊 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>二、宏觀定價（2/2）｜荷姆茲海峽 5 艘油輪爆炸起火暨富查伊拉遇襲，逆轉油市「地緣脫敏」</h2>
+        <ul>
+          <li>
+            <strong>IRGC 稱荷姆茲東部 5 油輪爆炸起火，UKMTO 通報富查伊拉外海商船遇襲</strong>：12/05 伊朗革命衛隊海軍宣稱 <strong>5 艘油輪</strong> 因關閉 AIS、未授權航行及秘密 STS 原油轉運在荷姆茲海峽東部爆炸起火；UKMTO 亦報阿聯富查伊拉外海商船遭拋射物襲擊（AP 指伊朗畫面與規模待獨立核實）。
+            <span class="supplement">🔗 來源：<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPYlhuNi11aHFFNTIyYlY2bzFzRUhoMzBKVDJnMnpUV0JIRFVrNmlITGRrTkFIaXJqWV9hVzdmQ2daZHM4YUJ1X2VlVTg4MGY1cm1EUXB4eTZYbm5RczR3MGVUX2wwZmwwZ2hiY0sxbDlXbmNTcGk5WHJtOGRCSktqY1ExNEhwaXNUMWVvSFBBamVWOG5CQ2hZQk5hOWRMWldTU2VXVGt30gGrAUFVX3lxTFBEYWV4RlRsSWRWUERLT01OSXRRVVgwbktOeUNEdHd0QjdrdEJELXNvYUJZdlhIVklvYXdJbGY4TUtaRVBvOWZHLUh3SV9YSWlPWl9IaURiU2Z0Y3I1N05XeFlxTzllTTQxT3Btd1NySkN0cVBvTU5WMnh3dGFMSGtJZEZpZ3RPbDRLcDFnNktMeXdBS1Q0dFpIYWwzS2VEYTBmVXRJUU1BQW45OA?oc=5" target="_blank" rel="noopener">[Al Jazeera / Google News]</a> <a href="../../wiki/hormuz-five-oil-tankers-fire-irgc-energy-risk-2026-12-06.html">[Wiki]</a> <a href="../../wiki/blindbox-us-f16-crash-strait-of-hormuz-drone-boat-rescue-2026-12-05.html">[12/05 F-16 盲盒 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>撞上 44 年最低 SPR（2.705 億桶），週一原油面臨劇烈跳空重定價</strong>：12/04 油價才因非農疲弱收跌至 <strong>WTI $83.15／Brent $91.63</strong>（較週內高點 $96+ 回落），低庫存背景下面臨戰爭險跳漲與二次通膨反撲。
+            <span class="supplement">🔗 來源：<a href="../../wiki/hormuz-five-oil-tankers-fire-irgc-energy-risk-2026-12-06.html">[Wiki]</a> <a href="../../wiki/spr-1982-low-oil-hormuz-gold-jobs-2026-12-03.html">[SPR 1982 新低 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 2: 低庫存油市面對荷姆茲 5 油輪衝擊矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="荷姆茲五油輪起火與低SPR庫存油價重定價風險">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">24 小時驗證「油市地緣脫敏」錯價風險：低庫存撞上荷姆茲 5 油輪爆炸起火</text>
+          <rect x="28" y="44" width="268" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="42" y="70" fill="#38bdf8" font-size="15" font-weight="700">12/04 脫敏定價低點</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">WTI $83.15 ｜ Brent $91.63</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">週內曾見 $96+ 後連跌兩日</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">過度反映 2027 過剩與非農降溫</text>
+          <rect x="310" y="44" width="268" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="324" y="70" fill="#fbbf24" font-size="15" font-weight="700">美國戰略緩衝見底</text>
+          <text x="324" y="98" fill="#fde047" font-size="15.5" font-weight="700">SPR 僅剩 2.705 億桶</text>
+          <text x="324" y="124" fill="#e2e8f0" font-size="14">創 1982 年 8 月以來最低</text>
+          <text x="324" y="148" fill="#94a3b8" font-size="13.5">缺乏釋油平抑油價的能力</text>
+          <rect x="592" y="44" width="260" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="606" y="70" fill="#fca5a5" font-size="15" font-weight="700">12/05 海峽危機驟升</text>
+          <text x="606" y="98" fill="#f87171" font-size="15.5" font-weight="700">5 油輪起火 ＋ 富查伊拉襲擊</text>
+          <text x="606" y="124" fill="#e2e8f0" font-size="14">考驗週一開盤原油與保費</text>
+          <text x="606" y="148" fill="#fca5a5" font-size="13.5">威脅台灣 25%–30% 卡達 LNG</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜台股量化影響估算］</strong>昨日盲盒才警示油市對荷姆茲過度脫敏，今日即爆發 5 油輪爆炸起火。若週一原油急彈 +3%–6% 重測 Brent $96–$98，將短線提振台灣塑化／油電燃氣／航運戰爭險附加費題材 +1.5%–3%，惟同時墊高台灣 LNG 電力成本與航空燃油壓力（-1%–2%）。
+        </div>
+        <aside class="notes">注意時間線的戲劇性：昨天才因為 F-16 墜海警告荷姆茲低庫存錯價風險，今天就發生 IRGC 宣布 5 艘油輪在荷姆茲東部爆炸起火，同時 UKMTO 證實阿聯富查伊拉外海遇襲，週一台北時間早上 7 點的油價開盤是全球第一個壓力測試點。</aside>
+      </section>
+
+      <!-- ═══ 第 4 頁｜全球科技與美股主線（1/2）：OpenAI／Anthropic 聯合聲明密碼弱點與九巨頭 2027 H1 遷移 PQC ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（1/2）｜OpenAI／Anthropic 證實 AI 發現底層密碼弱點，九巨頭結盟加速 2027 H1 遷移 PQC</h2>
+        <ul>
+          <li>
+            <strong>未釋出前沿模型發現 RSA／ECC「長期存在」的數學弱點，惟 NIST PQC 標準毫髮無傷</strong>：12/05 OpenAI 與 Anthropic 聯合聲明證實模型發現網路基礎加密演算法底層數學弱點（非實作錯誤），但強調 <strong>「尚非迫切即時威脅」</strong>、已鎖定研究權限與護欄，且 NIST 後量子密碼（PQC）標準依然安全。
+            <span class="supplement">🔗 來源：<a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" target="_blank" rel="noopener">[TechCrunch AI]</a> <a href="https://www.cna.com.tw/news/ait/202612060006.aspx" target="_blank" rel="noopener">[中央社]</a> <a href="../../wiki/ai-cryptography-flaws-openai-anthropic-pqc-2027-2026-12-06.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>NSA 與義大利網安發警＋九大巨頭加速 2027 H1 全面遷移 PQC</strong>：NSA 催促國安系統升級、義大利網安局要求企業盤點汰換；<strong>Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle</strong> 九巨頭簽署聯合承諾，OpenAI／Anthropic 更將內部切換提前數年至 <strong>2027 年上半年（H1 2027）</strong>。
+            <span class="supplement">🔗 來源：<a href="../../wiki/ai-cryptography-flaws-openai-anthropic-pqc-2027-2026-12-06.html">[Wiki]</a> <a href="../../wiki/tw-stock-40963-tsmc-foreign-68pct-ai-supply-chain-revenue-2026-12-05.html">[立端 B/B&gt;1.5 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{AI 發現傳統 RSA/ECC 底層弱點} \longrightarrow \text{NSA／歐盟急警＋九巨頭提前至 2027 H1 遷移 PQC} \longrightarrow \text{全面加速全球網安與 PQC 硬體設備換機潮}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜實績驗證］</strong>OpenAI 與 Anthropic 雖安撫稱「非迫切威脅」，但九大雲端巨頭集體將 PQC 遷移提前至 2027 H1 的硬承諾，直接為台灣工業網安廠 <strong>立端（6245，B/B&gt;1.5 連二漲停）</strong> 及資安／加密晶片供應鏈提供 +2%–4% 結構性營收能見度支撐。
+        </div>
+        <aside class="notes">注意兩邊訊息的精妙之處：口頭上說「不是迫切威脅」，但行動上 Amazon、Apple、Google、Meta、Microsoft、Cloudflare、Oracle、OpenAI、Anthropic 九家巨頭聯手把 PQC 遷移時程一口氣提前好幾年到 2027 上半年，這代表 2027 年網安硬體與加密基礎設施升級預算將全面提前釋放。</aside>
+      </section>
+
+      <!-- ═══ 第 5 頁｜全球科技與美股主線（2/2）：比特幣單月腰斬 50% 貫破 $4.1 萬 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、全球科技主線（2/2）｜比特幣貫破 $4.1 萬（單月腰斬 50%），去中心化「治理折價」全面爆發</h2>
+        <ul>
+          <li>
+            <strong>BTC 12/05 續崩 -13.8% 至逾 -19%，最低觸及 $40,906.74（2024 年 1 月來新低）</strong>：比特幣貫破 $41,000 關卡報約 <strong>$41,399.77</strong>，較 11/04 價格 <strong>腰斬 50%</strong>；ETH 同步雙位數大跌，微策略（Strategy）持倉跌破平均成本線並觸發連環槓桿爆倉。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html" target="_blank" rel="noopener">[CNBC Bitcoin]</a> <a href="../../wiki/ai-cryptography-flaws-openai-anthropic-pqc-2027-2026-12-06.html">[Wiki]</a> <a href="../../wiki/gold-above-3700-oil-slides-ai-crypto-rout-2026-12-04.html">[12/04 量子拋售 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>中心化快速升級 vs 比特幣 BIP-360 共識僵局</strong>：不同於九大雲端巨頭可由總部拍板半年內遷移 PQC，比特幣缺乏中央權威推動 <strong>BIP-360</strong> 抗量子硬分叉與處置早期不安全地址，引發市場嚴厲折價。
+            <span class="supplement">🔗 來源：<a href="../../wiki/gold-rebounds-3700-oil-slides-jobs-miss-bitcoin-quantum-2026-12-05.html">[12/05 破 $5 萬 Wiki]</a> <a href="../../wiki/ai-cryptography-flaws-openai-anthropic-pqc-2027-2026-12-06.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 3: 比特幣三日量子連環崩跌 vs 中心化巨頭 PQC 升級對照 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="比特幣三日連環崩跌破4.1萬與中心化科技巨頭PQC遷移對比">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">加密架構治理剪刀差：BTC 三日急殺破 $4.1 萬（月腰斬 50%）vs 科技巨頭 2027 H1 升級</text>
+          <rect x="28" y="44" width="490" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="45" y="70" fill="#fca5a5" font-size="15" font-weight="700">比特幣三日連環貫破整數關卡（去中心化升級遲緩）</text>
+          <text x="45" y="98" fill="#f87171" font-size="15.5" font-weight="700">12/04 破 $60k → 12/05 破 $50k ($49,340) → 12/06 低見 $40,906</text>
+          <text x="45" y="124" fill="#e2e8f0" font-size="14">較 11/04 腰斬 50% ｜ 創 2024 年 1 月來新低（報 $41,399）</text>
+          <text x="45" y="148" fill="#fca5a5" font-size="13.5">Strategy 持倉跌破成本線 ｜ ETH 雙位數下跌與期貨連環爆倉</text>
+          <rect x="534" y="44" width="318" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="550" y="70" fill="#6ee7b7" font-size="15" font-weight="700">中心化九巨頭 PQC 防禦網</text>
+          <text x="550" y="98" fill="#fde047" font-size="15.5" font-weight="700">2027 H1 全面遷移目標</text>
+          <text x="550" y="124" fill="#e2e8f0" font-size="14">AWS／Apple／Google／MSFT／CF</text>
+          <text x="550" y="148" fill="#94a3b8" font-size="13.5">NIST PQC 標準安全、網安股逆勢創高</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨資產輪動｜風險提示］</strong>BTC 跌破 $41,000（較高點累跌逾 65%、單月腰斬 50%）正加劇加密概念股（Strategy／Coinbase）與高風險偏好資金去槓桿壓力，短線避險資金續向實體黃金（$3,700+）與網安族群撤退。
+        </div>
+        <aside class="notes">短短三天內，比特幣連破 6 萬、5 萬、4.1 萬三道心理防線，核心邏輯不在於量子電腦明天就要盜幣，而是市場意識到中心化科技公司可以在半年內強制切換到 NIST PQC，但比特幣的去中心化共識可能需要好幾年，這個「治理效率差」成為致命賣壓。</aside>
+      </section>
+
+      <!-- ═══ 第 6 頁｜台廠供應鏈落地（1/3）：CBS 起底輝達夥伴偉仕佳杰中資國企與 PLA 關聯 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、台廠供應鏈落地（1/3）｜CBS 起底輝達東南亞夥伴「偉仕佳杰」具中資國企董事、PLA 學歷與 4 黑名單中企合作</h2>
+        <ul>
+          <li>
+            <strong>輝達東南亞四大樞紐官方經銷商遭揭露國資董事與解放軍背景</strong>：CBS 調查指香港 <strong>偉仕佳杰（VSTECS）</strong> 在 <strong>星、馬（印）、泰、菲</strong> 擁有 4 家輝達合作晶片經銷商、中國設 10 家子公司；然受中國政府控制的 <strong>怡亞通（Eternal Asia）</strong> 持股並占董事席次，且一名獨董畢業於 <strong>解放軍信息工程大學</strong>、一名非執董曾任職 <strong>中航電子投資</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.cna.com.tw/news/aopl/202612050226.aspx" target="_blank" rel="noopener">[中央社 / CBS]</a> <a href="../../wiki/nvidia-partner-vstecs-china-state-pla-links-2026-12-06.html">[Wiki]</a> <a href="../../wiki/nvidia-pauses-se-asia-shipments-b300-gpu-selloff-2026-11-27.html">[星馬泰印停貨 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>與華為／海光／摩爾線程等 4 家黑名單中企合作，卻仍在菲推廣 Blackwell</strong>：公司持馬國華為經銷商 45% 股權，按規定應採 BIS「推定拒絕」審查，卻在 LinkedIn 推廣 Blackwell；與 <a href="../../wiki/nvidia-delays-10q-material-weakness-puri-house-transcript-2026-12-05.html">輝達 NT 10-Q 內控缺失</a> 雙重引爆國會追查。
+            <span class="supplement">🔗 來源：<a href="../../wiki/nvidia-partner-vstecs-china-state-pla-links-2026-12-06.html">[Wiki]</a> <a href="../../wiki/blindbox-huang-senate-felony-threat-supply-chain-leakages-2026-12-04.html">[黃仁勳參院聽證 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{官方東南亞夥伴偉仕佳杰具中資國企＋PLA 背景} \longrightarrow \text{引爆 12/10 眾院情委會與 BIS 追殺} \longrightarrow \text{強制砍除多層經銷通路、加速訂單向美系直供台廠收斂}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照｜合規壓力］</strong>此報導直接打臉「僅為下游偶發走私」說法，證明連輝達公開認證的「核心策略夥伴」都存在中資與軍工背景；12/09 輝達 10-Q 補交與 12/10 黃仁勳眾院情委聽證前，台廠面臨更嚴格的終端 KYC 穿透審查。
+        </div>
+        <aside class="notes">這則報導補上了過去兩週所有碎片：為什麼輝達要急凍星馬泰印出貨？為什麼國會質疑輝達對轉運知情不報？因為公開夥伴偉仕佳杰就在這四個國家有四家經銷子公司，而且董事會跟背景直接連到怡亞通、解放軍信息工程大學跟中航投資。</aside>
+      </section>
+
+      <!-- ═══ 第 7 頁｜台廠供應鏈落地（2/3）：BIS 三組新規估對鴻海、廣達影響有限 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>六、台廠供應鏈落地（2/3）｜BIS 劃分三大管制組別與雙證要求，供應鏈估對鴻海（2317）、廣達（2382）影響有限</h2>
+        <ul>
+          <li>
+            <strong>釐清「全面停貨」謠言：僅凍結疑慮客戶，合規訂單正常出貨</strong>：台灣 AI 伺服器供應鏈 12/05 澄清並非全球全線踩煞車，僅針對有疑慮客戶暫停檢視；<strong>鴻海、廣達</strong> 主力客戶為美系一線 CSP（AWS、Google、微軟、Meta），實質衝擊相當有限。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9922650" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/us-export-curbs-foxconn-quanta-limited-impact-2026-12-06.html">[Wiki]</a> <a href="../../wiki/nvidia-server-odm-negative-fcf-inventory-surge-2026-12-03.html">[ODM FCF 預警 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 4: BIS 三大出口管制組別與台灣 ODM 分化矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="美國商務部 BIS 三大組別出口管制與鴻海廣達影響評估">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">BIS 三大管制分組定調「精準打擊」：美國本土與 Tier-1 CSP 免新證，僅鎖定第三地轉口</text>
+          <rect x="28" y="44" width="268" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="42" y="70" fill="#6ee7b7" font-size="15" font-weight="700">組別一：美國境內出貨</text>
+          <text x="42" y="98" fill="#fde047" font-size="15.5" font-weight="700">完全不受影響｜免新許可</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">不論終端客戶皆可正常交付</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">保護鴻海／廣達美系 CSP 訂單</text>
+          <rect x="310" y="44" width="290" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="324" y="70" fill="#fca5a5" font-size="15" font-weight="700">組別二：D1/D4/D5＋星馬印泰巴</text>
+          <text x="324" y="98" fill="#f87171" font-size="15.5" font-weight="700">D5 終端須「雙證」核准</text>
+          <text x="324" y="124" fill="#e2e8f0" font-size="14">目的地出口證＋終端使用者執照</text>
+          <text x="324" y="148" fill="#fca5a5" font-size="13.5">精準封堵東南亞五國白手套通路</text>
+          <rect x="614" y="44" width="238" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="628" y="70" fill="#38bdf8" font-size="15" font-weight="700">組別三：其他第三地</text>
+          <text x="628" y="98" fill="#fde047" font-size="15.5" font-weight="700">D5 須終端使用者執照</text>
+          <text x="628" y="124" fill="#e2e8f0" font-size="14">嚴防海外算力租賃繞道</text>
+          <text x="628" y="148" fill="#94a3b8" font-size="13.5">合規一線代工廠市佔集中</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜跌深止穩錨］</strong>澄清「全面停貨」謠言且確認美國本土／Tier-1 CSP 正常交付，有助 <strong>鴻海（2317）、廣達（2382）</strong> 在週一開盤消化費半 -5.35% 餘波並測試止穩（估影響估值空間收斂至 -1%–+1.5%），長期單量反從灰色經銷向大廠集中。
+        </div>
+        <aside class="notes">這張圖把 BIS 的三大組別講得非常清楚：只要是美國境內出貨就完全不需要新許可，所以重壓 AWS、Google、微軟、Meta 的鴻海跟廣達不會被卡關；真正被雙證卡死的是新加坡、馬來西亞、印尼、泰國、巴西這五國加上 D1/D4/D5 對中國客戶的轉運。</aside>
+      </section>
+
+      <!-- ═══ 第 8 頁｜台廠供應鏈落地（3/3）：聯電（2303）營收創次高但股價腰斬與 2027 轉型考驗 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>七、台廠供應鏈落地（3/3）｜聯電（2303）前 10 月營收 2,292 億創次高但股價腰斬，2027 轉型三大考驗</h2>
+        <ul>
+          <li>
+            <strong>基本面創高 vs 股價最大跌幅逾 55% 的雲霄飛車反差</strong>：聯電 2026 前 10 月營收達 <strong>2,292 億元（+16.3% YoY）</strong> 創同期次高、前三季 EPS 翻倍至 <strong>6 元</strong>、產能利用率守 <strong>90%+</strong>；然股價自 6 月高點 <strong>180+ 元</strong> 一度摔至 <strong>80 元</strong>（現處百元下）。
+            <span class="supplement">🔗 來源：<a href="https://finance.technews.tw/2026/12/06/umc-stock-price-volatility-operations-2027-transformation-challenges/" target="_blank" rel="noopener">[TechNews 科技新報]</a> <a href="../../wiki/umc-revenue-high-stock-halved-2027-transition-2026-12-06.html">[Wiki]</a> <a href="../../wiki/tsmc-arizona-fab21-p5-265b-trump-apple-amd-broadcom-2026-12-05.html">[台積電搶產能 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>市場對 2027 年轉型存疑的三大結構瓶頸</strong>：
+            <ul>
+              <li><strong>1. 高毛利 22/28nm 占比滑落（37% → 35%）</strong>：反映消費性電子／DDIC 需求偏弱，壓抑晶圓 ASP 彈性。</li>
+              <li><strong>2. 2027 漲價預期縮水</strong>：外資（摩根大通）估明年漲幅僅約 <strong>10%</strong>，低於原樂觀預期的 <strong>15%–20%</strong>。</li>
+              <li><strong>3. AI 新業務時間差與 CB 折舊侵蝕</strong>：55/65nm 矽中介層、TFLN 矽光子與英特爾 12nm 尚待放量，且下半年發巨額 <strong>海外可轉債（CB）</strong> 擴產先面臨資本支出與新廠折舊壓力。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="../../wiki/umc-revenue-high-stock-halved-2027-transition-2026-12-06.html">[Wiki]</a> <a href="../../wiki/mediatek-ayar-labs-tsmc-coupe-optical-asic-2026-12-04.html">[COUPE 光互連 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{22/28nm 占比降至 35\%＋2027 漲價收斂至 10\%＋CB 折舊} \longrightarrow \text{外資要求矽中介層／矽光子實績兌現才願重估}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照｜晶圓代工雙軌分化］</strong>對照昨日台積電鳳凰城 P5 動土四大巨頭搶產能「無晶圓可分」，聯電的腰斬行情突顯市場對「成熟消費性製程＋轉型折舊期」採取嚴格折價（短線估值承壓 -1%–2%），12/10 公告 11 月營收將檢驗 Q4 稼動率能否守住 90%+。
+        </div>
+        <aside class="notes">聯電的故事告訴我們，即便前 10 月營收 2,292 億創次高、EPS 翻倍到 6 元，只要高毛利 22/28nm 佔比掉到 35%、2027 漲價不如預期又發了大額 CB 擴廠，市場就會先砍倍數，直到矽中介層與矽光子真正貢獻營收。</aside>
+      </section>
+
+      <!-- ═══ 第 9 頁｜🔮 AI 焦點盲盒（1/2）：巴基斯坦雷科迪克銅金礦遭恐襲劫持 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>八、🔮 AI 焦點盲盒（1/2）｜巴基斯坦「雷科迪克（Reko Diq）」世界級銅金礦區遭武裝恐襲劫持</h2>
+        <ul>
+          <li>
+            <strong>入選理由：南亞恐襲事件精準打擊全球關鍵 AI 銅礦未來核心產源</strong>：11 月 LME 銅剛創 15 年最慘單月跌幅，然而 AI 資料中心變壓器、匯流排與電網擴建極度依賴新建超大型銅礦投產；世界級未開發銅金礦 <strong>Reko Diq</strong> 遇襲造成外籍人員死亡，恐凍結關鍵礦產外資 Capex 並拉高銅／金避險溢價。
+            <span class="supplement">🔗 來源：<a href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o" target="_blank" rel="noopener">[BBC World]</a> <a href="../../wiki/blindbox-pakistan-reko-diq-copper-gold-mine-attack-2026-12-06.html">[Wiki]</a> <a href="../../wiki/november-commodities-slump-oil-19pct-copper-15yr-low-gold-3650-2026-12-01.html">[11 月銅創 15 年最慘 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>核心事實與專案量級（12/04–12/05）</strong>：
+            <ul>
+              <li><strong>BLF 突襲與傷亡</strong>：俾路支解放陣線（BLF）炸藥車攻入營地劫持人質，巴國特種部隊擊斃全數 <strong>7 名</strong> 槍手並撤離逾 <strong>1,000 名</strong> 員工；共 <strong>8 名人質遇難（含 1 澳籍、2 南非籍外國人與 5 巴籍平民）</strong> 暨 1 名士兵殉職。</li>
+              <li><strong>世界級資源權重</strong>：由 <strong>Barrick 持股 50% 營運</strong>（總 Capex <strong>88 億美元</strong>、儲量 <strong>30 億噸礦石／1,500 萬噸銅／2,600 萬盎司黃金</strong>、壽命 40+ 年），一／二期規劃年產 <strong>20–40 萬噸銅</strong> 與 <strong>30–50 萬盎司金</strong>。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="../../wiki/blindbox-pakistan-reko-diq-copper-gold-mine-attack-2026-12-06.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 I/II｜不對稱定價］</strong>紙面數據上 11 月銅市因宏觀緊縮大跌，但實體礦區動輒面臨武裝威脅與千人急撤，顯示關鍵礦產長期供給曲線遠比商品期貨預期更脆弱。
+        </div>
+        <aside class="notes">Reko Diq 不是一般小礦場，它是 Barrick 領銜投資 88 億美元、坐擁 1,500 萬噸銅與 2,600 萬盎司黃金的世界級大礦。這次外籍工程人員（澳洲與南非籍）遇難，將直接衝擊外商技術人員駐點意願與投產時程。</aside>
+      </section>
+
+      <!-- ═══ 第 10 頁｜🔮 AI 焦點盲盒（2/2）：Reko Diq 銅金供給脆弱度與跨市場外溢矩陣 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>九、🔮 AI 焦點盲盒（2/2）｜1,500 萬噸銅供給脆弱度、AI 電網成本與黃金避險外溢矩陣</h2>
+        <!-- SVG Chart 5: Reko Diq 礦藏規模與三大外溢傳導矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="巴基斯坦 Reko Diq 銅金礦恐襲外溢風險矩陣">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">Reko Diq（$88 億 Capex／1,500 萬噸銅／2,600 萬盎司金）恐襲三大外溢路徑</text>
+          <rect x="28" y="44" width="268" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="42" y="70" fill="#38bdf8" font-size="15" font-weight="700">1. AI 電網銅供給缺口</text>
+          <text x="42" y="98" fill="#fde047" font-size="15.5" font-weight="700">年產 20–40 萬噸銅承壓</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">外籍撤離與維安推遲投產</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">衝擊 2027–29 變壓器／電網銅</text>
+          <rect x="310" y="44" width="268" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="324" y="70" fill="#fca5a5" font-size="15" font-weight="700">2. CPEC 與主權資本寒蟬</text>
+          <text x="324" y="98" fill="#f87171" font-size="15.5" font-weight="700">$88 億開發案外資卻步</text>
+          <text x="324" y="124" fill="#e2e8f0" font-size="14">動搖沙烏地與中資入股意願</text>
+          <text x="324" y="148" fill="#fca5a5" font-size="13.5">邊境資源維安保費大幅飆升</text>
+          <rect x="592" y="44" width="260" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="606" y="70" fill="#fbbf24" font-size="15" font-weight="700">3. 黃金避險與台廠原料共振</text>
+          <text x="606" y="98" fill="#fde047" font-size="15.5" font-weight="700">金價站穩 $3,700+ 再獲支撐</text>
+          <text x="606" y="124" fill="#e2e8f0" font-size="14">年產 30–50 萬盎司金供給受阻</text>
+          <text x="606" y="148" fill="#94a3b8" font-size="13.5">牽動台灣重電／銅箔／線纜報價</text>
+        </svg>
+        <ul>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{BLF 襲擊 Reko Diq 致 3 外籍人員遇難} \longrightarrow \text{Barrick 面臨人員撤離、工期延宕與維安暴增} \longrightarrow \text{收緊遠期銅供給（AI 電力基建）＋強化黃金避險溢價}$$
+            <span class="supplement">🔗 來源：<a href="../../wiki/blindbox-pakistan-reko-diq-copper-gold-mine-attack-2026-12-06.html">[Wiki]</a> <a href="../../wiki/gold-rebounds-3700-oil-slides-jobs-miss-bitcoin-quantum-2026-12-05.html">[黃金 $3,700+ Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 II/II｜情境分析］</strong>基準情境（加強軍警駐防、一期工程小延 1–2 季）：銅價修復上月超跌 +1%–2%、金價續守 $3,700+。極端情境（Barrick 宣布暫停施工並撤出外籍團隊）：LME 銅反彈 +3%–5%、COMEX 期金上攻 $3,800+，推升台廠重電與銅箔／線纜族群原料報價想像。
+        </div>
+        <aside class="notes">把這兩天的盲盒放在一起看：昨天是荷姆茲海峽 F-16 墜海（今天立刻看到 5 油輪爆炸），今天是全球最大未開發銅金礦之一 Reko Diq 遭恐襲，反映出 AI 硬體與電網背後的「能源＋關鍵金屬實體供給」正在承受高強度地緣脆性。</aside>
+      </section>
+
+      <!-- ═══ 第 11 頁｜短線催化劑雷達 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>十、短線催化劑雷達（Catalysts）｜12/07 原油銅金與台股開盤、12/09 美加升息＋輝達 10-Q、12/10 聽證</h2>
+        <ul>
+          <li>
+            <strong>12/07（週一）07:00 原油／LME 銅金開盤 ＆ 09:00 台股測試 40,500–40,700（10:00 美股延長夜盤複委託上路）</strong>
+            <span class="supplement">📌 核心指標：荷姆茲 5 油輪起火是否引爆 WTI $83.15／Brent $91.63 跳空；鴻海、廣達藉 BIS 澄清抗跌力道；BTC 破 $4.1 萬是否波及美股風險情緒。</span>
+            <span class="supplement">📊 台股量化影響：若 40,500 守穩且 ODM 權值止跌，PQC 網安（立端）、光通訊／液冷／BMC 與塑化／銅箔防禦鏈有望領先輪動 +1.5%–3%。</span>
+          </li>
+          <li>
+            <strong>12/09（週三）Fed FOMC 暨加拿大央行（BoC）同日升息決議（估各 +25 bps）＆ 輝達 10-Q 五天寬限期補交</strong>
+            <span class="supplement">📌 核心指標：Fed 升至 4.00%–4.25% 後之 2027 Q1 利率指引，以及輝達正式季報對台灣／東南亞（含偉仕佳杰）合規揭露。</span>
+          </li>
+          <li>
+            <strong>12/10（週四）黃仁勳眾院情委聽證 ＋ BIS 次長 Kessler 聽證 ＋ 台灣 11 月營收（含聯電）／ 12/14 ETF 期貨 ／ 12/17 Lutnick 聽證</strong>
+            <span class="supplement">📌 核心指標：聯電 Q4 稼動率與 22/28nm 佔比、東南亞經銷管制升級、Barrick 對 Reko Diq 復工評估與 232 條款談判風向。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜配置指南］</strong>週一開盤同時面臨「美加雙升息＋荷姆茲油輪戰火＋BTC 破 $4.1 萬＋偉仕佳杰 PLA 醜聞」四大逆風，與「BIS 澄清保護鴻海／廣達＋九巨頭加速 2027 H1 PQC＋台廠 AI 零組件營收創高」三大支撐；配置採槓鈴防禦（PQC 網安／實績 AI 零組件／黃金與資源避險），避開灰色通路曝險與高槓桿加密資產。
+        </div>
+        <aside class="notes">明早 7 點看油價與黃金開盤、9 點看台股 40,500–40,700 防守與鴻海／廣達反應、10 點美股延長夜盤複委託上路，接下來週三（12/09）美加央行同日升息與輝達 10-Q 補交大限、週四（12/10）黃仁勳眾院情委聽證，每一天都是極高密度的定價分水嶺。</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'fade',
+      width: 1200,
+      height: 720,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 1.5,
+      center: false
+    });
+  </script>
+</body>
+</html>

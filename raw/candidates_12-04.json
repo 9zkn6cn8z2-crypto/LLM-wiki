@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-04T08:30:16.852620+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "published_at": "2026-12-04T08:16:13+08:00",
+      "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+      "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "China Set to Map Out 2027 Economic Plans Under US Tech Pressure",
+      "published_at": "2026-12-04T07:00:00+08:00",
+      "summary": "China’s top policymakers are set to map out their economic priorities for 2027 in the coming days against a backdrop of fresh restrictions by the US that may help shape those very choices.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-set-to-map-out-2027-economic-plans-under-us-tech-pressure"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Wall Street ends mixed after US senators grill Nvidia CEO - Reuters",
+      "published_at": "2026-12-04T08:07:42+08:00",
+      "summary": "Wall Street ends mixed after US senators grill Nvidia CEO Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
+      "published_at": "2026-12-04T07:08:47+08:00",
+      "summary": "YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the awards show media rights.",
+      "url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "S&P 500 futures are flat as traders await big November jobs report: Live updates",
+      "published_at": "2026-12-04T08:15:08+08:00",
+      "summary": "Traders looked ahead to November's payrolls report, which is due on Friday morning.",
+      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Japanese Firms’ Foreign-Currency Bond Sales Reach $130 Billion",
+      "published_at": "2026-12-04T06:00:32+08:00",
+      "summary": "Japanese companies have sold a record amount of foreign-currency bonds this year, highlighting a shift in funding patterns as rising domestic interest rates erode the appeal of yen financing.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/japanese-firms-foreign-currency-bond-sales-reach-130-billion"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Trump signs energy and infrastructure permitting bill into law - Reuters",
+      "published_at": "2026-12-04T08:00:35+08:00",
+      "summary": "Trump signs energy and infrastructure permitting bill into law Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGlmRW80dlVtRWlyTk1yNVlubGZxdmk1dHY5VFI4WWtLWDlENzlQMVM0dk5HSjNaOTI1MFMwbVJOQkxXeWpRdVRhSHY5d1EwZ2xSMUNoNkc0bFFzM3JLYThnYkZBT2lsTlV3b1FyT2JFa0V1bWxZY1VLQ0dMWG1LdWZ6cTVmdTB0b2oxenVObnRNRjRPc0dtekFnM2hwQmdpNmVVMFEwQXJ0eU9iU2NCYw?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+      "published_at": "2026-12-04T01:12:30+08:00",
+      "summary": "The RAV4 is a crucial product for the Japanese automaker and has been among the bestselling vehicles in the U.S. for a decade but sales have fallen in 2026.",
+      "url": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+      "published_at": "2026-12-04T07:47:56+08:00",
+      "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+      "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Poland’s Glapinski Sees Fuel Cap as Key for Potential Rate Hikes",
+      "published_at": "2026-12-04T00:28:05+08:00",
+      "summary": "Poland’s central bank chief said policymakers will closely monitor energy prices before deciding on whether monetary policy needs to be tightened next year.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/poland-s-glapinski-sees-fuel-cap-as-key-for-potential-rate-hikes"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "上洋雙引擎 催動營運",
+      "published_at": "2026-12-04T00:14:22+08:00",
+      "summary": "上洋（6728）昨（3）日舉行法說會，執行長吳國華表示，隨著商用空調專案出貨逐年墊高，加上用電大戶自發電新制帶動燃氣發電機需求，明年最看好商用空調專案動能，新事業與子公司也將擴大挹注營收並貢獻獲利。",
+      "url": "https://money.udn.com/money/story/11074/9918743"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "費半指數勁揚 法人：關注下週美聯準會利率動向",
+      "published_at": "2026-12-04T08:12:42+08:00",
+      "summary": "投資人關切輝達（NVIDIA）執行長黃仁勳在美國會聽證進展，美股費城半導體指數勁揚3.90%，台積電ADR上漲1.47%...",
+      "url": "https://money.udn.com/money/story/5612/9919389"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia’s Huang faces a blistering Senate grilling: ‘You sold out your country’ - The Washington Post",
+      "published_at": "2026-12-04T08:18:52+08:00",
+      "summary": "Nvidia’s Huang faces a blistering Senate grilling: ‘You sold out your country’ The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdDRObTNjeWZTS29Qa2luQlhQVXJkZzlNRk42R0hwYXdidmJnanp1LXB6U2VLdFhVSV9MY19kWTZUbzRIMTM0UXU0bmZhUzBvb2ZVY1hWYktSX1J5X21kaHp5cGUxeTVLSWEtU0Q3X0wtcWoxVlB6VEVqVW1SWmtfc1RKZmJlbjdFOGs2dDZQRGFnMFFBdjQ5YVNoeEw5My04TGtUZnA5SEEyVDFoMUgtVVlubjh0anFocUpvVXVxTEVXd3dZ?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "瀧澤科接單看到明年Q2 挹注新成長動能",
+      "published_at": "2026-12-03T23:56:01+08:00",
+      "summary": "工具機大廠瀧澤科（6609）昨（3）日舉行法說會，公司表示，受惠AI伺服器、自動化、機器人相關需求，目前訂單已看到明年第2季，正與集團旗下工具機品牌共同開發可應用於人形機器人的齒輪加工機，有機會承接OEM業務，挹注新成長動能。",
+      "url": "https://money.udn.com/money/story/11074/9918810"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "新光醫院攜手日本中部國際醫療中心 深化智慧醫療及人才培訓",
+      "published_at": "2026-12-04T08:01:51+08:00",
+      "summary": "新光醫院擴大國際醫療合作布局，3日宣布與日本中部國際醫療中心簽署醫療合作備忘錄（MOU）。新光醫院副院長洪子仁表示，未來雙方將聚焦醫護人員培訓及臨床醫療技術交流，共同提升醫療品質及病人照護水準。",
+      "url": "https://money.udn.com/money/story/5612/9919377"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is. - MarketWatch",
+      "published_at": "2026-12-04T08:17:00+08:00",
+      "summary": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is. MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeTN6VEF6aU02SmwwUFlHRVFQQ2JBelh1VFhxdENvR3Q0QlRSRmxoVE83ODdWYW9VRmZJSzVuR28tWTlIYUJoMDNJMm1WOHUyd1BBeTRtZlNFbUEwY2U1MFJzemp2a3JibVBod1AtcDc3UmJtOEJzaUw2MUljWkQ1ZmI0UlJMUE5lWDROOWxaaHQyNkRxVVFSdUhZakVoVzE5UEo0VW5jMmlfSk44UXdyZU0ySDJOaTdtMkJrSGVMTDBHTG9feTJjRjJJVjJxZFYzYWZTTXc2QnQtNUs4SUQzWGdqZFk3dTZpemxFSnNhQkd5M1gzdEVURkd6bw?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "漢測上月每股賺5.59元 連兩月每個月賺逾半股本",
+      "published_at": "2026-12-03T23:55:13+08:00",
+      "summary": "半導體晶圓測試解決方案廠漢測（7856）遭列注意股票，昨（3）日應主管機關要求，公布自結11月稅後純益1.83億元，年增1,150%，每股純益5.59元，連續兩個月每個月賺逾半個股本。",
+      "url": "https://money.udn.com/money/story/11074/9918812"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "聯發科 ASIC 戰力大進化 結盟美國「光進銅退」獨角獸搶光通訊商機",
+      "published_at": "2026-12-04T03:41:49+08:00",
+      "summary": "聯發科昨（3）日宣布，與美國知名光互連解決方案商Ayar Labs合作，成功共同開發多款基於台積電COUPE光子引擎平台的光學引擎並完成設計定案。業界看好，這將讓聯發科AI客製化晶片接單實力大進化，具備下世代AI資料中心的光學互連晶片平台能量，有助爭取更多的ASIC訂單。",
+      "url": "https://money.udn.com/money/story/5612/9919003"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Trump has Nvidia CEO Jensen Huang’s back — for now - The Washington Post",
+      "published_at": "2026-12-04T08:16:31+08:00",
+      "summary": "Trump has Nvidia CEO Jensen Huang’s back — for now The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXVuRnZrZkNnVkhqb2tZcmc5eXM0NEJ4U21HTzE1VENjdmotY0V3SmgxaWxPUXpSQVh0QVcyOExpcHRmNkU1LUc2WjdMdVdZWkdQZWZ1eUI1ZC1ub1BRSHhld1FMbmp4UlFraTZ1MjJ2VFhOaXBxTUlZdzU1M013aV9uUlIwcFllTWlUcktBVk5ZeUlZSG01ZjNmR1V4bWYtSURsbUFNbnRUdw?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "台寶攜日企 發展細胞新藥",
+      "published_at": "2026-12-03T23:41:47+08:00",
+      "summary": "台寶生醫（6892）昨（3）日宣布，與日本百年醫療巨擘泰爾茂集團（Terumo Corporation）旗下泰爾茂比司特（Terumo BCT）達成新一輪戰略合作。將利用泰爾茂比司特公司的Quantum Flex自動化封閉式中空纖維細胞擴增系統，整合至台寶的FAST CGT平台。",
+      "url": "https://money.udn.com/money/story/11074/9918772"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "聯發科最佳策略 壯大 ASIC 設計服務夥伴陣容",
+      "published_at": "2026-12-04T03:38:55+08:00",
+      "summary": "ASIC設計服務是聯發科近期最受矚目的業務，但聯發科以一己之力，很難全面顧及持續衍生的需求，此次透過結盟，增強自身陣營戰力，堪稱最佳策略。",
+      "url": "https://money.udn.com/money/story/5612/9919034"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Analysis | Five takeaways from Jensen Huang’s tense hearing with lawmakers - The Washington Post",
+      "published_at": "2026-12-04T08:16:31+08:00",
+      "summary": "Analysis | Five takeaways from Jensen Huang’s tense hearing with lawmakers The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb1pVSGYxc0hDSi1PWnc5bUZtYWtKM0RQUDJmMGN6Q2UxWnVlQ2llZTdULU5XYzVtbEtPejlJMTJHbG55dlAxdUQ2OFdmbEJWckFQN2JVbTk0Sm9yRG5wakZwd0pzckw4anN3VWpjNEQycWkzUXpOczJBeFpacXVUcDlpcklJR1dSdWJSYmYzTzdpOFBjY2xkbjNZX3hVTndrM016V3gtSC1kVkFVZVBWUGd3?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "科學家揭開「類風濕性關節炎」隱藏起源，未來有望結合 AI 在發病數年前精準預防",
+      "published_at": "2026-12-04T08:30:04+08:00",
+      "summary": "美國科羅拉多大學安舒茲醫學園區（CU Anschutz）研究人員在《Nature Reviews Rheuma […]",
+      "url": "https://technews.tw/2026/12/04/scientists-uncover-rheumatoid-arthritis-origins-ai-prevention/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "published_at": "2026-12-04T08:14:12+08:00",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "基因缺陷導致嬰幼兒嚴重癲癇，基因治療可望開闢新治療方向",
+      "published_at": "2026-12-04T08:20:33+08:00",
+      "summary": "有些孩子在嬰幼兒時期，就因反覆癲癇發作而出現發展遲緩，部分孩子甚至可能逐漸失去原本學會的坐起、爬行，甚至說話能 […]",
+      "url": "https://technews.tw/2026/12/04/gene-therapy-offers-new-hope-for-dee-treatment/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
+      "published_at": "2026-12-04T07:53:46+08:00",
+      "summary": "Amazon and Nvidia are expanding access to open AI models as U.S. companies compete for developers amid growing traction for Chinese rivals.",
+      "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "published_at": "2026-12-04T06:22:38+08:00",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "瑞薩傳收購夏普龜山第 2 工廠、生產 AI 半導體",
+      "published_at": "2026-12-04T08:15:27+08:00",
+      "summary": "日本半導體大廠瑞薩電子（Renesas Electronics）傳出將收購鴻海轉投資的夏普（Sharp）液晶面 […]",
+      "url": "https://technews.tw/2026/12/04/renesas-set-to-buy-shuttered-sharp-lcd-plant-to-make-chips-for-ai-servers/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "published_at": "2026-12-04T03:59:55+08:00",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "銀行砸重金買 AI 監控卻卡關，「資料未整頓、人才沒轉型」成兩大隱形瓶頸",
+      "published_at": "2026-12-04T08:10:15+08:00",
+      "summary": "銀行近來大幅增加 AI 預算，並將技術導入交易監控、可疑交易調查與法遵警示處理，希望藉此減少分析師每天面對的大 […]",
+      "url": "https://finance.technews.tw/2026/12/04/banking-ai-transformation-challenges/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
+      "published_at": "2026-12-04T07:12:17+08:00",
+      "summary": "A man who once lectured lawmakers about export controls was reduced to begging for just a few more words.",
+      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "published_at": "2026-12-04T03:52:11+08:00",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "整合超導電路與商用 CMOS 技術，imec、Great Sky 合作開發超導 AI 晶片",
+      "published_at": "2026-12-04T08:04:35+08:00",
+      "summary": "深度科技 AI 硬體新創公司 Great Sky 宣布與全球先進半導體研究中心 imec 結盟，整合超導電路與 […]",
+      "url": "https://technews.tw/2026/12/04/great-sky-imec-superconducting-ai-chips/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "What Huang said. What senators asked: Visualization",
+      "published_at": "2026-12-04T06:54:10+08:00",
+      "summary": "The statements, accusations and denials that kept coming back at Jensen Huang’s Senate Banking Committee hearing on Dec. 3.",
+      "url": "https://www.cnbc.com/2026/12/03/what-huang-said-what-senators-asked-visualization.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "The Permian's Next Oil Boom Lies Deeper - Crude Oil Prices Today | OilPrice.com",
+      "published_at": "2026-12-04T08:00:00+08:00",
+      "summary": "The Permian's Next Oil Boom Lies Deeper Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTmJRTDZ5cnZ6dmhBcTFkOGlDWk5KVi1qTzRfNGNmc2k3UWFNZ08tVzdfWW5wY0pzd3dqUWVIaVhjQ213ZWNwR1lSaWZ0S0l5MG4wRklodThuMlFOSGdpbTFpd2gyM0FIczNFMlNFVFVQc05vbFpMY1ZuMjlUTFVGMV9CQnJzRFpZ0gGOAUFVX3lxTE1uaGZOR1d6eXA1cUpzWldaR1lCZTdTeFZxak9iYkF5WC1VREI4UFg2TzQtMFA1MjNha01TN0tWVDA4Z0ZiOTJVRXEzX2twV3JzVU1BMUNpWENfcnFRbXFYd0NyOFdXMXZMOGt5UEdLTG9HdUxHTmNlNVdQLWZtQ2MzYk1zWFdYSWZaMWNJS2c?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Cantor-Backed BGC Alerts Singapore Police Over Unusual Trades",
+      "published_at": "2026-12-04T08:08:36+08:00",
+      "summary": "Cantor Fitzgerald LP-backed BGC Group Inc. contacted police and the financial regulator in Singapore over trades handled by one of its fuel brokers that included a firm which has been part-owned by her father since last year, according to people familiar with the matter.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/cantor-backed-bgc-alerts-singapore-police-over-unusual-trades"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold News: Gold Rally Defies Strong Dollar as Bitcoin Tumbles on Security Fears - FXEmpire",
+      "published_at": "2026-12-04T07:06:38+08:00",
+      "summary": "Gold News: Gold Rally Defies Strong Dollar as Bitcoin Tumbles on Security Fears FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaXJOVm1heTlndTBjRTh3NnJLVXV5enlXeWJRRHhxRHp3eGVwYTRJR0p2ckYyZ0FLT2EtWGpOVG01MFJIUldUMGdnc3FkRkU1Ym56X1RzUmx0ckxlNnRvRlk5YzRDbVVNd3diV0d0cVNlMWJRRWF6bjBWWWwtblU4a0VkZWNhVW1Sb005blBHci1Kd2lLa0libWRBTk8wTFNtcC1jQlJERG1yRWxWUjFqdk1YVDBFeGZwLTNZbVlXdUJQa0liSTh1Mw?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Crypto’s Crisis of Faith Deepens as AI Threatens to Crack Code",
+      "published_at": "2026-12-04T07:58:21+08:00",
+      "summary": "The crypto industry has spent much of the past year watching its grandest promises misfire. Bitcoin has failed to offer refuge from market turmoil. An industry that promised to democratize finance has again been tarnished by pump-and-dump schemes and insider enrichment. The AI revolution has supp...",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/crypto-s-crisis-of-faith-deepens-as-ai-threatens-to-crack-code"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Oil Holds Decline as Traders Weigh Renewed Attacks, Global Glut - Bloomberg",
+      "published_at": "2026-12-04T07:02:34+08:00",
+      "summary": "Oil Holds Decline as Traders Weigh Renewed Attacks, Global Glut Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1pVeHJOdF91ZHNxYmNtNTkxbm1TckozNndGTVBuSWtsOTNiYWowLXJ5cE9OMlJRV0JTNEJHQWJ6a0c1eWhpaHZtUzZsYlAzU3d4MGtoN3FleFQ0aU9QbWZpdHFiUHpWZHJiOHhuR0hEcm96SGFZV3FRZ29QOW5JSWZFWm13U0ZaQWRYNkpJT0IyQUFHUjBTdHM4R0Q?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
+      "published_at": "2026-12-04T08:07:12+08:00",
+      "summary": "The Dow Industrials ended a seven-session rally on Thursday. Nvidia shares ended slightly lower as a Senate panel grilled CEO Jensen Huang.",
+      "url": "https://www.cnbc.com/2026/12/03/fridays-big-stock-stories-whats-likely-to-move-the-market.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Gold Holds Gain as AI-Driven Crypto Rout Revives Haven demand",
+      "published_at": "2026-12-04T07:49:51+08:00",
+      "summary": "Gold held a gain, as traders sought haven assets following a rout in Bitcoin and other cryptocurrencies.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold rallies as cryptocurrencies slump, oil prices slide - TradingView",
+      "published_at": "2026-12-04T06:45:42+08:00",
+      "summary": "Gold rallies as cryptocurrencies slump, oil prices slide TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT2NSck80bm54bXpBMklPTHNVYmF2UFBrMEw2azRJY2dfNjlBOGE1VUZkY2daYm5zS3ViZHBCa2pLdExraExWaURoaU9tWGlGRDFyUTVBWXdBbGdtclZhZTZfZWpQVXBYNHFoTE8xMG5wcW13a2N1dGptMHpFTHlQa041M2pjd1QxRktra1BpSW1QYlJtUFdMa0hXZjRiRFhMUG5TNzBLM0t2ZHRSOXJiTk9CZEJVWTcxX2c?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Nvidia Fallout Hastens Global Investor Exodus From TSMC Shares",
+      "published_at": "2026-12-04T07:30:36+08:00",
+      "summary": "Global investor interest in Taiwan Semiconductor Manufacturing Co. has fallen to its lowest in two decades, as US chip restrictions and an unwinding of the global AI trade damp the appeal of Asia’s largest stock.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Shipping Mideast Crude: What's the Real Cost? - Energy Intelligence",
+      "published_at": "2026-12-04T06:39:26+08:00",
+      "summary": "Shipping Mideast Crude: What's the Real Cost? Energy Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xcTNtTlNKMkdDLVBDSXNOTnBQVGxONFV2TmIxc1BPajFHRkpxQXpXMEUxRDdPLWxYOTBXLVkzTDFrU3dCSy02cWJma1dKNW1KM1MydWg5NlV4cy1jWGwwN0hpcXR5X0huWW1DN2luaE0yQQ?oc=5"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – live",
+      "published_at": "2026-12-04T08:14:58+08:00",
+      "summary": "Chuck Schumer promises further investigations after Republican and Democratic senators attack Huang, who dodged questions about security risks, his affairs, and his relationship with Donald Trump Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Sign up for the Breaking New...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Christmas fears grow amid record flu hospitalisations in England for time of year",
+      "published_at": "2026-12-04T08:00:03+08:00",
+      "summary": "Festive socialising could put extra pressure on NHS, as experts cite low vaccine uptake Flu has left a record number of people in hospital in England for this time of year, prompting fears that Christmas socialising could overwhelm the NHS. Hospitals have more than double the number of people in...",
+      "url": "https://www.theguardian.com/society/2026/dec/03/flu-hospital-england-record-number-nhs-vaccine"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "One Nation’s controversial general manager Kelvin Morton resigns, ‘effective immediately’",
+      "published_at": "2026-12-04T07:53:47+08:00",
+      "summary": "Morton was tasked with improving party’s internal processes but tenure was marred by series of leaks and disputes Get our daily political email , free app or daily news podcast One Nation’s general manager and national treasurer, Kelvin Morton , has resigned from the party less than a year after...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/one-nation-general-manager-kelvin-morton-resigns-effective-immediately-ntwnfb"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
+      "published_at": "2026-12-04T07:46:37+08:00",
+      "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email , free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on common grocery items, the federal court...",
+      "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Washington judge orders pause on enforcement of sex-verification law for girls’ sports",
+      "published_at": "2026-12-04T07:43:50+08:00",
+      "summary": "Critics say anti-trans Initiative 638 may be unconstitutional and does not clarify how doctors must examine athletes A county judge in Seattle has ordered a pause on the enforcement of Initiative 638 , a statewide ban on transgender girls’ participation in girls’ school sports. Approved by nearly...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/washington-sex-verification-girls-sports"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Burnham revives idea of levy on all households to replace BBC licence fee",
+      "published_at": "2026-12-04T07:15:43+08:00",
+      "summary": "Exclusive: PM believed to have shown fresh interest in funding model previously rejected over concerns it would be seen as new tax A new household levy to fund the BBC is back on the table, after a mounting political and grassroots backlash against a plan to force users of Netflix and other strea...",
+      "url": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Russell Brand to appeal against conviction for rape and sexual assault",
+      "published_at": "2026-12-04T07:00:11+08:00",
+      "summary": "Disgraced comedian also lodges notice to appeal against his 10-and-a-half-year prison sentence, Metropolitan police say Russell Brand has lodged notice of an appeal against his conviction and prison sentence for rape and sexual assault. Brand, 51, was jailed for 10-and-a-half years last month aft...",
+      "url": "https://www.theguardian.com/news/2026/dec/03/russell-brand-lodges-appeal-against-conviction-for-and-sexual-assault"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Top Democrats promise tense hearing with Jensen Huang is ‘just the start’",
+      "published_at": "2026-12-04T06:58:59+08:00",
+      "summary": "Republicans and Democrats alike pledge more scrutiny of Nvidia CEO after grilling of tech billionaire US politics – follow live Top Democrats warned that Thursday’s high-profile grilling of Jensen Huang was “just the start” for the Nvidia CEO as they prepare to take control of the US Congress. Ch...",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-hearing-senate-democrats"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Only Fools and Horses actor David Jason denies online claims of sexual misconduct",
+      "published_at": "2026-12-04T06:35:21+08:00",
+      "summary": "Jason, 86, says he is ‘not a sexual predator’ and that ‘gossip’ has left his career in tatters The Only Fools and Horses actor David Jason has responded to online claims against him, saying: “I am not a sexual predator and I’ve never been a danger to women. But I have been put on trial by interne...",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/only-fools-and-horses-actor-david-jason-denies-claims"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Rafter whose ill-fated LA storm trip prompted huge rescue detained by ICE",
+      "published_at": "2026-12-04T06:27:45+08:00",
+      "summary": "Records show Jacob Hillhouse, Canadian content creator who took raft into fast-moving LA river, taken into custody Jacob Hillhouse, a Canadian content creator who took an ill-conceived rafting trip down the Los Angeles river during Tuesday’s powerful storm, has been taken into Immigration and Cus...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer"
+    }
+  ]
+}

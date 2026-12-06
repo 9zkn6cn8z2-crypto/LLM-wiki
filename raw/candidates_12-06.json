@@ -1,0 +1,530 @@
+{
+  "generated_at": "2026-12-06T08:30:17.358192+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+      "published_at": "2026-12-06T05:33:46+08:00",
+      "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
+      "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+      "published_at": "2026-12-06T05:00:00+08:00",
+      "summary": "The Federal Reserve and Bank of Canada are expected this week to kick off a year-end round of interest-rate increases by the world’s biggest central banks as policymakers crank up efforts to contain inflation.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "No. 21 BYU routs Northwestern, topples another Big Ten opponent - Reuters",
+      "published_at": "2026-12-06T08:06:26+08:00",
+      "summary": "No. 21 BYU routs Northwestern, topples another Big Ten opponent Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPel9ZbEUtbFFDWlp6M1U2bDFCZF9pSDhJd2tiNVlGbGtqSTJfM0FHc3hwU1otUS1kM2ZSTWxONWd3VXlNMnIwVHo5M1k5YlFBZ01TZE8xMWxaZXVlZlgtQ0h5YlBtM1Q2eFBmZkl5STBISUFoNEMzSEVtNEhpVk91X0t0LUhkSUI5SS1hdTN5elA1cjlxbUtyN3FFaWJLclBNWWZQQ2tQaTdQZmhWZDRqWnVZS09hVjhmQ0h3NA?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "published_at": "2026-12-06T03:16:29+08:00",
+      "summary": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "China Trade Lessons From Carter-Era Treasury Chief: New Economy",
+      "published_at": "2026-12-05T19:45:02+08:00",
+      "summary": "At 100, Michael Blumenthal explains how to address Washington’s missteps in dealing with Beijing.",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-05/china-trade-lessons-from-carter-era-treasury-chief-new-economy"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Alijah Arenas, No. 22 USC hold off depleted Oregon - Reuters",
+      "published_at": "2026-12-06T07:44:41+08:00",
+      "summary": "Alijah Arenas, No. 22 USC hold off depleted Oregon Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXZsNjVfVUw0LXdobm5uY2lzXzJsZGJpc1ZsZ3ZwQVEyLUZIWm9QRUN0eDU2TWFnZVZvRjdGWnJOV01qWVkwMkN4RDUzeHIxQzlLMFk0cWs1RlRPYUtkYVFxUnNhUGtaWHFVMkhXekYxbDMxN1FWZ1R1ZlY2NFo1TktHdzVVTjhWYTdBYkc0WUNybXlIMExLRDdtNXVyNkFiZmFYSVNyMmJ1ZEk?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
+      "published_at": "2026-12-06T01:47:58+08:00",
+      "summary": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
+      "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "World Economy Latest: US Employers Cut Jobs Unexpectedly in November",
+      "published_at": "2026-12-05T18:00:00+08:00",
+      "summary": "US employers unexpectedly shed jobs in November and prior months were marked down, continuing a stretch of uneven hiring this year despite a strong economic expansion.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/world-economy-latest-us-employers-cut-jobs-unexpectedly-in-november"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Man Utd end winless run after protest delays kickoff, Man City and Liverpool slip up - Reuters",
+      "published_at": "2026-12-06T06:39:44+08:00",
+      "summary": "Man Utd end winless run after protest delays kickoff, Man City and Liverpool slip up Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc0NWOGp4RXIxSnVnQ2N5UU91a0EwTDlVejZ5UWJHeXJVS1RzeVpqcUxCbnJ0dnp3UVJ5U0ZWYUFMTFYzQVo1bHBJVGVIYWw2c0FubFVCS3FZX2g0UVFkOXR4VUlibGZhWWtZYUttN1NtaTlhSkdmbGVtTUN2WC1GWWtHSk1Ua0ctd0x2UFU1QlNrQkJqaFU5NDI0Z3ZWQlJJQ3p6V1NDYw?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "published_at": "2026-12-06T00:58:33+08:00",
+      "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "中央社 產經證券",
+      "title": "CBS：輝達核心夥伴偉仕佳杰有中國政府持股、與解放軍有關連",
+      "published_at": "2026-12-05T23:44:11+08:00",
+      "summary": "（中央社香港5日綜合外電報導）美國媒體報導，輝達（Nvidia）稱其在東南亞「核心策略夥伴」的香港公司偉仕佳杰不僅有中國政府持股，並與中國軍方有關聯，還與4家遭美國列入黑名單的中國企業合作。",
+      "url": "https://www.cna.com.tw/news/aopl/202612050226.aspx"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "台積電美國新廠動工 川普喊投資加碼到4,000億美元",
+      "published_at": "2026-12-06T02:38:26+08:00",
+      "summary": "台積電亞利桑那州廠於美國時間4日（台灣時間5日凌晨）舉行動工典禮，董事長魏哲家致詞時指出，台積電鳳凰城廠已創下美國單一投資最大外商紀錄，累計投資金額上看2,650億美元；出席動工典禮的美國總統川普則在現場順勢將投資金額加碼喊價到3,650億美元，甚至說不如湊整數到4,000億美元。",
+      "url": "https://money.udn.com/money/story/5612/9922573"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia - WSJ",
+      "published_at": "2026-12-06T08:19:00+08:00",
+      "summary": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia WSJ",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTVBSVJLaENaSDgtaGowSGYyU1NBRTg1Q19KTlFzWjRrNndSNFhZNngtQXNwaU5MemRGMl9YWlRVblF5eEpzSjVERXJId2xrQXE1WUFVSzJGc3pFQmhKU3lyTHp6U1dENldKV2tVRUlsblVHZjFuV0oyRV82VjlBbnNHZw?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "中央社 產經證券",
+      "title": "今彩539第115294期 頭獎1注中獎",
+      "published_at": "2026-12-05T22:03:53+08:00",
+      "summary": "（中央社台北5日電）今彩539第115294期開獎，中獎號碼17、39、01、22、18；派彩結果，頭獎1注中獎，可得獎金新台幣800萬元。",
+      "url": "https://www.cna.com.tw/news/ahel/202612050219.aspx"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "美收緊管制 預估對鴻海、廣達影響不大",
+      "published_at": "2026-12-06T02:31:21+08:00",
+      "summary": "市場傳出美國對中國大陸出口管制擴大，輝達（NVIDIA）AI供應鏈現階段出貨全面踩煞車？對此，供應鏈廠商表示，此為針對有疑慮客戶停止出貨，並進行檢視，其它沒問題的客戶正常出貨，並未造成影響。",
+      "url": "https://money.udn.com/money/story/5612/9922650"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Trump comments on NVIDIA CEO's controversy - THV11",
+      "published_at": "2026-12-06T08:17:09+08:00",
+      "summary": "Trump comments on NVIDIA CEO's controversy THV11",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSm5DUmZfcERoQ25Ha2NCUjJVOEZ4ZWhwRVhhaEQ2c2NEVDF4eWlZbzdjeWVWbnBLY1ZkaWxsa0hYclFzdy1sUUdTTzJQTXpqcWdNSk5ZWXliXzlMU0tTSHIyU05iUDJIQ09TR055LUJiaXVsU2xFek5UdHlQbUw0bjVXOC05QngwSnBHVGNKTm00bUhNcTF1cE8tT0tWVTdmZ1BzbG84Tks0Y05NTXozWU5OUWZXXy03S0s2RVRoV2lrVTNYVVNQT3ZNa01kR01tYmZzUlJhYUg?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "中央社 產經證券",
+      "title": "比特幣續跌 重挫13.8%至4萬1399美元",
+      "published_at": "2026-12-05T21:55:50+08:00",
+      "summary": "（中央社紐約5日綜合外電報導）全球市值最大的加密貨幣比特幣（Bitcoin）於美東時間今天上午8時5分重挫約13.8%，報4萬1399.77美元。這顯示比特幣昨天跌破5萬美元關卡後，仍持續下挫。",
+      "url": "https://www.cna.com.tw/news/aopl/202612050218.aspx"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "台積在美茁壯 五大挑戰",
+      "published_at": "2026-12-06T02:23:43+08:00",
+      "summary": "台積電美國亞利桑那州第五期擴廠工程動土，在美國總統川普親自見證下，台積電董事長魏哲家正逐步兌現對白宮的投資承諾，更首度明確揭露美國先進製程布局將由初始的4奈米，逐步延伸至1.4奈米（A14）世代，顯示台積電在美國的戰略布局，已由單純的先進製程產能移轉，提升至建構完整的先進半導體製造生態系。",
+      "url": "https://money.udn.com/money/story/5612/9922549"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Watch Nvidia’s National Security Spy Scandal Clips - FOX One",
+      "published_at": "2026-12-06T08:03:23+08:00",
+      "summary": "Watch Nvidia’s National Security Spy Scandal Clips FOX One",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObExXNl9yMDFnM2VGV3Uxd0RMSzFVaUMwbWJKMzRKVzZzdV84Y0k4eGktOHdGUTU2UGp1WXBrcFpoSHM4SzM1aGQ3bUNpanU2eW9FcXlST2JJWUdCM1owT0pJeUdSNUQ1ZmFFTjF4bWxtel9iS2NJaG8wOGF2dmt5RFlldGwwQi0yTnFIelNTZFhLLTRYNlU1SGN3?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "中央社 產經證券",
+      "title": "今彩539第115294期開獎",
+      "published_at": "2026-12-05T20:43:30+08:00",
+      "summary": "（中央社台北5日電）今彩539第115294期開獎，中獎號碼17、39、01、22、18。3星彩中獎號碼252，4星彩中獎號碼8388。",
+      "url": "https://www.cna.com.tw/news/ahel/202612050210.aspx"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "紐時：美企未擺脫對台依賴",
+      "published_at": "2026-12-06T02:22:51+08:00",
+      "summary": "紐約時報4日報導，台積電在亞利桑那州設廠，仍未顯著降低美企對台積電台灣廠的依賴。台積電亞利桑那廠目前最先進製程為4奈米。國際商業策略公司（IBS）執行長瓊斯估計，亞利桑那廠4奈米製程每月處理3萬片晶片，技術落後最先進製程約兩個世代。",
+      "url": "https://money.udn.com/money/story/5612/9922550"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia SEC Filing Puts Board’s Huang Reinstatement Under Scrutiny - Forbes",
+      "published_at": "2026-12-06T07:40:29+08:00",
+      "summary": "Nvidia SEC Filing Puts Board’s Huang Reinstatement Under Scrutiny Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXcweVdkVTR6MzFjZlp4SXFia2VpUDdLV3VTWUhGbmR6QVhQMlQxZHFOMEs2STlHdmVLUkUxR2RIS0VVNGE4VEFfQnNpSWk1dDlRdnpjbHVTOUxIOG9lRjZ4MmV2OEVzQ1JjWkVDaFo4RF80LTNKbFNZSDZnbHUyQ2R2ZVhyTXRnbkhBRXo4aFdfZFlfUTRnN28tUFVZUmc2YzIycjRpaEZNdFZkUjIzRmsyTXNoaTJJ?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "營收創次高、股價卻腰斬！聯電 2026 雲霄飛車背後，為何市場對 2027 轉型仍存疑慮？",
+      "published_at": "2026-12-06T08:00:05+08:00",
+      "summary": "今年以來，聯電股價經歷巨大波動，一度寫下 37 年來新高。但如今股價腰斬，市場對於聯電目前轉型的各項發展，也有 […]",
+      "url": "https://finance.technews.tw/2026/12/06/umc-stock-price-volatility-operations-2027-transformation-challenges/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "中央社 科技",
+      "title": "密碼安全受威脅 Anthropic、OpenAI加速升級防護",
+      "published_at": "2026-12-06T04:19:31+08:00",
+      "summary": "（中央社5日綜合外電報導）人工智慧（AI）巨頭Anthropic與OpenAI今天表示，正加速為旗下商用及內部使用的AI模型導入防護措施，以防模型被用來攻擊保護網路安全的密碼技術。這兩家公司先前在測試中，發現用於編碼、確保資料安全的密碼技術存在弱點。",
+      "url": "https://www.cna.com.tw/news/ait/202612060006.aspx"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+      "published_at": "2026-12-06T05:18:36+08:00",
+      "summary": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
+      "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "published_at": "2026-12-06T04:22:40+08:00",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "ALMA 捕捉恆星最後一次「心跳」，紅巨星告別前留下巨大氣體環",
+      "published_at": "2026-12-06T00:00:35+08:00",
+      "summary": "天文學家利用阿塔卡馬大型毫米及次毫米波陣列（ALMA），在麒麟座方向一顆距地球約 12,000 光年的恆星周圍 […]",
+      "url": "https://technews.tw/2026/12/06/thermal-pulses-before-a-star-death/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "中央社 科技",
+      "title": "AI進展飛快威脅資安 義大利要求對加密系統進行盤點升級",
+      "published_at": "2026-12-05T19:40:18+08:00",
+      "summary": "（中央社羅馬4日綜合外電報導）義大利國家網路安全局今天警告，由於人工智慧（AI）和量子運算快速進展，恐傷現有資安標準效力，因此要求各企業和公部門對其數位基礎設施的加密系統進行盤點，並準備汰換。",
+      "url": "https://www.cna.com.tw/news/ait/202612050205.aspx"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+      "published_at": "2026-12-05T23:23:35+08:00",
+      "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
+      "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "published_at": "2026-12-06T02:51:03+08:00",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "打一針效果持續數週，美國團隊開發退化性關節炎新型水凝膠",
+      "published_at": "2026-12-06T00:00:18+08:00",
+      "summary": "美國紐約州立大學水牛城分校（University at Buffalo）研究團隊開發出一種新型可注射水凝膠，目 […]",
+      "url": "https://technews.tw/2026/12/06/a-single-injection-could-lubricate-joints-and-fight-osteoarthritis-for-weeks/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "中央社 科技",
+      "title": "黃仁勳風波牽動AI路線 矽谷掀開放權重模型保衛戰",
+      "published_at": "2026-12-05T17:02:37+08:00",
+      "summary": "（中央社記者張欣瑜舊金山4日專電）黃仁勳風波爆發以來，面對封閉權重模型可能占據上風，矽谷捍衛開放權重模型的聲浪持續升溫，背後不僅牽涉商業利益，也反映迥然不同的價值觀。",
+      "url": "https://www.cna.com.tw/news/ait/202612050160.aspx"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "AI notetakers are spreading at work. The legal risks are growing",
+      "published_at": "2026-12-05T22:00:01+08:00",
+      "summary": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
+      "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang does not recall",
+      "published_at": "2026-12-06T00:45:11+08:00",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Iran Says 5 Oil Tankers Exploded In Strait Of Hormuz And Blames The Ships - https://houseofsaud.com/",
+      "published_at": "2026-12-06T07:47:02+08:00",
+      "summary": "Iran Says 5 Oil Tankers Exploded In Strait Of Hormuz And Blames The Ships https://houseofsaud.com/",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16SU9vZkZIUE9XX3Y2Q0h2aFVUQzNmdEs0Q1FoT0pFelVUeWctUElJaFpqSUE4ck5qLXhSQ0M4V25LTlVlSThLSW15cm5wek51Nmc5MlhnM2YtYjlWRzJESFdpNDhNRF9za0lIcw?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "MarketWatch Top Stories",
+      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+      "published_at": "2026-12-06T06:00:00+08:00",
+      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+      "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign",
+      "published_at": "2026-12-06T04:22:24+08:00",
+      "summary": "Giorgia Meloni announced a new €2.5 billion ($2.7 billion) energy aid package that will be approved in coming weeks, setting the stage for her reelection bid as Italians prepare to go to the polls in 2027.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says - Al Jazeera",
+      "published_at": "2026-12-06T07:37:45+08:00",
+      "summary": "Five oil tankers catch fire in Strait of Hormuz, Iran says Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYlhuNi11aHFFNTIyYlY2bzFzRUhoMzBKVDJnMnpUV0JIRFVrNmlITGRrTkFIaXJqWV9hVzdmQ2daZHM4YUJ1X2VlVTg4MGY1cm1EUXB4eTZYbm5RczR3MGVUX2wwZmwwZ2hiY0sxbDlXbmNTcGk5WHJtOGRCSktqY1ExNEhwaXNUMWVvSFBBamVWOG5CQ2hZQk5hOWRMWldTU2VXVGt30gGrAUFVX3lxTFBEYWV4RlRsSWRWUERLT01OSXRRVVgwbktOeUNEdHd0QjdrdEJELXNvYUJZdlhIVklvYXdJbGY4TUtaRVBvOWZHLUh3SV9YSWlPWl9IaURiU2Z0Y3I1N05XeFlxTzllTTQxT3Btd1NySkN0cVBvTU5WMnh3dGFMSGtJZEZpZ3RPbDRLcDFnNktMeXdBS1Q0dFpIYWwzS2VEYTBmVXRJUU1BQW45OA?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "MarketWatch Top Stories",
+      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+      "published_at": "2026-12-06T04:00:00+08:00",
+      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+      "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
+      "published_at": "2026-12-06T04:00:00+08:00",
+      "summary": "After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest corporate bond market.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Stockpiling Energy Security: The Gulf and Asia’s Complementary Pursuits of Oil Storage - orfonline.org",
+      "published_at": "2026-12-06T07:27:44+08:00",
+      "summary": "Stockpiling Energy Security: The Gulf and Asia’s Complementary Pursuits of Oil Storage orfonline.org",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ0FPWC1fcTZyQWpTcnZZeWR5V3UxZzNJWlhsYUVQM1FjbDFEUGdUR2N0NnhLYk5uQ29oZDdGOV9RUFBYdXVUbmNGc0ktQVJ6OU1PemNHM3VUandrZmhjRU5Pc3paVXBjaXAwYmZEVlVNd2V1RENBdV90N3pTczctVE9OcUNUQTY4Zkl3ejUwWUZjb21EVmh2WUpsM01kSVI1TzA4VE13U3RaOWdkUEVmNEZYTTdlTzBGLTFaZA?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "MarketWatch Top Stories",
+      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+      "published_at": "2026-12-06T03:00:00+08:00",
+      "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+      "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
+      "published_at": "2026-12-06T00:26:55+08:00",
+      "summary": "Pointed offers a strategic twist to the news quiz format, testing not just players’ knowledge of the news but also their confidence in their answers. Join Bloomberg’s Lisa Mateo, Christina Ruffini and Tim Stenovec as they play and check out the quiz for yourself at Bloomberg.com (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Govt to import 14 lakh tonnes of crude oil from Saudi Arabia, UAE in 2027 - The Business Standard",
+      "published_at": "2026-12-06T06:47:05+08:00",
+      "summary": "Govt to import 14 lakh tonnes of crude oil from Saudi Arabia, UAE in 2027 The Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTVRTS1I1c0hseGlWTVh3NlR2YXlYWDMydHNoc0Q4U2RtTXlFU1dmRURWY01OcjJCazRPc3praWQ2SXd3TUZaTV9GQnFfTkVJUHU4dUtzalBtT2ZGd0hMMnZBdWJqcXNGNVl2azFwaDJjNUluQmtkVjVpRGxrTW8xQUxOclBTUlhZcTlmdmtuTzAwWTRtMEZaUkVZc2RZWFFITzVz?oc=5"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "BBC Business",
+      "title": "People going without heating due to 'diabolical' price of oil",
+      "published_at": "2026-12-06T08:04:01+08:00",
+      "summary": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "BBC World",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "published_at": "2026-12-06T07:09:51+08:00",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Search under way for surfer after suspected shark attack on NSW south coast",
+      "published_at": "2026-12-06T07:41:30+08:00",
+      "summary": "State’s ambulance service responded to call about possible shark attack at Handkerchief beach, south of Narooma, on Sunday morning Surf lifesavers say they have retrieved a surfboard from a remote beach near Narooma on the New South Wales south coast, as they search for a missing person following...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "中央社 國際",
+      "title": "瓦爾茲將重返白宮任新聞秘書 駐聯合國期間挺台國際參與",
+      "published_at": "2026-12-06T06:14:37+08:00",
+      "summary": "（中央社記者侯姿瑩華盛頓5日專電）美國總統川普宣布，美國駐聯合國大使瓦爾茲將於明年1月轉任白宮新聞秘書；面對將由民主黨掌控的國會新局面，川普急需一位能強勢為政府辯護的代言人，曾任國安顧問的瓦爾茲從紐約重返華府，顯示他已回歸川普核心圈。",
+      "url": "https://www.cna.com.tw/news/aopl/202612060008.aspx"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "BBC Business",
+      "title": "Community cafe tackles food poverty and isolation",
+      "published_at": "2026-12-05T20:20:06+08:00",
+      "summary": "New community kitchen will help those struggling with the cost of living and loneliness.",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "BBC World",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "published_at": "2026-12-06T06:59:01+08:00",
+      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "British businessman released after 18 years’ imprisonment in Dubai",
+      "published_at": "2026-12-06T07:34:30+08:00",
+      "summary": "Ryan Cornelius, 72, freed after pressure from UK government and UN group over his ‘arbitrary’ detention A British businessman has been released from “arbitrary” imprisonment in Dubai after 18 years. Ryan Cornelius, 72, was detained in the United Arab Emirates in 2008 on suspicion of fraud. He was...",
+      "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "中央社 國際",
+      "title": "胡德堡13死槍擊案兇手遭行刑隊槍決 美軍65年來首度執行死刑",
+      "published_at": "2026-12-06T04:16:29+08:00",
+      "summary": "（中央社德州胡德堡5日綜合外電報導）前美國陸軍少校哈山今天在德州胡德堡（Fort Hood）遭行刑隊槍決。他曾是美軍精神科醫師，2009年為報復美國主導的伊拉克與阿富汗戰爭，在這座軍事基地開槍殺害13人，成為美國軍事基地史上最嚴重槍擊事件。",
+      "url": "https://www.cna.com.tw/news/aopl/202612060005.aspx"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "BBC Business",
+      "title": "Thousands of toys on offer from £1 at charity sale",
+      "published_at": "2026-12-05T15:16:33+08:00",
+      "summary": "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "BBC World",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "published_at": "2026-12-06T05:48:29+08:00",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}

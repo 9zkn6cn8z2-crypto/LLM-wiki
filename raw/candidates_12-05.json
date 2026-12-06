@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-05T08:30:15.739549+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Potential government shutdown could derail holiday travel",
+      "published_at": "2026-12-05T03:44:58+08:00",
+      "summary": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
+      "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Jensen Huang testimony live updates: Nvidia CEO's House transcript released",
+      "published_at": "2026-12-05T08:29:25+08:00",
+      "summary": "Follow live updates on the release of the transcript of Nvidia CEO Jensen Huang's closed-door House testimony.",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Higher Employment Makes the BOC’s Job Easier: Canada Daily",
+      "published_at": "2026-12-05T06:46:44+08:00",
+      "summary": "Plus: AI-enhanced sex dolls",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/higher-employment-makes-the-boc-s-job-easier-canada-daily"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "As Huang falters before lawmakers, Nvidia board confronts governance test - Reuters",
+      "published_at": "2026-12-05T08:23:05+08:00",
+      "summary": "As Huang falters before lawmakers, Nvidia board confronts governance test Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckFvQmhjWGpTZUlPMXBxSHNYTEVka2NsTFFKUUFrWWF6MUU2SUxQVDZWRjhZMmtpcXVPQXBDX2hxY3NVMUhBMFpHS291Y3hNVk9Zb1R6Q3p3OW5hcm96a09yYVRMenI0NDJuZ3NKWUVRRW5DWjVxZU9yeDQ1X2NRbHNNcmpCX3ItLWkzNnhjSFR0WTJCeGJqZ0htaEFEZWh6XzFyRk9wdzlMckJCT19idWIxaXFCYkdnNTg2Ml9Zaw?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "published_at": "2026-12-04T10:13:48+08:00",
+      "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+      "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+      "published_at": "2026-12-05T06:49:55+08:00",
+      "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "US Leisure Jobs Set for First Non-Recession Drop Since 1940s",
+      "published_at": "2026-12-05T02:09:15+08:00",
+      "summary": "Leisure and hospitality jobs are on track to post their first annual decline since the 1940s outside of recessions, after November saw a large drop in restaurant payrolls.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/us-leisure-jobs-set-for-first-non-recession-drop-since-1940s"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says - Reuters",
+      "published_at": "2026-12-05T07:30:01+08:00",
+      "summary": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "published_at": "2026-12-05T06:03:36+08:00",
+      "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Mozambique Targets Global Tech Giants With Digital Tax Rules",
+      "published_at": "2026-12-05T00:26:02+08:00",
+      "summary": "Mozambique plans to tax digital transactions, joining a growing number of countries seeking to boost revenue from the expanding online economy.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/mozambique-targets-global-tech-giants-with-digital-tax-rules"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "聯亞業績創高 11月營收月增11% 站上6億元",
+      "published_at": "2026-12-05T00:10:37+08:00",
+      "summary": "光通訊磊晶廠聯亞（3081）昨（4）日公告11月合併營收6.36億元，月增11.55%，年增2.02倍，首度站上6億元大關，連續11個月創新高；累計今年前11月營收48.94億元，年增148.15%，為同期新高。",
+      "url": "https://money.udn.com/money/story/11074/9920969"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "台積電鳳凰城 P5 新廠動土 蘋果、超微、博通大咖齊喊要更多產能",
+      "published_at": "2026-12-05T03:34:22+08:00",
+      "summary": "台積電（2330）舉行美國亞利桑納州Fab21 P5新廠動土典禮，蘋果董事會執行董事長庫克、超微執行長蘇姿丰、博通執行長陳福陽及高通執行長Cristiano Amon上台致詞祝賀時，異口同聲皆希望台積電能提供更多產能。",
+      "url": "https://money.udn.com/money/story/5612/9921408"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Congressman Hamadeh Welcomes TSMC’s Historic Additional $100 Billion Investment in American Manufacturing - Congressman Abe Hamadeh (.gov)",
+      "published_at": "2026-12-05T08:24:36+08:00",
+      "summary": "Congressman Hamadeh Welcomes TSMC’s Historic Additional $100 Billion Investment in American Manufacturing Congressman Abe Hamadeh (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uZXNRMU9GOUR0Zko1M2xpd3d3aVk4aTlHelN5TG5rZnA2REtPNGU0ZVZubE9BN09EYlE4RVY2cEdRdVA4LVBGWDVVQXptWXFmLUdKbnk5Q3Z6ZTFOYTFSLUpMTTJBVWRSdFpRWWdVR0RkZHFj?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "立端明年拚績增雙位數",
+      "published_at": "2026-12-04T23:32:37+08:00",
+      "summary": "工業網安廠立端（6245）昨（4）日表示，隨著AI代理（AI Agent）技術持續進步，近期駭客攻擊事件明顯大增，進而出現新的需求，加上歐盟《網路韌性法案》（CRA）上路，相關硬體換機潮商機，立端目前B╱B值（訂單出貨比）超過1.5，預估2027年營收將有高雙位數增長。",
+      "url": "https://money.udn.com/money/story/11074/9921037"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "台積電鳳凰城 P5 動土典禮 魏哲家：AI 需求帶動、產能供不應求",
+      "published_at": "2026-12-05T03:15:03+08:00",
+      "summary": "台積電（2330）於美國時間4日舉行亞利桑那州鳳凰城Fab21 P5動土典禮，董事長魏哲家在演講致詞中表示，現在產能仍供不應求，加上美國客戶需求，台積電鳳凰城廠區已經是全美國最大的投資計劃，預計累計投資金額將上看2,650億美元，後續將持續擴充產能，滿足AI時代能需求。",
+      "url": "https://money.udn.com/money/story/5612/9921403"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia CEO Had Security Clearance Until November, Lawmaker Says - Bloomberg.com",
+      "published_at": "2026-12-05T08:05:00+08:00",
+      "summary": "Nvidia CEO Had Security Clearance Until November, Lawmaker Says Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbV95bnRfaWU3dnpsUHBBWUZNYUhqRW1DeVQ2SFZqLW1KUVdrNnpYbzdwSDFGZmRwZlc3SFZjLTJIYTQwNnRrQWR4eEZtdWUxWGpDTllwc1F0U21TMW9icUZyT0pYUDUxMzZlM1pab0xrRS1CRW16V0JNWEw0NmctTGREQWZadVh2S1JrOXQxcGQ5MTFUeUhuSkduTm5LSlhRLTRFMVhuRmszN2YySFM0Z3I5dw?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "雙鴻營收／11月41.8億元、年增逾七成 單月首破40億元大關創新高",
+      "published_at": "2026-12-04T18:41:58+08:00",
+      "summary": "散熱模組大廠雙鴻（3324）4日公告11月合併營收41.86億元，月增24.1%，年增71.32%，單月營收首度衝破40億元大關，改寫歷史新高紀錄；累計前十一月合併營收345.98億元，年增69.12%，亦創下同期新高。",
+      "url": "https://money.udn.com/money/story/11074/9920904"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "外資持股台積電比率降至68%、2005年來最低 二大主要原因",
+      "published_at": "2026-12-05T02:43:14+08:00",
+      "summary": "美國晶片出口管制及全球AI股退燒，削弱外資對台積電的投資意願，外資持股比率降至約68%，是2005年以來最低。不過，看多的投資人認為，台積電獲利預估持續上修，預估本益比卻下降，外資反而可能回流。",
+      "url": "https://money.udn.com/money/story/5612/9921241"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "House releases transcript of Jensen Huang’s closed-door testimony about Nvidia scandal - NBC News",
+      "published_at": "2026-12-05T08:01:00+08:00",
+      "summary": "House releases transcript of Jensen Huang’s closed-door testimony about Nvidia scandal NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb1VTcFZ2OFhRMk9UVDhpUUpnRzc4RlFycWNSc3JldEprVHZYSUVTN2JsejJkRGJvU0VyOU1EUEJlR0ljNW9Id0tNcmJVZ0Y1WmdzNDJ3emctREx5cFdWT0xLRmFKdDJ0U195RGNLbUdfNG05NWs1UGRFd1BkU3dCQUlPejI0U1ZodXFhU0dVSWxsS3JNS0dJbi1RVXphaUwwMTl2LWdBQ3pmelpwTUhhWkt6eXcwSlZKV3VMTHJwbDVYTnc?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "信驊營收／11月21.06億元再創新高 年增1.5倍",
+      "published_at": "2026-12-04T18:32:03+08:00",
+      "summary": "伺服器遠端管理晶片（BMC）龍頭信驊（5274）4日公布11月自結營收達21.06億元，再度改寫單月歷史新高，月增3.79%、年增150.69%，主要受惠伺服器晶片出貨暢旺。",
+      "url": "https://money.udn.com/money/story/11074/9920894"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "宏匯：缺工、缺料影響 台北雙星延至 2029 完工",
+      "published_at": "2026-12-05T02:36:46+08:00",
+      "summary": "台積電大舉擴廠，營建資源排擠效應浮現，台北雙星開發案完工時程將往後延。宏匯集團董事長許崑泰昨（4）日表示，台北雙星原訂2027年底完工，惟受到缺工、缺料影響，工程恐再延後一至兩年，2029年才有機會完工。",
+      "url": "https://money.udn.com/money/story/5612/9921291"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "2 Key Takeaways From Nvidia CEO Jensen Huang's Latest All-Hands Meeting - The Motley Fool",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "summary": "2 Key Takeaways From Nvidia CEO Jensen Huang's Latest All-Hands Meeting The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXFwLUtiN0NOQ3pSX0tzWFJWQVBnR3JrcVBSUWtCY183T2xwbDlrdXZlUWdHZ2RZTGc0TzdEMTA0QWF3M2Zxb1QyMGVPQjZ4cDhlb3YtUm43cE45aVE2UGFIelhhS0N3d0xERjhLeWduYjh2NDNCMDllcFowMC1DcFVxT1o1ZzhkVUFxMTRxemExejh6WUpka2tXV1JqRmRKd3I1TDdWeFE4RndpQTRqZ0N1N2M?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "大立光11月營收月減14.8%",
+      "published_at": "2026-12-05T08:10:03+08:00",
+      "summary": "大立光（3008）公布 11 月合併營收 49.79 億元，較上（10）月成長 -14.8%，與去年同期相比為 […]",
+      "url": "https://finance.technews.tw/2026/12/05/largan-3008-202611-financial-report/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "published_at": "2026-12-05T08:14:47+08:00",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "「隨便丟就賺五倍！」記憶體爆年底拋售潮、現貨 3 週跌逾 2 成，原廠與模組廠獲利神話開始分家",
+      "published_at": "2026-12-05T08:00:14+08:00",
+      "summary": "一年來，記憶體價格狂飆，整條記憶體產業鏈幾乎都搭上了獲利列車。 如今低價庫存逐漸消耗、現貨價格開始鬆動，原廠與 […]",
+      "url": "https://finance.technews.tw/2026/12/05/memory-prices-supply-chain-profits-turning-point/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+      "published_at": "2026-12-05T08:09:30+08:00",
+      "summary": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "published_at": "2026-12-05T06:07:35+08:00",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "台積電亞利桑那州新廠動土，川普對魏哲家稱讚指全球權力與資源重返美國",
+      "published_at": "2026-12-05T07:10:57+08:00",
+      "summary": "美國總統川普與台積電董事長暨執行長魏哲家，於2026年12月4日共同出席台積電亞利桑那州鳳凰城北區第五座晶圓廠 […]",
+      "url": "https://finance.technews.tw/2026/12/05/tsmc-breaks-ground-on-new-arizona-plant/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+      "published_at": "2026-12-05T06:51:45+08:00",
+      "summary": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "published_at": "2026-12-05T05:02:42+08:00",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "AI 看世界的方式和大腦不同，「反向測試」揭露關鍵落差",
+      "published_at": "2026-12-05T00:00:52+08:00",
+      "summary": "約克大學（York University）研究團隊指出，人工智慧在處理視覺資訊時，雖然能相當準確地預測腦神經活 […]",
+      "url": "https://technews.tw/2026/12/05/ai-may-not-work-like-the-human-brain-after-all/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "published_at": "2026-12-05T02:52:15+08:00",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "華邦電 11 月營收突破 300 億元大關創新高，前 11 個月年增超過 200%",
+      "published_at": "2026-12-04T21:40:29+08:00",
+      "summary": "DRAM大廠華邦電公布11月（含新唐科技等子公司）合併營收，受惠於記憶體市況升溫及客製化記憶體、快閃記憶體出貨 […]",
+      "url": "https://finance.technews.tw/2026/12/04/winbonds-november-revenue-surpasses-nt30-billion-mark-hitting-a-new-high/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "published_at": "2026-12-05T06:04:37+08:00",
+      "summary": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Nationwide Gas Prices Fall for 29th Consecutive Week - 조선일보",
+      "published_at": "2026-12-05T08:17:23+08:00",
+      "summary": "Nationwide Gas Prices Fall for 29th Consecutive Week 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWDBlRG1qek9GRzRKQVJiVG1SRl9IZTI3QXVoblNUcUhtd0o2NjFLTm9uM1NzczZsanZDbVp5UzN5d1FLVEVLVmlab0w2Mzg1NHp6Q2dVUGlyYmFINzJpMFNnTlJTOTZxdTJiRDl4NDA1ZXVjT0MtM1lNclk1X1UwUUEtN3FncVV1?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between",
+      "published_at": "2026-12-05T08:03:34+08:00",
+      "summary": "When Warren Buffett called Brian Moynihan in 2011, the Bank of America CEO had never met him. By the next morning, Buffett had invested $5 billion, and the company's trajectory changed overnight. Moynihan reflects on what that vote of confidence meant, what Buffett was like as a long-term investo...",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/bofa-ceo-moynihan-on-dealmaking-with-warren-buffett-video"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Crude markets ignore attacks, focus on surplus - Oil & Gas Journal",
+      "published_at": "2026-12-05T07:14:59+08:00",
+      "summary": "Crude markets ignore attacks, focus on surplus Oil & Gas Journal",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUXRKYzlSLU5FaXp3cG5NWEtNLUZaUjhuTUo4U3ZQR0ZtbmF5WWxMYWtwVlZvMlZ0MThiREdXNGJXQm0xSHo2Qks4M3VXdnRTT1VRLVJEN3VHdnpSUndQNFU2ZGFTRlZZN01mNkpvVDlYMFFNcmlBZzFNcFJzelhEalhneEdyd3NSUFFUSmN0eWNqVlR1VGF1cFZMNG5qQ3B0a2xlM3RRWk16VF9iZVJBdUhWR0NHU3lE?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "From Stonks to 24/7 Trading: Masters in Business with Vlad Tenev",
+      "published_at": "2026-12-05T06:18:13+08:00",
+      "summary": "Barry speaks with Vlad Tenev, chairman and CEO of Robinhood. They discuss the initial launch of Robinhood, and the company's role in the GameStop short squeeze era, and what they learned. They also discuss Robinhood's push into 24/7 stock trading, Vlad's creation of a non-traditional earnings cal...",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/masters-in-business-with-vlad-tenev-video"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold edges higher as weaker-than-expected U.S. jobs data hits dollar, yields (GLD:NYSEARCA) - Seeking Alpha",
+      "published_at": "2026-12-05T06:40:54+08:00",
+      "summary": "Gold edges higher as weaker-than-expected U.S. jobs data hits dollar, yields (GLD:NYSEARCA) Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUsybXZZMmlWR3dZVU1wUUZDcXZoNEdETmRYOXRfRHphcEtFcE42QUdaVEl3RHR5WmxmVnNnWmtIRzhpYjkzb1J6OUl5YTlVdEc1cmtEUEJyUFA5RlFXWHR1NmNfc3FIdGJhWURGN1BkSGw5UmJmX0V2TGNfa0Joc1BQQlhua3A5ZjFlVGQzMGlUcmpfNFIwVzVlZjBxTElUQVN4YzdnQVAzZzFSREtEOQ?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Hungary’s Outlook Raised at Fitch, Completing Ratings Hat-Trick",
+      "published_at": "2026-12-05T06:15:57+08:00",
+      "summary": "Hungary had its sovereign debt outlook raised to stable from negative at Fitch Ratings as Prime Minister Peter Magyar’s plan to cut the budget deficit and eventually adopt the euro brightened prospects for the eastern European Union nation.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/hungary-s-outlook-raised-at-fitch-completing-ratings-hat-trick"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Clogged and considered broken, a simple filter turned out to be one of the most efficient crude oil separators ever tested - Energies Media",
+      "published_at": "2026-12-05T06:40:10+08:00",
+      "summary": "Clogged and considered broken, a simple filter turned out to be one of the most efficient crude oil separators ever tested Energies Media",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mbEFYLU9pbVRTMFk5MnNpekk3MEwxM3pKYTRQeVNiS1Z1UXNRcFYtMlNIOWZpUUJBS0VtMmJHdHpVYWhmcElvU0F1WG5WZ0RDemJabmlGMng2cnl6cWZCYzg2bDc1RnoxNkF4bmJXREM?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Buffett's Legacy, Consumer Myths, Overnight Trading",
+      "published_at": "2026-12-05T05:57:34+08:00",
+      "summary": "Bloomberg Money takes the pulse of your financial life, powered by the reporting of our global newsroom. Today's guests: PensionBee CEO Romi Savova and Mastercard Economics Institute Chief Economist Michelle Meyer. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-money-12-4-2026-video"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Weekly Oil Forecast: Brent Nears $90 as WTI Slides Toward $80 - FXEmpire",
+      "published_at": "2026-12-05T06:38:21+08:00",
+      "summary": "Weekly Oil Forecast: Brent Nears $90 as WTI Slides Toward $80 FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS21LN3l5c0p3R1IxazhyR21iUEpHbm8yQUNKUC1fM3V3YnJUYjR6SGxWc2o3d2JwOWR5SDRIU1ExS21yc0N0ZVRiWXFXZ0hrUEV3VWEzOGNydm9WTXJORmt0ZjNlX2lsRE11N2VmR1k5MVlpWGZmTG9Kc1FmdjVCWl9rb05Cbkd2dksybkpfaDRtb1RQYXc4ZmJrV1BYV1NDQUk5ZXBMZ05zSG1LdlE?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Bitcoin faces a race against time to prepare for quantum threat",
+      "published_at": "2026-12-05T05:28:07+08:00",
+      "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Protests outside Ronald Reagan presidential library as Trump arrives for speech in California – US politics live",
+      "published_at": "2026-12-05T08:12:55+08:00",
+      "summary": "Protesters built a middle finger sign on hillside near library while others gathered outside venue as president is set to speak Huang Senate hearing exposes Republicans’ growing rift with Trump Democratic voters on Schumer’s re-election as Senate majority leader: ‘We feel so betrayed’ Sign up for...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "US F-16 fighter jet crashes near strait of Hormuz, US official says",
+      "published_at": "2026-12-05T08:11:40+08:00",
+      "summary": "Cause of crash unknown, after pilot rescued by US drone boat after flying near the waterway A US F-16 fighter jet crashed near the strait of Hormuz on Friday and the pilot was rescued by a US drone boat, a US official said Friday. The incident was first reported by the Wall Street Journal , which...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Reform mayor Luke Campbell quits party citing ‘relentless press intrusion’",
+      "published_at": "2026-12-05T08:11:21+08:00",
+      "summary": "Hull and East Yorkshire mayor says working as an independent is best way to serve region amid ‘constant’ efforts to undermine party The mayor of Hull and East Yorkshire, Luke Campbell, has quit Reform UK due to “relentless press intrusion” and “constant attacks” aimed at “undermining” the party....",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/05/reform-mayor-luke-campbell-quits-party-citing-relentless-press-intrusion"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling",
+      "published_at": "2026-12-05T07:51:28+08:00",
+      "summary": "US president makes remarks on ‘greatest legends’ at groundbreaking ceremony for Arizona semiconductor plant Donald Trump on Friday praised tech CEOs as “visionaries” at a groundbreaking ceremony for a semiconductor factory in Arizona just one day after Nvidia’s chief faced a fierce public castiga...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
+      "published_at": "2026-12-05T07:38:44+08:00",
+      "summary": "Pensions will increase for more than 100,000 former miners, marking the end of a ‘historic injustice’ Thousands of former miners will receive higher pensions after the government agreed to release £1.2bn to their scheme, marking the end of a “historic injustice” after decades of campaigning. The...",
+      "url": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Person shot by ICE officer in Texas amid scrutiny of immigration enforcement",
+      "published_at": "2026-12-05T07:19:36+08:00",
+      "summary": "Shooting is latest in series of incidents involving federal immigration officials since Trump returned to office A federal immigration officer shot someone on Friday afternoon in Texas, the San Antonio police department and the city’s mayor announced. Friday’s shooting is only the latest by an Im...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Trump vows to intervene in removal of John Wayne’s name from Orange county airport",
+      "published_at": "2026-12-05T07:06:21+08:00",
+      "summary": "Actor’s brash politics and racist views clashed with a more diverse region, but removal has galvanized Republicans in resistance Donald Trump has vowed to intervene in Orange county’s decision this week to strip the name “John Wayne” from its airport because of the actor’s history of racist remar...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Burnham delays water industry bill after demanding route to public ownership",
+      "published_at": "2026-12-05T03:37:56+08:00",
+      "summary": "Exclusive: PM demands more radical version of legislation that will reshape regulation in England and Wales and make it easier to take control of failing firms Ministers have delayed a long-awaited bill to reshape the water industry after Andy Burnham demanded a more radical rewrite to pave the w...",
+      "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "‘Bursting with pride’: Dublin buzzes for Jonathan Anderson’s Dior show",
+      "published_at": "2026-12-05T03:14:04+08:00",
+      "summary": "Creative director uses distinctly Irish beetled linen and Donegal tweed at brand’s first ever show in Ireland On Duke Street in the heart of Dublin, a Dior billboard announcing the brand’s first ever fashion show in Ireland has become the hottest selfie-spot in town. As Trinity College’s Old Libr...",
+      "url": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
+      "published_at": "2026-12-05T02:49:14+08:00",
+      "summary": "British and French leaders vehemently deny the existence of purported leaked phone call seized upon by the Kremlin Andy Burnham and Emmanuel Macron have issued a joint rebuke to Russia over its “crude attempt at disinformation” after the Kremlin threatened retaliation over a supposed leaked phone...",
+      "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot"
+    }
+  ]
+}
