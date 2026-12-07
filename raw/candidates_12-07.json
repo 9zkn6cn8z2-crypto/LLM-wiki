@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-07T08:30:18.451288+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "NSA is weighing restrictions on AI-powered cryptography work",
+      "published_at": "2026-12-07T06:50:16+08:00",
+      "summary": "Alphabet's Google, ​OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA, Reuters reported.",
+      "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "UK Salaries Rise at Slowest Pace in Six Months, Recruiters Say",
+      "published_at": "2026-12-07T08:01:00+08:00",
+      "summary": "British employers are offering smaller pay rises to new hires, according to a survey watched by Bank of England officials due to vote on interest rates in less than two weeks.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/uk-salaries-rise-at-slowest-pace-in-six-months-recruiters-say"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "India supertanker among vessels attacked off UAE over the weekend - Reuters",
+      "published_at": "2026-12-07T08:18:24+08:00",
+      "summary": "India supertanker among vessels attacked off UAE over the weekend Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONjdlTHo4X3JFLU5yN1VpaHUzNjJhWWxGbmhWTDZBeXVtUE5kWXNnSkVXeFFGcC1mMS1YLUFXa2EzdnFSMThQN2l5ZzFkOUtYWE9sOHFudmF6VjJsY1JXa3REMDFWb2NERjZuNmVkY3hieGxaN2xmWEdSclFLekxhekxWT3JJVElVNFg2dDRHSHlvSHB2ck84cEVDaEdSa2FpUTloU3gwNW8tNF80cVE?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "I’ve studied over 200 kids—these 6 parenting habits add to school stress: 'Good intentions can turn into pressure'",
+      "published_at": "2026-12-07T05:51:06+08:00",
+      "summary": "\"Your child spends all day being evaluated. Home shouldn't feel like another place they have to perform,\" says parenting coach Reem Raouda.",
+      "url": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Australia Set to Pause World’s Most Aggressive Rate-Hiking Cycle",
+      "published_at": "2026-12-07T04:00:00+08:00",
+      "summary": "Australia’s central bank is poised to take a breather from the developed world’s most aggressive policy tightening campaign, keeping up its struggle against inflation while staying alert to a worsening economic backdrop.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/australia-set-to-pause-world-s-most-aggressive-rate-hiking-cycle"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "No rest worries, Wake Forest embraces CFP as 'biggest moment in history' - Reuters",
+      "published_at": "2026-12-07T08:13:44+08:00",
+      "summary": "No rest worries, Wake Forest embraces CFP as 'biggest moment in history' Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZi1COVIxYUN6VnQ4bDNuT2Q4OS1RTktXb3hRcVpURHdraTlHQ29kNGQyRTZ4WEJ2Q0hwTFE4YTg5akZadl9jRWhhaktZaHpWb1BJVVdKMUJka1RiLWFsMEpLaFdnV2lYMnpyT1BJUF85M2lYQ0dVb1ppbTNEZlpCOXpWOF9wdjdtZXFuUl9KN284alBvcjZzem4tc0c3YVFSTnVEU0JQWnBobkVuWUhhSg?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Israel's Eisenkot says he has formed a new government for parliament approval",
+      "published_at": "2026-12-07T05:19:11+08:00",
+      "summary": "Eisenkot's language suggested the new government would rely in part on the outside support of Arab-led parties, a risky move after three years of wars.",
+      "url": "https://www.cnbc.com/2026/12/06/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "ECB’s Moulin Says December Rate Hike ‘Probably Necessary’",
+      "published_at": "2026-12-07T03:09:48+08:00",
+      "summary": "The European Central Bank will probably need to raise the policy rate at its December meeting but will continue to take a measured response to inflation that could decline quickly, Governing Council member Emmanuel Moulin said.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/ecb-s-moulin-says-december-rate-hike-probably-necessary"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Taiwan expects even greater Chinese pressure in Xi Jinping's fourth term - Reuters",
+      "published_at": "2026-12-07T08:09:20+08:00",
+      "summary": "Taiwan expects even greater Chinese pressure in Xi Jinping's fourth term Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWHpmTnI1ZUl3SmVJRFZtSjlKWHVjd0t6M2JLRFlWVUNxTGVGb1VJVDhoMGxRZ0I4VGhPWmFRV3NPYmJZMkVWSzV4RjB3dkhpbGd6Nk96N25vNjVJdlQ2WDc5QV9IWmJLakE0X3ZLMWx2MktteEpWS3JVdXlBamN0S2lPQ0lUNnNTcTdOUUhaRE1TbU5fTGt2bWx4Q2xIZmY0aDhCeEdOOEV3N3FvWmo0cUtQTVEyaUU?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "U.S. F-16 went down in the Middle East after ‘incorrect targeting’ by another American aircraft, military says",
+      "published_at": "2026-12-07T05:12:27+08:00",
+      "summary": "Chief Pentagon spokesman Sean Parnell said in a social media post that the Pentagon would no longer use the term \"friendly fire.\"",
+      "url": "https://www.cnbc.com/2026/12/06/us-military-f-16-middle-east-friendly-fire.html"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "杭特出貨成長動能延續",
+      "published_at": "2026-12-07T01:11:46+08:00",
+      "summary": "安控廠杭特（3297）表示，公司近年加大產品研發力道，依照目前訂單表現，看好新客戶及出貨品項持續增長，明年營運可望延續成長動能。",
+      "url": "https://money.udn.com/money/story/11074/9923610"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "輝達重查出貨、交易新制上路 法人：台股力守4萬點",
+      "published_at": "2026-12-07T08:12:25+08:00",
+      "summary": "美股期指翻揚，台股今天開盤，包括美股延長交易及台股零股交易等新制將上路，上週輝達遞延季報且重估台灣特定供應鏈出貨，以及台...",
+      "url": "https://money.udn.com/money/story/5612/9924143"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "‘Good corporate citizen’: Blanche says Nvidia not targeted by probes - MS NOW",
+      "published_at": "2026-12-07T08:26:58+08:00",
+      "summary": "‘Good corporate citizen’: Blanche says Nvidia not targeted by probes MS NOW",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NdFdiTXdFbGZXQzdSek9vZ3F2RV9CSUdNQTF1RHZTNkNOWmJBbTlHbk5IRHpBSzFLWG85Qk1fNXotakVfQW9JS0U4Vl9WZkoyNEwzWkllWWxQeVNwV1NjYk9wc2FYZjFUeWVBdjNR?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "捷創拚績增二位數",
+      "published_at": "2026-12-07T01:11:37+08:00",
+      "summary": "半導體測試設備工程技術服務商捷創科技（7810）受惠AI需求帶動原廠裝機與維修服務強勁成長，加上自有產品組合優化，今年前三季營收、獲利均已超越去年全年，預期明年業績可望維持二位數成長。",
+      "url": "https://money.udn.com/money/story/11074/9923609"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "蘋果攻光通訊有望帶動 CPO 快速崛起 鴻海將成大贏家",
+      "published_at": "2026-12-07T02:53:39+08:00",
+      "summary": "蘋果光通訊大進擊，近期公開招募相關人才，涵蓋矽光子、光學I／O及先進光學封裝等領域，要組建自有光通訊團隊。業界看好，蘋果加入後，可望帶動共同封裝光學（CPO）快速崛起，鴻海是蘋果AI伺服器供應商，也是輝達CPO交換器組裝廠，成為大贏家。",
+      "url": "https://money.udn.com/money/story/5612/9923826"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Wild moment Nvidia CEO Jensen Huang grilled by horror movie icon - News24",
+      "published_at": "2026-12-07T08:11:15+08:00",
+      "summary": "Wild moment Nvidia CEO Jensen Huang grilled by horror movie icon News24",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPNEMwLV95MVV3WWpRNGtHdFVCUEZFYWZYWmN4SUdyTjNFLW9sRDlpb3ZkYW1JbkxYZDM3TnBsNUVGbnFPZWpUMl9UOGZPOWhfQklsQTU2UzZ2aDZVOWlZUXpzUXdlSXdPVzFFVHZ4dVRiZHQwTXlfWG5PUTc5UXNWYVE2TC1nalZhVGlhNW95c3FUYkhVd2ZCNENnVWRuVDZFNmlBRGZYSmFrb2YzOEVLbHpjbDRNSWRGUldPUUppLTJuVGlxMHVGdm1Dd2ZxWG5TQU9QN0IyUjU0UzRGWmNtT2diMU9WRy1fSkp3bUUwdzgzbjJvRWUtSlBtSF80cGtXaWJLOGM3TVZOZVAyYnEwNjduZWRNbmlDdnBkb1V3eFpLNldJWUxwVkpqVmJFMU9sWXYxbmdLV0gyRDQ2Qlow0gHEAkFVX3lxTE5PSFNoVVBXN0VOb3c0VUdXODZGcmQydDB2WUxjclF5Yng4UGhJb01SVHh6SERlRm9GMC1sWVd4ZXJfS2htbXVPUXZib2V6WnlCOGc3SDNyM2hycXFnUXBvYkF3QkFWa0xwYm42eUF3MDNqRlVKSDJqUWNSamRta1puelVjRC1RdVNZZTNTR0ZSSm9SOGZmSXpNMGpkb1dTdFlJSzF3MGxBdi1GUHBIQ1BlMFVsODk3aXF5emJCMEl5Vi1yNlJ5b1RvMjZoRXpCeEpfTHltWnNwZHd3LUtSQXQ5c2N1VjFQeW9SandfTDljMTVoMldOSUdUYjhXNXRwbHkzRHVWSTMxNmRYblFyRTh4ekVuZTBCekkyeVd4emFHQnFRcW9rWmk2MmppUjQ4TFlnYzNrMXVuRFpQLXdhWW9zUnRfOA?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "竹陞今年營收篤定創高",
+      "published_at": "2026-12-07T01:11:36+08:00",
+      "summary": "竹陞科技（6739）受惠半導體代工晶圓廠及記憶體廠產線升級與資本支出持續投入，11月合併營收1.65億元，續創單月歷史新高，月增3.1%，年增94.1%，連續30個月業績正成長；前11月合併營收14.12億元，年96.8%，除刷新同期新高，也超越去年全年8.06億元的史上新高紀錄，今年業績篤定寫新猷。",
+      "url": "https://money.udn.com/money/story/11074/9923608"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "蘋果攻光通訊 廣宇扮奇兵 營收將迎來爆發",
+      "published_at": "2026-12-07T02:46:54+08:00",
+      "summary": "蘋果揮軍光通訊，鴻海成為大贏家，集團旗下線束廠廣宇近期也在光通訊領域有斬獲，助攻蘋果發展光通訊。",
+      "url": "https://money.udn.com/money/story/5612/9923843"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia scandal gets CLOSER to Trump | The Briefing with Jen Psaki Weekly Highlights - Modern Ghana",
+      "published_at": "2026-12-07T08:10:00+08:00",
+      "summary": "Nvidia scandal gets CLOSER to Trump | The Briefing with Jen Psaki Weekly Highlights Modern Ghana",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FcE5ZUEdhLXF2NnQ3RGl5TDN4OTVRYjdzaU9JN3BLUllMR0xzZnBxaHp5dnA5cVhIV2RUTTVYajNRUDBYSnpZdE5wSldhOWVub09JWndPWXdwMEIwRElF0gFcQVVfeXFMTWxlazNTTlpHNUctRU9OMDZEM3hsSkdRLXhyYm1OQ3VCT0t3ZnlJdlBBR2ZzellPQjdKX1N3WTVsVnN6ZWtiR0pxX1ZRRlUxLVlBT3FOeWNmT3lfcFI?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "第一類接觸／茂達兩大產品線持續推進 營運挑戰再創高",
+      "published_at": "2026-12-07T01:10:49+08:00",
+      "summary": "IC設計廠茂達（6138）去年賺逾一個股本，今年前三季每股純益已達11.32元，針對未來成長動能，副董事長暨執行長王志信提到，在風扇馬達驅動IC與電源管理IC方面，都有新產品持續進行。法人推估茂達今年業績可續創新高。",
+      "url": "https://money.udn.com/money/story/11074/9923663"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "資安硬體升級潮來勢洶洶 華邦、晶心科打造加密天羅地網",
+      "published_at": "2026-12-07T02:44:24+08:00",
+      "summary": "全球科技巨頭聯手呼籲加速導入「後量子密碼學」（PQC），業界預期將掀起比2000年「千禧蟲」更大規模資安硬體升級潮，半導體廠華邦、晶心科等分頭從記憶體、處理器及晶片身分認證切入，打造後量子加密「天羅地網」。",
+      "url": "https://money.udn.com/money/story/5612/9923838"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus - Investing.com",
+      "published_at": "2026-12-07T08:00:59+08:00",
+      "summary": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeXNiT21lbjNhdnRtQ0dleXNCaWhrUG5LbHJSc1dyaXRvOHFDdFBSRkQ3NVl1V2JWZjRtdU5NaFhGV3hBa25FdXN6WUFsSTBoTjRXa0JaWkJwN05YNHdTTUkxd1hPSGxveUxhcFc4dWRGYjUtOUR2ZHFDbDZ6UTlZUzBlc1Vwdi1DUGRWM0VoZ1VqblptN0NVSGRQVGhMQjBiSUtSektfQ2wwQ3B6ZFFweGlBeGlvVkR3WkVNcjc2eTdmUQ?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "AI 旺、全球晶片設備銷售額破紀錄；台灣續超韓國",
+      "published_at": "2026-12-07T08:25:49+08:00",
+      "summary": "AI 相關需求加持，上季（Q3）全球半導體（晶片）製造設備銷售額續增、持續刷新歷史新高紀錄。其中，中國連 14 […]",
+      "url": "https://technews.tw/2026/12/07/seaj-reports-third-quarter-2026-worldwide-semiconductor-equipment-figures/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+      "published_at": "2026-12-07T04:23:06+08:00",
+      "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
+      "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "published_at": "2026-12-07T05:42:49+08:00",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "年紀愈大，大腦夜間清除廢物的能力可能愈差",
+      "published_at": "2026-12-07T08:20:56+08:00",
+      "summary": "睡眠不只能讓身體休息，也是大腦進行日常保養的重要時間。大腦在白天活動會產生代謝廢物，過去研究發現，睡眠期間大腦 […]",
+      "url": "https://technews.tw/2026/12/07/aging-brains-may-become-less-efficient-at-clearing-waste-during-sleep/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+      "published_at": "2026-12-06T22:19:33+08:00",
+      "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
+      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "published_at": "2026-12-07T05:03:40+08:00",
+      "summary": "This was probably inevitable.",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "美司法部稱無黃仁勳罪證 輝達、台積永續合約嗨",
+      "published_at": "2026-12-07T08:15:13+08:00",
+      "summary": "美國司法部長布蘭奇（Todd Blanche）透露，截至目前為止，司法部完全沒有證據顯示輝達（Nvidia）或 […]",
+      "url": "https://technews.tw/2026/12/07/attorney-general-todd-blanche-says-hes-seen-no-evidence-nvidias-jensen-huang-has-been-offered-pardon/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "published_at": "2026-12-06T18:24:14+08:00",
+      "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+      "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "published_at": "2026-12-07T04:29:22+08:00",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "Google 前首席科學家 Jeff Dean 創辦 Discovery Loop，種子輪募得 12 億美元押注自動化研究",
+      "published_at": "2026-12-07T08:10:38+08:00",
+      "summary": "Google 前首席科學家傑夫·迪恩（Jeff Dean）今年 8 月離開 Google 後創辦新創 Disc […]",
+      "url": "https://finance.technews.tw/2026/12/07/jeff-deans-discovery-loop-raises-a-1-2b-seed-to-automate-research/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+      "published_at": "2026-12-06T14:00:01+08:00",
+      "summary": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
+      "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "published_at": "2026-12-07T00:32:36+08:00",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Iran’s Crude Cash Hits a Wall This Month. “Zero Oil Income” Is a Stretch - Energy News Beat",
+      "published_at": "2026-12-07T08:27:20+08:00",
+      "summary": "Iran’s Crude Cash Hits a Wall This Month. “Zero Oil Income” Is a Stretch Energy News Beat",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHJtZC1WN2dXbGVNeVViQ3hZeWI4UjlrX1k1djFnUWZhRzhJYmNxdUpnMHk2elQ1SDl2dTcxLUdvZ1dxanNyY3I0UW10b21jX3NTNjdsc3A1Z1dOVlZhd3pGYk9GVmhycnJhU05tRnlza3NZSms5VzhSS2ZhWndfRFNNX1paSkFuaDFRRGU5clczaTdMY0Z0U1dncXhIbWhvaXk3RHBGVVA?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Monex Group CEO on Opportunities in Crypto, AI",
+      "published_at": "2026-12-07T07:41:11+08:00",
+      "summary": "Monex Group CEO Yuko Seimei says the company is leveraging AI-powered trading tools and integrating AI into its brokerage services, while pursuing growth opportunities in digital assets. Seimei spoke with Bloomberg News' Ryo Horiuchi on the sidelines of Bloomberg Invest Tokyo. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-06/monex-group-ceo-on-opportunities-in-crypto-ai-video"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Gold Climbs as Traders Assess Fed’s Appetite for Rate Hikes",
+      "published_at": "2026-12-07T07:32:20+08:00",
+      "summary": "Gold rose for a fourth day as investors tracked the Federal Reserve’s appetite for interest-rate hikes ahead of the central bank’s final meeting of the year.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Abu Dhabi energy giant well placed to boost crude oil supply to Singapore: Acting chief - The Straits Times",
+      "published_at": "2026-12-07T08:00:00+08:00",
+      "summary": "Abu Dhabi energy giant well placed to boost crude oil supply to Singapore: Acting chief The Straits Times",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUWpCdGNZOWYxTzFWOXhTSEU2aVpCOTZLNkM5WXFZMG50TlZrN1FMNjQ4Nmh1YWpvRnFDWjhDTDhPSGxKdnZyckJLNXR1QVJhSHNaN1NlTFFnS2l0azdmd2xfR1FYbHlmVk5pSjVmM3VMdGVMTHh4a01fdjJYSVZ5cGUzMUh2SHdxSDBiU2tsRTBzbWJBUTNnUHZrazlWb05WdEJNQmJka1dMOEtDcjBzcEtSbURqV0NIeXEyVVlrbnp2eVpQZ28wT3N3?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
+      "published_at": "2026-12-07T07:07:48+08:00",
+      "summary": "Electric vehicle sales in Thailand are getting a boost as consumers look to upgrade or trade in their combustion engine models ahead of tax changes coming into effect early next year.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Houthis attack Riyadh landmark Faisaliah Tower and power plant on Farasan Island - www.tmgm.com",
+      "published_at": "2026-12-07T07:50:43+08:00",
+      "summary": "Houthis attack Riyadh landmark Faisaliah Tower and power plant on Farasan Island www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZTBQQmJuc25oWTRwZ1Ztb1laRGFTNk1BblR0NHNWbTlGV0dlUXVzekVpOEI0SHcyUF9aLVI0eFRsck1QMENuRXE5S1BNYXNfTlJPZExhV0Z3TzVtZmZzWG5tSFhYS0JVRWxBc2sxejBlN2pBZkgwS3k2QVo0RC1qRDlGa3MzVWJWNVhPSkRTaUJZZ2h5YkFhMUxWd0VrVFcteTBQeW9kUTdiajNTRTF1SXlmSFlQRTEzWEItQmEzc1FYNWI4QzVRSmpwMGVyeDRWZHNGRHlLR0RKWlNHekZF?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise",
+      "published_at": "2026-12-07T05:03:31+08:00",
+      "summary": "The strike on Riyadh's Faisaliah Tower came a day after the Houthis threatened to hit it and the headquarters of state-owned oil giant Aramco.",
+      "url": "https://www.cnbc.com/2026/12/06/drone-strikes-riyadh-faisaliah-tower.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 7",
+      "published_at": "2026-12-07T07:03:02+08:00",
+      "summary": "Oil steadied after a two-day decline as continued hostilities in the Middle East raised concerns about an escalation that could disrupt supplies.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gradual recovery seen for oil and gas sector - KLSE Screener",
+      "published_at": "2026-12-07T07:46:32+08:00",
+      "summary": "Gradual recovery seen for oil and gas sector KLSE Screener",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0Zqay1qRlJ0LUtsV3Z2dERxUG5Fc1h6WDM1Z25FXzgzNG5FQ2dTUDNkN2NTd0ZpUGY5OFM1QXFiRFFXZWs5TUgzQi1NRld4T3ZuUnBFcnlBdnItQ3RlMWJ4cEMtMUJMQ3Q3LTIxbklGUzVVVXNLV0lXTS1ZMHFCdkg2c2lheTBldnpQT3dpaHAzUGZaZV9xNFNB?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Hedge Funds Turn Bearish on Aussie for First Time Since 2025",
+      "published_at": "2026-12-07T07:02:29+08:00",
+      "summary": "Hedge funds have turned bearish on the Australian dollar for the first time in a year as concerns over the artificial-intelligence trade and expectations for interest-rate cuts threaten to deepen the currency’s decline.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-turn-bearish-on-aussie-for-first-time-since-2025"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "NSW man with possible Ebola to be transported to biocontainment facility for testing",
+      "published_at": "2026-12-07T07:53:31+08:00",
+      "summary": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email , free app or daily news podcast A New South Wales man with a possible Ebola infection will undergo testing at a biocontainment facility in Sydney a...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
+      "published_at": "2026-12-07T07:44:08+08:00",
+      "summary": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email , free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst t...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+      "published_at": "2026-12-07T07:24:58+08:00",
+      "summary": "Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025 The US military said on Sunday it blew up a boat accused of smuggling drugs in the Caribbean Sea, killing two people as the Trump administration wages a campaign against suspected drug traff...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+      "published_at": "2026-12-07T07:12:36+08:00",
+      "summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft. US Central Command (Centcom) said on social m...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
+      "published_at": "2026-12-07T07:04:10+08:00",
+      "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister The American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a statement : “Earlier today, Gadi Eisenkot took the next st...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "I See Buildings Fall Like Lightning named best British independent film",
+      "published_at": "2026-12-07T06:57:41+08:00",
+      "summary": "Winning film takes home five prizes at British independent film awards as top contender Elsinore and its star, Andrew Scott, miss out The social realist drama I See Buildings Fall Like Lightning has been named the best British independent film of the year, in a ceremony that snubbed the top conte...",
+      "url": "https://www.theguardian.com/film/2026/dec/06/i-see-buildings-fall-like-lightning-named-best-british-independent-film"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis",
+      "published_at": "2026-12-07T06:30:06+08:00",
+      "summary": "Exclusive: Practice to be key performance measure for first time in England and failing hospital bosses will face sack Hospitals with the worst levels of corridor care are to be named and shamed in league tables and failing NHS bosses sacked under radical plans to end the practice, as a Guardian...",
+      "url": "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
+      "published_at": "2026-12-07T06:00:09+08:00",
+      "summary": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians Gaza documentary NAZA to stream on the Guardian for free on 7 December • NAZA is in cinemas worldwide and will screen for free on the Guardian’s website at 2pm on 7 December . Si...",
+      "url": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "UK’s online creators risk losing audience trust by flouting ad rules, report warns",
+      "published_at": "2026-12-07T06:00:07+08:00",
+      "summary": "Exclusive: While 2026 was a bumper year for influencer profits, impact of AI and online harassment has taken a toll Online creators risk losing their audiences’ trust by flouting advertising rules despite 2026 being a bumper year for them, according to a report. The Downing Street reception row a...",
+      "url": "https://www.theguardian.com/media/2026/dec/06/online-creators-risk-losing-audience-trust-by-flouting-ad-rules-report-warns"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour",
+      "published_at": "2026-12-07T06:00:06+08:00",
+      "summary": "Exclusive: EU minister to say Badenoch’s plan could undermine Good Friday agreement as MPs vote on EU deal Kemi Badenoch risks undermining the Good Friday agreement with her plan to withdraw from the European convention on human rights (ECHR), the EU relations minister will say on Monday, as Labo...",
+      "url": "https://www.theguardian.com/world/2026/dec/06/tories-eu-european-convention-on-human-rights-labour"
+    }
+  ]
+}

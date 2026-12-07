@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-07 全球金融市場日報 — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css">
+  <link rel="stylesheet" href="../../assets/slides.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ 第 1 頁｜封面與今日定調 ═══ -->
+      <section class="title-slide bg-overlay"
+               data-background-image="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80"
+               data-background-color="#0b1120"
+               data-background-opacity="0.35">
+        <h1>2026-12-07 全球金融市場日報</h1>
+        <p class="subtitle">美 NSA 研擬安全許可與「優先檢視權」管制 AI 密碼研究（Google／Anthropic／OpenAI 已先後暫停，美中僅差 90 天）× 司法部長 Blanche 定調「尚無黃仁勳或輝達犯罪證據」緩解美股期指賣壓 × 輝達重查台灣出貨撞上美股 23/5 夜盤（10:00）暨台股零股 09:00 同步新制，法人估台股力守 4 萬點（40,000–43,000）× SEAJ Q3 全球晶片設備銷售額飆 45% 至 $488.4 億連三創高、台灣 $114.3 億連兩季超車韓國 × 蘋果招募 20 年資歷團隊攻光通訊與 CPO 接替 Baltra（N3E／$300 億），鴻海（2317）／FII 擁 65%–70% 交換器價值量成大贏家 × 胡塞無人機襲擊沙國利雅德地標並威脅 Aramco、美軍累計癱瘓 7 船／攔截 166 船 × 以色列艾森科特壓線組閣 7 日內國會表決終結納坦雅胡時代盲盒</p>
+        <p class="meta" style="margin-top:1.2em">依據筆記：notes/12-07-daily-report.md ｜ 嚴格 100% 萃取自 wiki/ 今日 7 篇新條目</p>
+        <aside class="notes">今日（12/07）週一開盤迎來多重系統性對撞：華府一方面由 NSA 研擬 1990 年代以來最嚴格 AI 密碼學管制（三大實驗室已凍結研究），另一方面美司法部長 Blanche 公開替輝達「良好企業公民」背書緩解刑事恐慌；產業面有 Q3 全球晶片設備 $488.4 億創高與蘋果／鴻海 CPO 生態催化，對沖台股 4 萬點保衛戰與 10:00 美股 23/5 夜盤波動；中東則呈現「胡塞擊中利雅德」與「艾森科特組閣終結納坦雅胡」的雙向拉鋸。</aside>
+      </section>
+
+      <!-- ═══ 第 2 頁｜宏觀定價：NSA 研擬 AI 密碼學國安管制 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀政策｜NSA 研擬安全許可與「優先檢視權」管制 AI 密碼研究，美中 90 天落差倒逼 2027 H1 遷移 PQC</h2>
+        <ul>
+          <li>
+            <strong>NSA 擬祭 1990 年代「加密戰爭」以來最嚴限制，三大實驗室已實質凍結</strong>：路透揭露 NSA 研擬要求 AI 密碼研究人員持美國政府 <strong>安全許可</strong>（衝擊外籍人才）、限制商用 AI 搜尋弱點及要求對突破具 <strong>「優先檢視權（First Look）」</strong>；應 NSA 要求，<strong>Anthropic 自 10 月（耗費近 2 個月）、Google 自 11 月</strong>、OpenAI 亦已暫停研究。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html" target="_blank" rel="noopener">[CNBC / Reuters]</a> <a href="../../wiki/nsa-ai-cryptography-restrictions-google-openai-anthropic-2026-12-07.html">[Wiki]</a> <a href="../../wiki/ai-cryptography-flaws-openai-anthropic-pqc-2027-2026-12-06.html">[PQC 遷移 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>美中 AI 僅落後 90 天之戰略焦慮＋12/09 雙央行升息底線</strong>：內部評估中國 AI 僅落後 <strong>90 天</strong>，OpenAI／Anthropic 警告「放慢正當研究無法阻止對手」；同時 12/09 Fed（4.00%–4.25%）與 BoC（2.75%）仍料同步升息 25 bps。
+            <span class="supplement">🔗 來源：<a href="../../wiki/nsa-ai-cryptography-restrictions-google-openai-anthropic-2026-12-07.html">[Wiki]</a> <a href="../../wiki/fed-boc-year-end-rate-hikes-fomc-2026-12-06.html">[12/09 美加升息 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 1: NSA AI 密碼研究管制與三大實驗室凍結時間線 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="NSA 擬議 AI 密碼學管制與三大實驗室暫停時間線">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">華府「盾牌 vs 利劍」政策衝撞：美企密碼研究凍結 vs 2027 H1 強制遷移 PQC</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">三大美企實驗室實質暫停</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">Anthropic 10月 ｜ Google 11月</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">OpenAI 同應 NSA 要求暫停突破</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">中國 AI 估僅落後美國約 90 天</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">NSA 擬議三大國安限制</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">安全許可 ＋ First Look</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">恐限美籍人員參與核心研究</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">引發 1990 年代來最大管制爭議</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="618" y="70" fill="#6ee7b7" font-size="15" font-weight="700">市場資金與升級傳導</text>
+          <text x="618" y="98" fill="#fde047" font-size="15.5" font-weight="700">BTC 破 $4.1 萬（月腰斬）</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">九巨頭提前 2027 H1 遷 PQC</text>
+          <text x="618" y="148" fill="#6ee7b7" font-size="13.5">台灣資安／加密硬體長線受惠</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜台股量化影響估算］</strong>揭開 12/06 聯合聲明幕後張力：NSA 擬將密碼突破納入情報優先檢視，反而倒逼企業加速硬體加密升級，強化台灣網安／PQC 加密晶片概念股中期營收能見度 +2%–4%，同時持續對高槓桿加密關聯鏈造成估值折價。
+        </div>
+        <aside class="notes">這則報導補上了 12/06 聲明的政策背景：Anthropic 從 10 月、Google 從 11 月就已被 NSA 要求暫停 AI 密碼學研究，美中差距據估僅 90 天，促使實驗室公開反彈並把九大巨頭的 PQC 遷移時程壓縮到 2027 上半年。</aside>
+      </section>
+
+      <!-- ═══ 第 3 頁｜宏觀與大宗商品：胡塞襲擊利雅德地標＋美軍海上封鎖＋杜哈外交新構想 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>二、匯市與大宗避險｜胡塞襲擊沙國首都利雅德地標並威脅 Aramco，美軍累計癱瘓 7 船／攔截 166 船</h2>
+        <ul>
+          <li>
+            <strong>葉門胡塞無人機擊中利雅德法伊薩利亞塔，前日剛點名威脅 Aramco 總部</strong>：12/06 襲擊報復沙國空襲沙那（有限損害、無傷亡）；美軍同日於阿曼灣癱瘓違規油輪 <strong>M/T Fogas</strong>，自 7 月來累計 <strong>癱瘓 7 船、改道攔截 166 船</strong> 並兩度擊毀荷姆茲佈雷無人艇。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/06/drone-strikes-riyadh-faisaliah-tower.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/houthis-strike-riyadh-faisaliah-tower-oil-hormuz-2026-12-07.html">[Wiki]</a> <a href="../../wiki/hormuz-five-oil-tankers-fire-irgc-energy-risk-2026-12-06.html">[荷姆茲 5 油輪 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>低 SPR（2.705 億桶）撞上杜哈論壇「幾週內外交新構想」雙向拐點</strong>：卡達總理顧問指美伊戰爭僵局對全球經濟「不可持續」，6 月 MoU 失效後美副總統 JD Vance 正密集斡旋，預期「幾週內」浮現新架構。
+            <span class="supplement">🔗 來源：<a href="../../wiki/houthis-strike-riyadh-faisaliah-tower-oil-hormuz-2026-12-07.html">[Wiki]</a> <a href="../../wiki/spr-1982-low-oil-hormuz-gold-jobs-2026-12-03.html">[SPR 1982 新低 Wiki]</a> <a href="../../wiki/gold-rebounds-3700-oil-slides-jobs-miss-bitcoin-quantum-2026-12-05.html">[金油基準價 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 2: 中東軍事升溫 vs 外交降溫雙向張力圖 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="中東能源衝突升級與杜哈論壇外交轉折雙向張力">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">能源市場雙向拉鋸：物理戰火逼近 Aramco 總部 vs 杜哈「幾週內新外交架構」</text>
+          <rect x="28" y="44" width="404" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="44" y="70" fill="#fca5a5" font-size="15" font-weight="700">物理衝突外溢：海上封鎖 → 沙國本土</text>
+          <text x="44" y="98" fill="#f87171" font-size="15.5" font-weight="700">利雅德遇襲 ＋ 美軍癱瘓 7 船／攔 166 船</text>
+          <text x="44" y="124" fill="#e2e8f0" font-size="14">Aramco 列打擊名單 ｜ SPR 僅 2.705 億桶</text>
+          <text x="44" y="148" fill="#fca5a5" font-size="13.5">12/04 基準：WTI $83.15／Brent $91.63 易急彈</text>
+          <rect x="448" y="44" width="404" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="464" y="70" fill="#38bdf8" font-size="15" font-weight="700">外交突破伏筆：杜哈論壇秘密折衝</text>
+          <text x="464" y="98" fill="#fde047" font-size="15.5" font-weight="700">卡達預告「幾週內」浮現新方案</text>
+          <text x="464" y="124" fill="#e2e8f0" font-size="14">JD Vance 接洽卡達阿聯 ｜ 沙伊外長會晤</text>
+          <text x="464" y="148" fill="#94a3b8" font-size="13.5">黃金站穩 $3,700+ 續作雙向尾部避險錨</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜台股量化影響估算］</strong>昨日荷姆茲 5 油輪火警與今日利雅德遇襲同步發酵，在 SPR 僅剩 2.705 億桶背景下支撐台灣塑化／油電／航運保費題材 +1%–2.5%；惟須防「杜哈幾週內新構想＋以色列換屆」若成真將使原油溢價快速回吐。
+        </div>
+        <aside class="notes">注意今天的中東雙面訊號：軍事面戰火從荷姆茲蔓延到沙國首都並點名 Aramco，但外交面沙國特使在杜哈論壇與伊朗外長會晤、卡達也透露 JD Vance 正協助推動幾週內出現的新外交架構。</aside>
+      </section>
+
+      <!-- ═══ 第 4 頁｜全球科技與美股主線（1/2）：美司法部長 Blanche 替輝達降溫 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（1/2）｜美司法部長 Blanche 稱尚無黃仁勳或輝達犯罪證據，定調「良好企業公民」</h2>
+        <ul>
+          <li>
+            <strong>DOJ 公開切割「輝達本體」與「下游轉運調查」，帶動週一美股期指翻揚</strong>：12/06 美國司法部長 <strong>Todd Blanche</strong> 在 CBS 與 ABC 政論節目強調，DOJ 至今 <strong>沒有任何證據</strong> 顯示輝達或黃仁勳違法，定調輝達為 <strong>「良好企業公民」</strong> 並讚許 12/01 新設首席合規長；澄清聯邦「多重調查」係 <strong>「因輝達市場地位與往來企業」</strong>，而非其已犯罪。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/doj-blanche-nvidia-no-crime-probe-continues-2026-12-07.html">[Wiki]</a> <a href="../../wiki/nvidia-delays-10q-material-weakness-puri-house-transcript-2026-12-05.html">[10-Q 內控缺失 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>反駁預設 Alice Huang 為中國間諜，惟 12/09 10-Q 與 12/10 聽證壓力未除</strong>：Blanche 稱不應預設前 Megaspeed 高層 Alice Huang 為間諜（CIA 局長 Ratcliffe 亦未確認其為間諜）；惟上週國會重罪移送威脅與 <a href="../../wiki/nvidia-partner-vstecs-china-state-pla-links-2026-12-06.html">偉仕佳杰 PLA 調查</a> 仍待 12/09 補報與 12/10 聽證檢驗。
+            <span class="supplement">🔗 來源：<a href="../../wiki/doj-blanche-nvidia-no-crime-probe-continues-2026-12-07.html">[Wiki]</a> <a href="../../wiki/blindbox-huang-senate-felony-threat-supply-chain-leakages-2026-12-04.html">[參院聽證 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{司法部長定調「無罪證、良好企業公民」} \longrightarrow \text{暫時排除 DOJ 即時刑事起訴之尾部恐慌} \longrightarrow \text{修復上週五 NVDA -7.81\% 過度超賣情緒，但轉運重查仍限縮評價上修}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜行政降溫 vs 國會財務高壓］</strong>司法部替輝達本體「止血」支撐今日美股期指與台股半導體反彈約 +1%–2%，但國會對 12/09 10-Q 補交與東南亞／台灣出貨合規重查（12/10 聽證）的追打並未撤銷。
+        </div>
+        <aside class="notes">Todd Blanche 週日連上 CBS 和 ABC 幫輝達定調為「good corporate citizen」，直接解釋為什麼週一早上美股期指翻揚；行政部門明顯想把輝達公司本體和 Megaspeed、偉仕佳杰等下游經銷商做法律切割。</aside>
+      </section>
+
+      <!-- ═══ 第 5 頁｜全球科技與美股主線（2/2）：SEAJ 2026 Q3 全球晶片設備創高 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、全球科技主線（2/2）｜2026 Q3 全球晶片設備銷售額飆 45% 至 $488.4 億連三創高，台灣 $114.3 億超車韓國</h2>
+        <ul>
+          <li>
+            <strong>AI 邏輯與 HBM／DRAM 驅動連 10 季年增、連 3 季刷新 2005 年來新高</strong>：SEMI／SEAJ 統計 Q3 全球晶片設備新品銷售額年增 <strong>45%</strong> 至 <strong>488.4 億美元</strong>（較 Q2 之 405.3 億季增 <strong>20.5%</strong>），連續第 2 季站上 400 億美元大關。
+            <span class="supplement">🔗 來源：<a href="https://technews.tw/2026/12/07/seaj-reports-third-quarter-2026-worldwide-semiconductor-equipment-figures/" target="_blank" rel="noopener">[TechNews / MoneyDJ]</a> <a href="../../wiki/seaj-q3-2026-global-chip-equipment-record-taiwan-2026-12-07.html">[Wiki]</a> <a href="../../wiki/tsmc-arizona-fab21-p5-265b-trump-apple-amd-broadcom-2026-12-05.html">[台積電擴廠 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 3: 2026 Q3 全球晶片設備區域銷售排行 -->
+        <svg viewBox="0 0 880 185" width="100%" height="185" aria-label="2026年Q3全球七大區域半導體設備銷售額對比">
+          <rect width="880" height="185" fill="#0f172a" rx="8" />
+          <text x="28" y="26" fill="#f8fafc" font-size="16" font-weight="700">2026 Q3 全球晶片設備銷售額 $488.4 億（+45% YoY）區域分布（億美元）</text>
+          <!-- China -->
+          <text x="28" y="56" fill="#e2e8f0" font-size="14" font-weight="600">1. 中國（連14季第1）</text>
+          <rect x="235" y="42" width="420" height="18" rx="4" fill="#f59e0b" />
+          <text x="665" y="56" fill="#fde047" font-size="14" font-weight="700">$169.5 億（+16% YoY / +42% QoQ）</text>
+          <!-- Taiwan -->
+          <text x="28" y="84" fill="#38bdf8" font-size="14" font-weight="700">2. 台灣（連2季超韓）</text>
+          <rect x="235" y="70" width="283" height="18" rx="4" fill="#38bdf8" />
+          <text x="528" y="84" fill="#6ee7b7" font-size="14" font-weight="700">$114.3 億（+39% YoY / +5% QoQ）</text>
+          <!-- Korea -->
+          <text x="28" y="112" fill="#e2e8f0" font-size="14">3. 韓國（HBM 擴產）</text>
+          <rect x="235" y="98" width="246" height="18" rx="4" fill="#818cf8" />
+          <text x="491" y="112" fill="#e2e8f0" font-size="14">$99.2 億（+96% YoY / +9% QoQ）</text>
+          <!-- North America -->
+          <text x="28" y="140" fill="#e2e8f0" font-size="14">4. 北美（美製造擴建）</text>
+          <rect x="235" y="126" width="116" height="18" rx="4" fill="#34d399" />
+          <text x="361" y="140" fill="#6ee7b7" font-size="14" font-weight="700">$46.8 億（+122% YoY / +34% QoQ）</text>
+          <!-- Others -->
+          <text x="28" y="168" fill="#94a3b8" font-size="13.5">其他區域：其他 $23.2億 (+71%) ｜ 日本 $22.2億 (+21% / -9% QoQ) ｜ 歐洲 $13.2億 (+153%)</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜硬資本支出背書］</strong>台灣單季採購達 <strong>$114.3 億美元（連 2 季破百億且超韓）</strong>、北美暴衝 <strong>+122% YoY</strong>，實質支撐台灣晶圓設備、無塵室廠務與測試耗材鏈 Q4–2027 Q1 獲利能見度 +2%–4%；惟中國單季狂囤 +42% QoQ 預警成熟製程產能過剩壓力。
+        </div>
+        <aside class="notes">在市場懷疑 AI 變現放緩的時刻，SEAJ/SEMI 的 Q3 硬體設備帳單直接來到 488.4 億美元歷史新高，而且台灣連兩季破百億美元穩居第二、北美年增 122%，證明晶圓廠設備拉貨完全沒有煞車。</aside>
+      </section>
+
+      <!-- ═══ 第 6 頁｜台廠供應鏈落地（1/2）：美股 23/5 與台股零股新制上路，力守 4 萬點 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、台股與供應鏈（1/2）｜輝達重查出貨撞上美股 23/5 與台股零股新制，法人估台股力守 4 萬點</h2>
+        <ul>
+          <li>
+            <strong>4 萬點防線與期現貨籌碼基準</strong>：12/04 加權收 <strong>40,963.46 點（-1,079.63）</strong> 惟週線仍連 2 紅（+1,655.38）、夜盤 <strong>40,698（+16）</strong>；外資空單減 3,102 口至 <strong>103,586 口</strong>。美股 12/04 那指跌 2.37%、費半依中央社引用收 9,362.48（<strong>-6.4%</strong>；前日盤後口徑 9,467.52 / -5.35%）、NVDA -7.81%、TSMC ADR -4.69%，今早美股期指翻揚。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9924143" target="_blank" rel="noopener">[經濟日報 / 中央社]</a> <a href="../../wiki/tw-stock-40k-defense-nvidia-recheck-23-5-trading-2026-12-07.html">[Wiki]</a> <a href="../../wiki/tw-stock-40963-tsmc-foreign-68pct-ai-supply-chain-revenue-2026-12-05.html">[12/05 台股 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>12/07 今日兩大交易新制同步啟動，法人看 40,000–43,000 點區間整理</strong>：Nasdaq／NYSE Arca <strong>23/5 夜盤</strong> 於台北 <strong>10:00</strong> 開跑與台股盤中重疊（連動零時差）；台股盤中零股提前至 <strong>08:30 委託、09:00 同步開盤</strong>（今年日均 <strong>411 億元</strong>／占 3.32%）。
+            <span class="supplement">🔗 來源：<a href="../../wiki/tw-stock-40k-defense-nvidia-recheck-23-5-trading-2026-12-07.html">[Wiki]</a> <a href="../../wiki/us-export-curbs-foxconn-quanta-limited-impact-2026-12-06.html">[BIS 鴻海廣達 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 4: 美台 12/07 交易新制無縫對接與台股 4 萬點籌碼圖 -->
+        <svg viewBox="0 0 880 175" width="100%" height="175" aria-label="12月7日美台交易新制時間軸對接與台股4萬點攻防">
+          <rect width="880" height="175" fill="#0f172a" rx="8" />
+          <text x="28" y="26" fill="#f8fafc" font-size="16" font-weight="700">12/07 美台交易制度「零時差」上路 × 台股 40,000–43,000 點箱型攻防</text>
+          <rect x="28" y="42" width="404" height="118" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="44" y="68" fill="#38bdf8" font-size="15" font-weight="700">12/07 今日交易新制雙軌啟動</text>
+          <text x="44" y="96" fill="#fde047" font-size="15.5" font-weight="700">09:00 台股零股同步 ｜ 10:00 美股 23/5</text>
+          <text x="44" y="122" fill="#e2e8f0" font-size="14">零股 08:30 委託（日均 NT$411 億／3.32%）</text>
+          <text x="44" y="146" fill="#94a3b8" font-size="13.5">Nasdaq／NYSE Arca 夜盤與台股盤中直接重疊</text>
+          <rect x="448" y="42" width="404" height="118" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="464" y="68" fill="#fbbf24" font-size="15" font-weight="700">台股 40,000 點關鍵防線籌碼</text>
+          <text x="464" y="96" fill="#6ee7b7" font-size="15.5" font-weight="700">夜盤 40,698（+16）｜ 區間 40k–43k</text>
+          <text x="464" y="122" fill="#e2e8f0" font-size="14">外資空單減 3,102 口（仍餘 103,586 口）</text>
+          <text x="464" y="146" fill="#94a3b8" font-size="13.5">DOJ 降溫＋BIS 澄清抗衡 10-Q 補報觀望</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜盤中波動放大警告］</strong>台北 10:00 美股 23/5 夜盤同步運行將使台積電與 AI 伺服器股日內即時貼水／溢價反應加快；在 10.35 萬口外資空單未明顯撤退前，短線於 <strong>40,000–41,500 點</strong> 反覆震盪（±1.5%）。
+        </div>
+        <aside class="notes">除了 4 萬點保衛戰本身，今天在制度面上是歷史性的一天：台股盤中零股正式跟整股同步 9 點開盤，而且上午 10 點起美國 Nasdaq 跟 NYSE Arca 的 23/5 夜盤直接與台北交易時段重疊。</aside>
+      </section>
+
+      <!-- ═══ 第 7 頁｜台廠供應鏈落地（2/2）：蘋果攻光通訊與 CPO，鴻海成大贏家 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>六、台股與供應鏈（2/2）｜蘋果招募 20 年團隊攻 CPO 接替 Baltra，鴻海擁雙基地與 65%–70% 價值量成大贏家</h2>
+        <ul>
+          <li>
+            <strong>蘋果跨入矽光子與板內超短距 CPO，2027 後接替 $300 億 Baltra（N3E）</strong>：蘋果公開招募 <strong>20 年資歷</strong> 矽光子／光學封裝專家及「SoC 矽光子 PM」，將 <strong>2.5D/3D NPO 與 CPO</strong> 推進電路板內超短距離傳輸，接替 7 月與博通簽逾 <strong>300 億美元</strong> 協議之首代 AI 晶片 <strong>Baltra（台積電 N3E／鴻海組裝）</strong>；亦評估輝達 <strong>NVLink Fusion</strong> 串聯 M8 Ultra 推論伺服器。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9923826" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/apple-cpo-silicon-photonics-foxconn-baltra-2026-12-07.html">[Wiki]</a> <a href="../../wiki/mediatek-ayar-labs-tsmc-coupe-optical-asic-2026-12-04.html">[COUPE 200G Wiki]</a></span>
+          </li>
+          <li>
+            <strong>鴻海（2317）暨工業富聯（FII）三大獨家護城河</strong>：
+            <ul>
+              <li><strong>休士頓北廠雙棟美國基地</strong>：一棟專組 <strong>蘋果 AI 伺服器</strong>、一棟改建為 <strong>22 萬平方英尺</strong> Mac Mini 廠，免疫 BIS 第三地轉口審查。</li>
+              <li><strong>CPO 交換器數倍擴產＋FII 壟斷價值量</strong>：劉揚偉指今年出貨 <strong>1 萬台 CPO 交換器、明年數倍成長</strong>；FII 在輝達 <strong>Spectrum-X／Quantum-X CPO 平台</strong> 握 <strong>65%–70% 價值量</strong>，設計至測試全流程獨家負責。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="../../wiki/apple-cpo-silicon-photonics-foxconn-baltra-2026-12-07.html">[Wiki]</a> <a href="../../wiki/us-export-curbs-foxconn-quanta-limited-impact-2026-12-06.html">[BIS 免新證 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{蘋果導入 NPO/CPO（接替 \$300 億 Baltra）＋ NVLink Fusion} \longrightarrow \text{加速光進銅退標準化} \longrightarrow \text{鴻海／FII（CPO 明年數倍成長＋輝達 65\%–70\% 價值量＋美國基地）通吃雙單}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜權值撐盤雙引擎］</strong>蘋果加入 CPO 陣營不僅為台股 CPO／光通訊族群（如聯亞 11 月營收 +202%）再添 2027–2028 訂單動能，更強化 <strong>鴻海（2317）</strong> 美國製造與交換器高毛利護城河（預估支撐短線防禦表現 +1.5%–3%）。
+        </div>
+        <aside class="notes">鴻海同時吃到兩大系統巨頭：蘋果 300 億 Baltra AI 伺服器加上休士頓 22 萬平方英尺製造基地，以及工業富聯在輝達 Spectrum-X/Quantum-X CPO 交換器高達 65% 到 70% 的價值量，成為 CPO 與美國製造雙主題最大贏家。</aside>
+      </section>
+
+      <!-- ═══ 第 8 頁｜🔮 AI 焦點盲盒（1/2）：以色列艾森科特壓線組閣成功 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>七、🔮 AI 焦點盲盒（1/2）｜以色列艾森科特壓線組閣成功，7 日內國會表決將終結納坦雅胡時代</h2>
+        <ul>
+          <li>
+            <strong>入選理由：中東能源衝突升溫之際，以色列政權更迭將直接重定價對伊開戰風險</strong>：荷姆茲 5 油輪火警與胡塞襲擊利雅德才剛發酵，曾任 IDF 參謀總長的 <strong>艾森科特（Gadi Eisenkot）</strong> 於 12/06 午夜前壓線向總統 Herzog 通知組閣成功，有望終結力主「對伊朗發動新空襲」的納坦雅胡多年執政。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates" target="_blank" rel="noopener">[The Guardian]</a> <a href="https://www.cnbc.com/2026/12/06/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/blindbox-israel-eisenkot-new-government-oust-netanyahu-2026-12-07.html">[Wiki]</a> <a href="../../wiki/blindbox-israel-eisenkot-coalition-netanyahu-iran-2026-12-02.html">[12/02 盲盒 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>核心事實與國會算術（7 天內 Knesset 表決）</strong>：
+            <ul>
+              <li><strong>關鍵破局（班內特派系 6 席倒戈）</strong>：前總理班內特表態拒挺依賴阿拉伯政黨之少數政府後，其 Together／Beyachad 派系 <strong>全部 6 名議員</strong> 與其決裂並轉向與艾森科特組閣，助艾森科特握有 <strong>47 席</strong> 核心協議（國會共 120 席、過半 61 席）。</li>
+              <li><strong>最後拼圖與衝突</strong>：艾森科特力爭極端正統派 <strong>聯合妥拉猶太教黨（7 席）</strong>，否則須靠 <strong>19 席阿拉伯聯合名單</strong> 棄權過關；納坦雅胡在 X 拒退「我們不辭職，我們戰鬥」，並面臨 <strong>川普驟然宣布年底前停止對以軍援</strong> 之重大斷裂。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="../../wiki/blindbox-israel-eisenkot-new-government-oust-netanyahu-2026-12-07.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 I/II｜跨日劇本兌現］</strong>12/02 盲盒追蹤之艾森科特倒閣戰在 5 天後迎來歷史性交卷；在美國年底切斷對以軍援下，納坦雅胡「藉軍事行動保位」的政治空間正遭到國會與華府雙重夾殺。
+        </div>
+        <aside class="notes">注意這裡的戲劇性轉折：前總理班內特原本反對任何靠阿拉伯政黨的少數政府，結果他自己黨內 Together 派系的 6 個議員直接造反倒戈跟艾森科特談組閣，讓艾森科特得以在午夜期限前壓線通知總統。</aside>
+      </section>
+
+      <!-- ═══ 第 9 頁｜🔮 AI 焦點盲盒（2/2）：Knesset 120 席算術與中東能源雙向情境矩陣 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>八、🔮 AI 焦點盲盒（2/2）｜Knesset 120 席權力算術與中東能源／通膨雙向情境推演</h2>
+        <!-- SVG Chart 5: Knesset 席次過關路徑與雙向市場外溢矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="以色列國會120席組閣算術與中東能源溢價雙向情境">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">Knesset 120 席終局表決（7 天內）× 中東戰爭風險溢價雙向拐點</text>
+          <rect x="28" y="44" width="270" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="42" y="70" fill="#38bdf8" font-size="15" font-weight="700">艾森科特組閣席次結構</text>
+          <text x="42" y="98" fill="#fde047" font-size="15.5" font-weight="700">核心 47 席（含班內特 6 席倒戈）</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">爭取 UTJ 7 席 ｜ 或聯合名單 19 席棄權</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">過半門檻 61 席（少數派贊成＞反對即可）</text>
+          <rect x="312" y="44" width="268" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="326" y="70" fill="#6ee7b7" font-size="15" font-weight="700">情境 A：7 天內過關接棒</text>
+          <text x="326" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">對伊空襲機率大降</text>
+          <text x="326" y="124" fill="#e2e8f0" font-size="14">共振杜哈論壇「幾週內外交方案」</text>
+          <text x="326" y="148" fill="#6ee7b7" font-size="13.5">原油溢價估回吐 -2%–4%／緩台灣 LNG</text>
+          <rect x="594" y="44" width="258" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="608" y="70" fill="#fca5a5" font-size="15" font-weight="700">情境 B：破局／1 月重選</text>
+          <text x="608" y="98" fill="#f87171" font-size="15.5" font-weight="700">權力真空＋川普斷援衝撞</text>
+          <text x="608" y="124" fill="#e2e8f0" font-size="14">納坦雅胡抗命 ＋ 伊朗誤判升級</text>
+          <text x="608" y="148" fill="#fca5a5" font-size="13.5">油價急跳 +4%–7%／推升 12/09 通膨焦慮</text>
+        </svg>
+        <ul>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{艾森科特壓線組閣（47 席＋外部／UTJ 支援）＋ 川普年底停止對以軍援} \longrightarrow \text{重塑以色列軍事決策與美以同盟} \longrightarrow \text{決定荷姆茲／利雅德戰火是否於未來兩週轉入外交降溫}$$
+            <span class="supplement">🔗 來源：<a href="../../wiki/blindbox-israel-eisenkot-new-government-oust-netanyahu-2026-12-07.html">[Wiki]</a> <a href="../../wiki/houthis-strike-riyadh-faisaliah-tower-oil-hormuz-2026-12-07.html">[利雅德遇襲與杜哈論壇 Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 II/II｜雙向尾端提示］</strong>7 日內國會表決結果不僅決定納坦雅胡政治生命，更將與杜哈論壇「幾週內美伊新架構」形成中東能源定價的決定性共振點。
+        </div>
+        <aside class="notes">注意少數政府的門檻設計：以色列國會只要投票時贊成票大於反對票就能通過，也就是說即使沒有湊齊 61 席，只要聯合名單的 19 席投棄權票，艾森科特的 47 席依然可以宣誓就任。</aside>
+      </section>
+
+      <!-- ═══ 第 10 頁｜短線催化劑雷達 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>九、短線催化劑雷達（Catalysts）｜12/07 23/5 新制與 4 萬點攻防、12/09 雙央行＋10-Q、12/10 聽證與以色列表決</h2>
+        <ul>
+          <li>
+            <strong>12/07（今日）09:00 台股 4 萬點保衛戰 ＆ 10:00 美股 23/5 夜盤首日上路</strong>
+            <span class="supplement">📌 核心指標：DOJ Blanche 替輝達降溫＋蘋果／鴻海 CPO 利多能否抵銷費半 -6.4% 與外資 103,586 口空單；實測美台零時差夜盤流動性與利雅德遇襲後油金走勢。</span>
+            <span class="supplement">📊 台股量化影響：若 40,000–40,500 守穩，鴻海／CPO／半導體設備（$114.3 億採購背書）與 PQC 資安鏈有望領先反彈 +1.5%–3%。</span>
+          </li>
+          <li>
+            <strong>12/09（週三）Fed FOMC 暨加拿大央行（BoC）雙決議（各估 +25 bps）＆ 輝達 10-Q 補交到期</strong>
+            <span class="supplement">📌 核心指標：Fed 升至 4.00%–4.25% 後之 2027 Q1 緊縮指引，以及輝達正式季報對內控缺失與台灣出口重審的量化揭露。</span>
+          </li>
+          <li>
+            <strong>12/10（週四）黃仁勳眾院情委聽證 ＋ 台灣 11 月營收截止 ＆ 未來 7 日以色列 Knesset 信任投票</strong>
+            <span class="supplement">📌 核心指標：檢驗設備／CPO 11 月營收延續度、艾森科特能否過關終結納坦雅胡執政，以及兩週內美伊外交新構想是否落地。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜資產配置守則］</strong>短線同時存在「DOJ 排除輝達現階段罪證＋SEAJ 設備 $488.4 億創高＋蘋果入局 CPO（鴻海受惠）」三大結構支撐，與「NSA 密碼限制＋12/09 雙央行升息＋中東利雅德遇襲」三大壓抑因子；操作聚焦美國本土免疫 AI 製造（鴻海）、半導體設備與 PQC 網安鏈，動態追蹤 7 日內以色列投票帶來的油價雙向拐點。
+        </div>
+        <aside class="notes">今天早上 9 點看台股 4 萬點攻防、10 點看美股 23/5 夜盤首秀；週三 12/09 迎接美加雙央行升息與輝達 10-Q 補交大限；未來 7 天則鎖定以色列國會表決會不會改寫中東油價的戰事溢價。</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'fade',
+      width: 1200,
+      height: 720,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 1.5,
+      center: false
+    });
+  </script>
+</body>
+</html>
