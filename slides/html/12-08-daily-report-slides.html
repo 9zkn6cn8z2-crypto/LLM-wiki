@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-08 全球金融市場日報 — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css">
+  <link rel="stylesheet" href="../../assets/slides.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ 第 1 頁｜封面與今日定調 ═══ -->
+      <section class="title-slide bg-overlay"
+               data-background-image="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80"
+               data-background-color="#0b1120"
+               data-background-opacity="0.35">
+        <h1>2026-12-08 全球金融市場日報</h1>
+        <p class="subtitle">美股 S&amp;P 500 連兩黑（-1.02%）與費半重挫 3.96% 靜待 12/09 FOMC 升息 1 碼（95% 機率至 4.00%–4.25%），比特幣 30 天隱含波動率破 140 超越 FTX 危機 × 台股暴跌 2,077.18 點（史上第 4 大跌點）貫破年線與 4 萬點收 38,886 點（外資空單減至 96,978 口、官股護盤 82 億、槓桿 ETF 規模年增逾 4 倍）× 黃金衝高 $3,823 後回穩 $3,757–$3,781、DXY 守 104.6–105.0 與日本 Q3 GDP 年化萎縮 0.8% × SpaceX 與特斯拉終止 3.2 兆美元合併談判引爆 TSLA 暴跌 10.36% × 中國擬管制 3D NAND／DRAM 設計 IP（晶圓鍵合／1.5Gbps／8Gb/mm²）鎖定長江存儲 Xtacking 專利成韓廠新變數 × 英特爾承諾 2030 年全平台落實 PQC 合規，華邦電（2344）／新唐（4919）／力旺（3529）／晶心科（6533）成大贏家 × 輝達白宮宴會廳 $2,500 萬捐款遭控「對價交易」、法務長 Tim Teter 宣誓證詞雙重打臉黃仁勳與川普暨五角大廈歐陸撤軍關門備忘錄盲盒</p>
+        <p class="meta" style="margin-top:1.2em">依據筆記：notes/12-08-daily-report.md ｜ 嚴格 100% 萃取自 wiki/ 今日 7 篇新條目</p>
+        <aside class="notes">今日（12/08）台股將面臨 38,500 點與融資維持率的嚴酷考驗：昨日（12/07）台股寫下史上第 4 大跌點（-2,077.18 點）收 38,886.28 點貫破年線，且美盤 TSMC ADR 續跌 4.91%、台指期夜盤再挫 377 點；同日華府爆出輝達 $2,500 萬白宮捐款對價調查與法務長 Teter 宣誓筆錄雙重打臉，正式反噬前一日司法部長營造的降溫保護傘。但盤面亦見英特爾 2030 PQC 承諾催生華邦電／新唐防禦新主線，且市場已 95% 定價明日 12/09 FOMC 升息 1 碼。</aside>
+      </section>
+
+      <!-- ═══ 第 2 頁｜宏觀定價：美股連兩黑與 FOMC 95% 升息定價 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價｜美股連兩黑與費半重挫 3.96%，12/09 FOMC 升息機率 95% 與 BTC 波動率破 140</h2>
+        <ul>
+          <li>
+            <strong>AI 算力鏈與 Neocloud 融資賣壓引爆科技回檔</strong>：12/07 道瓊 -340.18 點（<strong>-0.67%</strong> 連三黑）、S&amp;P 500 <strong>-1.02%</strong>（連兩黑）、那指 <strong>-1.49%</strong>、費半 <strong>-3.96%</strong>；NVDA -5.72%、TSMC ADR -4.91%、AMD -4.98%、SMCI -5.91%、Anthropic 跌逾 8%；<strong>CoreWeave</strong> 遞交股債混合證券暫擱註冊摔逾 <strong>5%</strong>（Nebius -7.8%、IREN -8.4%）。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-market-sp500-selloff-fomc-95pct-hike-btc-vol-2026-12-08.html">[Wiki]</a> <a href="../../wiki/openai-q4-revenue-50b-miss-neoclouds-chip-plunge-2026-12-05.html">[OpenAI 營收與 Neocloud Wiki]</a></span>
+          </li>
+          <li>
+            <strong>12/09 FOMC 升息 1 碼機率升至 95% ＋ 比特幣 BVIV 破 140 超越 FTX 危機</strong>：聯準會今起連兩天議息，期貨定價升息 <strong>25 bps 至 4.00%–4.25%</strong> 機率達 <strong>95%</strong>（無視 11 月非農 -6,000）；BTC 週末破 $41,000 後，30 天隱含波動率（BVIV）衝破 <strong>140</strong>，12/08 亞股日經 -1.3%、Kospi -1.58%。
+            <span class="supplement">🔗 來源：<a href="../../wiki/us-market-sp500-selloff-fomc-95pct-hike-btc-vol-2026-12-08.html">[Wiki]</a> <a href="../../wiki/fed-boc-year-end-rate-hikes-fomc-2026-12-06.html">[12/09 美加升息 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 1: 12/07 美股重挫結構與 FOMC 95% / BTC BVIV >140 風險矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="12月7日美股收盤重挫與FOMC 95%升息及比特幣波動率破140">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">緊縮與 AI 信用雙殺：12/07 美股全面收黑 × 12/09 FOMC 95% × BTC 波動率超越 FTX</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">美股指數連黑與費半重挫</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">SOX -3.96% ｜ TSMC -4.91%</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">S&amp;P -1.02%（連2黑）／那指 -1.49%</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">道瓊 -0.67% 連3黑｜日經 -1.3%/韓 -1.58%</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">AI 融資與權值同步失血</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">TSLA -10.36% ｜ NVDA -5.72%</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">CoreWeave 股債 shelf 跌逾 5%</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">Nebius -7.8%｜IREN -8.4%｜Anthropic -8%+</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">利率與 PQC 尾部壓力指標</text>
+          <text x="618" y="98" fill="#fde047" font-size="15.5" font-weight="700">FOMC 95% → 4.00%–4.25%</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">BTC BVIV 波動率飆破 140</text>
+          <text x="618" y="148" fill="#fca5a5" font-size="13.5">高於 2022/11 FTX 倒閉風暴水準</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜台股量化影響估算］</strong>12/09 升息機率由 92% 跳至 <strong>95%</strong> 且 CoreWeave 啟動股債雙籌資，直接收緊全球高 Beta AI 算力估值；疊加 TSMC ADR -4.91%，短線持續對台灣 AI 伺服器代工與 Neocloud 供應鏈形成 -1.5% 至 -3% 評價折價壓力。
+        </div>
+        <aside class="notes">注意 Neocloud 的融資警訊：CoreWeave 遞交混合證券棚架發行（同時發股與發債）直接導致單日重挫逾 5%，把 Nebius 與 IREN 一併拖下水 7.8% 到 8.4%，這與 OpenAI Q4 營收停滯 $500 億的變現疑慮完全連成一線。</aside>
+      </section>
+
+      <!-- ═══ 第 3 頁｜匯市與大宗商品：黃金衝高 $3,823 回穩、原油拉鋸、日本 GDP 萎縮 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>二、匯市與大宗避險｜黃金衝高 $3,823 後回穩 $3,757–$3,781，原油多空拉鋸、日本 Q3 GDP 萎縮 0.8%</h2>
+        <ul>
+          <li>
+            <strong>避險資金湧入金市卻受制 DXY 104.6–105.0 與 10Y 殖利率 5.01%–5.03%</strong>：12/07 現貨黃金早盤一度創近三週高點 <strong>$3,820–$3,823／盎司</strong>，隨後隨美元走穩收斂於 <strong>$3,757–$3,781／盎司</strong>（上方阻力 <strong>$3,778–$3,823</strong>），靜待 Fed 主席華許（Kevin Warsh）點陣圖與 12/10 CPI。
+            <span class="supplement">🔗 來源：<a href="https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path" target="_blank" rel="noopener">[Bloomberg]</a> <a href="../../wiki/gold-3757-oil-supply-vs-hormuz-fomc-rate-hike-2026-12-08.html">[Wiki]</a> <a href="../../wiki/gold-rebounds-3700-oil-slides-jobs-miss-bitcoin-quantum-2026-12-05.html">[12/05 金油基準 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>原油於低 SPR 與過剩預期之間窄幅震盪；日本 Q3 GDP 下修確認萎縮</strong>：Brent 震盪於 <strong>$91.63–$93.73／桶</strong>、WTI 報 <strong>$83.67–$83.94／桶</strong>（美國庫存上升對沖利雅德與荷姆茲衝突）；日本 Q3 修正 GDP 季減 <strong>0.2%</strong>（年化 <strong>-0.8%</strong>、淨出口拖累 0.7 pp），令 BoJ 正常化進退兩難。
+            <span class="supplement">🔗 來源：<a href="../../wiki/gold-3757-oil-supply-vs-hormuz-fomc-rate-hike-2026-12-08.html">[Wiki]</a> <a href="../../wiki/houthis-strike-riyadh-faisaliah-tower-oil-hormuz-2026-12-07.html">[利雅德遇襲 Wiki]</a> <a href="../../wiki/spr-1982-low-oil-hormuz-gold-jobs-2026-12-03.html">[SPR 1982 新低 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 2: 跨資產避險定價矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="12月7日黃金美元原油與日本GDP跨資產定價矩陣">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/09 FOMC 前夕跨資產定價：黃金墊高 $3,757+ vs 強勢美元 104.6–105.0 vs 日本 GDP 萎縮</text>
+          <rect x="28" y="44" width="270" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fbbf24" font-size="15" font-weight="700">黃金承接加密幣避險資金</text>
+          <text x="42" y="98" fill="#fde047" font-size="15.5" font-weight="700">高見 $3,823 → 穩 $3,757–$3,781</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">上方技術阻力 $3,778–$3,823</text>
+          <text x="42" y="148" fill="#6ee7b7" font-size="13.5">較 12/05 $3,700+ 支撐穩步墊高</text>
+          <rect x="312" y="44" width="270" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="326" y="70" fill="#38bdf8" font-size="15" font-weight="700">美債殖利率與美元高檔錨定</text>
+          <text x="326" y="98" fill="#38bdf8" font-size="15.5" font-weight="700">DXY 104.58–104.99 ｜ 10Y 5.02%</text>
+          <text x="326" y="124" fill="#e2e8f0" font-size="14">Brent $91.6–$93.7 ｜ WTI $83.7–$83.9</text>
+          <text x="326" y="148" fill="#94a3b8" font-size="13.5">過剩與庫存攀升壓制地緣跳漲</text>
+          <rect x="596" y="44" width="256" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="610" y="70" fill="#fca5a5" font-size="15" font-weight="700">日本 Q3 修正 GDP 確認萎縮</text>
+          <text x="610" y="98" fill="#f87171" font-size="15.5" font-weight="700">季減 0.2% ｜ 年化 -0.8%</text>
+          <text x="610" y="124" fill="#e2e8f0" font-size="14">淨出口 -0.7 pp ｜ 消費 -0.2%</text>
+          <text x="610" y="148" fill="#fca5a5" font-size="13.5">日圓貶破 160 壓力下掣肘 BoJ 升息</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜台股量化影響估算］</strong>油價維持 WTI $83.7–$83.9／Brent $91.6–$93.7 相對穩定，暫緩台灣塑化、航空與晶圓廠能源成本急漲壓力（±0.5%）；但 DXY 緊貼 105 與 10Y 站穩 5% 以上仍壓抑新台幣匯價與外資現貨回補意願。
+        </div>
+        <aside class="notes">黃金在 DXY 104.6–105.0 與 10Y 5% 的高壓下仍能穩守 $3,757 以上、盤中一度觸及 $3,823，關鍵就是來自加密貨幣波動率破 140 後的避險資金移轉。</aside>
+      </section>
+
+      <!-- ═══ 第 4 頁｜全球科技主線（1/2）：SpaceX 與特斯拉終止合併談判 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（1/2）｜SpaceX 與特斯拉終止 3.2 兆美元合併談判，估值與監管歧見引爆 TSLA 暴跌 10.36%</h2>
+        <ul>
+          <li>
+            <strong>10%–30% 溢價與 $475／股門檻談崩，吐回 10 月以來全數併購溢價</strong>：12/07 雙方特別委員會向 SEC 申報終止合併談判，<strong>TSLA 暴跌 10.36%</strong> 跌破 <strong>$370 美元</strong>、<strong>SpaceX 下挫 2.89%</strong>。知情人士指談判曾討論 10%–30% 溢價，Yorkville Ives 估 TSLA 須破 <strong>$475／股</strong> 方能成局，SpaceX 董事會拒絕接受並宣告專注獨立戰略。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/spacex-tesla-terminate-merger-talks-valuation-clash-2026-12-08.html">[Wiki]</a> <a href="../../wiki/us-market-rally-nfp-tesla-spacex-merger-2026-11-30.html">[11/30 合併傳聞 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>國防承包商 × 中國曝險 × 輝達審查外溢寒蟬效應</strong>：William Blair 直指 <strong>輝達中國審查升溫、期中選舉變天、SpaceX 美國國防承包商地位及特斯拉中國曝險</strong> 令交易難過監管關；前高層 Jon McNeill 估重啟須待 <strong>約 6 個月</strong> 後。SpaceX 回歸獨立推進 <a href="../../wiki/spacex-goldman-apollo-44b-bonds-nvidia-ai-chips-2026-11-22.html">440 億美元債券</a> 與 <a href="../../wiki/nvidia-spacex-kyber-galaxy-19b-orbital-chips-2026-12-02.html">Kyber Galaxy 太空算力</a>。
+            <span class="supplement">🔗 來源：<a href="../../wiki/spacex-tesla-terminate-merger-talks-valuation-clash-2026-12-08.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{TSLA \$475 估值僵局} + \text{SpaceX 國防／Tesla 中國監管地雷} \longrightarrow \text{12/07 合併破局（TSLA -10.36\%）} \longrightarrow \text{拆解馬斯克 AI 溢價並波及台灣電動車／衛星情緒}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照｜台股量化影響估算］</strong>11/30 原傳逼近 3.2 兆美元合併的一週大反轉，短線壓抑台灣特斯拉車電與部分低軌衛星概念股 -1.5%–3%；惟 SpaceX 維持獨立推進 $440 億 AI 算力與 Kyber Galaxy 計畫，中長線昇達科、華通基本面訂單未受損。
+        </div>
+        <aside class="notes">11/30 才傳得沸沸揚揚的 3.2 兆美元大合併在一週後宣告破局，這不只是價格談不攏，更是輝達國會審查引發的國安與公司治理寒蟬效應直接外溢到馬斯克帝國的明證。</aside>
+      </section>
+
+      <!-- ═══ 第 5 頁｜全球科技主線（2/2）：中國擬管制 3D NAND／DRAM 設計 IP ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、全球科技主線（2/2）｜中國擬出手管制 3D NAND／DRAM 設計 IP，長江存儲 Xtacking 成韓廠新變數</h2>
+        <ul>
+          <li>
+            <strong>北京反制武器從實體晶片轉向「核心設計 IP 出口登記與審批」</strong>：中國草案擬將 3D NAND／DRAM 設計技術納入「AI 晶片設計技術」管制，涵蓋 <strong>晶圓鍵合、I/O $\ge 1.5\text{ Gbps}$、儲存密度 $\ge 8\text{ Gb/mm}^2$</strong> 三大門檻（低於現行先進水準，須先行登記並經省級審批）。
+            <span class="supplement">🔗 來源：<a href="https://finance.technews.tw/2026/12/08/china-plans-to-regulate-core-3d-nand-technology/" target="_blank" rel="noopener">[TechNews]</a> <a href="../../wiki/china-3d-nand-dram-export-controls-ymtc-xtacking-2026-12-08.html">[Wiki]</a> <a href="../../wiki/us-china-business-advisory-semi-ip-huang-house-intel-2026-12-01.html">[美警告中國 IP 新規 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 3: 中國 3D NAND IP 管制門檻與全球記憶體競合圖 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="中國3D NAND與DRAM設計技術出口管制門檻與記憶體大廠影響">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">中國 3D NAND／DRAM 設計 IP 出口管制草案：鎖定長江存儲 Xtacking 專利籌碼</text>
+          <rect x="28" y="44" width="270" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fbbf24" font-size="15" font-weight="700">三大技術門檻（中任一即管）</text>
+          <text x="42" y="98" fill="#fde047" font-size="15" font-weight="700">晶圓鍵合 ｜ 1.5Gbps ｜ 8Gb/mm²</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">鎖定設計知識／技術資料／IP</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">過渡期即須登記並經省級審批</text>
+          <rect x="312" y="44" width="270" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="326" y="70" fill="#fca5a5" font-size="15" font-weight="700">韓廠 300–400+ 層授權受阻</text>
+          <text x="326" y="98" fill="#f87171" font-size="15" font-weight="700">三星 400+ 層 ｜ SK 海力士 375 層</text>
+          <text x="326" y="124" fill="#e2e8f0" font-size="14">洽談 YMTC Xtacking 專利現變數</text>
+          <text x="326" y="148" fill="#fca5a5" font-size="13.5">在華廠區面臨美中雙重監管夾擊</text>
+          <rect x="596" y="44" width="256" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="610" y="70" fill="#6ee7b7" font-size="15" font-weight="700">美日自主技術與台鏈機會</text>
+          <text x="610" y="98" fill="#6ee7b7" font-size="15" font-weight="700">Kioxia/SanDisk CBA ｜ 美光</text>
+          <text x="610" y="124" fill="#e2e8f0" font-size="14">加速非中自主晶圓鍵合研發</text>
+          <text x="610" y="148" fill="#6ee7b7" font-size="13.5">惠及台廠鍵合設備／檢測／封測</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜替代設備與製程轉單］</strong>對照 12/07 SEAJ Q3 中國狂囤設備 +42% QoQ 與 11/19 集邦預警 2027 NAND 壓力，若 Xtacking 專利卡關放緩韓廠高層數良率節奏，有助支撐台灣記憶體封測、晶圓鍵合設備與檢測鏈中期估值 +1%–3%。
+        </div>
+        <aside class="notes">北京這次很聰明，管制的不是 NAND 晶片或 SSD 實體出貨，而是「晶圓鍵合設計 IP」，等於直接把長江存儲的 Xtacking 專利變成反制三星、SK 海力士與美光技術授權的談判武器。</aside>
+      </section>
+
+      <!-- ═══ 第 6 頁｜台廠供應鏈落地（1/2）：台股暴跌 2,077 點破年線收 38,886 點 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、台股與供應鏈（1/2）｜台股暴跌 2,077 點（史上第 4 大跌點）破年線收 38,886 點，夜盤續挫 377 點</h2>
+        <ul>
+          <li>
+            <strong>三道防線同日失守，槓桿型 ETF 規模年增逾 4 倍放大破線波動</strong>：12/07 加權指數暴跌 <strong>2,077.18 點（-5.07%）</strong> 收最低 <strong>38,886.28 點</strong>，貫破 4 萬點、月線（~40,445）與年線（39,977），量縮至約 <strong>6,888 億元</strong>；三大法人賣超 <strong>207.31 億</strong>（外資 -107.07 億），惟 <strong>八大官股買超逾 82 億</strong> 且 <strong>外資期空大減 6,608 口至 96,978 口</strong>。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9926224" target="_blank" rel="noopener">[經濟日報 / 中央社]</a> <a href="../../wiki/tw-stock-38886-plunges-2077-pts-nvidia-recheck-2026-12-08.html">[Wiki]</a> <a href="../../wiki/tw-stock-40k-defense-nvidia-recheck-23-5-trading-2026-12-07.html">[12/07 4萬點攻防 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 4: 12/07 台股 2,077 點暴跌結構 vs 期空回補對照圖 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="12月7日台股暴跌2077點破年線與籌碼結構對照">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/07 台股創史上第 4 大跌點（-2,077.18 點）× 現貨恐慌 vs 期空回補背離訊號</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">現貨技術防線全面失守</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">收 38,886.28（-5.07%）</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">失守 4 萬｜月線 40,445｜年線 39,977</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">成交縮至 ~6,888 億｜夜盤續挫 377 點</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">放大波動主因：高槓桿散戶</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">槓桿 ETF 資產年增逾 4 倍</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">三大法人現貨僅賣超 207.31 億</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">外資 -107.07 億｜投信 -67.78 億</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="618" y="70" fill="#6ee7b7" font-size="15" font-weight="700">籌碼背離亮點：空單破十萬下</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">外資空單減 6,608 → 96,978 口</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">八大官股行庫進場護盤逾 82 億</text>
+          <text x="618" y="148" fill="#38bdf8" font-size="13.5">今日（12/08）考驗 38,500 點支撐</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜台股量化影響估算］</strong>昨日預期 23/5 新制力守 4 萬點落空後，今日早盤須先行消化夜盤 -377 點與 TSMC ADR -4.91% 缺口（下探 <strong>38,300–38,500 點</strong>，約 -1.0%–1.5%）；惟外資空單降至 <strong>96,978 口</strong> 且官股進場，若 12/09 FOMC 升息靴子落地，有望醞釀技術性跌深反彈。
+        </div>
+        <aside class="notes">雖然 12/07 台股寫下史上第 4 大跌點且夜盤續跌 377 點，但仔細看籌碼有一個背離訊號：三大法人現貨只賣 207 億、而且外資期貨淨空單反而減碼 6,608 口降回 10 萬口以下（96,978 口），代表部分重挫來自散戶槓桿 ETF 與停損賣壓。</aside>
+      </section>
+
+      <!-- ═══ 第 7 頁｜台廠供應鏈落地（2/2）：英特爾掀 PQC 硬體更新潮，華邦集團成大贏家 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>六、台股與供應鏈（2/2）｜英特爾承諾 2030 全平台落實 PQC 合規，華邦電、新唐、力旺與晶心科成大贏家</h2>
+        <ul>
+          <li>
+            <strong>英特爾強制 2030 年全平台落實後量子密碼學（PQC）合規，引爆硬體信任根換代</strong>：接棒 12/06–12/07 九巨頭 2027 H1 遷移 PQC 與 NSA 管制，英特爾鎖定 PC、AI 伺服器、車用與工控裝置全面升級。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9925921" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/intel-pqc-hardware-upgrade-winbond-nuvoton-ememory-2026-12-08.html">[Wiki]</a> <a href="../../wiki/nsa-ai-cryptography-restrictions-google-openai-anthropic-2026-12-07.html">[NSA 管制 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>台灣四大 PQC 贏家產品線全面就位（華邦電 2344、新唐 4919、力旺 3529、晶心科 6533）</strong>：
+            <ul>
+              <li><strong>華邦電（2344）</strong>：<strong>TrustME W77Q Secure Flash</strong> 導入 NIST PQC 演算法並搭歐盟《網路韌性法案》套件，優化伺服器／車用／工控產品組合。</li>
+              <li><strong>新唐（4919）</strong>：資料中心 BMC <strong>NPCM8mnx</strong> 納 PQC 獲 OCP 認證並推 PQC SiP 攻 AI 伺服器；MCU <strong>M2354</strong> 切入機器人／無人機；<strong>力旺</strong>（熵碼 PUF＋PQC）與 <strong>晶心科</strong>（安全 RISC-V 核心 IP）分佔晶片底座。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="../../wiki/intel-pqc-hardware-upgrade-winbond-nuvoton-ememory-2026-12-08.html">[Wiki]</a> <a href="../../wiki/aspeed-ase-sigurd-slt-packaging-ast2700-2026-12-02.html">[信驊 BMC 擴產 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{AI 破密警報＋英特爾 2030 全平台 PQC 合規} \longrightarrow \text{強制更換 Secure Flash／BMC／PUF 晶片} \longrightarrow \text{華邦集團與安全 IP 廠取得高毛利剛性訂單}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜盤面防禦避風港］</strong>在輝達重查出貨壓抑 AI 伺服器組裝股之際，PQC 安全硬體升級具備高合規門檻與高毛利特徵（單價與組合優化），估計可望支撐華邦電、新唐、力旺、晶心科短線相對大盤抗跌溢價 +1.5%–3%。
+        </div>
+        <aside class="notes">在 AI 伺服器與輝達供應鏈面臨出口審查折價的當下，PQC 硬體安全升級反而因為 NSA 警報和英特爾 2030 強制合規而成為剛性需求，華邦電（W77Q）與新唐（NPCM8mnx）已直接卡位。</aside>
+      </section>
+
+      <!-- ═══ 第 8 頁｜🔮 AI 焦點盲盒（1/2）：輝達 $2,500 萬捐款對價疑雲與法務長證詞打臉 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>七、🔮 AI 焦點盲盒（1/2）｜輝達 $2,500 萬白宮捐款遭控「對價交易」，法務長證詞雙重打臉黃仁勳與川普</h2>
+        <ul>
+          <li>
+            <strong>入選理由：24 小時內反噬司法部長 Blanche 降溫保護傘，動搖輝達與白宮行政交易正當性</strong>：參議員 Blumenthal 週一（12/07）去函黃仁勳追查捐款紀錄，痛批時序具「<strong>對價交易所有特徵</strong>」。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates" target="_blank" rel="noopener">[The Guardian]</a> <a href="https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/blindbox-nvidia-25m-ballroom-teter-contradiction-pentagon-shutdown-2026-12-08.html">[Wiki]</a> <a href="../../wiki/doj-blanche-nvidia-no-crime-probe-continues-2026-12-07.html">[12/07 DOJ 降溫 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>雙重治理炸彈核心事實</strong>：
+            <ul>
+              <li><strong>$500 萬→$2,500 萬捐款後 5 週獲批 H200 銷陸</strong>：2025/10/07 承諾 $500 萬、三週後加碼 $2,000 萬至 <strong>$2,500 萬</strong>（曾要求匿名、由川普外部募款人 O'Rourke 經手）；5 週後川普即批准 H200 銷陸，條件為 <strong>台灣組裝晶片過境美國上繳 25% 收益／關稅</strong>。</li>
+              <li><strong>法務長 Tim Teter 宣誓筆錄雙重打臉</strong>：(1) 針對川普 11/23 稱致電董事會促黃復職，Teter 稱「<strong>我不知情那是事實</strong>」；(2) 推翻黃仁勳對 Megaspeed 禁售說詞，證實 2025/10 封鎖後「<strong>第一時間即告知黃</strong>」，並對黃攜個人設備赴中稱「不知在想什麼」，Wachtell 調查持續。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="../../wiki/blindbox-nvidia-25m-ballroom-teter-contradiction-pentagon-shutdown-2026-12-08.html">[Wiki]</a> <a href="../../wiki/blindbox-huang-senate-felony-threat-supply-chain-leakages-2026-12-04.html">[參院聽證 Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 I/II｜政治保護傘崩解］</strong>週日司法部長 Blanche 才定調「良好企業公民」，週一即遭 $2,500 萬對價追查與 Teter 筆錄反噬，疊加特拉華州股東衍生訴訟，直接拉高 12/10 黃仁勳眾院情報委閉門聽證與「台灣過境 25% 條款」遭廢止之風險。
+        </div>
+        <aside class="notes">禮拜天司法部長 Blanche 才幫輝達講話降溫，禮拜一眾院就把法務長 Tim Teter 的完整筆錄放出來，再加上參議員 Blumenthal 直接點名 $2,500 萬捐款和 5 週後批准 H200 銷陸的對價時序，讓週四 12/10 黃仁勳的眾院情報委閉門聽證變得更加凶險。</aside>
+      </section>
+
+      <!-- ═══ 第 9 頁｜🔮 AI 焦點盲盒（2/2）：五角大廈歐陸撤軍關門備忘錄與雙重尾部外溢矩陣 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>八、🔮 AI 焦點盲盒（2/2）｜五角大廈草擬 12/11 政府關門歐陸撤軍備忘錄與跨市場外溢矩陣</h2>
+        <!-- SVG Chart 5: 華府雙重尾部風險外溢矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="輝達對價疑雲與五角大廈歐陸撤軍關門備忘錄雙重尾部外溢風險矩陣">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">華府雙重尾部危機：輝達保護傘反噬（12/09–12/10）× 聯邦關門撤軍備忘錄（12/11）</text>
+          <rect x="28" y="44" width="404" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="44" y="70" fill="#fbbf24" font-size="15" font-weight="700">線一：AI 治理與台灣晶片過境條款風險</text>
+          <text x="44" y="98" fill="#fde047" font-size="15.5" font-weight="700">$2,500 萬捐款對價 ＋ Teter 證詞矛盾</text>
+          <text x="44" y="124" fill="#e2e8f0" font-size="14">挑戰 H200 過境美國 25% 抽成與董事會訴訟</text>
+          <text x="44" y="148" fill="#fca5a5" font-size="13.5">壓抑 NVDA／台積電 ADR 與台股 AI 評價 -2%–4%</text>
+          <rect x="448" y="44" width="404" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="464" y="70" fill="#fca5a5" font-size="15" font-weight="700">線二：12/11 聯邦關門與北約防線真空風險</text>
+          <text x="464" y="98" fill="#f87171" font-size="15.5" font-weight="700">赫格塞斯備忘錄：撤離歐陸駐軍＋斷烏情報</text>
+          <text x="464" y="124" fill="#e2e8f0" font-size="14">牽動近 $600 億未交付援烏資金與歐洲防禦</text>
+          <text x="464" y="148" fill="#6ee7b7" font-size="13.5">若週五逼近停擺，助推黃金上探 $3,823+ 避險</text>
+        </svg>
+        <ul>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{赫格塞斯「關門即歐陸撤軍＋斷烏 \$600 億援助與情報」備忘錄} + \text{輝達對價疑雲} \longrightarrow \text{12/11 財政懸崖升級為地緣國安與 AI 監管雙重衝擊} \longrightarrow \text{壓縮歐元與高估值科技風險偏好，強化黃金與 PQC 資安避險需求}$$
+            <span class="supplement">🔗 來源：<a href="../../wiki/blindbox-nvidia-25m-ballroom-teter-contradiction-pentagon-shutdown-2026-12-08.html">[Wiki]</a> <a href="../../wiki/blindbox-russia-kyiv-german-embassy-nato-air-defense-2026-12-03.html">[NATO 防空裂痕 Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 II/II｜2027 國會變天前哨］</strong>在民主黨將於 2027/01 接掌參院（56 席）與眾院（260+ 席）前夕，週五 12/11 撥款僵局與 12/10 黃仁勳聽證已成為政治對撞的最高壓測試場。
+        </div>
+        <aside class="notes">這份外洩的五角大廈草擬備忘錄把原本就緊繃的財政懸崖直接升級成北約安全危機，若週五前臨時撥款法案談判拖到最後一刻，將與本週三 FOMC 升息共振放大跨資產避險情緒。</aside>
+      </section>
+
+      <!-- ═══ 第 10 頁｜短線催化劑雷達 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>九、短線催化劑雷達（Catalysts）｜12/08 台股 38.5k 攻防、12/09 雙央行＋10-Q、12/10 CPI＋聽證、12/11 關門大限</h2>
+        <ul>
+          <li>
+            <strong>12/08（今日）台股 38,500 點攻防 ＆ FOMC 議息首日</strong>
+            <span class="supplement">📌 核心指標：消化夜盤 -377 點與 TSMC ADR -4.91% 後現貨承接力、槓桿 ETF 追繳賣壓，以及八大官股與外資空單（96,978 口）動向。</span>
+            <span class="supplement">📊 台股量化影響：若 38,300–38,500 守穩，PQC 資安鏈（華邦電／新唐／力旺／晶心科）與晶圓鍵合設備檢測鏈有望相對抗跌 +1.5%–3%。</span>
+          </li>
+          <li>
+            <strong>12/09（週三）Fed FOMC 暨 BoC 雙央行決議（95% 定價 +25 bps 至 4.00%–4.25%）＆ 輝達 10-Q 補交大限</strong>
+            <span class="supplement">📌 核心指標：華許點陣圖對 2027 年利率路徑（決定 DXY 105 與黃金 $3,823 攻防），以及輝達正式季報對內控缺失與台灣出貨重查之揭露。</span>
+          </li>
+          <li>
+            <strong>12/10（週四）美國 11 月 CPI、黃仁勳眾院情報委聽證、台股 11 月營收截止 ＆ 12/11（週五）美國聯邦撥款到期</strong>
+            <span class="supplement">📌 核心指標：追問 Teter 證詞矛盾與 $2,500 萬捐款紀錄、台廠 11 月營收基本面驗證，以及國會能否化解五角大廈歐陸撤軍關門威脅。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜資產配置守則］</strong>短線承受「台股破年線＋夜盤 -377 點＋FOMC 95% 升息＋輝達 $2,500 萬對價／Teter 證詞」四重高壓，惟「外資期空降至 9.69 萬口＋官股護盤 82 億＋英特爾 2030 PQC 硬體升級＋中國 3D NAND 管制帶動非中鍵合替代」提供局部結構避風港；操作嚴控槓桿、聚焦 PQC 安全晶片與美國本土免疫製造鏈，靜待 12/09–12/11 三大事件落地。
+        </div>
+        <aside class="notes">本週三到週五每天都有一顆定時核彈：週三 12/09 凌晨和下午有 FOMC 決議加上輝達 10-Q 補交最後期限；週四 12/10 有美國 CPI、台灣 11 月營收總結和黃仁勳眾院情報委聽證；週五 12/11 則是美國聯邦政府撥款到期日。</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'fade',
+      width: 1200,
+      height: 720,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 1.5,
+      center: false
+    });
+  </script>
+</body>
+</html>

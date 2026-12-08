@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-08T08:30:14.372468+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "New York Times to acquire film review platform Letterboxd",
+      "published_at": "2026-12-08T01:15:51+08:00",
+      "summary": "The New York Times Co. announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.",
+      "url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
+      "published_at": "2026-12-08T08:14:12+08:00",
+      "summary": "The major averages fell on Monday as Nvidia and Tesla sold off sharply.",
+      "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Britons Rein in Spending Ahead of Festive Period, Retailers Say",
+      "published_at": "2026-12-08T08:01:00+08:00",
+      "summary": "Black Friday discounts have done little to shake British consumers out of their cautious mood, in a worrying sign for retailers ahead of the crucial Christmas period.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/britons-rein-in-spending-ahead-of-festive-period-retailers-say"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Trump DOJ memo justifies using TikTok settlement funds to pay for triumphal arch - Reuters",
+      "published_at": "2026-12-08T07:43:23+08:00",
+      "summary": "Trump DOJ memo justifies using TikTok settlement funds to pay for triumphal arch Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdm9FalFnNUhOVjc0RnZuWW81WTN2WlN6TWRZV3FfSUlmNmZtMlVkbWVmVG9IbDRhYzZGUE4zSkRPVlRRX2FEcXUweDVqOFhPQmNVT3ptd2Zzc1dvcnUtWFMwalhFMnVhWFNxbHdXZzlJU1l2M210ZFdTbmlWNS0yTXV2Q0k0bDZlbU1KSDRJNHdCYjV0NklNN3hObEREUXlOSnJKMko2ZHRQazBPbHZCdWo4OHkxdm50eURfZzdnQUdvUQ?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
+      "published_at": "2026-12-07T19:30:01+08:00",
+      "summary": "Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.",
+      "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+      "published_at": "2026-12-08T08:07:59+08:00",
+      "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
+      "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Colombia Inflation Tops Forecasts, Adds Pressure for Rate Hikes",
+      "published_at": "2026-12-08T07:15:49+08:00",
+      "summary": "Colombia’s inflation rate accelerated more than expected in November, adding pressure on the central bank to extend its interest-rate hiking cycle as policymakers struggle to contain rising prices.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/colombia-inflation-tops-forecasts-adds-pressure-for-rate-hikes"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Wall Street extends the trading day, faces test of overnight liquidity - Reuters",
+      "published_at": "2026-12-08T07:33:32+08:00",
+      "summary": "Wall Street extends the trading day, faces test of overnight liquidity Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYmNoYVFYNUZLNExjdkptakF3ZG56TTdFN0Rkck8wY2JqVENNZF9GSnZvdEw4UmtKQmc0NDlVWkNwN1Z6X01wb2h2MmJMdGx5bXh3WFVUbmVEN2M4empIQkNFSi1fSG51U053eHdfOGlzT0NGMFpJWWdaZFVqcFdmalAtRHVKOTE2azJFMzBFU1VLTGJoeDlaSWpOckxWOU1G?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+      "published_at": "2026-12-08T08:00:31+08:00",
+      "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
+      "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "UK Tories Vow to Scrap Oft-Criticized Tax on Share Purchases",
+      "published_at": "2026-12-08T06:00:00+08:00",
+      "summary": "A Conservative government would scrap transaction taxes on 90% of listed company shares under stock market reforms to boost investment in the UK economy and drive growth.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/uk-tories-vow-to-scrap-oft-criticized-tax-on-share-purchases"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "雷笛克上月業績月增5% Q4 動能強",
+      "published_at": "2026-12-08T05:21:06+08:00",
+      "summary": "雷笛克光學（5230）昨（7）日公布11月合併營收1.51億元，月增5.92％、年增28.16％，連三個月創新高。",
+      "url": "https://money.udn.com/money/story/11074/9925649"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "AI族群承壓 法人：台股關注輝達事件後續發展",
+      "published_at": "2026-12-08T08:00:24+08:00",
+      "summary": "輝達遞延提交季報，執行長黃仁勳近日要再回美國國會接受更多詢問，AI族群承壓，美股主要指數全面收跌，費半指數下挫3.96%...",
+      "url": "https://money.udn.com/money/story/5612/9926224"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight - WIRED",
+      "published_at": "2026-12-08T08:15:00+08:00",
+      "summary": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight WIRED",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMlJMRTdERnZ0VmJCWmMwY3hpblNtUmkxNlhyT0lmcFM0X3ZpcDAwcUJPX21kZFRaRm44bVB4ck1tZjE0WFl1UjNUNE1iWGxkNVV3UGxfNFoxTmMzMnBfODBYVm1mSml2Y1BLT082NEx3YnJzMFh6WDJ6Qi1MYl91cFI5NzBmbVpSMXc1TWpBcjRkeml0cFlXUW4wQUk?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "威剛：明年 DRAM 供不應求",
+      "published_at": "2026-12-07T23:51:44+08:00",
+      "summary": "記憶體市況多空論戰，模組大廠威剛（3260）董事長陳立白昨（7）日喊話，直言「DRAM的鬼故事實在太多，只有我們講人話」，強調2027年全年DRAM仍將供不應求，尤其機器人、自駕車、低軌衛星等三大新興應用將接棒加入搶料行列，龐大的記憶體需求將從明年起連年大增。",
+      "url": "https://money.udn.com/money/story/11074/9925642"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "因應資安危機 英特爾掀 PQC 硬體更新潮 台廠有望洞燭機先",
+      "published_at": "2026-12-08T02:22:24+08:00",
+      "summary": "因應AI與之後量子運算時代可能引發的資安危機，全球CPU龍頭英特爾宣布，該公司承諾於2030年前，讓所有新平台達全面落實後量子密碼學（PQC）合規標準。",
+      "url": "https://money.udn.com/money/story/5612/9925899"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "NVIDIA and IBEW plan data center training for 8,400 electricians and apprentices - EdTech Innovation Hub",
+      "published_at": "2026-12-08T08:06:35+08:00",
+      "summary": "NVIDIA and IBEW plan data center training for 8,400 electricians and apprentices EdTech Innovation Hub",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOHBkSEh5djFvcFd3R0EtWXBHRVZ3NmZ2OERUaVU2RTl3N05UZlVaRVpxaUpmTjA4LWJ5cUt5MWxld3FzZkVhb2YwU2JiZnZZNk1aemVUSkxCdElrN1RUbXc3WDZRSklmdkhmVHdibnF4S09ObVl3TnlRWGswV1ZZVVNLb2t4MHZIVEFlamdJVHVPY0VnUTJMOTZIaEVobVhYU3ZnOElHWFFhTXFpNmcwekQwWFR6NWRfZVM0Qw?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "穩懋10月 EPS 2元",
+      "published_at": "2026-12-07T23:51:39+08:00",
+      "summary": "砷化鎵大廠穩懋（3105）近期股價波動劇烈，遭列注意股票，昨（7）日應主管機關要求，公告自結10月稅後純益8.46億元，年增316.7%，每股純益2元。",
+      "url": "https://money.udn.com/money/story/11074/9925646"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "英特爾掀 PQC 硬體更新潮 華邦集團成為大贏家",
+      "published_at": "2026-12-08T02:17:06+08:00",
+      "summary": "英特爾領頭帶起後量子密碼學（PQC）硬體更新熱潮，華邦集團成為大贏家，母公司華邦及旗下新唐掌握電腦與伺服器必備的關鍵零組件量能，分頭從安全快閃記憶體、伺服器管理晶片與微控制器（MCU）切入，提供PQC對應解決方案產品，是英特爾2030年前落實PQC合規標準重點合作台廠。",
+      "url": "https://money.udn.com/money/story/5612/9925921"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Warning for Nvidia: “If We Believe” A800 Is a National Security Risk, So Are Its RTX 5090 Gaming Cards - TIKR.com",
+      "published_at": "2026-12-08T08:01:02+08:00",
+      "summary": "Warning for Nvidia: “If We Believe” A800 Is a National Security Risk, So Are Its RTX 5090 Gaming Cards TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQN2NpNFZobFZVRjNtRnBXbV91UGluRTZkeGdZLVJXSzVBaU5lel9kN2FuMGhEeVVYb1BmQi0yR3d4WDF4QUZDdlhXSjhvYm1LRXZIMDNodVJCeGtaalZ3MG95MnFucGswc19FYmJlMjk2dUlqandSV0UyYXNITjBLR0FmajJmN09CYndaTWRGUnFGTUQ3R2NsYXRwU2UtOG1sWWI2ejRGeTRaeUkzTm1WS3lBa3UyRnRsMjVLdE5FNDJTcW9LSjlBbGVpd2wtQXV0Nm5IMTVCMzFVMTRWYjcwcU9pd2t1akRuNkYzcWp3OURMcHVSVEtrVQ?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "合聖調降現增價逾9%",
+      "published_at": "2026-12-07T23:49:49+08:00",
+      "summary": "光通訊大廠光聖旗下合聖（7928）昨（7）日公告，近期受到國際金融局勢不確定性，以及國內資本市場波動影響，考量原股東認購意願及資金募集可行性，調降現金增資發行價格，由每股205元調降為180元，降幅達9.75%。",
+      "url": "https://money.udn.com/money/story/11074/9925652"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "南亞揪韓廠攻美電力基建 聚焦高壓配電盤技術 搶資料中心商機",
+      "published_at": "2026-12-08T01:51:10+08:00",
+      "summary": "南亞加速進軍美國電力市場，昨（7）日宣布與韓國重電大廠LS Electric簽署UL標準高壓配電盤技術合作協議，雙方並將評估多項美國產能合作方案，搶攻AI資料中心及電網升級商機。",
+      "url": "https://money.udn.com/money/story/5612/9925975"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia - WSJ",
+      "published_at": "2026-12-08T08:00:52+08:00",
+      "summary": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia WSJ",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXdpMU1SdkVPS3pBOUNCVkpqajRiWEZrQnlaUDgwaGdXNDRwcDVERjJwN1ZsVTlxQTRYMU84ME9xdnVkNlYzaTZsdEM1bmxqXzZSWVNKenVCT2lJWnBFU1I5VUx6ZWJRcWF2YUl0MWRudnJ3Y0pJcXpNbzg5eUNNV0FtOXdsaDltQUZoc2s5Zk5GVTV1dkZjd3lQRkpHTnZfSmNsdHFPdw?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "麥肯錫仿 Spotify 年度回顧，發送 3.5 萬名員工 AI 使用總結",
+      "published_at": "2026-12-08T08:30:09+08:00",
+      "summary": "管理顧問公司麥肯錫（McKinsey）11 月發送 3.5 萬名員工個人化 2026 年 AI 使用總結，風格 […]",
+      "url": "https://finance.technews.tw/2026/12/08/mckinsey-gave-employees-a-spotify-wrapped-style-recap-of-ai-use-in-2026/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+      "published_at": "2026-12-08T07:36:15+08:00",
+      "summary": "With a SpaceX merger off the table at least for now, Tesla investors need other reasons to buy Elon Musk's automaker.",
+      "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "published_at": "2026-12-08T07:21:34+08:00",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "少碰高脂飲食，《自然》：連吃四天身體發炎數週",
+      "published_at": "2026-12-08T08:27:59+08:00",
+      "summary": "看完這篇研究，想吃邪惡食物之前要三思。美國加州大學舊金山分校 (UCSF) 最新研究發現，即使體重正常，只要連 […]",
+      "url": "https://technews.tw/2026/12/08/limit-high-fat-foods-nature-study-finds-just-four-days-of-consumption-can-trigger-inflammation-lasting-for-weeks/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+      "published_at": "2026-12-08T07:29:43+08:00",
+      "summary": "The Trump administration's handling of export controls is a growing concern for Congress as it widens its investigations into Nvidia and Jensen Huang.",
+      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "published_at": "2026-12-08T05:23:35+08:00",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "輝達微軟 OpenAI 結盟，推動 AI 代理資料互通",
+      "published_at": "2026-12-08T08:20:05+08:00",
+      "summary": "美國科技公司輝達（NVIDIA）、微軟（Microsoft）與 OpenAI 正籌組新聯盟，重點在於確保用戶能 […]",
+      "url": "https://technews.tw/2026/12/08/nvidia-microsoft-and-openai-team-up-to-connect-ai-agents/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "published_at": "2026-12-08T05:44:32+08:00",
+      "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "published_at": "2026-12-08T04:00:00+08:00",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "中國擬出手管制 3D NAND 核心技術，長江存儲 Xtacking 專利恐成韓廠新變數",
+      "published_at": "2026-12-08T08:15:17+08:00",
+      "summary": "中國近期公布出口管制新規草案，擬將3D NAND與DRAM設計技術納入出口管制範圍，可能衝擊三星（Samsun […]",
+      "url": "https://finance.technews.tw/2026/12/08/china-plans-to-regulate-core-3d-nand-technology/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
+      "published_at": "2026-12-08T04:05:24+08:00",
+      "summary": "Opposing analyst notes on Micron underscore Wall Street's deep divide over the staying power of the AI-fueled memory boom.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "published_at": "2026-12-07T23:47:33+08:00",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Why diesel prices are finally coming down from a historical high - Marketplace.org",
+      "published_at": "2026-12-08T07:12:07+08:00",
+      "summary": "Why diesel prices are finally coming down from a historical high Marketplace.org",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORmF1UzRxQllId2hLR3h2dVVMNFV3aGVtR2VxVHJjdHduNTdwWk5DSWM1cDUxTmhjclRWWWt3R2t5cmVQcEpNblRvdFJGV25EeUlrX0cyd1R6TWZ0bU1FV2ZrYWdOa2Z6UVc0LUpWSFNTcS1odloxLV9sVGEzM0l6V3lwOWlYLW1WbmFSMThlTmkyV3hSLXVlWE9PTDNuUVc3eEJ4alpn?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Taiwan Leveraged ETFs Surge on Retail Demand, Fueling Swings",
+      "published_at": "2026-12-08T07:57:54+08:00",
+      "summary": "Assets in Taiwan’s leveraged exchange-traded funds have more than quadrupled this year on strong retail demand, raising the risk of heightened stock-market volatility.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-leveraged-etfs-surge-on-retail-demand-fueling-swings"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Asian Stocks to Drop as Nvidia Woes Roil AI Trade: Markets Wrap - Bloomberg.com",
+      "published_at": "2026-12-08T07:08:58+08:00",
+      "summary": "Asian Stocks to Drop as Nvidia Woes Roil AI Trade: Markets Wrap Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeW5uWnRZUzBwRzc4Ni1sYkZkdUVZS0lUX0hrTlp2eXJCWU5GMUJKQ3hVOHpUUlYzM3ZyZV81UTZMOUYxdWE4X2xiQkhyWnl1NmRSQW9zQzhDVzdFNjdCLWh1Q2VtSHQwTEhRa2pBREV0ajRzdmx2c1ZaNDFfVllTa3drdndvN0dpVnZ3ajRfZWxDOUF0U1o4NTNGQmhIRGlzVHEyU0xCaU5jbk56azFuclN5SQ?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Japan’s Economic Contraction Confirmed on Weak Net Exports",
+      "published_at": "2026-12-08T07:56:50+08:00",
+      "summary": "Japan’s economy contracted at a faster pace in the third quarter than initially estimated, as net exports weighed on growth.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/japan-s-economic-contraction-confirmed-on-weak-net-exports"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Oil Holds Three-Day Drop as Ample Supply Outweighs Ship Attacks - Bloomberg.com",
+      "published_at": "2026-12-08T07:03:28+08:00",
+      "summary": "Oil Holds Three-Day Drop as Ample Supply Outweighs Ship Attacks Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkJwUW93S0NuS0RBSHpEYkZNdVFpcDBJNU9ZQjVEczYwUHJwZDNKUXI4ZHdoZjM5ZlkwcDJScWxNTEZiNVBLeElCNzRLZ0NleHN0MkNseERqamYwM0VEajQxQi1EV3l2RjRBWURKTko2N1NYbk9kdjR0Ml9yNTNva2o1dHdwNUZ5UWNuY2lyOEZWUm00RDZyazFYU2Q?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Australia Sues China-Linked Rare Earth Firm Investors",
+      "published_at": "2026-12-08T07:35:22+08:00",
+      "summary": "Australia is suing China-linked investors in its latest bid to force them to sell their stake in a rare earth miner Northern Minerals Ltd., a move the government says is to protect national security.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/australia-sues-china-linked-rare-earth-firm-investors"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Australian forward oil and fuel orders back to previous levels - Crude Oil Peak",
+      "published_at": "2026-12-08T06:56:19+08:00",
+      "summary": "Australian forward oil and fuel orders back to previous levels Crude Oil Peak",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTzNiQ2o4MlhmdHdtNzh5bWR2eGFCdG5aSmhiNFQwUUt6WFdVanp4Y296NmRIQU9XOHljWGkxLWJlRWYzNEdTSW9zNmRGenNpeHk4Q2ZtQVlCQUp4WGRfVGptbEd6SnJNTFNVUTAxUTRDSmQ5UE04QnJUX0t2eEpfaEVYQ3l2TTN5Nk9BelV0MXl2dw?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
+      "published_at": "2026-12-08T07:30:12+08:00",
+      "summary": "Gold steadied as investors assessed the prospect of US interest-rate hikes ahead of the Federal Reserve’s final policy meeting of the year.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "China Imports First Venezuelan Oil Cargoes Since Maduro’s Ouster - Bloomberg.com",
+      "published_at": "2026-12-08T06:51:21+08:00",
+      "summary": "China Imports First Venezuelan Oil Cargoes Since Maduro’s Ouster Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLTE1V2NfOTNsOUZfM2lhcGZ3SmFnb2VNcjVUSHJhRXR1MVlRd0FWWDQ0czl4a1FRajREWXpnUTVpNmJyLUwyNktabm9mQ2FGMkxibENkcmo0aHA0N2p2T0kwcnBiQ29vWkdZTGZKUHJlanNER1JsYWpSVXNMS3JDaTAtaURVXzhHY1hfRF9acHFtX2YydUU3d2pnYWhvQm4tN21rN1NVeTB1UFhZMFVtYkswZng3QQ?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
+      "published_at": "2026-12-08T07:10:17+08:00",
+      "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
+      "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - live",
+      "published_at": "2026-12-08T08:17:18+08:00",
+      "summary": "Connecticut senator Richard Blumenthal said on Monday that records show Nvidia boosted its donation just weeks before the president agreed to let the company sell advanced AI chips to China Sign up for the Breaking News US email Since its founding days, the United States has been a story of growt...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Manchester prison stuck in vicious cycle of violence, watchdog warns",
+      "published_at": "2026-12-08T08:01:44+08:00",
+      "summary": "Fresh intervention urged after review finds little progress in tackling high rates of assaults, self-harm and drug use A notorious high-security prison needs another emergency intervention from Whitehall after becoming stuck in a “vicious cycle” of rocketing violence that is forcing experienced s...",
+      "url": "https://www.theguardian.com/society/2026/dec/08/manchester-prison-violence-watchdog-intervention"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Government failing to protect homes in England from chronic flooding, green groups say",
+      "published_at": "2026-12-08T08:01:44+08:00",
+      "summary": "New climate-resilience plan criticised as one in four properties projected to be vulnerable to flooding or coastal erosion by 2050 The government is failing to protect households from chronic flooding, green groups have said, as a long-term plan to increase England’s climate resilience was publis...",
+      "url": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Burnham’s first-time buyers scheme ‘will mostly benefit those already able to get on ladder’",
+      "published_at": "2026-12-08T08:01:44+08:00",
+      "summary": "£4.7bn Your first home plan will leave ownership out of reach for millions of private renters, says thinktank Most of those poised to benefit from Andy Burnham’s flagship scheme to help first-time buyers are already able to get on the property ladder, and it could encourage them to spend more on...",
+      "url": "https://www.theguardian.com/money/2026/dec/08/andy-burnham-first-time-buyers-scheme-your-first-home-resolution-foundation"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
+      "published_at": "2026-12-08T07:46:04+08:00",
+      "summary": "Democrats have argued the diversion of funds is illegal, and warned that ‘January is coming’ The Trump administration is planning to use the funds from a $300m settlement with TikTok to build Donald Trump’s 250ft triumphal arch construction project in Washington. The social media company paid out...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "From tax cuts to AI: Schumer outlines Democrats’ priorities for next Congress",
+      "published_at": "2026-12-08T07:36:26+08:00",
+      "summary": "The incoming Senate majority leader debuted his plans on the Senate floor, which include undoing healthcare cuts, ending Iran war and regulating AI The incoming Senate majority leader Chuck Schumer on Monday announced a slate of priorities for when Democrats take control of the chamber next year,...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "UK under-16s social media ban could apply to 150 online services",
+      "published_at": "2026-12-08T07:34:29+08:00",
+      "summary": "Restriction is expected to affect platforms where users can view each other’s content and have either an infinite feed or recommendation algorithm British teenagers could be barred from accessing up to 150 online services next year under proposals that go much further than the pioneering social m...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "‘A national shame’: number of Indigenous deaths in custody reaches record level",
+      "published_at": "2026-12-08T07:22:08+08:00",
+      "summary": "The number of people who died in Australian prisons or police custody was at a record high in 2025-26, amid concerns over tough-on-crime policies Get our breaking news email , free app or daily news podcast The number of Indigenous people dying in Australian prisons is at the highest level since...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/deaths-in-custody-crisis-grows-as-australia-marks-grim-milestone-for-second-year-in-a-row-ntwnfb"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "New bill requires US military and civilian aircraft to be equipped with traffic detection technology",
+      "published_at": "2026-12-08T07:19:36+08:00",
+      "summary": "Bipartisan deal comes in response to collision of army helicopter and American Airlines jet in January 2025 that killed 67 people Military and civilian aircraft would be required to be equipped with technology that alerts pilots to nearby air traffic under a bipartisan deal announced by US lawmak...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/military-civilian-aircraft-traffic-detention-bill"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Two teens charged with murder over killing of chef in New York subway",
+      "published_at": "2026-12-08T07:15:05+08:00",
+      "summary": "Death of Liang Jie Cai has set off protests against what officials and political leaders are calling anti-Asian violence Two teens were indicted Monday for the murder of Liang Jie Cai “Jacky”, a Chinese chef who died on Friday after being brutally beaten in a New York City subway station. Liang’s...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas"
+    }
+  ]
+}

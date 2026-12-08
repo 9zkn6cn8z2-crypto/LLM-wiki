@@ -364,3 +364,19 @@
 ## [2026-12-07] note & slide | 產出 2026-12-07 全球金融市場日報與 10 頁深度漏斗簡報
 - 嚴格依據 `wiki/` 既有條目萃取產出 `notes/12-07-daily-report.md`，全篇每一論點皆標註 `[條目名稱](../wiki/xxx.html)` 來源標籤，並於文末附上待擴充外部參考文獻與 Ingest 指令。
 - 產出 10 頁宏觀到微觀深度漏斗大綱 `slides/drafts/12-07-daily-report-slides.md` 及 Reveal.js + MathJax 網頁簡報 `slides/html/12-07-daily-report-slides.html`（含封面深色金融背景圖、頁內雙標籤、五張深色內嵌 SVG 圖表【NSA 密碼學管制與三大實驗室凍結時間線、中東海上封鎖與利雅德遇襲 vs 杜哈外交新構想、2026 Q3 全球晶片設備 $488.4 億七大區域排行、12/07 美台 23/5 與零股新制暨台股 4 萬點籌碼攻防、以色列國會 120 席組閣算術與中東能源雙向情境】及具類型標註之 `.callout` 見解卡片）。
+
+
+## [2026-12-08] ingest | 匯入 2026-12-08 五大類 7 篇財經新聞（含 AI 國際焦點盲盒）
+- 執行 `scripts/fetch_candidates.py` 產出 `raw/candidates_12-08.json`（共 54 則候選新聞），依 `AGENTS.md` 第 5.5 節標準自主遴選 7 篇核心文章存檔至 `raw/`：
+  1. 美國總經與政策：`us-market-sp500-selloff-fomc-95pct-hike-btc-vol-2026-12-08.md`
+  2. 台股大盤與核心半導體：`tw-stock-38886-plunges-2077-pts-nvidia-recheck-2026-12-08.md`
+  3. 台股大盤與核心半導體：`intel-pqc-hardware-upgrade-winbond-nuvoton-ememory-2026-12-08.md`
+  4. 前瞻科技與台廠供應鏈：`spacex-tesla-terminate-merger-talks-valuation-clash-2026-12-08.md`
+  5. 前瞻科技與台廠供應鏈：`china-3d-nand-dram-export-controls-ymtc-xtacking-2026-12-08.md`
+  6. 國際匯市與大宗避險資產：`gold-3757-oil-supply-vs-hormuz-fomc-rate-hike-2026-12-08.md`
+  7. 🔮 AI 焦點盲盒：`blindbox-nvidia-25m-ballroom-teter-contradiction-pentagon-shutdown-2026-12-08.md`
+- 編譯產出對應 7 篇 `wiki/*.html` 頁面（含 MathJax LaTeX 公式渲染、標準語意標籤與跨日／跨條目雙向交叉連結），並更新 `index.html` 首頁目錄與最新日報簡報連結。
+
+## [2026-12-08] note & slide | 產出 2026-12-08 全球金融市場日報與 10 頁深度漏斗簡報
+- 嚴格依據 `wiki/` 既有條目萃取產出 `notes/12-08-daily-report.md`，全篇每一論點皆標註 `[條目名稱](../wiki/xxx.html)` 來源標籤，並於文末附上待擴充外部參考文獻與 Ingest 指令。
+- 產出 10 頁宏觀到微觀深度漏斗大綱 `slides/drafts/12-08-daily-report-slides.md` 及 Reveal.js + MathJax 網頁簡報 `slides/html/12-08-daily-report-slides.html`（含封面深色金融背景圖、頁內雙標籤、五張深色內嵌 SVG 圖表【12/07 美股重挫與 FOMC 95%／BTC BVIV 破 140、跨資產黃金 $3,757–$3,823 與日本 GDP 萎縮矩陣、中國 3D NAND／Xtacking IP 管制三大門檻、12/07 台股暴跌 2,077 點破年線 vs 期空回補至 96,978 口、華府雙重尾部危機：$2,500 萬對價＋Teter 證詞 × 12/11 歐陸撤軍關門備忘錄】及具類型標註之 `.callout` 見解卡片）。
