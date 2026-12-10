@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-10T08:30:14.560148+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "published_at": "2026-12-10T07:24:09+08:00",
+      "summary": "Legislators and auto executives have said the ban is needed for national security and to protect the U.S. market from unfair business practices by China.",
+      "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+      "published_at": "2026-12-10T08:25:35+08:00",
+      "summary": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
+      "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "UK House Price Gauge Plunges to a Three-Year Low",
+      "published_at": "2026-12-10T08:01:00+08:00",
+      "summary": "British property surveyors are seeing more homes drop in value as high borrowing costs take their toll on the housing market.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-house-price-gauge-plunges-to-a-three-year-low"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Storm kills at least 12 in Paraguay, knocks out power across country - Reuters",
+      "published_at": "2026-12-10T08:08:27+08:00",
+      "summary": "Storm kills at least 12 in Paraguay, knocks out power across country Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdXNjYmpXdFdCZERfZmZsd1NoQW4yeGtqQnBFVTVzMWlZdnU2LWxHR3ptdmJLd29HX0xsU3V4LXo0b04zLVhqVDAxck1Fa1pBSmtUV1RkaF9DZlp1eDFYbUt3NmVuX1RpNURaRVd3UWZSXzJmbHQ5djZuUzZjcGNkektIVjlNUEZQY2F0VHZnU0hnOTRFSG9oZllmVnFkN0MwQ05sazExWlk3UU5zb0JB?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+      "published_at": "2026-12-10T06:35:23+08:00",
+      "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
+      "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Senate stumbles on funding proposal, as shutdown looms",
+      "published_at": "2026-12-10T08:08:43+08:00",
+      "summary": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
+      "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "UK Food Exports Slump to Record Low on High Energy Costs",
+      "published_at": "2026-12-10T08:01:00+08:00",
+      "summary": "British food exports fell to the lowest on record in the first nine months of 2026 as high energy costs hit the country’s competitiveness.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-food-exports-slump-to-record-low-on-high-energy-costs"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "US Congress backs more money for military, drops plan for closer Israel ties - Reuters",
+      "published_at": "2026-12-10T07:54:46+08:00",
+      "summary": "US Congress backs more money for military, drops plan for closer Israel ties Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUjVXUklzMHR5Z3FuOHdSYVppamlHaHQ5MzcwTnNVV1F1d29iSkVBYUtpcmdOOU9NZmJhOGtOeGhBNU93cjhheWRjQ3NxMm5WcjRfZ1J4NGVfZGJKd1hqMno1UmdOaHlrVWI1Vk41TGhXcGNKTlkwYzFtTk1vMGwyVUZQMHhYZEswa2t2U01ScnZMQXJtcUpJMlFQNA?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
+      "published_at": "2026-12-10T04:15:16+08:00",
+      "summary": "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.",
+      "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+      "published_at": "2026-12-10T07:53:13+08:00",
+      "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "世界先進11月合併營收月增12% 弘塑月增11%",
+      "published_at": "2026-12-10T00:02:01+08:00",
+      "summary": "世界先進（5347）昨（9）日公布11月合併營收53.02億元，月增12.5%，年增41.2%，反映晶圓出貨量增加；前11月合併營收524.92億元，年增20.2%。",
+      "url": "https://money.udn.com/money/story/11074/9930429"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "張忠謀上 Podcast 不認為台積電是台灣矽盾 強調不會介入地緣政治問題",
+      "published_at": "2026-12-10T03:44:49+08:00",
+      "summary": "哈佛商業評論旗下播客節目「HBR IdeaCast」8日播出台積電創辦人張忠謀專訪，張忠謀說，他不認為台積電是台灣的矽盾，而台積電赴海外設廠，原因之一是台灣缺電。",
+      "url": "https://money.udn.com/money/story/5612/9930762"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia files late quarterly report - SFGATE",
+      "published_at": "2026-12-10T08:20:57+08:00",
+      "summary": "Nvidia files late quarterly report SFGATE",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aNW95RFY3MHNpdURjdFR1a2VBVi1nSG82LTFpZ21ySzB5Zy1Mbno1Q24tNDFteUtveGRVWDVWWnlHQjlLbjhjLVI1UU9rUGJTbjFKdUpGLWE5Slo4eklkaURwWWt3d0tpZnpoWGNGX1FtM1ViOHc?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "力旺10月每股賺5.82元",
+      "published_at": "2026-12-10T00:00:59+08:00",
+      "summary": "矽智財廠力旺（3529）遭列注意股票，昨（9）日應主管機關要求，公布自結10月歸屬母公司業主淨利4.34億元，年增19%，每股純益5.82元。",
+      "url": "https://money.udn.com/money/story/11074/9930432"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "陸系晶圓廠被卡 歐日客戶調整投片策略 聯電、力積電有望迎轉單",
+      "published_at": "2026-12-10T03:40:57+08:00",
+      "summary": "美國圍堵大陸半導體業再出新招，研擬三大法案，以「對等管制法案」（Match Act）最受關注。業界分析，對等管制法案擬聯合盟國，將管制範圍由半導體設備出口延伸至售後維修及技術支援。",
+      "url": "https://money.udn.com/money/story/5612/9930764"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "NVIDIA reduces Jensen Huang’s salary to $1 - NBC News",
+      "published_at": "2026-12-10T08:15:12+08:00",
+      "summary": "NVIDIA reduces Jensen Huang’s salary to $1 NBC News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLTNkZU5ab1hTdGJyQVZ0a2JTa2RESU0ta044dUVIZmR0djVCR1JDbE9rQ2diY1pEWk9CTmRuWDFyZTIwUk9QNGxOcWdPdHM1TElMSld3S0ZYcmpDQV9Cb0hoWF9nRndwcldiQmtZVFE3RC1HeTZaQ0s3ZWRwTVVza1ZiTnlmWnBqQmRkZFdQUGN1VVlSUFNSMW4tQVB2dw?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "安碁資訊11月 EPS 1.29元",
+      "published_at": "2026-12-10T00:00:54+08:00",
+      "summary": "資安廠安碁資訊（6690）近期股價飆漲，達公布注意交易資訊標準，昨（9）日應主管機關要求，公告自結11月稅前盈餘4,800萬元，年減7.6%；歸屬母公司業主淨利3,900萬元，年減8.3%，每股純益1.29元。",
+      "url": "https://money.udn.com/money/story/11074/9930431"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "陸系晶圓廠被卡 歐日客戶調整投片策略 台系設備商接單添變數",
+      "published_at": "2026-12-10T03:39:49+08:00",
+      "summary": "美國國會積極推動通過新的半導體相關出口管制措施，外界預期，一旦相關法案過關，恐影響中國大陸半導體廠既「買不到新機台」，更面臨「舊機台無法維修」的窘境，波及台系廠務商如漢唐、帆宣、亞翔、聖暉及朋億等後續承接新業務，為日後訂單增添變數。",
+      "url": "https://money.udn.com/money/story/5612/9930768"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock - Yahoo Finance UK",
+      "published_at": "2026-12-10T08:14:00+08:00",
+      "summary": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU3ZhckxLSjRJQ0pfYXVyMXNSX2VWNUY2ZGxyd0QydlRzR3RkS203S2NlVTZmQ3ZRaVhOMEx6ZVQydzlSYlNwekV3Z1M2RlJiUlFkNHZxN1BkXzVTQ0ItQ3pCOWFpRUtFQmQwanBpclR0NHcwQmliOTdHUDNwa2xGbU91N0dKeG8?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "中菲行：空運旺到明年上半年",
+      "published_at": "2026-12-09T23:55:05+08:00",
+      "summary": "AI伺服器需求持續引爆航空貨運商機，台商加速赴美設廠，更帶動跨國供應鏈物流需求。國內最大航空物流業者中菲行（5609）董事長錢文君昨（9）日表示，看好2027年空運市場，執行長施振昇預期至少旺到2027年上半年。",
+      "url": "https://money.udn.com/money/story/11074/9930635"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "馬斯克預告15年內將出現數十億台機器人 法人看好盟立、亞光等台廠跟著旺",
+      "published_at": "2026-12-10T03:29:10+08:00",
+      "summary": "SpaceX暨特斯拉執行長馬斯克預告，未來十至15年全球可能出現數十億台機器人，預期後續AI帶來的需求將如超音速般襲來的海嘯，看好AI與機器人將是美國解決國債問題的解方。",
+      "url": "https://money.udn.com/money/story/5612/9930765"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia dodged one crisis and exposed a potentially bigger one to its global business - Business Insider",
+      "published_at": "2026-12-10T08:13:00+08:00",
+      "summary": "Nvidia dodged one crisis and exposed a potentially bigger one to its global business Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ2NGR1dYbTQ1OWhtZnBrdWZsb3dUSzJZN3FoQTdBQWdFVnVkVnZoTW94MkFSWHEtbVFJTHBWaEtfVjdXMzJVVFAxQS0wSzlpRzQtcGNQb3dLWTR3UjU4c19HZ3RmVHktYVpnM2FDYnFxSDY5bXNNaDFvQk5CRm1wMEt5ZUdqbEd3TC1kYWhlUDlzZ3ZiUm1TSllRVQ?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "股災衝擊房市還在後頭？11 月五都移轉量月減 9%，房仲估 12 月恐再縮",
+      "published_at": "2026-12-10T08:20:44+08:00",
+      "summary": "11 月台股一度修正萬點，房市買氣受到衝擊，但相關效應尚未完全反映至買賣移轉棟數。根據信義房屋統計，台北市以外 […]",
+      "url": "https://finance.technews.tw/2026/12/10/stock-crash-housing-market-impact-november-transactions-down-december-forecast/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "published_at": "2026-12-10T06:26:39+08:00",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "家登11月營收9.96 億元",
+      "published_at": "2026-12-10T08:20:03+08:00",
+      "summary": "家登（3680）今（10）日公布 11 月營收，達 9.96 億元，較 10 月成長 21.9%，較去年同期成 […]",
+      "url": "https://finance.technews.tw/2026/12/10/gudeng-3680-202611-financial-report/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "published_at": "2026-12-10T07:12:12+08:00",
+      "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "published_at": "2026-12-10T06:19:32+08:00",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "漢翔前三季 EPS 1.97 元，三大業務動能齊發新接訂單 315 億元",
+      "published_at": "2026-12-10T08:15:27+08:00",
+      "summary": "航太大廠漢翔公布業績狀況，2026 年前三季累計營收達 262.6 億元，每股盈餘（EPS）1.97 元，整體 […]",
+      "url": "https://finance.technews.tw/2026/12/10/aidcs-eps-for-the-first-three-quarters-was-nt1-97/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+      "published_at": "2026-12-10T05:40:03+08:00",
+      "summary": "OpenAI developed its new interventions alongside Moonshot, a company that builds technology to identify and disrupt forms of abuse and violence.",
+      "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "published_at": "2026-12-10T05:48:56+08:00",
+      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "NVIDIA 財報文件揭露美政府調查，涉及 Megaspeed、出口管制及董事會決策",
+      "published_at": "2026-12-10T08:14:02+08:00",
+      "summary": "輝達（NVIDIA）在最終截止日期前，向美國證券交易委員會（SEC）提交 10-Q 文件，文件首度揭露 NVI […]",
+      "url": "https://finance.technews.tw/2026/12/10/nvidia-s-delayed-10-q-reveals-federal-probes-into-megaspeed-related-matters/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+      "published_at": "2026-12-10T05:02:07+08:00",
+      "summary": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
+      "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "published_at": "2026-12-10T05:17:22+08:00",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "68% 企業面試必問 AI 卻有 53% 不影響錄用，揭開徵才新局：比的不是工具而是實作成果",
+      "published_at": "2026-12-10T08:10:09+08:00",
+      "summary": "人工智慧（AI）正以前所未有的速度，改寫企業招募與人才管理的底層邏輯。綜合最新研究與業界觀察，AI 未必會如外 […]",
+      "url": "https://technews.tw/2026/12/10/ai-era-talent-reshaping/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Bakken crude contamination cuts North Dakota oil production - KFYR-TV",
+      "published_at": "2026-12-10T08:17:00+08:00",
+      "summary": "Bakken crude contamination cuts North Dakota oil production KFYR-TV",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR1JQOHhEOURXLVRXVjc5NmtHdXpYcE10eGdTdE9QODlkMmR4dHFXNkQyME0weXFpYUFpMDhLQXNPZ2JCb3RSY0dqZFY0S1BBS0lCdUpyUV9xM2pyZFZSbVl6d3daNEpjUDliNWMzVGNqM0JLS3MxQk8tVEoxbzdzSGtibnZOZUxhekZYV0RRZmRHNTNGVGlGVjFB0gGuAUFVX3lxTFA3SHpkM05EZ3dNZWlSYUlLRmJvd0FSYmp0cWlhaGJEU05QWUFGZzlWTzNEMko3TElLSllzUU9YblF6dFF5X3JhdGJsMWQyVlJxTDJrZWg2dTFHVEdrTmR5M1NQaGd1dXhwU1lpcTZsMnhyRFVZLWdYV0ZvZTJ1ZER5bWN1bVQ5SXUwTy1DT3BoWThFRXpVb3EwOERsWV9VeW50M1BScmhGS05qcnBzZw?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Fidelity Fund Hunts Bargains in China, Indonesia to Beat Peers",
+      "published_at": "2026-12-10T08:24:28+08:00",
+      "summary": "A top-performing fund manager at Fidelity International Ltd. is a big fan of China and Indonesia, taking a minority view that bets on trend-bucking businesses and good bargains in two of the world’s weakest markets.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/fidelity-fund-hunts-bargains-in-china-indonesia-to-beat-peers"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "FCCPC Monitors Declining Crude Oil Prices To Ensure Pass-Through To Consumers - Legal 500",
+      "published_at": "2026-12-10T07:46:02+08:00",
+      "summary": "FCCPC Monitors Declining Crude Oil Prices To Ensure Pass-Through To Consumers Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSzFmR1duMXNTYnM0d3JZaGVQT2NLc0ZIcHN4bGFDQnoyOVljUXIweEY2RnRYazIzQjZuQXpfR04zaHFrcVhCMloyRkxsUHFSaGRDc3NiYS1nOEFja1lacWxKMGg2YnVJOEZnbFVVRThRQ0xWYmNGS2ZhWXRpNnFNc3NUTElza3YxMW91b1I3ZzhRVGJEakVOMzMyakF3MUxXTFo0VlBiVXVMZ3YwR0lOQXoxaFpScDJTellXaTFaNE9yZ09tazg3VFNTUlg0VmVpZ2pibXdJR0RyNTZtT3dnUHRHbw?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Stock futures tick higher after Fed rate forecast sends equities on roller-coaster ride: Live updates",
+      "published_at": "2026-12-10T08:21:33+08:00",
+      "summary": "The Fed hiked its overnight benchmark rate by a quarter-percentage point, as was expected.",
+      "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Malaysia Bonds Become Fund Favorite on Low Volatility, Growth",
+      "published_at": "2026-12-10T08:00:00+08:00",
+      "summary": "Malaysian government bonds are drawing investor interest because of their low volatility, relatively attractive yields and the country’s improving economic fundamentals, money managers say.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/malaysia-bonds-become-fund-favorite-on-low-volatility-growth"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Japan firms see Middle East conflict, oil prices as top risk for 2027: Reuters poll - The Mighty 790 KFGO",
+      "published_at": "2026-12-10T07:22:34+08:00",
+      "summary": "Japan firms see Middle East conflict, oil prices as top risk for 2027: Reuters poll The Mighty 790 KFGO",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORVhnb2RmWk5yRmd1bkNyWGxENzZtenJhdGdySG9LQjhvdzJPN0pnRHg2VG9uMVpWX1Z4TzdBSGZURkVYdUhfVGVMdk5ZdzFMYnRIX0tmNWpwLXktcDJheGFmYlpobHB6eUtKSEZpUkNlTXk4UUJLalhtNEdrR1Fxel9ueXNZekJrX1hzMWdwNDdjTHozOVF6ZU5SZXNmdVF5VTZwbG41WjY0ZDk1aGhJ?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Japan Defense Stocks Set for 2027 Comeback on Takaichi Spending",
+      "published_at": "2026-12-10T07:50:00+08:00",
+      "summary": "Japanese defense stocks are poised for a potential comeback in 2027 as Prime Minister Sanae Takaichi prepares to ramp up military spending, offering a fresh boost to orders and earnings for the country’s biggest weapons makers.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/japan-defense-stocks-set-for-2027-comeback-on-takaichi-spending"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Crude oil spill at Phillips 66 Bayway refinery cleaned up - Quantum Commodity Intelligence",
+      "published_at": "2026-12-10T07:14:05+08:00",
+      "summary": "Crude oil spill at Phillips 66 Bayway refinery cleaned up Quantum Commodity Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNVpfa2xnS0EzRV9RR015Q1dvSDl2MlJaNHFGQzhBR3AyLUljX254U01PWmZ6bUpMTFBEUUhmUzJ1SmlpUUZGQUJwZmdnZ3VVUTFjaHRDZWZaN2ppbDdEZHlhSDdGdDYwSzZObDYtRU8zbjFMd2ZMSlRmODZQRHNLeExYVXdOWEV5TUNucG82cl8tUU5WMFBaVDVNanRkOFVLaXc?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate",
+      "published_at": "2026-12-10T07:48:38+08:00",
+      "summary": "The Hong Kong Monetary Authority raised its key interest rate on Thursday, following the US Federal Reserve’s decision to tighten policy to tackle inflationary pressures.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – WTI Oil Retreats As Domestic Production Jumps - FXEmpire",
+      "published_at": "2026-12-10T07:12:53+08:00",
+      "summary": "Natural Gas, WTI Oil, Brent Oil Forecasts – WTI Oil Retreats As Domestic Production Jumps FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaXdHOGRwNVZDTFE1MkZEWDU0cF93eTlNeno0RUxZTGtYeGtjb0gwMjk4T0hDSmNmSDEyMDRYeHRzTGJDVEx4SzZNcmp4bVRwOVVvMEFRLVFNaFk2ZUEzdVh1Wlp0WTRoNkJXS3R6dVV6c0NPNGRVOF9nZFhIZ3NBY05UUmx4aEtNbzZhZU53RTNUOURfTW45T3FBTGlVS1B0M180U3huQlJCRFRzVmZ2MDhpX2ZnVWc2UGJqdG9RdXR2NHVRNTRJQldpN1M1c3QtT0E?oc=5"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Woolworths outage live updates: Albanese says no indication foreign actor behind hacks as Burke says Australians in ‘new era’ of cyber-attacks",
+      "published_at": "2026-12-10T08:17:05+08:00",
+      "summary": "Woolworths’ website and apps remain offline due to a major security breach. Follow live updates Cybersecurity minister says Australia in ‘new era’ Tony Burke , the federal cybersecurity minister, said Australia is in a new era of “constant” cyber-attacks. We’re being hit by threat actors at a muc...",
+      "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists",
+      "published_at": "2026-12-10T08:01:12+08:00",
+      "summary": "Rainfall has fallen by more than a quarter leaving about 2 million people in need of humanitarian assistance The devastating droughts afflicting Fiji and Papua New Guinea are caused by this year’s record-breaking El Niño, which has reduced rainfall by more than a quarter, a team of international...",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "‘Truly alarming’: Met Office forecasts 2027 will be hottest year on record",
+      "published_at": "2026-12-10T08:01:12+08:00",
+      "summary": "Global temperatures expected to average 1.7C above pre-industrial levels, with El Niño adding to warming caused by greenhouse gasses Next year is forecast to be the hottest on record, with global temperatures predicted to be 1.7C above preindustrial levels, the Met Office has said. Prof Adam Scai...",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Trump’s DoJ claims New York City needs ‘surge’ of national guard officers, citing crime on subway – live",
+      "published_at": "2026-12-10T07:59:33+08:00",
+      "summary": "In letter to New York mayor, Todd Blanche scolds Mamdani and claims ‘surge of federal law enforcement resources’ is needed Sign up to the Breaking News US email At 10am ET we’ll bring you the latest from the supreme court, when oral arguments begin in a case that will determine the legality of th...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Andy Burnham expected to publish dossier of Man City links on Thursday",
+      "published_at": "2026-12-10T07:41:22+08:00",
+      "summary": "Report is expected to disclose meetings and events the PM attended while mayor of Greater Manchester Andy Burnham is expected to publish a dossier of his links to Manchester City, including meetings, dinners and free tickets. The prime minister will publish a report on Thursday of meetings and ev...",
+      "url": "https://www.theguardian.com/politics/2026/dec/09/andy-burnham-expected-to-publish-dossier-into-man-city-links-on-thursday"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Jensen Huang to be paid $1 a year, Nvidia says in delayed filing",
+      "published_at": "2026-12-10T07:38:18+08:00",
+      "summary": "Quarterly report reveals new pay structure for CEO and retention bonuses for executives handling the scandal Nvidia filed its delayed quarterly report with the US securities regulator on Wednesday, meeting an extended deadline. The filings reveal a new pay structure for Jensen Huang and list seve...",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Delaware library shushes Biden foundation’s proposal to house presidential collection",
+      "published_at": "2026-12-10T07:31:24+08:00",
+      "summary": "After mayor of Wilmington and Joe and Jill Biden Foundation announce plans, library says it wasn’t consulted Joe Biden ’s plans for a presidential library have suffered an embarrassing rebuke after a public library in Delaware denied that it agreed to host the collection. The former US president...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/delaware-joe-biden-presidential-library"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Colombia president says his helicopter targeted in drone attack",
+      "published_at": "2026-12-10T07:29:12+08:00",
+      "summary": "One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto Colombia’s president, Abelardo de la Espriella, claimed on Wednesday that his helicopter had been the target of a drone attack that left one person dead and another seriously injured. In a...",
+      "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "US attorney general claims New York City needs ‘surge’ of federal officers",
+      "published_at": "2026-12-10T07:20:17+08:00",
+      "summary": "Todd Blanche sends letter to Zohran Mamdani echoing offer from Trump and citing string of ‘major crime incidents’ on the subway Todd Blanche has claimed a surge of federal law enforcement officers is “the only path forward” for New York City as Donald Trump’s administration attempts to exert pres...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/todd-blanche-new-york-police-mamdani-trump"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Sexual strangulation targeted in $5.8m plan as Plibersek says people ‘don’t know how dangerous this is’",
+      "published_at": "2026-12-10T06:55:49+08:00",
+      "summary": "Social services minister launches campaign against practice, which is being ‘fed to young people through violent pornography’ Get our breaking news email , free app or daily news podcast The government has launched a multimillion-dollar campaign to raise awareness and protect young people against...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/sexual-strangulation-targeted-in-54m-plan-as-plibersek-says-people-dont-know-how-dangerous-this-is-ntwnfb"
+    }
+  ]
+}

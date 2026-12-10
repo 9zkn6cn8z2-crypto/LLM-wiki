@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-09T08:30:17.006323+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+      "published_at": "2026-12-09T07:58:53+08:00",
+      "summary": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
+      "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "published_at": "2026-12-09T08:23:14+08:00",
+      "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Japan Rewrites Its Playbook for Defending the Yen From Bears",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "summary": "Tokyo has spent a record ¥27 trillion ($168 billion) this year propping up its beleaguered currency. But it’s not just the scale of its intervention that’s changed.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/japan-rewrites-its-playbook-for-defending-the-yen-from-bears"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China - Reuters",
+      "published_at": "2026-12-09T08:07:21+08:00",
+      "summary": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Lululemon says it will exit footwear category, reports declining sales",
+      "published_at": "2026-12-09T07:19:51+08:00",
+      "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
+      "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+      "published_at": "2026-12-09T08:10:51+08:00",
+      "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
+      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Fed Seen Raising Rates, Signaling 2027 Hikes: Decision-Day Guide",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "summary": "The Federal Reserve is expected to raise interest rates for the second time this year on Wednesday as pressure builds on the central bank to signal how high rates may need to go to tame persistent inflation.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/fed-seen-raising-rates-signaling-2027-hikes-decision-day-guide"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "New Lululemon boss cuts footwear, braces for underwhelming holiday sales - Reuters",
+      "published_at": "2026-12-09T07:41:37+08:00",
+      "summary": "New Lululemon boss cuts footwear, braces for underwhelming holiday sales Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTmpwME5zYWVpR1ZqZkJ3YnExd2pJdXNULUJsNjYyUFZJVk90Z1hDR3VCeFVZdkUtT0tzcGs4VWJIREZ0QzFrdUh4Tms5X1ZZRHNYOUJsTWJ3dnd0VnNrQXJoWGFjMjRBcGhiOFJmTzllZFBsS2NJT2VRa3F3amtEbk1XcENLdGhIMU1vWHBqaDRjaXdRODFURmkyU2dsUVdNLU9GUzgzLWFDRGlLekY2TWg0OGgweld2b3RydjMwVQ?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
+      "published_at": "2026-12-08T23:48:48+08:00",
+      "summary": "Amazon signs Kai Cenat to a multiyear creator deal spanning Twitch, Prime Video, original shows, livestreams and ad sales.",
+      "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Korea Trade Chief Pushes Back on US Claims of Chip Overcapacity",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "summary": "South Korea’s trade minister questioned the logic behind the latest US protectionist trade moves, while playing down the risk of his country getting hit with punitive-level tariffs.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/korea-trade-chief-pushes-back-on-us-claims-of-chip-overcapacity"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "旺矽11月營收創高 受惠晶片測試需求強勁 出貨動能升溫",
+      "published_at": "2026-12-09T00:32:58+08:00",
+      "summary": "測試介面與探針卡大廠旺矽（6223）昨（8）日公布11月合併營收23.13億元，月增3.6%、年增79.6%，創單月新高；累計前11月合併營收為196.15億元，年增63.7%。公司指出，11月合併營收較去年同期大幅成長，主要受惠於客戶AI及高效能運算晶片相關測試需求持續強勁，帶動出貨動能。",
+      "url": "https://money.udn.com/money/story/11074/9928015"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "輝達連5黑 法人：台股成交量續減、回探支撐壓力仍在",
+      "published_at": "2026-12-09T08:06:51+08:00",
+      "summary": "美國聯邦準備理事會（Fed）8日起召開為期2天的利率決策會議，美股多數收紅，輝達因財報延遲股價收跌0.77%、連5黑，台...",
+      "url": "https://money.udn.com/money/story/5612/9928610"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "宸曜看好邊緣 AI、軍工國防及半導體領域成長動能 明年拚績增雙位數",
+      "published_at": "2026-12-09T00:22:19+08:00",
+      "summary": "工業電腦廠宸曜（6922）昨（8）日舉行法說會，宸曜董事長高明和指出，2026年對業界或宸曜是很挑戰的一年，也是豐收的一年。展望後市，宸曜對2027年營運審慎樂觀，看好邊緣AI、軍工國防及半導體領域成長動能，預計明年營收將維持兩位數增長。",
+      "url": "https://money.udn.com/money/story/11074/9928019"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "今年經濟高速成長 鴻海董座劉揚偉示警：AI 競爭...空前強勁",
+      "published_at": "2026-12-09T02:34:55+08:00",
+      "summary": "經濟部昨（8）日舉辦「經濟及產業發展諮詢會」。對於今年經濟高速成長，電電公會理事長、鴻海董事長劉揚偉表達「一則以喜，一則以憂」，未來台灣面臨的AI競爭也會是空前強勁。工總榮譽理事長許勝雄則表示，須因應傳產發展失衡議題。",
+      "url": "https://money.udn.com/money/story/5612/9928402"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Investing expert says Nvidia must change 'rapidly' after CEO scandal - Fox Business",
+      "published_at": "2026-12-09T07:49:41+08:00",
+      "summary": "Investing expert says Nvidia must change 'rapidly' after CEO scandal Fox Business",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oNGY1a2N0N0c4OU1IaXJvdVlUcFhwb2szQ0Jib0o3b3c5d3BMNFZxLW92b3ZpelNMT0ZTTnlpN3NENWZXVlFjUHdOQ3FidVVMbkpFVVVWZ2hwaGs?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "鈊象11月 EPS 5.28元",
+      "published_at": "2026-12-09T00:20:24+08:00",
+      "summary": "遊戲股王鈊象（3293）昨（8）日公告11月稅前盈餘14.91億元，稅前每股盈餘5.28元，較10月的5.39元略減，整體獲利表現依然相當穩健。",
+      "url": "https://money.udn.com/money/story/11074/9928086"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "廣達營收猛寫兩個驚喜 上月、前11月分別成長4%、99% 刷新同期紀錄",
+      "published_at": "2026-12-09T02:29:54+08:00",
+      "summary": "廣達昨（8）日公布11月營收3,702.43億元，創同期新高、歷史第三高。預期本季人工智慧（AI）伺服器出貨不受影響，通用伺服器出貨同步增加，看好第4季營收優於第3季；明年第1季將出貨輝達（NVIDIA）Vera Rubin新平台伺服器，業績展望看好。",
+      "url": "https://money.udn.com/money/story/5612/9928401"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Chinese CEO worked with Megaspeed to smuggle Nvidia chips, Justice Dept. alleges - The Washington Post",
+      "published_at": "2026-12-09T07:34:29+08:00",
+      "summary": "Chinese CEO worked with Megaspeed to smuggle Nvidia chips, Justice Dept. alleges The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeHRPTFRxMVFQQ0E3bWRZWTJlZktBV2lyUDVIUzc3bUJ4NV9MbDRXS0tYS2NfZjFXcnB1STRIdjI0cngyYWpiM1E4aVJVT3VUX3U1dTRDQ1lVLVZVZEN6bDJsVDNnOXZnX3U0U2tIektYbEQwYlNGMGt5QThmSHBRUkNnMUVDdTVYbFppaFIzSlhFMzg0eThqM3RBQ3Rvam1Ga3Nsb3F4Nk1QaVItRmxNMFQzWGViaElaNGlkZ2ZnUEI?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "立碁中長期動能升溫",
+      "published_at": "2026-12-09T00:20:14+08:00",
+      "summary": "立碁（8111）昨（8）日舉行法說會，發展鎖定矽光子、智慧影像與能源工程三大方向，董事長童義興表示，2027年起朝年營收百億元目標邁進，高速光通訊光模組預計2027年下半年開始貢獻營收，挹注中長期動能。",
+      "url": "https://money.udn.com/money/story/11074/9928024"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "緯創、緯穎喜連來 上月營收撐竿跳",
+      "published_at": "2026-12-09T02:27:59+08:00",
+      "summary": "緯創昨（8）日公布11月營收5,608.66億元，創單月新高，因人工智慧（AI）相關產品出貨在12月持續暢旺，法人預估，第4季營運可望攀上今年高峰，續創新高，明年再戰新高。",
+      "url": "https://money.udn.com/money/story/5612/9928400"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia investigates a former top exec's relationship with a Bay Area tech leader - SFGATE",
+      "published_at": "2026-12-09T07:31:22+08:00",
+      "summary": "Nvidia investigates a former top exec's relationship with a Bay Area tech leader SFGATE",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtQ3NlWHI0c0daMmJLaTZYUDlFUnhjN3IwWEx5TVd6V3plQnBWcWJDMFVvdmFpX3VKdkFrY3o2TXVTd05SeWhxd3VESHp3RDZCSzc1enRneVVZNFI5Si1WQTJaYVJFakRURzhLUFlCSU5VNDQ?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "千附接單旺 11月營收勁揚72%",
+      "published_at": "2026-12-09T00:14:58+08:00",
+      "summary": "千附實業（8383）昨（8）日公布11月合併營收5.28億元，月增2.5%、年增72.6%，累計前11月營收49.33億元、年增66.1%，創新高。千附精密率先卡位後量子時代關鍵設備商機，集團營運成長動能持續增強。",
+      "url": "https://money.udn.com/money/story/11074/9927995"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "台積電鴻海員工資遣文是真的？經濟部：身分消息皆捏造",
+      "published_at": "2026-12-09T08:20:24+08:00",
+      "summary": "經濟部 8 日表示，近期社群平台出現大量假冒知名企業員工遭資遣的貼文，並在留言區誘導民眾加入 LINE 投資， […]",
+      "url": "https://infosecu.technews.tw/2026/12/09/tsmc-foxconn-layoff-posts-fake-moea-debunks/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "published_at": "2026-12-09T07:54:44+08:00",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "涉與 Megaspeed 合作轉運輝達晶片，中國籍商人遭美起訴",
+      "published_at": "2026-12-09T08:15:17+08:00",
+      "summary": "美國司法部今天指控一名中國籍商人與新加坡雲端服務業者 Megaspeed 合作，違反美國出口管制法規，將搭載輝 […]",
+      "url": "https://technews.tw/2026/12/09/us-alleges-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-technology-to-china/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "published_at": "2026-12-09T07:06:51+08:00",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "蘇黎世聯邦理工學院研發臼齒感測器，不出聲也能對 AI 下指令",
+      "published_at": "2026-12-09T08:10:46+08:00",
+      "summary": "瑞士蘇黎世聯邦理工學院（ETH Zurich）開發出口內穿戴裝置 InvisiSpeech，勾掛在後方臼齒，能 […]",
+      "url": "https://technews.tw/2026/12/09/3d-printed-molar-clip-turns-silent-mouth-movements-into-ai-prompts/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+      "published_at": "2026-12-09T07:41:07+08:00",
+      "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
+      "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "published_at": "2026-12-09T04:32:13+08:00",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "用星團年齡當時鐘，天文學家重建雙星「共同包層演化」前後的歷史",
+      "published_at": "2026-12-09T08:00:53+08:00",
+      "summary": "雙星系統中的「共同包層演化」（common-envelope evolution，CE）是恆星演化中重要、卻仍 […]",
+      "url": "https://technews.tw/2026/12/09/researchers-develop-framework-to-probe-the-short-lived-common-envelope-phase-of-binary-stars/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "published_at": "2026-12-09T03:52:12+08:00",
+      "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
+      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "published_at": "2026-12-09T04:08:46+08:00",
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "巴西學生燒魚骨來製作淨水濾水器",
+      "published_at": "2026-12-09T07:50:54+08:00",
+      "summary": "乾淨的飲水是民生必需品之一，但是許多地區很難取得潔淨飲用水，又沒錢讓家家戶戶有逆滲透淨水機，或是至少單純的普通 […]",
+      "url": "https://technews.tw/2026/12/09/brazilian-students-turn-to-burned-fish-bones-as-clean-water-filter/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Amazon testing four-legged delivery robots in Austin",
+      "published_at": "2026-12-09T03:33:16+08:00",
+      "summary": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.",
+      "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "WTI Price Forecast: Crude Oil Tests Critical Trend Support - FXEmpire",
+      "published_at": "2026-12-09T08:25:13+08:00",
+      "summary": "WTI Price Forecast: Crude Oil Tests Critical Trend Support FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQWZ0N2hsWm5veXQwWDlmSF8zWkNaeUNXMEdUcXVvRUQ1WnIwNzNuNFpacnBIcFJDaXNBczFlSVQxUjRMWDRMck1wS0tobjNaZTJyNjdUSHRLdUpjMFRHWlBQcEd1RVJ6aUx0N21UeEwtQTNHSFJnVm56S3gyOVUzcENpbGZvMEV6bVhaYnI4SmpHZE5vMlRxR1d0cUVVaGRGcFdvWFpFZ0dpWmJo?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
+      "published_at": "2026-12-09T08:25:51+08:00",
+      "summary": "Traders looked ahead to the Federal Reserve's rate policy decision, due on Wednesday afternoon.",
+      "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Chinese Stocks Seek Fresh Catalyst From Key Economic Meeting",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "summary": "A key economic meeting this month may offer fresh support for Chinese stocks, with investors anticipating Beijing’s continued commitment to equities while tempering hopes for sweeping stimulus.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/chinese-stocks-seek-fresh-catalyst-from-key-economic-meeting"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "US Gasoline, Distillate Inventories See Huge Gains - Crude Oil Prices Today | OilPrice.com",
+      "published_at": "2026-12-09T08:12:26+08:00",
+      "summary": "US Gasoline, Distillate Inventories See Huge Gains Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRmo1QzZWcFdYSFc4a3hFb0UwMU96bmpZRTNKaC1oRG1YZENrODR0U0RydjdQc0JfMGg4MW42eGM4Z1lQbVg1SGhyRDRrM29fTzVYQ19WUkhVNEZfdVQwaWQ3MHZHRDVmcnIwMVBvRk1uNEVLOFVlOV9sRkhDYzRhM0lHY1FpamxpWThoT183UXlaTHlSSXItTXZHM2Jtek1GQ2JWOHg2bVbSAa4BQVVfeXFMT28xeDk4dTVVQjE3QlF2MXFrbC0tdDh4bEY5TjE4STlvVkJoRlRBYUdZY0hyZF84YmcyNmptaG5TODcyVTZ0REp2QWllMEVoNzJLcjJVNHF3ampnWWhlMXR2cFBiMWRpRkJ6N0ZiZ0lVUHNpMHRfZVVIX3JiRDV3ZUFYUWNTSW1NaEEtazJReEFIS0ZhbDBjNFBQUzZsRkNUaU9BNUZlcnBwZFFaYzZB?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision",
+      "published_at": "2026-12-09T07:26:45+08:00",
+      "summary": "Gold was steady ahead of the Federal Reserve’s final policy meeting of the year, with traders turning their focus to the central bank’s interest-rate path in the coming months.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/gold-trades-in-narrow-range-ahead-of-fed-interest-rate-decision"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Soaring Freight Costs Wipe Out Asian Refiners' Profits - Crude Oil Prices Today | OilPrice.com",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "summary": "Soaring Freight Costs Wipe Out Asian Refiners' Profits Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEpsdTd1QUlMZC1nTVIyZ2VIcnowbmNRSG5jRk9rX09CbTNIWmllLVlOZ3hldzBJODljSXlpR2hfU0hockVKQU5OOWdSckhONFNFSkVMX1RHYXhCTU9UTWdPekRRbTEwTDhWZHhnbkplYWpYR3BxZ1VlNHVwbjZBTmdWVmptQ1otaEt1ZFBpQVJ6dzlRWlJnN2o0MkHSAaIBQVVfeXFMUHJlSmhrVWRBNW4xZHI0Um1oSzZUbW12bnJnbVRsUDVEUWpIUzZPWlV6VDYwNlVLZEk4cmQ1MHdxb3k2akU2aWhiM1FpUmFaWWRPVlIzYllWTlpkcE5UZmVVRWF6MUJmQlFERXphV2owZlhSUWlfSEVKQ19DTnNtTFRueXRyakJUeWdiVDdfTl9nN0w1Uld3Smd5d0U0RU42OFBn?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 9",
+      "published_at": "2026-12-09T07:05:14+08:00",
+      "summary": "Oil steadied after advancing for the first time in four sessions on Tuesday as escalating attacks on tankers in the Middle East raised concerns about disruptions to energy exports.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/latest-oil-market-news-and-analysis-for-dec-9"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Oil prices stabilize despite Middle East tanker attacks - Crypto Briefing",
+      "published_at": "2026-12-09T07:16:21+08:00",
+      "summary": "Oil prices stabilize despite Middle East tanker attacks Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYjAyRXR6QUhWRmxfQThkb1Z1S2otS0lpX1RiQjJKUTcyTm9SY21sa3U0dnRVSkNuOWZoMzV0ZjZBSHBFWXg2cU5rbFJhcWtlU19yREJPVzRQeW1jejQ0cDVVZlNOQllNdmhYZmxidnFvQXFlbzhzQ1ZRWGVQQ25QR3I2YXYtemtRZFlF?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Japan’s Corporate Law Overhaul Risks Foreign Investor Backlash",
+      "published_at": "2026-12-09T07:00:05+08:00",
+      "summary": "Japan is moving to rein in some shareholder rights in a contentious overhaul of corporate law, stoking concerns that the plan threatens to undermine foreign investors’ confidence in governance reforms that have helped drive the nation’s stock market to record highs.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-s-corporate-law-overhaul-risks-foreign-investor-backlash"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Oil Steadies as Middle East Tanker Attacks Keep Market on Edge - Bloomberg.com",
+      "published_at": "2026-12-09T07:05:14+08:00",
+      "summary": "Oil Steadies as Middle East Tanker Attacks Keep Market on Edge Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVlRqdU1rbkRvemZ3OU5BQjE5dS0xQzBFTGlkM0tpNjFwM1J3YU81NEJBbDVrNVRjeXhGYjlIeklEOUhYd1ZtUEJ0QUtsTTNyaFRtZWExZlF2OG5UWlVvSHRqc2FqN1g3MTlBWWtXcm1NZkFjcmNaVTd3YmRZd3hHMmFoUEdtLUpyN1pwVnQ0S2l3WXNmbUlWZHhhVF8?oc=5"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
+      "published_at": "2026-12-09T08:07:34+08:00",
+      "summary": "Vote all but clears the way for deal with Mohammed bin Salman, who has said kingdom would match any Iranian bomb The US Senate on Tuesday all but cleared the way for Donald Trump to share nuclear technology with Saudi Arabia, brushing aside warnings about a kingdom whose de facto ruler has said i...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Christmas retail jobs in UK ‘could be at risk from employment reforms’",
+      "published_at": "2026-12-09T08:01:52+08:00",
+      "summary": "British Retail Consortium says seasonal roles under threat from Labour’s Employment Rights Act Many of the 100,000 retail jobs that are typically created over Christmas could be at risk from rising employment costs and reforms to guaranteed working hours, the British Retail Consortium has warned....",
+      "url": "https://www.theguardian.com/business/2026/dec/09/uk-christmas-retail-jobs-at-risk-employment-reforms"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Up to 44,000 students are at universities facing closure, spending watchdog warns",
+      "published_at": "2026-12-09T08:01:52+08:00",
+      "summary": "National Audit Office says ‘acute financial concerns’ have left 15 institutions in danger of collapse within a year Universities have been urged to be more transparent about their finances after spending watchdogs warned that 44,000 students in England are enrolled at 15 institutions at risk of c...",
+      "url": "https://www.theguardian.com/education/2026/dec/09/thousands-of-students-at-universities-at-risk-of-closure-says-watchdog"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
+      "published_at": "2026-12-09T08:01:24+08:00",
+      "summary": "Jon Ossoff, Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the latest on Alexandria Ocas...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Fourteen US sailors took their lives during Iran war, Pentagon confirms",
+      "published_at": "2026-12-09T07:32:00+08:00",
+      "summary": "Another 124 sailors on carrier groups attempted suicide in same period, raising questions about strain of deployment Fourteen sailors took their lives while deployed during the months of the Iran conflict this year, raising questions about whether the strain of increased operational tempo contrib...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Three teenage boys arrested on suspicion of murder after woman hit by brick thrown at Teesside bus",
+      "published_at": "2026-12-09T07:03:39+08:00",
+      "summary": "Sheila Pickering, 69, died in hospital after incident on Saturday night in Thornaby Three teenage boys have been arrested on suspicion of murder after a woman was hit by a brick thrown at a bus, police have said. Sheila Pickering, 69, died in hospital after the incident, which happened at about 1...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/three-teenage-boys-arrested-on-suspicion-of-after-woman-hit-by-brick-thrown-at-teesside-bus"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+      "published_at": "2026-12-09T06:37:46+08:00",
+      "summary": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. T...",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "PM’s plan for care overhaul in England will not fix system, official review to say",
+      "published_at": "2026-12-09T06:27:50+08:00",
+      "summary": "Exclusive: Ministers will need to go further than offering older people free personal care at home, Louise Casey-led review to say Scathing Casey report into adult social care in England will put families first Andy Burnham’s plan to provide some free personal care for older people will not be ra...",
+      "url": "https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+      "published_at": "2026-12-09T05:58:33+08:00",
+      "summary": "Home delivery and direct-to-boot shopping services suspended as grocer giant ‘rapidly’ investigates hack and website remains down Get our breaking news email , free app or daily news podcast Woolworths’ website and apps remain offline and customers are being refunded for their online orders after...",
+      "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Steven Cheung to step down as Trump’s White House communications director",
+      "published_at": "2026-12-09T05:08:57+08:00",
+      "summary": "Cheung, who had similar role in Trump’s 2024 campaign, says he will focus on ‘private sector and outside projects’ Steven Cheung, the White House communications director and one of Donald Trump ’s key allies, has said that he is leaving the administration. Cheung, who has been in Trump’s orbit si...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration"
+    }
+  ]
+}
