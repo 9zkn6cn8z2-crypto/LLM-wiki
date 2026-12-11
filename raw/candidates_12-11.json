@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-11T08:30:16.471022+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Michigan auto industry under pressure from China, Southern states",
+      "published_at": "2026-12-11T05:00:01+08:00",
+      "summary": "Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.",
+      "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+      "published_at": "2026-12-11T08:22:24+08:00",
+      "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
+      "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Dollar Set for Longest Weekly Run Since Trump 2024 Election Win",
+      "published_at": "2026-12-11T08:03:51+08:00",
+      "summary": "The dollar is headed for its longest weekly winning streak since President Donald Trump’s 2024 election victory, as US inflation data bolsters bets for further Federal Reserve interest-rate hikes in the coming year.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/dollar-set-for-longest-weekly-run-since-trump-2024-election-win"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "'Dunesday' box office showdown could smash Hollywood record - Reuters",
+      "published_at": "2026-12-11T08:24:26+08:00",
+      "summary": "'Dunesday' box office showdown could smash Hollywood record Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa0tkNzZyQm9fUVpYd0FTTXNuZHd4MThCcTY4cjRzalB3N3RkeTVmT3Uzd2V0U3c0RW5DV25lRkdfY21RNXNteDVFVkFZRmp3SmRYcjZDcjNuVDZmdm04am5ranNWbUhOMG05NWZfV2xrRWhIN0RrdU1YYXI5Y09pOE11Um5Rb0tYc3U4MjRvSlc4QWtkUEJ6d3o3UmJYcDQ2VHBJcjJVbEJ2VldselUyVnFiYnlPYnc?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+      "published_at": "2026-12-11T04:48:22+08:00",
+      "summary": "Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two \"event-scale theatrical tentpoles.\"",
+      "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
+      "published_at": "2026-12-11T08:16:09+08:00",
+      "summary": "Stocks were rocked on Thursday as anxiety over the AI trade and data showing stubborn inflation dragged the Dow Industrials down by nearly 1,600 points.",
+      "url": "https://www.cnbc.com/2026/12/10/fridays-big-stock-stories-whats-likely-to-move-the-market.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
+      "published_at": "2026-12-11T06:00:03+08:00",
+      "summary": "Central bankers used to think tighter credit didn’t work on inflation driven by wars and disruptions. As price increases persist, they’re raising rates anyway.",
+      "url": "https://www.bloomberg.com/news/features/2026-12-10/fed-ecb-boe-consider-rate-hikes-to-counter-inflation-supply-shocks"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "New York law firm Cahill to merge with Hogan Lovells Cadwalader - Reuters",
+      "published_at": "2026-12-11T07:36:08+08:00",
+      "summary": "New York law firm Cahill to merge with Hogan Lovells Cadwalader Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ0I1ak9sT2IydXg5ejRPeFNlSTNQVjFxN2RqQ2VhVEJlNlh1SEhmbllOR0hUanc5QVBzaEdMdjZHbDFyVEgxNTVKTWdRS2tZZjdCd2ZVMGR3enNKcXVnYUhvckVNanJobFZodzRPTXc4Q2RMWUJLN3RYOTFQOHhHUVFTOTJtVkt0WVhFS01RNEVlLW9oOFlhZy1ZRWk4ZlJmcGNiTQ?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
+      "published_at": "2026-12-11T04:17:50+08:00",
+      "summary": "Maserati is planning a new Levante SUV for 2028 and a Quattroporte-inspired crossover for 2030.",
+      "url": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "S&P 500 futures are flat after Thursday’s broad sell-off rocks major indexes: Live updates",
+      "published_at": "2026-12-11T08:14:21+08:00",
+      "summary": "The artificial intelligence trade came under pressure again on Thursday, with Nvidia losing more than 5%.",
+      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "家登11月營收月增21% 全年蓄勢衝高",
+      "published_at": "2026-12-11T00:24:03+08:00",
+      "summary": "家登（3680）昨（10）日公布11月營收9.96億元，創單月歷史新高，月增21.9%，年增35.8%；前11月營收87億元，年增34%。",
+      "url": "https://money.udn.com/money/story/11074/9932908"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "費半挫4.69% 投顧：台股留意權值股賣壓與資金輪動",
+      "published_at": "2026-12-11T08:00:29+08:00",
+      "summary": "人工智慧（AI）融資疑慮與升息預期夾擊，美股10日重挫，道瓊工業指數下跌逾1500點，費城半導體指數下挫4.69%，台積...",
+      "url": "https://money.udn.com/money/story/5612/9933537"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia Shift to Renting Out Chips Could Ease Neoclouds’ Credit Crisis - The Information",
+      "published_at": "2026-12-11T08:24:00+08:00",
+      "summary": "Nvidia Shift to Renting Out Chips Could Ease Neoclouds’ Credit Crisis The Information",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcE9UZWNmM3FXTzlQOWxrcWpSM2k4cEtXVVp6cVBZM016MjBqelRzY1VUUEdqbEI0UktYWkVoNGRRTWtEWl83TjNwZGZqR0ZfX0x2WEhIclZhT2VhclJWZ05aN1U2YjcwRXJHczNCc1JqZk94TTNVSzMtTlVqMFYtT0NBSzAtbTdhSThjbkZETlBlS0pCRlFoVDlMMA?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "鑫永洋跨足光通訊領域",
+      "published_at": "2026-12-11T00:21:51+08:00",
+      "summary": "鑫永洋科技（6241）昨（10）日宣布，啟動關鍵策略轉型，除繼續耕耘WiFi 6、WiFi 7及WiFi 8 及 4G、5G、6G等無線網通產品，也將跨足AI高速光通訊領域，400G可插拔光收發模組已導入市場，800G年底前量產，並布局1.6T，自建一條龍產線，串聯台鋼艦隊搶商機。",
+      "url": "https://money.udn.com/money/story/11074/9932912"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "輝達點名有台廠涉及違規 10-Q 季報增列近7,000字風險因素",
+      "published_at": "2026-12-11T03:54:59+08:00",
+      "summary": "輝達（NVIDIA）9日在最後期限前提交10-Q季報，整體財報數字未變，並提及來自台灣的營收占比穩定維持約四分之一，且高度集中於五大代工廠，但增列近7,000字的風險因素，同時表示「合理可能」因在台灣向一家客戶交付晶片，面臨「重大」罰款。",
+      "url": "https://money.udn.com/money/story/5612/9933242"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing - Prairie Public News",
+      "published_at": "2026-12-11T08:01:13+08:00",
+      "summary": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing Prairie Public News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRzlJZjVTd3ZnY0RPMEEzTnJZVmdYRDBLaVhESU1WZXhvVFhENHUzdnRUMHpNS2x6QTVxUTNpOVIyNmlhQnRvNHFSaW1GY2IxQ2xMdExVdFliOE5qdERwQUZHdmJpTTkySURaR242c25jV0JtVUJYblY4YlRSWGpSc3ZZeTk4bldUWXlHVFJhMjBtanJrV2tselZMeGNTenF2NktxNTVXWUw2LU8zZ3NUYTVneWQwb3FhVm9lR3RlOFFjekFobUJHMTZBSkVNdw?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "胡連毛利率挑戰重返三成",
+      "published_at": "2026-12-11T00:20:39+08:00",
+      "summary": "胡連（6279）昨（10）日於法說會表示，PCB智能電器盒獲比亞迪（BYD）等大廠訂單，伴隨高頻高速連接器市占率持續提升，預估明年業績持續兩位數成長。另外，近期包括銅等原物料價格走跌，看好明年上半年毛利率重返三成以上。",
+      "url": "https://money.udn.com/money/story/11074/9932915"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "意外！美共和黨議員反 AI 基建 影響逾6兆元投資 牽動台廠出貨",
+      "published_at": "2026-12-11T03:36:23+08:00",
+      "summary": "美國AI發展近期頻遇阻力，繼民主黨拋出反對AI基建的主張後，美國總統川普的高度擁護者、在共和黨備受矚目的參議員霍利（Josh Hawley）9日提案，要求在美新建及擴建AI資料中心暫停一年，除非能通過電力、用水、土地補償等「五關」。",
+      "url": "https://money.udn.com/money/story/5612/9933160"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China - WIRED",
+      "published_at": "2026-12-11T08:00:00+08:00",
+      "summary": "The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China WIRED",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFU2OE9pa0p3a0hSVkp2bGFWelVfckVhYjM3MGZ6QjV5VmpIcXliZlRUdUZGclBJVFY4VmdnTmtGVGVBXzkwOUtIeS15VXVhMFZObUxEYV9ReXJwYXd2SE9jOF9pUFA5SGE4ek5XZlRadnNGRjl5WUY1R19zRkNzR050M19GOUVGWE5VbDRQMTBlNEpzX3hhWUN1cW5tUVVYZk51WA?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "宜特績優 年月雙增 完成大型雲端廠、ASIC驗證專案",
+      "published_at": "2026-12-11T00:13:45+08:00",
+      "summary": "半導體驗證及測試介面解決方案供應商宜特（3289）昨（10）日公布11月合併營收為4.31億元，受惠於前期遞延的大型雲端服務業者（CSP）及AI相關特殊應用IC（ASIC）驗證專案，順利完成驗證並依進度認列，帶動業績月增19.5%，年增7.4%，呈現穩健的「年月雙增」態勢。",
+      "url": "https://money.udn.com/money/story/11074/9932942"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "張忠謀：人工智慧絕非泡沫 談領導哲學「傑出的CEO大概永遠不需要裁員」",
+      "published_at": "2026-12-11T03:33:04+08:00",
+      "summary": "台積電創辦人張忠謀接受《哈佛商業評論》播客節目「HBR IdeaCast」專訪提到，人工智慧（AI）絕非泡沫，而是人類必須學會駕馭的趨勢。談及領導哲學，他拋出「傑出的CEO大概永遠不需要裁員」的觀點，並強調希望將來人們是以「商業模式的創新者」銘記自己。",
+      "url": "https://money.udn.com/money/story/5612/9933168"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia CEO Jensen Huang grilled by lawmakers - NBC News",
+      "published_at": "2026-12-11T07:56:26+08:00",
+      "summary": "Nvidia CEO Jensen Huang grilled by lawmakers NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON1Q1LWVpYl94Wl9qY0liMVFSeENkSFFUdVBHWnpWOXRWQU4wT2NfQTM0OU5ZYUNFcHBFbXZsbGZWT1h3ZTlaUmR4LVVNbmI2NWRncGU5MWxraVNrVTdKSjg0cEdQQ202UW5zcHYtTjNadXBvQXdOTXc0SU9RNzFRRXNNaXhIenRoajk4WXdmdHppMHlkdkRkUkFPVlhTTDR0bHc?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "彭博：美晶片管制新規上路，輝達 B300 伺服器中國黑市飆漲 3 成",
+      "published_at": "2026-12-11T08:25:59+08:00",
+      "summary": "為了阻止中國企業獲取輝達（NVIDIA）先進 AI 硬體，美國政府最近推出一輪新措施，導致中國黑市晶片價格飆升 […]",
+      "url": "https://technews.tw/2026/12/11/nvidia-chip-prices-jump-30-percent-in-china-black-market-after-us-curbs/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
+      "published_at": "2026-12-11T07:43:37+08:00",
+      "summary": "CNBC's Jim Cramer identifies the forces driving the market lower and how investors should respond.",
+      "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "published_at": "2026-12-11T05:20:03+08:00",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "時代雜誌 2026 風雲人物，Anthropic 執行長阿莫迪獲選",
+      "published_at": "2026-12-11T08:20:50+08:00",
+      "summary": "美國《時代雜誌》（TIME）10 日公布 2026 年年度風雲人物，由人工智慧（AI）公司 Anthropic […]",
+      "url": "https://technews.tw/2026/12/11/times-new-cover-dario-amodei/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+      "published_at": "2026-12-11T07:09:59+08:00",
+      "summary": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm on threats at her confirmation hearing.",
+      "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "published_at": "2026-12-11T05:14:59+08:00",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "動動嘴就能跟 AI 對話，美新創 Tacit 開發「讀唇」無線耳機預計 2027 年底開賣",
+      "published_at": "2026-12-11T08:10:15+08:00",
+      "summary": "美國新創 Tacit 正在開發一款能「讀唇」的無線耳機，使用者只要做出說話的嘴型、不必發出聲音，就能對電腦或 […]",
+      "url": "https://technews.tw/2026/12/11/tacit-lip-reading-ai-earphones/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+      "published_at": "2026-12-11T05:36:33+08:00",
+      "summary": "Bills to block AI chips from Nvidia and AMD being sold to China are stuck as Congress struggles to pass defense bill.",
+      "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "published_at": "2026-12-11T02:49:39+08:00",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "義大利普羅賽克氣泡酒意外強韌，氣候暖化下仍能堅守產量",
+      "published_at": "2026-12-11T07:50:06+08:00",
+      "summary": "氣候變遷下，歐洲受到的影響高於世界許多其他地區，氣溫上升、乾旱與水災，使得許多地區特色農作物變得偏離了最佳氣候 […]",
+      "url": "https://technews.tw/2026/12/11/prosecco-glera-grapes-maintain-yields-despite-global-warming/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+      "published_at": "2026-12-11T04:59:16+08:00",
+      "summary": "Nasdaq and Cboe are advancing issuer-led tokenization plans for stocks and ETFs, with Nasdaq targeting a Q2 2027 venue launch.",
+      "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "published_at": "2026-12-11T00:39:55+08:00",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Brent crude rises 0.5% on December 10 after tanker attacks - Nation Thailand",
+      "published_at": "2026-12-11T07:52:00+08:00",
+      "summary": "Brent crude rises 0.5% on December 10 after tanker attacks Nation Thailand",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wMmtDTlZvQ1N4Q2Q3WHJnR19VQmNlei1lOTVjdkxwRm1Qc2FrdDhGN01RSUlmY3RPMWRZZFVuZHdmNlpHSWdRS0FNalQ5TUo4S2doQUVWY1BEZmtDcWo4?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Korea’s LS to Supply Rare Earths to US as Defense Demand Surges",
+      "published_at": "2026-12-11T08:17:31+08:00",
+      "summary": "South Korea’s LS Group plans to begin producing a rare-earth metal used in fighter jets and missiles at a factory in Vietnam next month, and will prioritize shipments to the US as Washington seeks to secure supplies of critical materials outside China.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/korea-s-ls-to-supply-rare-earths-to-us-as-defense-demand-surges"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2.5% As Dollar Tests Yearly Highs - FXEmpire",
+      "published_at": "2026-12-11T07:48:01+08:00",
+      "summary": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2.5% As Dollar Tests Yearly Highs FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM2NKell1Zm5uZTRHUzZIMHJwRW9jbC0tQWp1WjNST3Nnd3pjMnZSNllSN0o3MU1ORFNQeEkyQ2Rkc19NSzJhVkdLMVZlcDMwcGNWOTVueWVMQ1pMengtMFY5TUdwcDdaWXVKQTFFd19qeUxuWUJfdjkwNW1sWElwY0RldWYtdVhwV3V4UVhaTmNOLUluTzZQbV9Tby1ZV3p1LTlzeE1qeTRYbll0ZTczSmJMdlRFVGI2a1Vvcl82QnhCUVF6OEpfV291NW4?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Japan Pharma Shares Seen Rallying on New Drugs, Pricing Hopes",
+      "published_at": "2026-12-11T08:00:17+08:00",
+      "summary": "Japanese pharmaceutical stocks are emerging as one of the most promising alternatives to the faltering AI trade, as hopes for an easing of US drug-price pressure and a stronger pipeline of new treatments add to their appeal.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/japan-pharma-shares-seen-rallying-on-new-drugs-pricing-hopes"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks - Bloomberg",
+      "published_at": "2026-12-11T07:04:47+08:00",
+      "summary": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVUdOWGN5UFlyUjJSSVlUQnpRcGlrN05ERzZwRUUzQmxSd1k2YTNvem83alFSdTM5dlpJUDEtWGdvcGU4S2tRVm56Um5uOHpfRlc1TWZ6aThvVkdfXzBoNjZCZ3M4enJMdXU0Tjk2WmdiRnk2dWZGNENNazNYREpvMHBFSGwxa2YtcUtodHRNaldPWDh4SVdnbS1saXFiUQ?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Tokyo Woman’s University Targets 50% in Alternative Assets",
+      "published_at": "2026-12-11T08:00:00+08:00",
+      "summary": "Tokyo Woman’s Christian University plans to allocate as much as half its investment portfolio to alternative assets over the next several years, joining a push by Japanese higher learning institutions to overhaul their investment strategies as inflation and higher interest rates put pressure on f...",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/tokyo-woman-s-university-targets-50-in-alternative-assets"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Refined Products Can't Keep Pace With Crude's Late 2026 Recovery - Energy Intelligence",
+      "published_at": "2026-12-11T07:01:10+08:00",
+      "summary": "Refined Products Can't Keep Pace With Crude's Late 2026 Recovery Energy Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmRVVHTE11c3NWWWVMRzdVYmVXalp5UExfa0p2WHdOQUNUZW8tU2pGRXppZkpzVnktXzdLdXZwVXR0QVYxUmRVV2FVSncyREJqRWV6M0RwQ3FhMTNVUFNQWVBmLW5vOHNUVktYZkZKTHJ1Zw?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Cramer's lightning round: Buy Nextpower",
+      "published_at": "2026-12-11T07:50:58+08:00",
+      "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
+      "url": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets",
+      "published_at": "2026-12-11T07:35:47+08:00",
+      "summary": "Gold steadied — after the biggest one-day drop since September — as sticky US inflation cemented expectations for more rate hikes by the Federal Reserve.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Five Oil Stocks to Watch as the 2027 Glut Forecasts Pile Up - Crude Oil Prices Today | OilPrice.com",
+      "published_at": "2026-12-11T07:00:00+08:00",
+      "summary": "Five Oil Stocks to Watch as the 2027 Glut Forecasts Pile Up Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQndrUnRwVVo5SzVjZGFHcmlkUkVQX1VfWXFOSFNlV3FpTDFjNGl5ZnRLN3Rfb1dJZ3BWaUJjQXE1d2hTcndyeG5saGRmd3lrZ0luaU5DVi1OTmU1clZ0RXRJR2E4REZ6Sm41eXBqRnkzalZ5eGNhdF9wVnFqQWVSTWl0SGpVYTkxcXNNb0xpS1NtZFRNcmZMZTcwSFJwd3NrNlp5SNIBqgFBVV95cUxNMUE5TEJfdUw3azhCU1VXYnVTSE9lZEpPQS1XYnZia2ZyQzdGNTQtUnNrVFAxOXJ1UlZrWjhBVGhTWnB3Tm44amFyVUVVYnlRd2s3WEhFZ3dSVFhmYkJyTFV2VjdsMmJWay04Y0VfVzNWRFVubE1GY1ZTYUtNWTF1VjViMzZjaEZvU25FZ0pnRG92bWQwMnZ5RXlTX2JhOElkRnhablZnX1Jsdw?oc=5"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
+      "published_at": "2026-12-11T08:07:25+08:00",
+      "summary": "Leaders of US, France, UK, EU and Ukraine among those congratulating Eisenkot, who appeared emotional as he read and signed pledge of allegiance Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career? About an hour after Netanya...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – US politics live",
+      "published_at": "2026-12-11T08:05:59+08:00",
+      "summary": "Resolution introduced by outgoing Republican congressman Thomas Massie passes with 213-208 votes Sign up for the Breaking News US email Trump also gave faint and rare praise to Alexandria Ocasio-Cortez, the progressive congresswoman who announced she would run for US Senate in 2028. “I give her a...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Cost of Palantir’s NHS data contract triples to £570m",
+      "published_at": "2026-12-11T08:01:41+08:00",
+      "summary": "National Audit Office also finds contract with AI data firm has produced £245m of benefits from a £241m cost The cost of Palantir’s controversial NHS medical data contract has soared to more than triple the original sum, taking its price to more than half a billion pounds. The £570m bill was appr...",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline",
+      "published_at": "2026-12-11T07:56:09+08:00",
+      "summary": "‘All of these attacks are coming at the same time but they’re not necessarily coming from the same place,’ treasurer says of incidents spreading across Australia Get our breaking news email , free app or daily news podcast Woolworths’ website remains offline as the company continues to investigat...",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "US House passes fourth war powers resolution in effort to end Iran war",
+      "published_at": "2026-12-11T07:43:53+08:00",
+      "summary": "Resolution introduced by Thomas Massie passes by 213-208 vote, with support of all Democrats and four Republicans The US House of Representatives on Thursday for a fourth time approved a resolution intended to force Donald Trump to end the war with Iran, dealing the president a likely symbolic re...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Jim Chalmers announces Myefo budget cuts to infrastructure, NDIS and home battery programs as part of $13bn in savings",
+      "published_at": "2026-12-11T07:25:37+08:00",
+      "summary": "Treasurer says fighting inflation is ‘primary focus’ as he unveils austere midyear budget that prioritises cuts over additional cost of living assistance Myefo 2026 live updates Get our daily political email , free app or daily news podcast Jim Chalmers will delay infrastructure and defence spend...",
+      "url": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
+      "published_at": "2026-12-11T07:21:48+08:00",
+      "summary": "Chancellor says he is confident of beating growth forecasts but there will be no more money for Whitehall departments John Healey has refused to guarantee that the government can afford pay rises for millions of public sector workers in line with inflation next year, saying departments will have...",
+      "url": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Thomas Markle, Meghan’s father, pleads not guilty to child sexual abuse material charges",
+      "published_at": "2026-12-11T07:04:50+08:00",
+      "summary": "Federal authorities arrested the elder Markle last month after seizing trove of child sexual abuse material Thomas Markle, the estranged father of Meghan, Duchess of Sussex, pleaded not guilty to charges of possessing child sexual abuse images on Thursday in Los Angeles federal court. Markle, who...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+      "published_at": "2026-12-11T06:55:10+08:00",
+      "summary": "New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government Gadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national rupture and division” and restore his country’s international standing, after four years of far-right r...",
+      "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
+      "published_at": "2026-12-11T06:34:31+08:00",
+      "summary": "The musician, whose hit American Pie became one of the most debated songs of the 1970s, died of cardiac arrest Don McLean, the singer-songwriter whose enigmatic 1971 hit American Pie became one of the most enduring and debated songs in American music, has died at the age of 81. The Vincent singer...",
+      "url": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie"
+    }
+  ]
+}

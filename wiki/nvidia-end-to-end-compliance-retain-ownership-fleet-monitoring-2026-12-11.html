@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>黃仁勳拋「端對端合規」只租不賣新商業模式（2026-12-11） — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav">
+      <a href="../index.html" class="site-title">LLM 研究知識庫</a>
+      <a href="../index.html">返回索引</a>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <h1>黃仁勳國會拋「端對端合規」只租不賣新商業模式：輝達保留整機所有權、強制揭露終端用戶暨非美 Neocloud 裝設 Fleet 監控（2026-12-11）</h1>
+      <p class="meta">最後更新：2026-12-11 ｜ 資料來源：raw/nvidia-end-to-end-compliance-retain-ownership-fleet-monitoring-2026-12-11.md</p>
+
+      <section>
+        <h2>核心概念與市場定調</h2>
+        <p>
+          據 <a href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/" target="_blank" rel="noopener">TechCrunch 報導</a>，輝達執行長黃仁勳於 12 月 10 日出席眾議院情報委員會閉門簡報（本月第三度赴國會作證），為回應 <a href="doj-indicts-chinese-ceo-megaspeed-supermicro-nvidia-diversion-2026-12-09.html">Megaspeed $25 億走私起訴案</a> 與 <a href="nvidia-delayed-10q-sec-doj-megaspeed-jensen-1dollar-2026-12-10.html">10-Q 台灣客戶合規重查</a>，宣布全面導入 <strong>「端對端合規商業模式（end-to-end compliance business model）」</strong>。核心變革在於由過去「賣斷晶片與零組件」轉向對雲端／區域業者 <strong>「只交付完整系統且保留所有權（只租不賣）」</strong>，並配合終端用戶事前揭露、實體查核與強制 <strong>Fleet 遙測監控</strong>，從資產權屬根本杜絕下游轉售違規。
+        </p>
+      </section>
+
+      <section>
+        <h2>核心事實與量化數據</h2>
+        <ul>
+          <li><strong>「端對端合規」五大剛性條款</strong>：
+            <ol>
+              <li><strong>停止零散賣卡，改交付完整系統</strong>：對雲端服務商交付完整 AI 電腦系統（complete computer systems），不再供應單獨零組件或散裝 GPU。</li>
+              <li><strong>輝達全程保留硬體所有權</strong>：在整套系統服役期間所有權歸屬輝達；黃仁勳強調「雲端業者無法轉售自己並不擁有的系統（A cloud provider cannot resell systems it does not own）」。</li>
+              <li><strong>終端用戶事前揭露與商務部許可</strong>：雲端業者須向輝達申報所有終端用戶身分，且在開放算力存取前，依規定須先取得美國商務部（DOC）出口許可。</li>
+              <li><strong>實地實體稽核（Physical Inspections）</strong>：輝達將派員實地檢查客戶機房，核驗資安與合規狀況。</li>
+              <li><strong>強制非美 Neocloud 安裝開源 Fleet 遙測軟體</strong>：所有美國境外 Neocloud 客戶必須啟用開源 <strong>Fleet intelligence</strong>，即時回報部署後的 GPU 運算位置與活動。</li>
+            </ol>
+          </li>
+          <li><strong>國安判斷失當致歉與明年 1 月再傳喚預告</strong>：
+            <ul>
+              <li>黃仁勳在簡報中坦承，其與 Megaspeed 高管兼疑似中國情報員 <strong>Alice Huang</strong> 的婚外情及攜帶個人裝置赴中未妥善防護「是嚴重的個人錯誤，也反映對國安的判斷失當」（但稱未發現裝置遭駭證據）；彭博先前披露受管制之 <strong>Blackwell</strong> 晶片已現身與 Alice Huang 關聯之上海資料中心。</li>
+              <li>民主黨參議員 <strong>Mark Warner（D-VA）</strong> 預告將於 <strong>2027 年 1 月</strong>（民主黨接掌參院後）再度傳喚黃仁勳出席公開聽證。</li>
+            </ul>
+          </li>
+          <li><strong>黑市供給收緊側證</strong>：同日 <a href="https://technews.tw/2026/12/11/nvidia-chip-prices-jump-30-percent-in-china-black-market-after-us-curbs/" target="_blank" rel="noopener">TechNews 引述彭博</a> 指出，受美國 11 月針對星馬泰印轉運新規壓縮供給影響，12 月初微信私群輝達 <strong>B300 伺服器</strong> 喊價已飆至每部 <strong>270 萬美元</strong>（至少買 32 部），較 5 月舊紀錄 210 萬美元大漲 <strong>30%</strong>。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>因果傳導鏈推論</h2>
+        <p>
+          $$\text{Megaspeed 走私起訴與 10-Q 台灣合規重罰風險} \longrightarrow \text{輝達轉型「保留整機所有權＋Fleet 遙測」只租不賣模式} \longrightarrow \text{封堵區域雲端轉賣並推高中國黑市 B300 溢價（\$270 萬／+30\%），惟同步重塑 Neocloud 資產抵押融資能力與台廠 ODM 接單合約架構}$$
+        </p>
+      </section>
+
+      <section>
+        <h2>知識庫連貫與衝突</h2>
+        <p>
+          本方案直接回應昨日 <a href="nvidia-delayed-10q-sec-doj-megaspeed-jensen-1dollar-2026-12-10.html">輝達 10-Q 補交與黃仁勳減薪至 $1</a> 的治理危機，並與今日 <a href="us-market-1586-dow-plunge-nov-cpi-37pct-nscale-ai-selloff-2026-12-11.html">Nscale $450 億園區融資卡關</a> 產生結構性張力：一方面，只租不賣可緩解部分資金吃緊 Neocloud 的 upfront 採購資本支出；另一方面，若 Neocloud 不再持有 GPU 所有權，將喪失以 GPU 作為抵押品發行高收益債或銀行聯貸（GPU-backed debt）的槓桿能力，進而加深輝達自身資產負債表的重資產化與台廠 ODM（鴻海、廣達、緯創）合約重議壓力。
+        </p>
+      </section>
+
+      <section class="related-links">
+        <h2>相關條目</h2>
+        <ul>
+          <li><a href="nvidia-delayed-10q-sec-doj-megaspeed-jensen-1dollar-2026-12-10.html">輝達壓線補交 10-Q 與黃仁勳減薪至 $1（2026-12-10）</a></li>
+          <li><a href="us-house-ndaa-197-224-failure-chip-export-bills-in-peril-2026-12-11.html">美眾院 197–224 否決推進 NDAA：三大晶片出口管制法案陷入停擺危機（2026-12-11）</a></li>
+          <li><a href="us-market-1586-dow-plunge-nov-cpi-37pct-nscale-ai-selloff-2026-12-11.html">Nscale 8GW／$450 億 AI 園區融資喊停與美股重挫（2026-12-11）</a></li>
+          <li><a href="doj-indicts-chinese-ceo-megaspeed-supermicro-nvidia-diversion-2026-12-09.html">美國司法部起訴涉與 Megaspeed 走私輝達晶片案（2026-12-09）</a></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>LLM 研究知識庫 · 基於純 HTML / CSS 建置</p>
+  </footer>
+</body>
+</html>
