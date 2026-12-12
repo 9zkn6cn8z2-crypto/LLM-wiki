@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-12T08:30:20.268998+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+      "published_at": "2026-12-12T05:43:24+08:00",
+      "summary": "The agency first cleared Foundayo for weight management in April.",
+      "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+      "published_at": "2026-12-12T07:39:15+08:00",
+      "summary": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.",
+      "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Chanel CEO on Empowering Women and Girls Worldwide",
+      "published_at": "2026-12-12T06:27:44+08:00",
+      "summary": "Chanel Global CEO Leena Nair discusses the luxury brand's commitment to empowering women and girls around the world. She explains how she increased the Fondation CHANEL's annual funding and why helping women share their own futures is central to its mission. She's on this week's episode of The Da...",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-on-empowering-women-and-girls-worldwide-video"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Two dead as gunman bearing a swastika opens fire at Milwaukee Islamic center, police say - Reuters",
+      "published_at": "2026-12-12T07:56:16+08:00",
+      "summary": "Two dead as gunman bearing a swastika opens fire at Milwaukee Islamic center, police say Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzM2cDdDNi1meWFYbUV2ZzRtNEdTQndrLVIxbkVGY051a0NGNzI5ZmFsd1ZRSTB3YVF5dDhTSmFQeVo3d09uM01GalU0Zjh3cDY3bThQRFF1d0xzcnZCYlh2LVN1c2xyTnJsM2E3NHZGUHFrbnZRUEkwNHFKWVFqUndwVnNOLVVudlMzT1ZhdFl5NkR2YkRUanpYdnRkRnVJTEhBekVVdw?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+      "published_at": "2026-12-12T05:41:41+08:00",
+      "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+      "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Sen. Scott relents on daylight saving push for now, paving way for government funding deal",
+      "published_at": "2026-12-12T06:52:25+08:00",
+      "summary": "Sen. Rick Scott, R-Fla., wants a nationwide daylight saving time standard and had threatened not to stall government funding without a vote on his measure.",
+      "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Fed’s Waller Says He Read Trump’s Email and Then Deleted It",
+      "published_at": "2026-12-12T03:35:49+08:00",
+      "summary": "Federal Reserve Governor Christopher Waller acknowledged he received an email from President Donald Trump over the weekend urging the central bank to lower rates — but he quickly dismissed it.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/fed-s-waller-says-he-read-trump-s-email-deleted-it"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Harry and Meghan among millions whose passport data may have been breached - Reuters",
+      "published_at": "2026-12-12T07:28:50+08:00",
+      "summary": "Harry and Meghan among millions whose passport data may have been breached Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+      "published_at": "2026-12-12T03:25:30+08:00",
+      "summary": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.",
+      "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "published_at": "2026-12-12T06:29:18+08:00",
+      "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "璟德審慎樂觀看後市",
+      "published_at": "2026-12-11T23:58:34+08:00",
+      "summary": "無線通訊整合元件與模組業者璟德（3152）受惠產品組合、高頻及大功率元件推升毛利率表現，審慎樂觀看好2027年表現，明年來自低軌衛星、車用感測與數位鑰匙、工業物聯網、智慧城市、遠端醫療監控及國防等可望推升成長。",
+      "url": "https://money.udn.com/money/story/11074/9935114"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "記憶體市場兩樣情 DRAM、NAND 不同調 AI 改寫產能供給成關鍵",
+      "published_at": "2026-12-12T06:36:28+08:00",
+      "summary": "記憶體現貨價格走弱，市場對明年景氣看法分歧，DRAM在AI需求支撐下仍有望延續供不應求格局，NAND Flash則面臨短期價格修正壓力。不過，從全球記憶體大廠近期釋出的訊息來看，AI正改變兩大記憶體產品的產能消耗速度，即使原廠持續擴產，實際增加的記憶體供給也可能低於預期，成為左右明年行情的重要變數。",
+      "url": "https://money.udn.com/money/story/5612/9935600"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup - WSJ",
+      "published_at": "2026-12-12T08:21:50+08:00",
+      "summary": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDhrMjhFVHZBWkVLNVBNQ1lfNUhNNjZlWUN3NjZrWFZqa0dnRHlQOVdQVEpxRl92ZjZnWER5Y2wwNmNrbFV0SlpfZWxTY1BqaVRaZUt1ME1zX2dSVzRfZjhqTG5SX191UmJOcXpCcXhudVFzUTF0cnA2TjhTOEVNcjhKY0UwRUJqVjJ2eGQ2WDVYZW5xQkhZVTdzOVRtS0lHUkdFeWZoMmdzeEQ5QmR5bjRQZw?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "捷流搶AI基礎建設商機",
+      "published_at": "2026-12-11T23:25:49+08:00",
+      "summary": "國內閥門龍頭大廠捷流閥業（4580）積極搶攻大型資料中心、電力設施及水處理等AI基礎建設商機，帶動集團整體業務接單暢旺，其中部分半導體相關訂單能見度已延伸至2028年，為營運挹注良好成長動能。",
+      "url": "https://money.udn.com/money/story/11074/9935106"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "輝達海外 AI 設備只租不賣 台鏈「美國製造」戰略更重要了",
+      "published_at": "2026-12-12T02:21:31+08:00",
+      "summary": "輝達（NVIDIA）傳出為防堵AI晶片被轉運到限制地區，將在最新出貨的Vera Rubin世代開始實施伺服器「只租不賣」且排除美國地區雲端服務業者。",
+      "url": "https://money.udn.com/money/story/5612/9935351"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff - 24/7 Wall St.",
+      "published_at": "2026-12-12T08:07:00+08:00",
+      "summary": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTTVGdHRXd3A2NGlhMVlkbE0xYmRQSi1QUk9rSC1mODJPZG5uN2VRS2MxTmVhOFNYSHZfZktZVy1BZnBxX3FrLUotZm11WHRmcHJmOWJ4bXpfRlhYQ3RpSFlfMm1NWG81NEtVZWUzVmtVb0pEWG93UTRJMUJSSkpDWWkwTmdpSlJ0Z1NqU2FVaS10Nll6UU53clZaV0R3cWJYM29IcHFDTTJLRGNuUnNrUDh3S25hbWtOQ0VBXzVpN2phdkFwY0s0Tk1CdXE?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "興櫃一周回顧／物聯勁揚逾八成 稱冠",
+      "published_at": "2026-12-11T23:25:03+08:00",
+      "summary": "美聯準會（Fed）偏鷹、AI再傳利空消息，觀察本周380家興櫃股表現，下跌家數多於上漲，平均跌幅3.9%，其中軟體股物聯（6565）以超過八成漲幅成為興櫃周漲幅王。",
+      "url": "https://money.udn.com/money/story/11074/9935115"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "資料中心爆停建潮 恐牽動台系代工廠",
+      "published_at": "2026-12-12T02:16:15+08:00",
+      "summary": "英國新興雲端服務商Nscale傳出暫停在美國西維吉尼亞州的AI資料中心興建案後，再傳出考慮出售8GW的AI算力基地，加上近日東南亞多座資料中心傳出投資速度放緩、晶片取得可能延誤等訊息，將對新興雲端業者（NeoCloud）資金鏈造成嚴重壓力，牽動台灣代工廠業者出貨動態。",
+      "url": "https://money.udn.com/money/story/5612/9935354"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Bryan PD to use drones, TSMC chip facility moves forward: 5 stories to catch up on in Aggieland - Community Impact",
+      "published_at": "2026-12-12T08:00:00+08:00",
+      "summary": "Bryan PD to use drones, TSMC chip facility moves forward: 5 stories to catch up on in Aggieland Community Impact",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQkdfblNDLW9ZUlA1NW5jRzJlX09qZUliUTkxYUJnWk1CbUhBeV9pWmFjTmJFeV9VY1hObkxXcy0zVkJ3cU1rbzdFb0FMSFN5TUFoajFFUlBZODdhcnlUWUVGMUwyMmx0dVVCblVSVml4VUQtN2ZkbjNLQmtRQVZBNFMxUWR4Vjg3ZnpqZmp2bkVCQlpJQmdqTTJhSi1wLXJKVlhsSXpnZkdNQ05qaEd6SHJ3eldGa0k2R0djUFNfUTBCbndkQVJoUUFHdFFpdndQbklqaXFQcnNoUTJhNHkzODNFbTI4VHl1NEhtZQ?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "高技明年營運喊衝 看好車用需求 列入重點業務",
+      "published_at": "2026-12-11T22:49:32+08:00",
+      "summary": "PCB廠商高技（5439）昨（11）日受邀參加法說會，隨著AI與伺服器相關應用成長，明年續拚雙位數成長。此外持續因應與關注客戶需求與產品進度，將汽車相關需求列為明年及未來三年的重點之一。",
+      "url": "https://money.udn.com/money/story/11074/9935083"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "台塑、富邦強強聯手 進軍 AI 基建 共同建設大型運算中心",
+      "published_at": "2026-12-12T01:29:25+08:00",
+      "summary": "台塑集團與富邦金控強強聯手，進軍人工智慧（AI）基礎建設。瞄準人工智慧運算中心需求商機，台化、南亞昨（11）日宣布，兩家公司合計斥資43.5億元，參與富邦金控子公司「富邦智能運算公司」現金增資案，該公司登記資本總額達300億元。",
+      "url": "https://money.udn.com/money/story/5612/9935313"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia Got Cut in Half. The S 500 Barely Flinched - Yahoo Finance",
+      "published_at": "2026-12-12T07:15:01+08:00",
+      "summary": "Nvidia Got Cut in Half. The S 500 Barely Flinched Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sTXc0bEFodEkzSndacHl2YlZpUVg1OTlzMlVVbFNib1FPenc3RHlvYzc3ZDdaR0FGTzRfSjFzc3BCa19VQmpZQWZLTldKcnJKYXFkbGx5ajkyd0NfOWVLNERQSzQ0Ung5NkNtUU0zZzRJNUU1UnYxYQ?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "「驗證的背後是人命與家庭」從專員做到董座，王正健如何帶車輛中心跳脫政府生意、打進國際車廠供應鏈？",
+      "published_at": "2026-12-12T08:00:10+08:00",
+      "summary": "不甘於只做政府生意，車輛研究測試中心叩關國際車廠認證，又往車電、自駕轉型。幕後推手，正是出身汽機車業界的董事長 […]",
+      "url": "https://technews.tw/2026/12/12/wang-cheng-chien-artc-automaker-supply-chain/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "published_at": "2026-12-12T08:11:21+08:00",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "波斯灣攔截伊朗無人機，法軍虎式直升機在三週內整合 Link 16 後上場",
+      "published_at": "2026-12-12T07:00:52+08:00",
+      "summary": "法國陸軍今年初派出 4 架虎式（Tiger）攻擊直升機前往波斯灣，加入盟軍反無人機行動，空中巴士（Airbus […]",
+      "url": "https://technews.tw/2026/12/12/french-army-upgrade-tiger-attack-helicopters-in-3-weeks-for-cuas-missions/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "published_at": "2026-12-12T03:00:01+08:00",
+      "summary": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.",
+      "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "published_at": "2026-12-12T04:57:05+08:00",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "日全食聯合觀測發現聲波可能協助加熱太陽風，為 50 年謎團提出解釋",
+      "published_at": "2026-12-12T00:00:57+08:00",
+      "summary": "發表於《天文物理期刊》（The Astrophysical Journal）的論文指出，除了磁場的阿爾文波（A […]",
+      "url": "https://technews.tw/2026/12/12/astronomers-may-have-finally-solved-a-50-year-old-mystery-of-the-sun/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+      "published_at": "2026-12-11T23:29:07+08:00",
+      "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
+      "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "published_at": "2026-12-12T00:10:27+08:00",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "天問二號完成小行星採樣，中國成全球第三個在太空採集小行星樣本的國家",
+      "published_at": "2026-12-12T00:00:14+08:00",
+      "summary": "中國「天問二號」探測器於 2026 年 12 月 5 日成功完成對近地小行星「卡莫奧阿萊瓦」（Kamo’oal […]",
+      "url": "https://technews.tw/2026/12/12/tianwen-2-successfully-collects-asteroid-samples/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+      "published_at": "2026-12-11T22:46:51+08:00",
+      "summary": "House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls.",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "published_at": "2026-12-12T00:05:06+08:00",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "海上光電拓展開放海域，產學研籲完善驗證機制",
+      "published_at": "2026-12-11T18:41:07+08:00",
+      "summary": "全球浮式太陽光電逐步由內陸水域走向開放海域，但如何克服嚴苛海洋環境、建立具商業可行性的開發模式，仍是產業面臨的 […]",
+      "url": "https://technews.tw/2026/12/11/offshore-solar-commercialization-marine-verification/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "What December Seasonality Says About Gold and the Dollar - FXEmpire",
+      "published_at": "2026-12-12T08:22:44+08:00",
+      "summary": "What December Seasonality Says About Gold and the Dollar FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaF9hRDRxQ2xtTlVxNzU4eGRuWjI2Y1kxZW51dVItU0hnLTNZZUJxVU5UVy02RGU2MFJXZ21pVkd5V29laG5ZM2FNX2lrR0tfS2toQ0cxMUNsZU1BbnZzY0JBZngwczFuVTlqVDlwQ056SVFMMURzdTBSZkEzb2xEN05RYWxsM1BHRmhnQ1VyRWpLTEtxbGtfalVpLTl4N2RtcDhEeXhwSENpRUU?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "CMBS Bondholders Suffer 100% Loss in Unprecedented Wipeout",
+      "published_at": "2026-12-12T07:36:40+08:00",
+      "summary": "Buyers of a commercial mortgage backed security tied to New York’s largest mall suffered a 100% loss on their investment, marking an unprecedented blow for the asset class.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/cmbs-bondholders-suffer-100-loss-in-unprecedented-wipeout"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Oil Will Slide But Gold Will Shine in 2027, Say These Commodities Pros - Barron's",
+      "published_at": "2026-12-12T08:05:00+08:00",
+      "summary": "Oil Will Slide But Gold Will Shine in 2027, Say These Commodities Pros Barron's",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNemhoMFd0VkRMMDBCQV9iUk5KZXotQ0piLXVWcUE2b1R1VldpOENKeDlaMUJDN1dUMlg1MDR0U28xT3FlSHJ4T1JDRFFnVEl0RDc0UVBHcjlRdmJZZnc5NnlzSHEzWmQ3Q1gzUkNRRzc1SVZWOVpObFpWTmtHNGZvZ25hN09qSUtrcjhxV2ZZVzhXV0xDZjBtLVhRNlZnUWVvUlFEb3pnMlRLVl9m?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Chanel CEO Leena Nair: We're Focused on Decades, Not Quarterly Earnings",
+      "published_at": "2026-12-12T06:24:33+08:00",
+      "summary": "Chanel Global CEO Leena Nair discusses the luxury fashion house’s long-term vision and why the company isn’t driven by quarterly earnings cycles. She explains how Chanel has doubled its revenue over the past decade to $19.3 billion while investing billions in craftsmanship, creative talent and bo...",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-is-focused-on-decades-not-quarterly-earnings-video"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold rebounds 1.2% on Dec 11 as dollar and bond yields fall - Nation Thailand",
+      "published_at": "2026-12-12T07:47:00+08:00",
+      "summary": "Gold rebounds 1.2% on Dec 11 as dollar and bond yields fall Nation Thailand",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YSFlMTFhKN1RqTnJwSTBWZjJzVnEzbXBOdjktRU1IalNuZkM0SUZLMjZpTVhncTg3SzMyOFhJdkVXYU9pQ0wwT3NCUVBWb3BDRFltczlIWG5HcnJXMXUtdDktbzJJM19SOWRSYlpPLVBxRlptYlE?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Inside Nike’s Basketball Strategy With Karie Conner",
+      "published_at": "2026-12-12T06:12:24+08:00",
+      "summary": "Karie Conner, VP and GM of Global Basketball at Nike, sat down with Bloomberg’s Romaine Bostick to discuss the company’s strategy around the sport, its China market and how it plans to stay ahead. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/inside-nike-s-basketball-strategy-with-karie-conner-video"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Robot traders turn bearish on oil as market influence grows - Crypto Briefing",
+      "published_at": "2026-12-12T07:43:13+08:00",
+      "summary": "Robot traders turn bearish on oil as market influence grows Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZm80bzZTNWpNR0E2djRtd0ZnR2U1V2phbmpFUGNQNi13VEkxRUFDTlczUTZDTGFmLVBtdVJrZFk1TWRFRjgxYlR1UGZoaUVEY19jbVFRcnRXZ2szVl9LUFd2QlVMMU96LWE3NWlnZllfalBDUU8xbFNBOGJSY2VJejNHQjBfYVRCczcxYmh6OVo?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+      "published_at": "2026-12-12T06:25:40+08:00",
+      "summary": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices.",
+      "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Inside Trump’s White House as Covid-19 Took Hold",
+      "published_at": "2026-12-12T06:01:59+08:00",
+      "summary": "Newly released presidential records obtained by FOIA Files show photos of President Donald Trump meeting cabinet officials the day Covid-19 was declared a global pandemic, and images from his 2017 Saudi Arabia visit. Jason Leopold, Bloomberg News Senior Investigative Reporter and author of the FO...",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/inside-trump-s-white-house-as-covid-19-took-hold-video"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Brent falls 6% on Dec 11 after US House votes to curb US involvement in Iran war - Nation Thailand",
+      "published_at": "2026-12-12T07:37:00+08:00",
+      "summary": "Brent falls 6% on Dec 11 after US House votes to curb US involvement in Iran war Nation Thailand",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YZWc4N1Y4MXZiWnlwVkd1WlQzVTIwa3ZXckVQdERCV2FjUUFlYjY5MWsxQ1UzcFJ5WHlZRHcyZVAtN2NfNnVwbXhrNHl3NnpsZUxleVQ5Ukp2VFk1Tk1N?oc=5"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
+      "published_at": "2026-12-12T08:15:06+08:00",
+      "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic sena...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "The key questions about Andy Burnham’s meetings with Manchester City officials",
+      "published_at": "2026-12-12T08:01:12+08:00",
+      "summary": "The prime minister had more than 5o encounters, including with the club’s chair, and public interest is mounting about what was discussed Andy Burnham has released a long-awaited list of his meetings and engagements with officials at Manchester City from his time as mayor of the region. The discl...",
+      "url": "https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
+      "published_at": "2026-12-12T07:37:02+08:00",
+      "summary": "Police say 19-year-old man wearing ballistic armor with a swastika on it carried out the attack and was later shot by an armed individual One person was killed and another wounded after being shot on Friday by an attacker at the Islamic Da’wa Center in Milwaukee, Wisconsin, in what police said ap...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Andy Burnham had 54 meetings with Manchester City officials, records show",
+      "published_at": "2026-12-12T07:13:16+08:00",
+      "summary": "Details of events prime minister attended while Greater Manchester mayor disclosed amid scandal over club’s finances Andy Burnham had 54 meetings and engagements linked to Manchester City during his nine years as mayor of the region, newly released documents reveal. The long-awaited disclosure le...",
+      "url": "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Milwaukee Islamic center shooting: one person killed and shooter also dead after ‘targeted attack on the Muslim community’ – as it happened",
+      "published_at": "2026-12-12T07:12:29+08:00",
+      "summary": "This live blog is now closed. Our full report on the shooting can be read here: One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center The Council on American-Islamic Relations (CAIR), the nation’s largest Muslim civil rights and advocacy organization, had on Wednesd...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+      "published_at": "2026-12-12T06:48:21+08:00",
+      "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding d...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "A-level and GCSE exams could feature more multiple choice questions",
+      "published_at": "2026-12-12T05:57:41+08:00",
+      "summary": "England’s exams watchdog says assessments could benefit, but many parents view format as less demanding A-level and GCSE exams could make greater use of multiple choice and true-or-false questions in future after being given a thumbs up in research by England’s exams watchdog. Research and analys...",
+      "url": "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+      "published_at": "2026-12-12T05:41:24+08:00",
+      "summary": "Former national basketball team player and married couple among those killed in series of strikes across strip Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources. The strikes came on...",
+      "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "No 10 publishes Man City dossier outlining Burnham’s meetings with club – as it happened",
+      "published_at": "2026-12-12T04:54:06+08:00",
+      "summary": "Downing St releases details of 54 events which covered the period when he was mayor of Greater Manchester Full report: Andy Burnham had 54 meetings with Manchester City officials, records show Burnham ordered the GMCA to conduct a “manual trawl” of his interactions with Manchester City in October...",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Gotye sues Doechii for $10m, claiming uncleared sampling in Anxiety",
+      "published_at": "2026-12-12T04:24:34+08:00",
+      "summary": "Musician behind Somebody That I Used to Know is claiming that he has ‘not received a single dollar’ from 2025 hit The musician Gotye has sued Doechii and her record label over the sampling of his hit Somebody That I Used to Know in her track Anxiety, claiming in a lawsuit that he never approved u...",
+      "url": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety"
+    }
+  ]
+}
