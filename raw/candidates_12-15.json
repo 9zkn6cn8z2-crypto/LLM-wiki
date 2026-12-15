@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-15T08:30:14.323747+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+      "published_at": "2026-12-15T05:18:33+08:00",
+      "summary": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
+      "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+      "published_at": "2026-12-15T07:51:05+08:00",
+      "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Australia’s Consumer Confidence Regains Some Ground on RBA Pause",
+      "published_at": "2026-12-15T08:05:50+08:00",
+      "summary": "Australia’s consumer confidence regained some ground in December as cost-of-living pressures eased somewhat and the Reserve Bank paused its aggressive tightening cycle at its final meeting of the year.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/australia-s-consumer-confidence-regains-some-ground-on-rba-pause"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "US states sue to block new federal rule governing prediction markets - Reuters",
+      "published_at": "2026-12-15T07:41:16+08:00",
+      "summary": "US states sue to block new federal rule governing prediction markets Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1JGOHRkcEZnSVhITGJlQnp0elFWcHdZdzF1NEZVWVdjcHl3NDRicU42YVh6QXhaREhnYXgwRWtCbXozeXM3Z1JUcDllLXplc0VpdW1qUzRZZ2gweEJsdWg5bmQwUnpkelppaFJZZjNjYVVTZzdKSTJkVWk4a0JqSmNubzRCcmg1MnE3YzFBdUZtWTg0WkJRTEd2WDVNbnA5bnJyRHRKN05KV28?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Boeing to cut more than 800 workers in Washington state",
+      "published_at": "2026-12-15T03:25:52+08:00",
+      "summary": "The news comes after the company announced plans to cut 5% of its commercial airline workforce in November.",
+      "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+      "published_at": "2026-12-15T07:41:35+08:00",
+      "summary": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
+      "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "BOJ Set to Cap Historic Year of Rate Hikes With More to Come",
+      "published_at": "2026-12-15T07:30:00+08:00",
+      "summary": "The Bank of Japan is on track this week to deliver its third interest-rate hike of 2026, the most in any calendar year in nearly four decades, underscoring its resolve to keep inflation in check as it looks set to continue raising borrowing costs next year.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/boj-set-to-cap-historic-year-of-rate-hikes-with-more-to-come"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Birds, rivers to feature on new euro banknotes after makeover - Reuters",
+      "published_at": "2026-12-15T07:32:05+08:00",
+      "summary": "Birds, rivers to feature on new euro banknotes after makeover Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRWhIdkVOczBobU5pcE1zbWRUaHM1Q0ZodFk2TVhQUWQwbWFHc3FwNHZSb2RfdHpWcVlfNmEwY0FBU1loZmpmQzNjckh4cVRqVXJoTXRrb3VlX25HQk5XN3VSeWVMeUJ6RUh2N2R5N3ZmcWFST1ZfRnFtRGl3SkxldnJJRkt4c1R2d1FpT2VyTHBUUWlIMHZINlF0UlJBRVVqMHJicF90VGM?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Why Gen Z is choosing screen-free gifts this holiday season",
+      "published_at": "2026-12-15T01:20:01+08:00",
+      "summary": "Nearly 80% of Gen Z consumers say they are drawn to nostalgic, screen-free gifts, according to PwC's Holiday Outlook survey.",
+      "url": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
+      "published_at": "2026-12-15T07:41:07+08:00",
+      "summary": "Jim Cramer used the fairy tale of Goldilocks and the Three Bears to explain why investors are becoming particular about the stocks they're willing to own.",
+      "url": "https://www.cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "通寶晶片獲國際大廠導入 搶攻全球資安商機",
+      "published_at": "2026-12-14T23:54:24+08:00",
+      "summary": "高階影像暨精密動件控制晶片廠通寶半導體（7913）旗下後量子密碼學（PQC）晶片獲多家國際大廠導入，並與國家級機構洽談合作，預計明年起陸續量產，另外攜手客戶開發耗材防偽晶片，搶攻全球資安商機。",
+      "url": "https://money.udn.com/money/story/11074/9939761"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "費半跌逾3%台積電ADR下挫 台股關注G20峰會觸及議題",
+      "published_at": "2026-12-15T08:12:32+08:00",
+      "summary": "市場對AI產業前景仍存疑慮，美股費城半導體指數收跌3.07%，台積電ADR跌2.35%，台指期夜盤下挫1.28%；台股昨...",
+      "url": "https://money.udn.com/money/story/5612/9940381"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia Leader Won’t Be Among the Billionaires at the G20 Dinner - The New York Times",
+      "published_at": "2026-12-15T08:10:57+08:00",
+      "summary": "Nvidia Leader Won’t Be Among the Billionaires at the G20 Dinner The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZjFacEN4SXBiSm94MnF5TVNMOVByUGVER3RlejhXbVdFejRuVXEtM0UxbW5ZM0RFNHZwQnl6T3NmTEdtbVhaUnZud3AySUt2ZlJRZUFzaktlUTFPRzRFWUptcVlOZGc4YUJ3djBuWTA0NjFVbEJBUnVydVQ0eU1uQzdjVlRTUXkyaHB2UlU2V2tmREJfeFRzWEpLdENSaVZCQ2pfbHF4TXhnUjg5?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "旭然接單旺 推升營收",
+      "published_at": "2026-12-14T23:45:29+08:00",
+      "summary": "過濾大廠旭然（4556）看好國內多家高階ABF載板業者規劃自明年起陸續開出新增產能，將挹注過濾設備以及耗材單量，推升營運可期。",
+      "url": "https://money.udn.com/money/story/11074/9939767"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "瞄準先進封裝、光電融合與半導體供應鏈合作契機 洪進揚率 TDUA 赴日交流",
+      "published_at": "2026-12-15T06:33:53+08:00",
+      "summary": "隨著AI與HPC推動半導體先進封裝邁向面板級與玻璃基板化，台灣顯示器產業累積的大面積精密製程實力，正迎來跨域升級契機。台灣顯示器產業聯合總會（TDUA）理事長洪進揚，日前率領群創（3481）光電、永光化學、明基材料、連訊通信及鴻海半導體研究院等產研代表赴東京交流。",
+      "url": "https://money.udn.com/money/story/5612/9940320"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Perplexity reaches $35 billion valuation with Nvidia backing and expanding enterprise artificial intelligence business - KarloBag.eu",
+      "published_at": "2026-12-15T08:10:06+08:00",
+      "summary": "Perplexity reaches $35 billion valuation with Nvidia backing and expanding enterprise artificial intelligence business KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZWlFRE05a2Q2aVh0X1B6U0ljbFlRTXZfSExia2JaSWJRNlNCbkVVbFhiMkpndkwxXzFMYjlmNzRMZHRKSERCend5V1RVNXpUWVU0cTR1UGFQZGc2TGdINmZsODlCcTc1UFNGNFU0N0hIa2s0ckgxeXRRTUk3SkhvQ1VvcmxUZlZqczlic3J1YmFSelA2YXBUMW9mMFV0dlhvbjkxelo1QjkzaklGdF81ampGVXA3cGt1cm1KbTNn?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "超秦下月上市 法人：今年 EPS 可望超過3元",
+      "published_at": "2026-12-14T23:38:25+08:00",
+      "summary": "北台灣大型家禽電宰業者超秦（8345）預計於2027年1月上旬掛牌上市。公司表示，第3季起隨雞肉價回穩，加上進入傳統旺季，營運可望重回成長軌道。法人預估，超秦今年每股純益（EPS）可望超過3元，明年也不會差。",
+      "url": "https://money.udn.com/money/story/11074/9939778"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "通寶 PQC 晶片搶無人載具商機！QB2 明年量產 瞄準百萬顆市場",
+      "published_at": "2026-12-15T06:31:48+08:00",
+      "summary": "後量子密碼學（PQC）導入時程加速，雲端與終端布局同步推進。網路基礎設施業者 Cloudflare 12月宣布全面導入後量子安全時程從2029年提前至2027年，終端裝置硬體信任根換用PQC簽章需求也將同步增長，通寶半導體2027年第2季將投片第一顆PQC晶片QB2，瞄準規模上看數億顆的終端資安市場。",
+      "url": "https://money.udn.com/money/story/5612/9940319"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's What the Market Is Afraid Of. - The Motley Fool",
+      "published_at": "2026-12-15T08:04:00+08:00",
+      "summary": "Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's What the Market Is Afraid Of. The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa3ROS0lhV2JzSjZ4YlVSVGJvcnM5WWlITmdhQUVKTDdUeVYwYUhyX3JZdGdWZ1FNY01qYUxRVEVmZDEtcEZaQ2VIc1d0X1RqZUdOU2w2U1cwT0ZhWXRKUS1LZHRqbkJxbnMxLWNqazBxVWlwemR1MU9tM3picjRGY0dfYXVqSjhZV1hVT3k1MkxMa0p0QzR1Ny1qdUtHYUJYMFpPYncxZzNLeWVGT1hqcldyWlZ2aERSTnJyUTJXYzQ0Q21lbEV1ekhzTQ?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "全家餐飲明年展店十家 布局日常個人食市場",
+      "published_at": "2026-12-14T23:38:19+08:00",
+      "summary": "全家餐飲（7708）加速布局日常個人食市場，董事長吳勝福昨（14）日表示，明年集團維持八至十家展店計畫，其中主力品牌大戶屋預計新增四家，新品牌「豊島拉麵」規劃新增二至三家。",
+      "url": "https://money.udn.com/money/story/11074/9939773"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "蘋果手機、平板、NB新品下季爆發 鴻海、廣達等進補",
+      "published_at": "2026-12-15T02:41:33+08:00",
+      "summary": "蘋果明年初將發表iPhone 18、iPhone 18e、全新入門款iPad，以及MacBook Neo 2和新款MacBook Air等平價新品，打響2027年開春第一砲。業界看好，蘋果新品齊發，將助攻台積電、鴻海、廣達、仁寶、大立光、玉晶光等供應鏈後市。",
+      "url": "https://money.udn.com/money/story/5612/9940059"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Rival firms look to take bites from Nvidia's market share - BBC",
+      "published_at": "2026-12-15T08:03:13+08:00",
+      "summary": "Rival firms look to take bites from Nvidia's market share BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sZUpuSXp2ZHFKSGw0MHZxNS1KV3JqNXFhRHFzYVhKLWRMbG5qM2pHaU4yT2JfbGtuOTd1a1F0OVZPZEpuanJxVzc1cFpnUDN3eTd1SHFiX1huOWM?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "AI 省時紅利並非人人有份，研究：僅 9% 職場菁英拿走近半工時紅利",
+      "published_at": "2026-12-15T08:30:10+08:00",
+      "summary": "美國東北大學（Northeastern University）最新調查指出，人工智慧（AI）在職場上確實能為部 […]",
+      "url": "https://technews.tw/2026/12/15/ai-workplace-time-saving-truth/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "published_at": "2026-12-15T04:41:52+08:00",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "CNN：美國難以複製台灣晶片製造文化",
+      "published_at": "2026-12-15T08:20:24+08:00",
+      "summary": "美國總統川普屢稱台灣「竊取」美國晶片產業，不過， 美國有線電視新聞網（CNN）報導，台灣晶片製造從晶圓廠設廠的 […]",
+      "url": "https://technews.tw/2026/12/15/cnn-us-struggles-replicate-taiwan-chip-manufacturing-culture/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "published_at": "2026-12-15T03:38:11+08:00",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "iPhone 搭配 CarPlay 自動記下停車位置，地圖 App 設定一次就能找回愛車",
+      "published_at": "2026-12-15T08:10:17+08:00",
+      "summary": "市中心開車，導航多半只把駕駛帶到目的地門口，停車才是真正的難題；停好車走遠後忘了車停在哪裡，更是許多人的共同經 […]",
+      "url": "https://technews.tw/2026/12/15/your-iphone-can-work-with-carplay-to-track-your-parking-spots/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+      "published_at": "2026-12-15T06:27:41+08:00",
+      "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
+      "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "published_at": "2026-12-15T03:32:28+08:00",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "挑戰 Muse！全新助理 Gemini agent 登場，Google 生態系大力支援",
+      "published_at": "2026-12-15T08:04:46+08:00",
+      "summary": "Google 加速對 Gemini 進行重大改造，推出全新 Gemini agent，呈現和運作方式與 Met […]",
+      "url": "https://technews.tw/2026/12/15/google-introduces-the-new-gemini-agent/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+      "published_at": "2026-12-15T04:12:47+08:00",
+      "summary": "OpenAI introduced a new interface called Skydive that lets users control a computer by speaking to it.",
+      "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "published_at": "2026-12-15T01:00:00+08:00",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "東南亞科技募資回溫，為何 94% 集中新加坡企業？",
+      "published_at": "2026-12-15T08:00:57+08:00",
+      "summary": "東南亞科技募資回暖，為何新創還在喊冷？ 募資金額增加一倍以上，創業者卻未必比較容易拿到錢。《商業時報》11月3 […]",
+      "url": "https://finance.technews.tw/2026/12/15/singapore-draws-94-of-2026s-south-east-asia-tech-funding-rest-of-region-faces-deep-winter/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+      "published_at": "2026-12-15T03:41:38+08:00",
+      "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
+      "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2% As Dollar Tests New Highs - FXEmpire",
+      "published_at": "2026-12-15T08:21:35+08:00",
+      "summary": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2% As Dollar Tests New Highs FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQVQ4WFNEUlBWNXhlNGFNa1RxWFJYOEJfcEh1blRGazhGS0pCVUwycnpNOEhpeUFlc1hWUnU2Vm1uRllVRnUtVGJoZnpOanZSME9RcUFiWnd2M1M2amhuQmNWSF9DM19CbTBoS1czMXNlTTYtejQtM2ZFc1NuRGt4MzMzNFVyckhPZmRETlBwWnFIZjFfbGMwU1FKd2IyZC1TOGE4M1ZpaWNzcHlTRzEwdUU4ZG8zWlFVR1FjUnZybm1IRTJzUXc?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Stock futures are slightly higher as investors await wholesale inflation report: Live updates",
+      "published_at": "2026-12-15T08:20:14+08:00",
+      "summary": "Stocks are coming off a losing session, with the Dow Industrials falling almost 500 points on Monday.",
+      "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Singapore Dollar Falls to One-Year Low on Dovish MAS Views",
+      "published_at": "2026-12-15T08:23:09+08:00",
+      "summary": "The Singapore dollar fell to its weakest level in more than a year as cooling inflation fueled bets the nation’s central bank will refrain from further monetary tightening.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/singapore-dollar-falls-to-one-year-low-on-dovish-mas-views"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Import Prices Fall 4.1% as Oil Prices Drop Sharply - 조선일보",
+      "published_at": "2026-12-15T08:01:38+08:00",
+      "summary": "Import Prices Fall 4.1% as Oil Prices Drop Sharply 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc1M3QUdwUnZ1eDJ1enB5MXJ1QmJROUwxTVh3NDNhOTBXaEM3X3RZd1l6MFJ6MEZxem0xaWY0MG5MMDk4cFhZbUI5cklWNm5XQ01KZW5TYW93N2hrX0ZqZmdsQVJMT3haX05ocllhYmh1SDQtaGhxdVdTdmxzdDR0RE1xdWx3NFlZRzNwUUpn?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+      "published_at": "2026-12-15T08:06:26+08:00",
+      "summary": "It comes after the Commodity Futures Trading Commission finalized a rule related to prediction markets earlier this month.",
+      "url": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Indonesian Bond Yields at 8% Are Luring More Global Investors",
+      "published_at": "2026-12-15T08:13:03+08:00",
+      "summary": "Indonesia’s local-currency sovereign bond yields have soared to a six-year high, attracting more foreign investors into the nation’s debt and potentially offering support to Asia’s worst-performing currency.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/indonesian-bond-yields-at-8-are-luring-more-global-investors"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes - Bloomberg.com",
+      "published_at": "2026-12-15T08:01:00+08:00",
+      "summary": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU12VWUxZ3ozTWVtckJWWThVNWJQbXdYTERrQUNUdHZJMFNZTnd2Q1gwNFhESE5LQlNqMlBybUZOaXAwRzZubXo4bDZfdERweUhsNmdOTFd0MUVvSFNfeExqSFlVcmVrS0doNkh4QjJBeXpuaHkySnFUSGZMTTdvVWFnTnI3Z0o2alktLV9sQnIwTUdfWlFLMzZlbkxwWi1idDRvZFhTYXlMOFZLQXQ2cUlyRQ?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Convinced the Dollar Can't Be Trusted, He Claims Social Security at 62 and Turns Every Check Into Gold. If He Dies First, That Early Claim Costs His Widow $239,040 in Checks She Never Gets Back - 24/7 Wall St.",
+      "published_at": "2026-12-15T08:01:00+08:00",
+      "summary": "Convinced the Dollar Can't Be Trusted, He Claims Social Security at 62 and Turns Every Check Into Gold. If He Dies First, That Early Claim Costs His Widow $239,040 in Checks She Never Gets Back 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNQVl4ODAwMEp3Wmg1amFMbU5SSzNDaGhOYWUtQmMwVnh0RzhVclh2NFB3TzZubzdaVF8xX0RFNG1Od1NvejBVWlhxaWpCZENGejhkcWlERHRZUUZDUEh1b1EyTlBNRmZZcXVWTk0zMy1NXzBvOTl0SXR0OU1uZmc4Mm1ObnlHUUQ4V2R6R1dzeF80V2tBTTZFOHpTY0V0eXZpb0hJNGdFOVQ3X3ZtRWJ1S3lFc0lXNXR5SGNQU2tRNFNqM01ONkJPTTBoLXpaMzkyR0FLRHpVMmRsVXRsOHhxejhGX0hDY00tNXhkMFpDUUZ1cWdCc2R4MmVwTmJWWV9zRVJRYVFIejQ4Tjk1bE44NGVuM0NwOVNnM3NFU3JVZnBTOV94Wm1KWjFnZHdvb1RkaDZqYWt2WlQ4cVdLQ19QSFoyUlFoZUhTY2JUUHJnYUFnRXpUblYwbjFFOWtfSWpLV0UxbUYtTks0bXphSUNn?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "China Needs to Give Up Its K-Pop Ban",
+      "published_at": "2026-12-15T08:00:59+08:00",
+      "summary": "China’s decade-long restrictions on South Korean music, TV and movies have outlived their usefulness. The case for lifting the unofficial ban on K-pop should become increasingly compelling for Beijing, Bloomberg Opinion columnist Juliana Liu says. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/opinion-china-needs-to-give-up-its-k-pop-ban-video"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold Futures Fall for Third Straight Session as Stronger Dollar and Hawkish Fed Expectations Weigh; Down 2% at One Point - BigGo Finance",
+      "published_at": "2026-12-15T07:25:00+08:00",
+      "summary": "Gold Futures Fall for Third Straight Session as Stronger Dollar and Hawkish Fed Expectations Weigh; Down 2% at One Point BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JUkkzWFVyOUpLVDhvdkJybHpTQnhBc21HclkwUkN2NEZEcGs2NkJLdGM3bEVVOXpmU0lpZGVVZmROTnRZTUwzWVV6ZG41TS1jTFNPRWlMQTBFbXcwVjhqM3FCOUd4eTBNQUxuV3F1M3FvTlNhOFE?oc=5"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
+      "published_at": "2026-12-15T08:10:27+08:00",
+      "summary": "The court denied a request to review the Texas cases, despite a 1980 supreme court ruling that struck down a similar law in Kentucky US supreme court won’t hear case on Ten Commandments in public schools Sign up for the Breaking News US email Ivanka Trump , Donald Trump’s eldest daughter, said th...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "G20 live updates: Trump says ‘it takes two to tango’ on ending Russia-Ukraine war as Zelenskyy thanks Kyiv’s allies",
+      "published_at": "2026-12-15T07:56:48+08:00",
+      "summary": "Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at the Trump National Doral resort, one of...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Piers Morgan: Milwaukee gunman who cited me in mosque attack was ‘sick, delusional loner’",
+      "published_at": "2026-12-15T07:38:24+08:00",
+      "summary": "Presenter responds to reports that Kaiden Fitterer had cited him as inspiration before deadly shooting Piers Morgan has described the man who opened fire on a mosque in Wisconsin as a “sick, lost, delusional loner” and a “snivelling coward” after reports the gunman cited him as his inspiration in...",
+      "url": "https://www.theguardian.com/media/2026/dec/14/piers-morgan-milwaukee-gunman-who-cited-me-in-mosque-attack-was-sick-delusional-loner"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Rogue pilot who dropped leaflets over Cuba located and arrested in Florida",
+      "published_at": "2026-12-15T07:05:40+08:00",
+      "summary": "Canadian pilot who crashed plane in the Everglades was arrested after reportedly causing disturbances in Davenport The Canadian pilot who went rogue dropping leaflets over Cuba’s capital, only to then crash his plane in the Florida Everglades last week, has been located and arrested, according to...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/pilot-leaflets-cuba-arrested-florida"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Caesareans under general anaesthetic 60% more likely in deprived areas",
+      "published_at": "2026-12-15T07:01:04+08:00",
+      "summary": "Study of 180,000 women in Scotland over a decade finds disparity across planned and unplanned caesarean births Women from deprived areas are almost 60% more likely to be given a general anaesthetic for a caesarean birth, and are more likely to have a difficult recovery, research has found. The st...",
+      "url": "https://www.theguardian.com/society/2026/dec/14/caesareans-under-general-anaesthetic-60-more-likely-in-deprived-areas"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+      "published_at": "2026-12-15T06:54:36+08:00",
+      "summary": "PM hopes to finalise deal on set of international safeguards when UK hosts G20 meeting next year G20 summit – live updates Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety standards, admitting it will be a “challenge” to get the U...",
+      "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Morocco appoints first ambassador to Israel to deepen ties",
+      "published_at": "2026-12-15T06:54:23+08:00",
+      "summary": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer...",
+      "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered",
+      "published_at": "2026-12-15T06:52:44+08:00",
+      "summary": "As one of Australia’s two biggest supermarkets remains offline following a cyber-attack that has so far cost it $180m, and reports of breaches continue to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler answer your questions...",
+      "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Two people dead after hostage standoff and police shooting in San Francisco",
+      "published_at": "2026-12-15T06:40:10+08:00",
+      "summary": "Police, responding to reports of an assault, found a hostage situation and an active fire Two people died in San Francisco after police responded to reports of an assault at a home on Friday, where officers encountered a hostage situation, saw flames in the home, and opened fire during the confro...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/san-francisco-hostage-shooting"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
+      "published_at": "2026-12-15T05:23:43+08:00",
+      "summary": "Australian prime minister also welcomes Christmas ceasefire announcement but says ‘we want this to be permanent’ Get our breaking news email , free app or daily news podcast Anthony Albanese has joined a chorus of G20 leaders demanding Vladimir Putin “end his war”, isolating the absent Russian le...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war"
+    }
+  ]
+}

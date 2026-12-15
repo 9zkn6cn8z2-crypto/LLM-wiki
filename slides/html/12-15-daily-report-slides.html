@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-15 全球金融市場日報 — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css">
+  <link rel="stylesheet" href="../../assets/slides.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ 第 1 頁｜封面與今日定調 ═══ -->
+      <section class="title-slide bg-overlay"
+               data-background-image="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80"
+               data-background-color="#0b1120"
+               data-background-opacity="0.35">
+        <h1>2026-12-15 全球金融市場日報</h1>
+        <p class="subtitle">甲骨文（ORCL）Q2 FY27 財報與財測雙優預期（EPS $2.04／營收 $221 億 +38%／雲端飆 80% 至 $143 億／OCI +146%／微軟退租 GPU 叢集 6.5 小時 +12% 溢價轉售），惟債務逼近 $1,350 億、負 FCF $244 億（FY28 H2 轉正）與美國臨時新規剔除 RPO（$6,380 億，-4% QoQ）× 強勢美元創近 21 個月新高（DXY 105.93／CME 定價 1 月再升息 85%）壓垮現貨黃金跌逾 1.6% 至 $3,668（期金連三黑 $3,682.80、白銀重摔 ~4%）、USD/JPY 161.9–162 迎 12/18 日銀 37 年來首度單年三度升息（1.50%）× Perplexity 估值大漲 75% 至 $350 億獲輝達參投（企業營收占 48%、含 52 家 F100、年處理逾 1 千兆 Tokens 中 74% 為 Agent 任務）對照 OpenAI 失速 × CNN 揭美國難複製台灣晶片文化（環評 2.5 年 vs 數月、台灣工程師密度 10 倍差 6,000 vs 600、美 2030 市占上限估僅 22% 遠遜 40% 目標）× 費半跌 3.07%（8,886.08）、台積電 ADR -2.35% 拖累夜盤挫 1.28%，考驗台股 37,028 點與明日 12/16 期指結算 × Cloudflare 提前 PQC 至 2027 引爆通寶（7913）QB2 搶無人載具百萬顆市場與 QB77 登台積電先進製程 × 英國首相於邁阿密 G20 力推「曼徹斯特公約」全球 AI 安全協議，預警「危險事件恐在數週或數月內發生」盲盒</p>
+        <p class="meta" style="margin-top:1.2em">依據筆記：notes/12-15-daily-report.md ｜ 嚴格 100% 萃取自 wiki/ 今日 7 篇新條目</p>
+        <aside class="notes">2026 年 12 月 15 日週二早盤，市場同時消化兩股互相拉扯的訊號：第一，隔夜美股標普跌破 7,000 點、費半重挫 3.07%、美元指數衝上近 21 個月新高壓低金價與白銀，台指期夜盤也回挫 1.28% 考驗台股 37,028 點支撐；但第二，盤後甲骨文繳出雲端年增 80%、微軟退租 GPU 6.5 小時加價 12% 秒搶的成績單，加上 Perplexity 獲輝達加持估值衝上 350 億美元，證明真實 AI 算力與企業代理需求仍在擴張。今日 AI 盲盒則關注英國首相在邁阿密 G20 引述 Anthropic 與 DeepMind 高層警告，指重大 AI 危險事件可能只在數週或數月之內，並發動「曼徹斯特公約」全球安全協定。</aside>
+      </section>
+
+      <!-- ═══ 第 2 頁｜宏觀定價（1/2）：甲骨文 Q2 FY27 財報與財測雙優預期 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（1/2）｜甲骨文（ORCL）Q2 財報雙優預期、雲端飆 80% 至 $143 億，6.5 小時加價轉售 GPU 破除算力疑慮</h2>
+        <ul>
+          <li>
+            <strong>Q2 FY27 實績與 Q3 指引全面擊敗預期（盤後股價走高約 +1%）</strong>：調整後 EPS <strong>$2.04</strong>（vs 預期 $1.89，含售 Ampere 予軟銀認列 $27 億稅前利益）、營收 <strong>$221 億（+38% YoY）</strong>（vs 預期 $213.2 億）；<strong>雲端營收飆升 80% 至 $143 億</strong>（OCI 基建大增 <strong>146%</strong>，vs 預期 $133.9 億），Q3 總營收預估 +36%–40%（~$237.2 億 vs $233.5 億）、雲端預估 +75%–81%（~$158 億 vs $152.1 億）。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/oracle-q2-fy27-cloud-jumps-80pct-debt-135b-rpo-2026-12-15.html">[Wiki]</a> <a href="../../wiki/us-futures-rebound-wall-street-losing-week-yardeni-ppi-orcl-mu-2026-12-14.html">[12/14 期指前瞻 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>$420 億新約與微軟退租叢集 6.5 小時 +12% 溢價轉售</strong>：Q2 獲 <strong>Google、Meta</strong> 等新簽 <strong>$420 億</strong>基建長約，已向 Meta 交付逾 <strong>10 萬顆 GPU</strong> 並開通 Google TPU／Oracle GPU 雙向互通；數月前微軟未續約之 GPU 叢集，Oracle 僅花 <strong>6.5 小時</strong>即以 <strong>+12% 溢價</strong>轉售新客戶。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/oracle-q2-fy27-cloud-jumps-80pct-debt-135b-rpo-2026-12-15.html">[Wiki]</a> <a href="../../wiki/us-market-1586-dow-plunge-nov-cpi-37pct-nscale-ai-selloff-2026-12-11.html">[Nscale 停建 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 1: ORCL Q2 實績／Q3 財測對照預期 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="甲骨文Q2 FY27財報實績與Q3財測對照市場預期以及GPU轉售定價權">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">ORCL Q2 FY27 實績＆財測全景：雲端基建 +146% 與 GPU +12% 轉售溢價穩住信心</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="42" y="70" fill="#6ee7b7" font-size="15" font-weight="700">Q2 實績雙優 LSEG 預期</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">EPS $2.04（預期 $1.89）</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">總營收 $221 億（+38% YoY）</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">含售 Ampere 予軟銀 $27 億收益</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="330" y="70" fill="#38bdf8" font-size="15" font-weight="700">雲端與 Q3 財測動能</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">雲端 $143 億（+80%／OCI +146%）</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">Q3 雲端看 $158 億（+75%–81%）</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">Q3 營收中位 $237.2 億（超預期）</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">算力真實需求實證</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">微軟退租 6.5h +12% 轉售</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">Google／Meta 新約達 $420 億</text>
+          <text x="618" y="148" fill="#94a3b8" font-size="13.5">交付 Meta 逾 10 萬顆 GPU</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜反證 Nscale 恐慌但未除槓桿壓力］</strong>繼上週 Nscale 停建拖累輝達跌逾 8% 後，ORCL 用 6.5 小時 +12% 溢價轉售證明 Tier-1 算力仍供不應求；惟盤後僅漲 ~1%（Q4 仍累跌 28%），顯示市場緊盯下一頁的負債與美國算力新規代價。
+        </div>
+        <aside class="notes">昨天大家最擔心的就是 Nscale 停建會不會代表 AI 算力沒人要了，結果今天早上甲骨文用財報給出答案：雲端營收跳增 80%、雲端基建暴衝 146%，而且微軟退租的一組 GPU 叢集，甲骨文只花 6.5 個小時就以高出原價 12% 的價格轉租給新客戶，盤後股價也應聲反彈約 1%。</aside>
+      </section>
+
+      <!-- ═══ 第 3 頁｜宏觀定價（2/2）：ORCL 負債近 $1,350 億、-244 億 FCF 與美臨時新規砍 RPO ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（2/2）｜高利率下的算力資產負債表考驗：ORCL 負債逼近 $1,350 億、-244 億 FCF 與 RPO 季減 4%</h2>
+        <ul>
+          <li>
+            <strong>債務逼近 $1,350 億與 -244 億自由現金流（轉正延至 FY28 下半年）</strong>：為採購輝達系統租予 OpenAI／SpaceX，ORCL 債務已逼近 <strong>$1,350 億</strong>；因德州 Abilene 等園區提前交付使 Capex 前移，Q2 錄得 <strong>-$244 億 FCF</strong>（H2 FY27 收斂至 -$50 億，<strong>FY28 H2 轉正</strong>）。CFO 稱至 <strong>FY2030 前無需新增募資</strong>（僅再融資），全美尚有 5 座大型園區在建。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/oracle-q2-fy27-cloud-jumps-80pct-debt-135b-rpo-2026-12-15.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>RPO 季減 4% 至 $6,380 億（低於預期 $6,918.3 億）：美國 AI 算力臨時新規移除部分合約</strong>：財務長 Hilary Maxson 證實，除 RPO 快速轉為營收外，Q2 亦因「<strong>美國政府限制 AI 算力取得之臨時新規（interim rule）</strong>」而移除部分合約。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/oracle-q2-fy27-cloud-jumps-80pct-debt-135b-rpo-2026-12-15.html">[Wiki]</a> <a href="../../wiki/nvidia-end-to-end-compliance-retain-ownership-fleet-monitoring-2026-12-11.html">[輝達合規只租不賣 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{算力重資產擴張（負債近 \$1,350 億／-244 億 FCF）} + \text{美臨時新規剔除 RPO（-4\% QoQ）} \longrightarrow \text{高利率下再融資成本承壓，12/15 11 月 PPI 成估值定價關鍵}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［多空預期差與檢驗指標｜算力槓桿 vs 出口合規］</strong>Oracle 成為觀察「高利率＋出口新規」雙夾擊下的最佳樣本：雖然業務端完全滿載，但 $1,350 億負債與美國臨時新規剔除積壓訂單，意味雲端基建商的本益比與信用利差仍高度受制於今晚 <strong>11 月 PPI</strong> 及 <strong>12/17 盧特尼克參院聽證</strong>。
+        </div>
+        <aside class="notes">不過把財報翻到資產負債表這面，壓力依然很真實：甲骨文為了買 GPU 舉債已經逼近 1,350 億美元，單季自由現金流是負 244 億美元，要到 2028 會計年度下半年才能轉正；而且剩餘履約義務 RPO 季減 4% 掉到 6,380 億美元，財務長證實是因為美國政府的 AI 算力限制臨時新規而移除了部分合約。</aside>
+      </section>
+
+      <!-- ═══ 第 4 頁｜國際匯市與大宗避險資產：DXY 105.93 壓垮黃金與白銀，靜待 12/18 日銀歷史升息 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>二、國際匯市與避險資產｜DXY 創近 21 個月新高（105.93）壓垮貴金屬，黃金連三黑測 $3,668、迎 12/18 日銀升息</h2>
+        <ul>
+          <li>
+            <strong>CME 定價 1 月 Fed 再升息機率飆至 85%，DXY 逼近 106 壓低現貨金跌逾 1.6%、白銀重摔 ~4%</strong>：12/14 <strong>DXY 漲 ~0.40% 至 105.93</strong>（近 21 個月高點）；<strong>現貨黃金</strong>跌 1.6%–1.8%（盤中逼近 2%）探 <strong>$3,661–$3,668.81／盎司</strong>、<strong>COMEX 期金</strong>連三黑挫 1.63% 收 <strong>$3,682.80</strong>、<strong>白銀期貨</strong>重挫 3.8%–4.2% 至 <strong>$41.90–$42.10</strong>。
+            <span class="supplement">🔗 來源：<a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxNQVQ4WFNEUlBWNXhlNGFNa1RxWFJYOEJfcEh1blRGazhGS0pCVUwycnpNOEhpeUFlc1hWUnU2Vm1uRllVRnUtVGJoZnpOanZSME9RcUFiWnd2M1M2amhuQmNWSF9DM19CbTBoS1czMXNlTTYtejQtM2ZFc1NuRGt4MzMzNFVyckhPZmRETlBwWnFIZjFfbGMwU1FKd2IyZC1TOGE4M1ZpaWNzcHlTRzEwdUU4ZG8zWlFVR1FjUnZybm1IRTJzUXc?oc=5" target="_blank" rel="noopener">[FXEmpire]</a> <a href="../../wiki/gold-dives-2pct-3668-dxy-105-93-hawkish-fed-silver-2026-12-15.html">[Wiki]</a> <a href="../../wiki/state-street-gold-4000-4750-2027-central-banks-fed-2026-12-14.html">[道富 2027 黃金 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>油價盤穩（Brent ~$84.78／WTI ~$77.31）、USD/JPY 逼 162 迎 12/18 日銀 37 年紀錄</strong>：10Y 美債殖利率微回至 <strong>4.851%</strong>（2Y 4.723%）；<strong>USD/JPY 高懸 161.90–162.00</strong>，市場定價 <strong>12/18 BOJ 升息至 1.50%</strong>（<strong>37 年首度單年三升</strong>），惟美日利差仍闊考驗干預紅線。
+            <span class="supplement">🔗 來源：<a href="../../wiki/gold-dives-2pct-3668-dxy-105-93-hawkish-fed-silver-2026-12-15.html">[匯市大宗 Wiki]</a> <a href="../../wiki/us-trump-signs-cr-g7-central-banks-ecb-boe-boj-2026-12-13.html">[G7 央行收官 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 2: DXY 105.93 壓盤 vs 道富 2027 黃金區間 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="美元指數逼近106壓低現貨金價至3668美元對照道富2027情境與日銀升息紅線">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">貨幣緊縮逆風考驗：85% 升息押注推升 DXY 105.93，金價回測道富空頭下緣區</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fbbf24" font-size="15" font-weight="700">強勢美元與利率定價</text>
+          <text x="42" y="98" fill="#fde047" font-size="15.5" font-weight="700">DXY 105.93（21 月新高）</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">CME 1 月 Fed 再升息機率 85%</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">10Y 美債 4.851%｜靜待 11 月 PPI</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fca5a5" font-size="15" font-weight="700">貴金屬短線拋售（連三黑）</text>
+          <text x="330" y="98" fill="#f87171" font-size="15.5" font-weight="700">現貨金 $3,668｜白銀摔 ~4%</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">COMEX 期金 -1.63% 收 $3,682.80</text>
+          <text x="330" y="148" fill="#fca5a5" font-size="13.5">落入道富 $3,250–$4,000 空頭區</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">12/18 日銀 37 年紀錄</text>
+          <text x="618" y="98" fill="#f87171" font-size="15.5" font-weight="700">USD/JPY 161.9–162.0</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">BOJ 料升 1 碼至 1.50%（年內 3 升）</text>
+          <text x="618" y="148" fill="#94a3b8" font-size="13.5">關注 2027 指引與財務省干預</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜道富長多邏輯遇短線 85% 升息壓力測試］</strong>昨日道富指出 875 噸央行買盤終將推升金價至 $4,000–$4,750（65%），但也預警激進升息會先打向 $3,250–$4,000（25%）。若今日 11 月 PPI 過熱令 DXY 站穩 106 上方，金價短線仍須提防下探 $3,600 整數關；反之若 12/17–18 ECB／BOJ 鷹派收斂利差，美元漲勢將現鈍化。
+        </div>
+        <aside class="notes">昨天道富才剛報告看好 2027 年底黃金有 65% 機率攻上 4,000 到 4,750 美元，但也明講聯準會升息跟強勢美元會帶來 25% 機率的空頭回測區（3,250 到 4,000）。昨晚市場對明年 1 月再升息的機率飆到 85%，直接把美元指數推上 105.93 的 21 個月新高，黃金連三天收黑跌向 3,668 美元，白銀更摔了約 4%。</aside>
+      </section>
+
+      <!-- ═══ 第 5 頁｜全球科技主線（1/2）：Perplexity 估值飆 75% 至 $350 億獲輝達參投 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（1/2）｜Perplexity 獲輝達參投估值飆 75% 至 350 億美元：企業代理占營收 48%，年處理逾 1 千兆 Tokens</h2>
+        <ul>
+          <li>
+            <strong>估值 15 個月躍升 75%（$200 億 → $350 億），獲輝達（Nvidia）實質注資背書</strong>：CEO Aravind Srinivas 12/14 證實完成新一輪融資（對比 2025 年 9 月 $200 億估值募資 $2 億），透過「前線部署工程師（FDE）」深耕企業客戶成功突圍 C 端瀏覽器經濟瓶頸。
+            <span class="supplement">🔗 來源：<a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/" target="_blank" rel="noopener">[TechCrunch]</a> <a href="../../wiki/perplexity-35b-valuation-nvidia-enterprise-48pct-2026-12-15.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>48% 企業營收（52 家 F100）＆ 74% Agent 任務推升千兆級 Token 消耗</strong>：年內已處理<strong>逾 1 千兆（1+ quadrillion）Tokens</strong>，其中 <strong>74%</strong> 來自「Computer／Teammates」自主代理任務；反襯 OpenAI 11 月企業營收低於目標 <strong>42%</strong>（月增僅 1%）與硬體延至 2027 年之壓力。
+            <span class="supplement">🔗 來源：<a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/" target="_blank" rel="noopener">[TechCrunch]</a> <a href="../../wiki/perplexity-35b-valuation-nvidia-enterprise-48pct-2026-12-15.html">[Wiki]</a> <a href="../../wiki/openai-nov-revenue-slowdown-enterprise-miss-42pct-2026-12-13.html">[OpenAI 營收 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 3: Perplexity $35B vs OpenAI 商業化分化 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="Perplexity 350億美元估值與企業Agent轉型對比OpenAI 11月企業營收落後42%">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">AI 商業化路線大分化：Perplexity 靠企業 Agent 飆上 $350 億估值 vs OpenAI 補貼戰</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="42" y="70" fill="#6ee7b7" font-size="15" font-weight="700">Perplexity 估值與股東</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">$200 億 → $350 億（+75%）</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">獲輝達（Nvidia）實質性參投</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">從 C 端瀏覽器轉向 FDE 駐點</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="330" y="70" fill="#38bdf8" font-size="15" font-weight="700">企業代理與 Token 飛輪</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">企業營收占 48%（52 家 F100）</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">YTD 處理 1+ Quadrillion Tokens</text>
+          <text x="330" y="148" fill="#6ee7b7" font-size="13.5">74% 屬自主 Agent 工作流任務</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fca5a5" font-size="15" font-weight="700">對照 OpenAI 雙線壓力</text>
+          <text x="618" y="98" fill="#f87171" font-size="15.5" font-weight="700">11 月企業營收差目標 -42%</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">GPT-6.3 免費 3 倍額度補貼</text>
+          <text x="618" y="148" fill="#94a3b8" font-size="13.5">Jony Ive 音箱延至 2027 亮相</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜Agentic Inference 成算力與估值分水嶺］</strong>輝達選擇重金參投企業 Agent 占比高達 74% 的 Perplexity，與 Oracle 揭露微軟退租 GPU 迅速被搶購形成雙重印證——AI 算力消耗重心正從單回合對話轉向長鏈條、多步驟的企業自主代理任務。
+        </div>
+        <aside class="notes">輝達今天再度出手背書應用層：AI 搜尋與代理新創 Perplexity 估值從 200 億美元大跳 75% 到 350 億美元。關鍵秘密在於他們轉向 FDE 駐點企業服務，現在企業營收已經占到 48%、打進 52 家財星百強，今年處理的超過 1 千兆 Tokens 裡面有高達 74% 是 Agent 自主代理任務，跟昨天 OpenAI 企業端營收落後目標 42% 形成強烈對比。</aside>
+      </section>
+
+      <!-- ═══ 第 6 頁｜全球科技與製造護城河（2/2）：CNN 揭美國難複製台灣晶片製造文化 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（2/2）｜CNN 揭美國難複製台灣晶片文化：10 倍人才密度差與 2.5 年環評，美 2030 市占上限僅 22%</h2>
+        <ul>
+          <li>
+            <strong>聚落效率與環評瓶頸（6.5 km² 竹科 vs 2.5 年亞利桑那環評）</strong>：台灣 1979 年立法打造一站式科學園區（竹科 <strong>6.5 km²</strong>＋全台 <strong>17 座園區</strong>，支撐台積電近 <strong>24 座晶圓廠</strong>），設備商 <strong>10 分鐘</strong>趕抵產線；反觀前美商務部高官 Patrick Wilson 揭美國須向郡／州／聯邦 EPA「依序」申請環評，亞利桑那耗時<strong>高達 2.5 年</strong>（台灣僅數月）。
+            <span class="supplement">🔗 來源：<a href="https://technews.tw/2026/12/15/cnn-us-struggles-replicate-taiwan-chip-manufacturing-culture/" target="_blank" rel="noopener">[TechNews／CNN]</a> <a href="../../wiki/cnn-us-struggles-replicate-taiwan-chip-culture-2026-12-15.html">[Wiki]</a> <a href="../../wiki/tw-stock-38633-morris-chang-silicon-shield-power-shortage-2026-12-10.html">[張忠謀談美廠成本 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>10 倍人才密度差距，美 2030 市占 22% 遠遜 40% 移轉目標</strong>：台灣每百萬人口有 <strong>6,000 人</strong>從事半導體製造，美國僅 <strong>600 人（10：1）</strong>；台積電純代工分攤 Capex 亦勝英特爾 IDM 雙重負擔。即使投 <strong>$2,650 億／10 廠</strong>，美國至 <strong>2030 年底市占估僅 22%</strong>（遠低於盧特尼克所喊 <strong>40%</strong> 目標）。
+            <span class="supplement">🔗 來源：<a href="https://technews.tw/2026/12/15/cnn-us-struggles-replicate-taiwan-chip-manufacturing-culture/" target="_blank" rel="noopener">[TechNews／CNN]</a> <a href="../../wiki/cnn-us-struggles-replicate-taiwan-chip-culture-2026-12-15.html">[Wiki]</a> <a href="../../wiki/tsmc-arizona-fab21-p5-265b-trump-apple-amd-broadcom-2026-12-05.html">[Fab21 $2,650億 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 4: 台美半導體製造結構鴻溝 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="台灣與美國半導體製造效率、工程師密度十倍差與2030年22%市占上限對比">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">物理與制度壁壘：台灣 10 倍人才密度與竹科聚落，鎖定美國 2030 市占 22% 天花板</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="42" y="70" fill="#6ee7b7" font-size="15" font-weight="700">聚落反應與行政效率</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">竹科 6.5 km²｜10 分鐘到場</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">台灣環評數月 vs 亞利桑那 2.5 年</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">全台 18 園區＋台積近 24 座晶圓廠</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="330" y="70" fill="#38bdf8" font-size="15" font-weight="700">工程師供給 10 倍落差</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">6,000 vs 600 人／百萬人口</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">前美官員自評美生態僅 B- 水準</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">純代工分攤 Capex 優於 IDM 模式</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">政治目標 vs 2030 現實</text>
+          <text x="618" y="98" fill="#f87171" font-size="15.5" font-weight="700">40% 移轉目標 vs 22% 上限</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">台積電已承諾 $2,650 億／10 廠</text>
+          <text x="618" y="148" fill="#6ee7b7" font-size="13.5">維繫台廠 Q1 漲價一成定價權</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜美國「B-」製造現實支撐台灣晶圓報價權］</strong>CNN 數據定量呼應張忠謀「美廠成本 2 倍」之說，並直接解釋為何昨日供應鏈傳出 <a href="../../wiki/tw-foundry-tsmc-10pct-ic-design-realtek-q1-price-hike-2026-12-14.html">台積電 2027 Q1 成熟製程漲價一成</a>——在 2030 年前全球先進與特殊製造依然無法實質去台化；留意 <strong>12/17 盧特尼克參院聽證</strong>之政策表態。
+        </div>
+        <aside class="notes">美國商務部長盧特尼克將在 12/17 赴參院聽證，他曾喊出川普任內要把台灣四成晶片產能移去美國；但今天 CNN 的深度專題直接潑了一盆冷水——台灣每百萬人有 6,000 名半導體製造從業者、美國只有 600 人，相差 10 倍；加上美國郡州聯邦依序環評要兩年半，就算台積電砸了 2,650 億美元，2030 年美國市占上限也只有 22%，驗證了張忠謀說的美廠 2 倍成本跟台灣不可替代的議價權。</aside>
+      </section>
+
+      <!-- ═══ 第 7 頁｜台股大盤與供應鏈（1/2）：費半跌 3.07%、夜盤挫 1.28% 考驗台股 37,028 點 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台股與供應鏈（1/2）｜費半挫 3.07%、台積電 ADR 跌 2.35% 拖累夜盤跌 1.28%，台股守 37,028 點迎 12/16 結算</h2>
+        <ul>
+          <li>
+            <strong>12/14 開高近千點收斂收 37,028.17 點（+0.58%），隔夜美股與夜盤雙雙壓回</strong>：12/14 美股四大指數全面收低：<strong>道瓊 -1.01%（48,499.55）、標普 -1.15% 失守 7,000（6,984.58）、那指 -1.18%（23,308.75）、費半 -3.07%（8,886.08）</strong>；<strong>台積電 ADR 跌 2.35%</strong> 拖累<strong>台指期夜盤挫 1.28%</strong>，今日再測 37,000 關卡並迎 <strong>12/16 台指期結算</strong>與 G20 輝達動向。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9940381" target="_blank" rel="noopener">[經濟日報／中央社]</a> <a href="../../wiki/tw-stock-37028-sox-drops-3pct-tsmc-adr-g20-2026-12-15.html">[Wiki]</a> <a href="../../wiki/tw-stock-sox-4pct-tx-night-rebound-779-pts-2026-12-14.html">[12/14 反彈 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>本土產業雙警訊：AI 建廠謹慎＋內需通膨黏性</strong>：<strong>大亞電纜</strong>董座沈尚弘指美期中選舉民主黨勝選恐延遲 AI 資料中心建廠，對明年轉趨謹慎；<strong>卜蜂</strong>稱毛雞價近歷史新高疊加明年最低工資調升，雞價難回低檔。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9940381" target="_blank" rel="noopener">[經濟日報／中央社]</a> <a href="../../wiki/tw-stock-37028-sox-drops-3pct-tsmc-adr-g20-2026-12-15.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 5: 台股 37,028 點拉鋸與隔夜連動壓力 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="台股12月14日開高千點收斂收37028點及隔夜費半跌3.07%台指期夜盤挫1.28%對照">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">台股 37,000 點拉鋸座標：開高千點遭逢高調節後，再迎費半 -3.07% 與明日結算</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="42" y="70" fill="#38bdf8" font-size="15" font-weight="700">12/14 現貨收斂守關</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">37,028.17（+213.78 / +0.58%）</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">早盤強彈近千點後遭逢高調節</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">對比前日夜盤曾彈至 37,301 點</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fca5a5" font-size="15" font-weight="700">隔夜美股與 ADR 壓回</text>
+          <text x="330" y="98" fill="#f87171" font-size="15.5" font-weight="700">SOX -3.07%｜TSMC ADR -2.35%</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">標普 -1.15%（6,984）｜那指 -1.18%</text>
+          <text x="330" y="148" fill="#fca5a5" font-size="13.5">拖累台指期夜盤下挫 -1.28%</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">關鍵防線與明日結算</text>
+          <text x="618" y="98" fill="#fde047" font-size="15.5" font-weight="700">12/16 台指期 12 月結算</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">下檔守 35,442–36,500 支撐</text>
+          <text x="618" y="148" fill="#94a3b8" font-size="13.5">大亞警訊美 AI 建廠恐放緩</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜12/16 結算前多空壓力區］</strong>台指期夜盤 -1.28% 對應現貨開盤約 <strong>-470 點（下探 36,550 附近）</strong>壓力；惟盤後 Oracle 雲端 +80% 帶動美股電子期指小幅翻紅，若今日現貨能守穩 <strong>36,500</strong> 並收斂跌幅，明日結算仍有機會於 <strong>36,500–37,500</strong> 區間換手築底。
+        </div>
+        <aside class="notes">昨天台股早盤一度順著夜盤大漲將近千點，但高檔調節賣壓馬上湧出、收盤只小漲 213 點收在 37,028 點；而隔夜美股又因為 AI 融資跟升息疑慮全面收黑，費半跌超過 3%、台積電 ADR 跌 2.35%、台指期夜盤跌 1.28%。加上明天就是 12 月台指期結算，短線 37,000 點關卡勢必面臨激烈攻防。</aside>
+      </section>
+
+      <!-- ═══ 第 8 頁｜台股大盤與供應鏈（2/2）：Cloudflare 提前 PQC 至 2027 引爆通寶與台積電投片 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台股與供應鏈（2/2）｜Cloudflare 提前 PQC 至 2027！通寶 QB2 搶無人載具百萬顆市場，QB77 登台積電先進製程</h2>
+        <ul>
+          <li>
+            <strong>Cloudflare 12 月將全面導入 PQC 時程由 2029 大提前至 2027</strong>：AI 網攻爆發逼迫終端裝置「硬體信任根」加速換用後量子密碼（PQC）簽章；台鏈分工浮現——<strong>力旺（3529）、信驊（5274）</strong>卡位伺服器／雲端，<strong>通寶半導體（7913）</strong>專攻邊緣 AI 與 Physical AI 終端主控。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9940319" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-tonbu-pqc-chip-qb2-qb77-tsmc-cloudflare-2027-2026-12-15.html">[Wiki]</a> <a href="../../wiki/intel-pqc-hardware-upgrade-winbond-nuvoton-ememory-2026-12-08.html">[Intel PQC 聯盟 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>通寶 2027 三箭齊發，總 TAM 達數億顆</strong>：入門 <strong>QB2</strong> 預計 <strong>2027 Q2 投片、Q3 量產</strong>（國外客戶洽談搭載<strong>無人載具</strong>，規模上看<strong>百萬顆</strong>）；高階 <strong>QB77</strong> 已於 2025 取得 NIST CAVP 驗證，預計 <strong>2027 H2 於台積電先進製程投片</strong>（雙軌支援 ML-DSA／LMS＋RSA）；獨立防偽晶片 <strong>2027 Q1 開案</strong>。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9940319" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-tonbu-pqc-chip-qb2-qb77-tsmc-cloudflare-2027-2026-12-15.html">[Wiki]</a> <a href="../../wiki/ai-cryptography-flaws-openai-anthropic-pqc-2027-2026-12-06.html">[RSA 弱點與 2027 PQC Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 6: PQC 時程提前與台廠生態鏈 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="Cloudflare提前PQC至2027帶動台灣伺服器與邊緣無人載具PQC晶片量產藍圖">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">PQC 換代時程大壓縮（2029 → 2027）：安全晶片自雲端伺服器外溢至邊緣與無人載具</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">雲端加速倒數</text>
+          <text x="42" y="98" fill="#fde047" font-size="15.5" font-weight="700">Cloudflare 2029 → 2027</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">AI 網攻＋RSA 弱點倒逼換軌</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">嵌入式終端升級落後待補課</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="330" y="70" fill="#38bdf8" font-size="15" font-weight="700">台廠伺服器 vs 邊緣分工</text>
+          <text x="330" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">伺服器：力旺／信驊</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">邊緣／Physical AI：通寶（7913）</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">雙軌 ML-DSA／LMS ＋ RSA 過渡</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="618" y="70" fill="#6ee7b7" font-size="15" font-weight="700">通寶 2027 量產節點</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">QB2 Q2 投片（百萬顆無人機）</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">QB77 H2 登台積電先進製程</text>
+          <text x="618" y="148" fill="#38bdf8" font-size="13.5">整體終端主控 TAM 上看數億顆</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜從澳洲「資安通膨」到台灣 PQC 硬體實單］</strong>昨日 Woolworths 網攻引發強制加密與「資安通膨」預警，今日隨即見證 Cloudflare 將 PQC 提前兩年至 2027，並轉化為力旺、信驊與通寶（2027 Q1–H2 投片台積電）的實質硬體信任根換機週期。
+        </div>
+        <aside class="notes">接續這幾天澳洲 Woolworths 跟美國 17 州的 AI 網攻警報，台灣晶片供應鏈今天出現具體的實單落地路徑：Cloudflare 宣布全面導入後量子密碼 PQC 從 2029 年大提前到 2027 年，台灣除了伺服器 IP 的力旺、信驊外，通寶半導體的入門級 PQC 晶片 QB2 明年 Q2 投片已經瞄準國外無人載具的百萬顆大單，高階 QB77 明年下半年也要在台積電先進製程投片。</aside>
+      </section>
+
+      <!-- ═══ 第 9 頁｜🔮 AI 焦點盲盒（1/2）：英國首相於邁阿密 G20 力推「曼徹斯特公約」 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（1/2）｜英國首相於邁阿密 G20 推「曼徹斯特公約」，警告「危險事件恐在數週或數月內發生」</h2>
+        <ul>
+          <li>
+            <strong>入選理由：引述 Anthropic／DeepMind 領袖私訊給出「數週／數月」高危窗口，啟動 G20 強制治理倡議</strong>：英國首相 Andy Burnham 於邁阿密 G20 警告距重大危險 AI 事件「<strong>僅剩數個月、甚至數週</strong>」，並引述上月頂尖 AI 領袖（據信為 Dario Amodei 與 Demis Hassabis）所言「<strong>人類歷史最重大時刻之一將在你任內發生</strong>」。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-burnham-g20-manchester-compact-ai-safety-2026-12-15.html">[Wiki]</a> <a href="../../wiki/g20-miami-trump-vietnam-trade-deal-xi-dinner-truce-2026-12-13.html">[邁阿密 G20 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>「曼徹斯特公約（Manchester Compact）」四大原則 ＆ 黃仁勳缺席川普 G20 晚宴</strong>：比照 2009 年金融危機協議鎖定 <strong>2027 英國 G20</strong> 拍板：防惡意使用、人類控制、<strong>漏洞即時通報</strong>、<strong>實驗室駐點獨立評估</strong>；Burnham 12/13 與 Altman、Anthropic Cuéllar、Tim Cook 密談 90 分鐘並晤習近平，惟川普冷對護欄且報導證實<strong>黃仁勳未出席川普 G20 晚宴</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-burnham-g20-manchester-compact-ai-safety-2026-12-15.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 I/II｜政治外交現場揭露的實驗室內部時間表］</strong>不同於政客例行喊話，Burnham 罕見公開點出「數週至數月」且緊接與 Amodei／Hassabis／Altman 閉門密會之後發聲，暗示前沿實驗室內部對高階 Agent 失控或重大網攻的焦慮已跨出技術圈，進入主權級別的緊急預案階段。
+        </div>
+        <aside class="notes">今天的 AI 盲盒來自邁阿密 G20 現場：英國首相施壓推動「曼徹斯特公約」全球 AI 安全協定，他還直接引用跟 Anthropic 和 Google DeepMind 掌門人的私下對話，警告世界距離危險事件「只剩幾個月甚至幾個星期」。他提的四大條款裡面最殺的兩條，是「AI 實驗室派駐獨立評估員」以及「漏洞即時強制通報」，並且直接證實黃仁勳沒有出席川普的 G20 晚宴。</aside>
+      </section>
+
+      <!-- ═══ 第 10 頁｜🔮 AI 焦點盲盒（2/2）：曼徹斯特公約跨市場外溢風險矩陣 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（2/2）｜跨市場外溢矩陣：「強制稽核轉折」vs「美中拒簽算力雙軌分裂」</h2>
+        <ul>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{AI 巨頭私訊「數週內恐爆危險事件」} + \text{G20 推實驗室駐點評估} \longrightarrow \text{強制安全立法重估模型迭代速度} \mid \text{或因美中拒簽引發算力與合規雙軌割裂}$$
+          </li>
+        </ul>
+        <!-- SVG Chart 7: 曼徹斯特公約三線外溢風險矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="G20曼徹斯特公約AI安全協議三線外溢風險矩陣：模型迭代減速、網攻強制資安投資與美中歐算力雙軌分裂">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">曼徹斯特公約尾部風險矩陣：監管突襲、網攻正反饋與跨國算力供應鏈雙軌分裂</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fbbf24" font-size="15" font-weight="700">模型研發與 IPO 斜率壓縮</text>
+          <text x="42" y="98" fill="#fde047" font-size="15.5" font-weight="700">實驗室駐點獨立評估</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">類金融／核電事前審批拉長週期</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">壓抑高估值 AI 軟體變現預期</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="330" y="70" fill="#6ee7b7" font-size="15" font-weight="700">連環網攻正反饋資安剛需</text>
+          <text x="330" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">美國 17 州 ＋ Woolworths $1.8 億</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">若「數週事件」應驗即強推立法</text>
+          <text x="330" y="148" fill="#38bdf8" font-size="13.5">利多 PQC 晶片（力旺／通寶）與隔離</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fca5a5" font-size="15" font-weight="700">美中拒簽導致雙軌分裂</text>
+          <text x="618" y="98" fill="#f87171" font-size="15.5" font-weight="700">英歐加嚴管 vs 美中競速</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">開放權重模型合規難納編北京</text>
+          <text x="618" y="148" fill="#fca5a5" font-size="13.5">墊高台系伺服器 ODM 雙套隔離成本</text>
+        </svg>
+        <div class="callout">
+          <strong>［盲盒外溢評估 II/II｜與網攻浪潮及 Agent 自治風險共振］</strong>對比 Perplexity 已有 74% Tokens 屬自主 Agent 任務，以及近期全美 17 州／澳洲 Woolworths 遭 AI 增強網攻，「漏洞即時通報」與「人類控制」若於 2027 年成為各國法規底線，將迫使企業與雲商同步擴大硬體信任根（PQC）與主權算力隔離採購。
+        </div>
+        <aside class="notes">這顆盲盒的金融殺傷力有兩條線：第一，如果未來幾週或幾個月真的發生大型 AI 安全事故，全球就會瞬間啟動像 2009 年金融海嘯後一樣的強制立法，直接拖慢前沿模型發布速度並推高資安採購；第二，如果美國跟中國都不買單，英國、歐盟、加拿大就可能自己築起一套嚴格的「曼徹斯特合規牆」，讓台廠 AI 伺服器跟雲端客戶面臨美中歐三套不同標準的隔離成本。</aside>
+      </section>
+
+      <!-- ═══ 第 11 頁｜短線催化劑雷達 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>六、短線催化劑雷達（Catalysts）｜11 月 PPI、G20 川習／曼徹斯特公約、12/16 期指結算與 G7 央行決議</h2>
+        <ul>
+          <li>
+            <strong>12/15（週二）美國 11 月 PPI（08:30 ET）＆ G20 演說／川習晚宴 ＆ 雍智法說；12/16（週三）台指期結算</strong>
+            <span class="supplement">📌 核心指標：11 月 PPI 檢驗 CME 85% 1 月升息押注、DXY 106 攻防與金價 $3,668 支撐，並影響 ORCL $1,350 億債務折現率；G20 追蹤曼徹斯特公約響應及川習休戰展延；明日 12/16 期指結算測台股 37,028 點與外資空單換倉方向。</span>
+            <span class="supplement">📊 台股量化影響：受費半 -3.07% 與夜盤 -1.28% 影響，今盤中先測 36,500–36,700 支撐；若 PPI 降溫且 ORCL 雲端強勁帶動美期指收復失土，結算後有望回測 37,300–37,800（+0.7% 至 +2.1%）；若 PPI 過熱令 DXY 破 106，須防再測 36,000–36,200。</span>
+          </li>
+          <li>
+            <strong>12/17–12/18（週四／五）Micron 財報 ＆ 盧特尼克參院聽證 ＆ ECB／BOE／BOJ 決議 ＆ 2027 PQC 落地</strong>
+            <span class="supplement">📌 核心指標：12/17 MU 檢驗 HBM 實單、盧特尼克聽證釐清輝達銷中與美製造 40% vs 22% 落差；ECB（2.75%）、BOE（4.00%）、BOJ（1.50%，37 年首度單年三升）定調年末匯市與 USD/JPY 162 紅線；長線追蹤 2027 Q1–H2 通寶 QB2／QB77 投片。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜算力需求韌性 vs 利率／合規雙重約束］</strong>Oracle +80% 雲端與 Perplexity $350 億估值證明企業級 AI 與 Agent 需求未熄，但 DXY 105.93（85% 升息押注）與美臨時新規剔除 RPO 仍壓抑估值倍數；台股戰術上聚焦 <strong>具備不可替代製造護城河（台積電）、Q1 漲價定價權及 PQC 硬體信任根（力旺／信驊／通寶）</strong>，嚴控結算日槓桿波動。
+        </div>
+        <aside class="notes">最後盤點未來四天的決戰日程：今天晚上 8 點半美東時間先看 11 月 PPI 通膨能不能為 85% 的 1 月升息押注降溫，同時緊盯邁阿密 G20 的川習晚宴與曼徹斯特公約動態；明天週三是台指期 12 月合約結算，測試 36,500 到 37,000 點防線；週四週五則是美光財報、商務部長盧特尼克參院聽證，以及歐英日三大央行年終利率決議與光環、先進光法說會。戰術上持續鎖定台灣不可替代製造與 PQC 硬體資安受惠股。</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'fade',
+      width: 1200,
+      height: 720,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 1.5,
+      center: false
+    });
+  </script>
+</body>
+</html>

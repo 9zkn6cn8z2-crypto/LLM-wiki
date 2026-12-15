@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-14T08:30:15.571135+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "AI is changing how shoppers find gifts this holiday season",
+      "published_at": "2026-12-13T21:00:01+08:00",
+      "summary": "As more consumers shop using artificial intelligence, it's changing the way they're interacting with retailers and their products.",
+      "url": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Stock futures rise following a losing week for traders: Live updates",
+      "published_at": "2026-12-14T08:09:03+08:00",
+      "summary": "The 30-stock Dow dropped 3.5% last week, for its second straight weekly decline. The S&P 500 also posted back-to-back weekly losses, sliding 3.2%.",
+      "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "BOJ’s Key Business Sentiment Gauge Rises to Highest Since 1991",
+      "published_at": "2026-12-14T07:57:31+08:00",
+      "summary": "Confidence among Japan’s large manufacturers rose to the highest level since 1991, improving for a seventh straight quarter, reinforcing expectations that the Bank of Japan will raise interest rates later this week.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/boj-s-key-business-sentiment-gauge-rises-supporting-rate-hike"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "China's Xi meets EU's Costa and von der Leyen in Miami - Reuters",
+      "published_at": "2026-12-14T07:57:43+08:00",
+      "summary": "China's Xi meets EU's Costa and von der Leyen in Miami Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Serbia tightens security as death toll from blasts rises to 14",
+      "published_at": "2026-12-14T07:17:56+08:00",
+      "summary": "The cause of ​the disaster at a state-owned munitions and chemical manufacturing company's facility was unclear, and authorities did not rule out sabotage.",
+      "url": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Global Economy 2027: The Economic Cost of Eight Major Risks",
+      "published_at": "2026-12-14T06:00:17+08:00",
+      "summary": "From AI-powered hacks to conflict in Taiwan — modeling scenarios that could upend markets and economies in the year ahead.",
+      "url": "https://www.bloomberg.com/news/features/2026-12-13/global-economy-2027-the-economic-cost-of-eight-major-risks"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "No. 14 LSU dominates second half in upset win over No. 1 Houston - Reuters",
+      "published_at": "2026-12-14T07:38:32+08:00",
+      "summary": "No. 14 LSU dominates second half in upset win over No. 1 Houston Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWmlHMHdFVVE3N0sxTHU0NVpHallBNWExRkZ5cU9YQkdSSXZrNjdkeFVYYWVpSUNTZHdMNU9lS1luUnlsTFpVZGNETlBfLWJYNDBNS0dYNlVaOW1UT2xwTnJXQmgyUm82X0F4a2VrMnM5SkRDM2lMY3dKb3h6OUpwLXlQWlBEeHBJb1V5enN4cWdJTEh3bkxGQWpFYV80NWtUcjZNSW05RFdkOG9kcHltU1J0QXh3TWZtdGc?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+      "published_at": "2026-12-14T07:00:01+08:00",
+      "summary": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses the stock market and efforts to address the “Korea discount.”",
+      "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
+      "published_at": "2026-12-14T04:00:00+08:00",
+      "summary": "The outlook for US Treasuries is becoming increasingly entwined with investor jitters over the sustainability of the artificial intelligence investment boom.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/treasury-bond-market-s-revived-connection-with-stocks-puts-ai-in-focus"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Former Canadian Prime Minister Paul Martin dies at 88 - Reuters",
+      "published_at": "2026-12-14T07:13:09+08:00",
+      "summary": "Former Canadian Prime Minister Paul Martin dies at 88 Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWI2NEExMWV0V0czOVI5cGsxMTRDU1MyREZGS1BPVFFJRTdkTTh3X2cwRUQ3ajd5cklnWm9mNWNlc0JFWVg3eGdJSEdFSVR6ck1pdmJLR3hTc0pfOUZYS0JEUG9sZV9vYUY1MnJqTFhtQk9zNDM4LUJaVGhCQ0RTXzBockNaSXctbjlkOUxoeHJuY1JOM1RLOE1MOURid1E?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "雍智攻 AI 商機傳捷報 擴大與國際探針卡大廠合作 提供完整組裝業務",
+      "published_at": "2026-12-14T00:41:57+08:00",
+      "summary": "半導體測試介面廠雍智（6683）搶攻AI商機報捷，切入國際探針卡大廠供應體系，從原本供應測試載板，擴大至完整探針卡組裝業務，相關新品正在客戶驗證中，最快明年第2季起大舉放量。",
+      "url": "https://money.udn.com/money/story/11074/9937680"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "閎康攜是德科技建矽光子驗證完整服務鏈 深化策略合作",
+      "published_at": "2026-12-14T08:26:23+08:00",
+      "summary": "半導體檢測分析大廠閎康（3587）宣布與全球電子量測大廠是德科技（Keysight Technologies，NYSE：KEYS）深化矽光子領域策略合作。閎康導入是德科技XP1級N4372E光波元件分析儀，建置統包式光發射器與光接收器測試系統，可執行高達200Gbps/Lane（單通道傳輸速率）的高頻參數測試與分析，協助客戶加速產品驗證並導入市場。",
+      "url": "https://money.udn.com/money/story/5612/9938221"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Rep. Quigley seeks a national security assessment of Nvidia chip diversion - Startup Fortune",
+      "published_at": "2026-12-14T08:03:54+08:00",
+      "summary": "Rep. Quigley seeks a national security assessment of Nvidia chip diversion Startup Fortune",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS1Y2S1U5RVZHR21rcE44eWtfSk9wYjVRZk9mRGpQSHBPZ2M2ZFJJcUlKUzRrZTVSY2s2SF9jcDVia1QtR1JUYUhjRi1MNkpoR0x6U00xVm5McldDWmhtQWhsVS1DSnBuMzFmN2tDdVA4WWhmajZ3eGI5eVNfeVZ0a21uc18tRk15dV9YTkw3LUUyLTlKQ3NpTmVFMlBNeFZmRzRN?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "博大打入台積、ASML 鏈 董座廖本崇看好醫療、工業檢測等需求續強",
+      "published_at": "2026-12-14T00:40:40+08:00",
+      "summary": "電源廠博大（8109）挾產品利基優勢，透過全球經銷通路打入艾司摩爾（ASML）、台積電、空巴（AirBus）、豐田汽車、西門子等國際產業巨擘，成為戰略合作夥伴，董事長廖本崇看好，來自醫療、交通軌道及工業檢測等需求續強，訂單能見度直達明年第2季，「2027年仍是不錯的一年」。",
+      "url": "https://money.udn.com/money/story/11074/9937681"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "費半漲逾4%、台指期夜盤彈升 投顧：有利台股反彈",
+      "published_at": "2026-12-14T08:00:35+08:00",
+      "summary": "美國聯準會（Fed）升息及AI相關利空接連出現，台股上週重挫4149點，跌幅逾1成。投顧分析，美股費城半導體指數上週五勁...",
+      "url": "https://money.udn.com/money/story/5612/9938195"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia reportedly impacts Taiwan supply chain, excluding TSMC: DigiTimes - Crypto Briefing",
+      "published_at": "2026-12-14T08:01:13+08:00",
+      "summary": "Nvidia reportedly impacts Taiwan supply chain, excluding TSMC: DigiTimes Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVW82bUV0eEVrVzhTQklsMGtRMkFFNHN2UTR0bHVINldHUEFPNVg1VFlIZXhWYjd5T1lWWnBDOGwyRXZUWDgwZGwyZ0FkVTRlVVNHTUhheXY2bkxiUWc4TE5aV3Vwc1dlVjlEdEZHc3puZXNpOEVFaGVvUUZCbjRnS0IyeS1odE5JOVlod2M0YlBLTjNISzU2R0JiVG9XUDQ?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "勤凱跨足機器人 有斬獲",
+      "published_at": "2026-12-14T00:39:48+08:00",
+      "summary": "導電漿廠勤凱（4760）跨足機器人領域有成，旗下應用於機器人電子皮膚的感測材料已通過客戶認證，正待客戶完成其他零組件開發，後續有望配合終端產品量產放大出貨，成為繼被動元件、半導體封裝材料之後，另一項中長期營運成長動能。",
+      "url": "https://money.udn.com/money/story/11074/9937683"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "晶圓代工、IC 設計報價 明年Q1還會漲 半導體市場需求仍旺",
+      "published_at": "2026-12-14T02:39:43+08:00",
+      "summary": "供應鏈傳出，台積電下季成熟製程價格漲幅約一成，IC設計業者反映成本，也將對客戶調價，網通晶片大廠瑞昱即為代表廠商之一。現階段AI市況雜音不斷，晶圓代工與IC設計明年第1季還是要漲價，意味整體半導體市場需求仍旺，「還是處於賣方市場」，有助化解市場疑慮。",
+      "url": "https://money.udn.com/money/story/5612/9937893"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Lawmakers Push a Novel High-Tech Fix to Keep Nvidia’s AI Chips Out of China - Inc.com",
+      "published_at": "2026-12-14T07:57:14+08:00",
+      "summary": "Lawmakers Push a Novel High-Tech Fix to Keep Nvidia’s AI Chips Out of China Inc.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcEVHdU5xNTJhcldqOXBkN3VtMWRENDFCLWNGNGhnb3JDRUtqeGtXREpTSTdmU0FqS3YzSVIwaEhlNGQ4WXVDd01jaHJacXN4SGtjUXdlS3VJaWxwXzRYemVVZXBDNC1ReC1CSTBOR2cwVm1KTnV5dXFOYlJlNGxhbmQ3eHJ3MXNDaFBXelZBb1ZsN1BJd1Fyc1JNZS05UEtHenBod0tyWUFQbWZSRzdWNmNKM1hWXzA?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "助新創上櫃 邀「學長」獻策",
+      "published_at": "2026-12-14T00:25:38+08:00",
+      "summary": "為協助台灣具創新與成長潛力的新創企業接軌資本市場，櫃買中心延續「新創生態圈鏈結計畫」推動能量，於近日攜手SparkLabs假Taiwan Tech Arena（TTA）舉辦「從新創到上櫃︰打造邁向台灣資本市場的企業」主題分享會。現場邀集國際加速器代表、成功邁向資本市場的學長以及櫃買中心新創發展部團隊，吸引眾多新創創辦人及產業夥伴熱情參與，共同探討新創企業如何穩健踏出進入資本市場的第一步。",
+      "url": "https://money.udn.com/money/story/11074/9937703"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "美太空法規鬆綁 將引爆60兆元商機 華通、事欣科等進補",
+      "published_at": "2026-12-14T02:25:40+08:00",
+      "summary": "美國將大舉鬆綁太空法規監管，官方最新公告擬藉由放寬限制，把美國每年商業太空發射次數從目前的167次，目標2035年衝上1萬次，大增逾60倍。美國火箭與衛星發展催速，帶動太空元件需求激增，華通、事欣科、啟碁等台鏈出貨跟著大爆發。",
+      "url": "https://money.udn.com/money/story/5612/9937932"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Biden-era commerce secretary accuses Lutnick of dereliction of duty on Nvidia - The Washington Post",
+      "published_at": "2026-12-14T07:56:10+08:00",
+      "summary": "Biden-era commerce secretary accuses Lutnick of dereliction of duty on Nvidia The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWmwydnZOVGdKLXhRMmo5bThmU0RUQURsaEZZWDhNTUlKdFNaMnM4c1BLTURNcnpXOFJQUEJ4U2JNTVpwOEF5ZFJIcV81b3paUHkwcV9tQ3E3bEVFQTFEM1c2Z2Qwd1pFNWZWcWhNaEo4b05DV3pkN2FUNjhDSUY2czQ5VGRfaURDTGVUc1d6SzNUTW5wcDUwRlg1bVY2TWQzb2xfOWFHMDJaVnFDRHJPZnRCdVJ6YmcwWEpxazB2UQ?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "Fed 恐犯錯？升息後美長債殖利率反降、曲線趨平",
+      "published_at": "2026-12-14T08:30:05+08:00",
+      "summary": "美國聯準會 (Fed) 再度升息，並釋出較市場預期更為鷹派的訊號，然而，美國十年期公債殖利率不升反降，已低於 […]",
+      "url": "https://finance.technews.tw/2026/12/14/fed-mistake-bond-yields-fall-curve-flattens/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "published_at": "2026-12-13T23:46:31+08:00",
+      "summary": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
+      "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "published_at": "2026-12-14T05:51:05+08:00",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "三菱重工等日本 57 企業成立聯盟，計劃 2035 年運轉核融合反應爐",
+      "published_at": "2026-12-14T08:20:31+08:00",
+      "summary": "日本核融合技術新創公司星光引擎（Starlight Engine）先前喊出要募資 8,000 萬日圓投入原型核 […]",
+      "url": "https://technews.tw/2026/12/14/57-japanese-companies-form-fast-alliance-target-fusion-reactor-by-2035/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+      "published_at": "2026-12-13T22:50:37+08:00",
+      "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
+      "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Claude users’ biggest request is AI safety",
+      "published_at": "2026-12-14T03:33:17+08:00",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "OpenAI 首款消費級 AI 硬體 傳延至 2027 年亮相",
+      "published_at": "2026-12-14T08:20:13+08:00",
+      "summary": "人工智慧（AI）巨頭 OpenAI 跨足消費性電子市場的計畫出現變數。美國《財富雜誌》（Fortune）11 […]",
+      "url": "https://ccc.technews.tw/2026/12/14/openai-first-consumer-ai-hardware-delayed-2027/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "published_at": "2026-12-14T00:00:00+08:00",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "美團隊開發免調校微型光子晶片，單束紅外光直轉紅綠藍三色光",
+      "published_at": "2026-12-14T08:10:23+08:00",
+      "summary": "美國馬里蘭大學與聯合量子研究所（JQI）研究團隊近日宣布，已成功打造出一款微型光子晶片，能將單一頻率的紅外線雷 […]",
+      "url": "https://technews.tw/2026/12/14/infrared-laser-rgb-photonic-chip-quantum-computing/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "published_at": "2026-12-13T23:00:00+08:00",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "淺談 DIY PC 會消失嗎？",
+      "published_at": "2026-12-14T08:00:31+08:00",
+      "summary": "對許多資深 PC 玩家而言，自己挑選處理器、主機板、顯示卡，再搭配喜歡的機殼與散熱系統，曾經是玩電腦的一大樂趣 […]",
+      "url": "https://technews.tw/2026/12/14/will-diy-pcs-disappear/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "史上最大合併案告吹，特斯拉、SpaceX 破局原因是這三個",
+      "published_at": "2026-12-14T07:50:02+08:00",
+      "summary": "12 月 7 日，特斯拉（Tesla）與 SpaceX 同步宣布終止合併談判。特斯拉股價當天重挫 10.36% […]",
+      "url": "https://finance.technews.tw/2026/12/14/tesla-spacex-merger-talks-end-over-valuation-disagreement/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Nigeria sustains OPEC quota compliance for 7th consecutive month - The Sun Nigeria",
+      "published_at": "2026-12-14T08:06:46+08:00",
+      "summary": "Nigeria sustains OPEC quota compliance for 7th consecutive month The Sun Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOE55VVI5VnRzYjhkTjEwMkx6RjVQSDN3WERHYWdHdmhqdzVid2FUb3RMREVtTWNyZGFxUlhNVGNFMDdWblRNVmFUeVZjWXk3bEJVblAtOU5rWFRyTU1kclRaR2Vwa3dZd2tPR0FsRXphd0pXSU1XeExtTFpUbEtWWDl6YWc5bjZZRHZF?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Australia's Chalmers on Rising Global Bond Yields",
+      "published_at": "2026-12-14T08:17:10+08:00",
+      "summary": "Australian Treasurer Jim Chalmers says countries with large budget deficits and heavy debt loads face significant fiscal pressure from higher global bond yields. Speaking on Bloomberg Television, he notes that even Australia’s comparatively healthier budget has had to absorb higher borrowing cost...",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-14/australia-s-chalmers-on-rising-global-bond-yields-video"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Reliance Buys More Russian Oil as India Cuts Back, Ships More Fuel to Europe - Industry Odisha",
+      "published_at": "2026-12-14T08:00:05+08:00",
+      "summary": "Reliance Buys More Russian Oil as India Cuts Back, Ships More Fuel to Europe Industry Odisha",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa2Q2NzkwdTYyVVg3MVB3MEZsa3luRFpqX2ZTSDdzMFJJNmZNNWhldGFQdHRzWHI4SzJfbXBpeXRYdW5TVU81V2RVYk1VSTgwNkR0c2Rrd1hGMXFvY1lpamdKVU5LVXYwM0VTM0dLYVpzdHBiMkZxdzd4cVRrVVo5bmFlLTFBZkxnNjZPOU11R0tOQmtqUS1iSnk2M2oydnJ1V1d5cEZwbHMwb1lTZmRleDBB?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Thames Water Rescue Plan Risks Putting Debt on UK Books",
+      "published_at": "2026-12-14T08:01:00+08:00",
+      "summary": "A plan to rescue Thames Water without the support of taxpayers could backfire by putting billions of pounds of debt on the public balance sheet, even as Britain’s largest water supplier remains privately owned.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/thames-water-rescue-plan-risks-putting-debt-on-uk-books"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Oil Futures Edge Higher on Likely Technical Recovery - WSJ",
+      "published_at": "2026-12-14T07:58:00+08:00",
+      "summary": "Oil Futures Edge Higher on Likely Technical Recovery WSJ",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM2dKWVJDbEZfaEcwbmlYSkJVSkxlc3FBdXNvSVdMbUNTUzN4UC1FeTZmaTMwb3otMGRuWmpSYTNHQjdIMm03eUduTXZYYjlkdWp2VTZsZUZwSGJSdVhfb1c2Uk94MVZnb1dGNGdZcmdrSVBDUTVfSFFwSkhLUUE1OEQySm16Zm9qZXJYcHBVc1M2VWRZd2NoMm4wR0lVN25MWkRqNHlKNnZiNjJOR2c?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Carney, Modi Seal Trade and Defense Pacts",
+      "published_at": "2026-12-14T08:00:57+08:00",
+      "summary": "Canada’s Mark Carney and Indian Prime Minister Narendra Modi said their governments have finished broad negotiations on a trade deal, cementing a diplomatic reset between the countries after years of tensions. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-14/carney-modi-seal-trade-and-defense-pacts-video"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Declining risk premium hits oil - Bangkok Post",
+      "published_at": "2026-12-14T07:21:00+08:00",
+      "summary": "Declining risk premium hits oil Bangkok Post",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcWZEejc3eVpJSDVRdk9kOEZTYTFLMVd0UXNMLUpUOHBBczd0eGF3QmZublNRaHZjejNnNzlKY3dKUlFwQl92clprYXRBbE1SMzk3d0E5ZnI2LUVFRlV4TVRfbHhKSTQ4bi1kOThJMHVOX0lwWm9SLXlfSkd3OUVsb0ZLeUNwLXo5dG1VXw?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+      "published_at": "2026-12-14T07:00:01+08:00",
+      "summary": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses denuclearization, a possible Trump-Kim meeting and Alaska LNG.",
+      "url": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 14",
+      "published_at": "2026-12-14T07:02:04+08:00",
+      "summary": "Oil steadied after plunging on Friday as increasing concerns of looming oversupply outweighed attacks in the Strait of Hormuz.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/latest-oil-market-news-and-analysis-for-dec-14"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "State Street sees gold at $4,000-$4,750 in 2027 as central banks outweigh Fed hikes - investingLive",
+      "published_at": "2026-12-14T07:18:18+08:00",
+      "summary": "State Street sees gold at $4,000-$4,750 in 2027 as central banks outweigh Fed hikes investingLive",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTlJFamtjRURSYkRycGlfVFRsVFh5SkhFZHFjalpDYklGSk9aSE5HSnU5dHhVdVB3QVpucHM0TUUxaHNtTmg3SFZYYmJqaTJxWFk0VE00NzJTNnlyRU1BVTNoU0VVUVJQVWlNQWFmeno2YzJvYk9Qd29od2JXdFpvYy0yeFFnMDJ3UkhfMnhhb3JYM3JPNkV5dDV4dllESDRJS21pcndVR3ZoNE1tVEl5cXc2TVVKTlMyWVFBdA?oc=5"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Bondi anniversary latest updates: wreaths laid for victims at Bondi Pavilion; Tehan says Albanese missing commemorations ‘great shame’",
+      "published_at": "2026-12-14T08:10:58+08:00",
+      "summary": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesa...",
+      "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Woolworths suffers $180m hit after cyber-attack as supermarket warns of further losses",
+      "published_at": "2026-12-14T08:01:50+08:00",
+      "summary": "Online shopping remains offline after data breach forced company to suspend service a week ago Get our breaking news email , free app or daily news podcast Woolworths has suffered an estimated $180m hit after a major cyber-attack knocked its digital storefront offline, Australia’s biggest superma...",
+      "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Democrats choose Philadelphia to host the party's 2028 national convention",
+      "published_at": "2026-12-14T07:55:24+08:00",
+      "summary": "Democratic presidential pick will accept official nomination in city known as birthplace of American independence Philadelphia will host the 2028 Democratic national convention, the Democratic National Committee announced on Sunday. The event, where the party’s next presidential pick will formall...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Burnham rules out Scottish-style model for English social care system",
+      "published_at": "2026-12-14T06:30:15+08:00",
+      "summary": "PM says service ‘will be very much an English model’ as Casey report expected to say Scottish system inadequate Andy Burnham has ruled out a Scottish-style model for the English social care system, saying his proposed national care service “will be very much an English model”. Louise Casey’s inte...",
+      "url": "https://www.theguardian.com/society/2026/dec/13/burnham-rules-out-scottish-style-model-for-english-social-care-system"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Democratic socialist Nithya Raman to be sworn in as Los Angeles mayor",
+      "published_at": "2026-12-14T06:06:06+08:00",
+      "summary": "Raman, a progressive, says her priorities will be California city’s homelessness crisis, housing costs and public safety Nithya Raman , the progressive city councilor who beat out incumbent Democrat Karen Bass, will be sworn in on Sunday as the 44th mayor of Los Angeles . A democratic socialist,...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Andy Burnham rules out possibility of Netflix ‘top-up’ tax to fund BBC",
+      "published_at": "2026-12-14T06:00:15+08:00",
+      "summary": "PM says he is committed to principle of a licence fee paid by users, and ‘prepared to be unpopular’, but that rumours of extra levy are false Andy Burnham has said he is committed to the “principle” of a licence fee paid by users and ruled out the possibility of a Netflix “top-up” tax, saying it...",
+      "url": "https://www.theguardian.com/media/2026/dec/13/andy-burnham-rules-out-possibility-of-netflix-top-up-tax-to-fund-bbc"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Burnham discussed football regulator with Man City executives at 2023 meeting",
+      "published_at": "2026-12-14T05:00:14+08:00",
+      "summary": "PM says ‘nobody puts ideas in my head’ as he offers new detail on engagements while mayor of Greater Manchester Andy Burnham discussed the independent football regulator in his meeting with Manchester City executives, he said on Sunday: the first time he has disclosed what took place in the 2023...",
+      "url": "https://www.theguardian.com/football/2026/dec/13/andy-burnham-discussed-football-regulator-manchester-city-executives-2023-meeting"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+      "published_at": "2026-12-14T04:00:12+08:00",
+      "summary": "UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link Andy Burnham has said he will face down Vladimir Putin at his proposed video link appearance at the G20 summit, saying he intends not to leave the room but to confront him about...",
+      "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Woman killed by off-duty US border patrol officer was a paraeducator and mother",
+      "published_at": "2026-12-14T03:17:55+08:00",
+      "summary": "Olivia Kim Quinn remembered as ‘valued member’ of San Francisco schools after reported road-rage shooting by off-duty agent The woman fatally shot by an off-duty Customs and Border Protection (CBP) officer in San Francisco on Friday was Olivia Kim Quinn, 50, a paraeducator at Lowell high school a...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/13/woman-killed-off-duty-border-patrol-officer-san-francisco"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Up, up and away: house floats over California in recreation of Pixar film",
+      "published_at": "2026-12-14T02:41:30+08:00",
+      "summary": "Riverside county stunt, aimed at nabbing two world records, lasted for eight hours thanks to 609 helium-filled balloons A real-life recreation of the beloved Pixar film Up sent a house soaring above southern California on Friday morning, with 609 helium-filled balloons carrying the structure into...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/13/up-movie-house-balloons-floats-california"
+    }
+  ]
+}

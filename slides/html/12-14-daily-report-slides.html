@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-14 全球金融市場日報 — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css">
+  <link rel="stylesheet" href="../../assets/slides.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ 第 1 頁｜封面與今日定調 ═══ -->
+      <section class="title-slide bg-overlay"
+               data-background-image="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80"
+               data-background-color="#0b1120"
+               data-background-opacity="0.35">
+        <h1>2026-12-14 全球金融市場日報</h1>
+        <p class="subtitle">美股期指小幅反彈（道指期 +181 點／+0.4%、標普 +0.4%、那指 +0.3%）迎戰連兩週收黑後的 ORCL／11 月 PPI／MU 大考（上週道瓊 -3.5%、標普 -3.2%、那指 -2.5%、Nscale 停建拖累 NVDA 週跌逾 8%），Ed Yardeni 押注 2027 僅升 1 碼對決 Fed 2 碼點陣圖 × 道富（State Street）發布 2027 黃金展望（65% 機率看 $4,000–$4,750／盎司，875 噸央行買盤＋中國零售抗衡 Fed 升息）× OpenAI 攜手 Jony Ive（$65 億併 io）首款無螢幕 AI 音箱傳延至 2027 年亮相，蘋果商業機密訴訟與 11 月企業營收失速夾擊 IPO × 三菱重工等日本 57 企成立 FAST 核融合聯盟（KDDI GPU＋Preferred Networks AI 模擬，總預算 1 兆日圓拚 2035 運轉）× 費半勁揚 4.24% 收 9,167.84（MU +6.62%、ASML +5.30%、台積電 ADR +2.07%）與台指期夜盤強彈 779 點收 37,301（上週重挫 4,149 點後融資降溫）× 傳台積電 2027 Q1 成熟製程漲約一成（韓廠縮產轉單台陸），瑞昱等 IC 設計明年 1 月啟動第二波漲價 × 澳洲超市龍頭 Woolworths 遭 AI 增強網攻癱瘓逾 20 套系統、損失 1.8 億澳元並蒸發逾 40 億澳元市值暨外溢推升「資安通膨」盲盒</p>
+        <p class="meta" style="margin-top:1.2em">依據筆記：notes/12-14-daily-report.md ｜ 嚴格 100% 萃取自 wiki/ 今日 7 篇新條目</p>
+        <aside class="notes">2026 年 12 月 14 日週一開盤，全球市場聚焦三大主線：第一，美股在道瓊與標普連續兩週收黑、輝達週跌逾 8% 後，期指與亞太早盤同步反彈，本週由 Oracle、11 月 PPI 與 Micron 檢驗 Yardeni 與 Fed 2027 年升息路徑的分歧；第二，台股上週重挫 4,149 點後融資明顯降溫，週五費半飆漲 4.24% 帶動台指期夜盤大彈 779 點，加上供應鏈傳出明年第一季台積電成熟製程漲價一成且瑞昱等啟動第二波調價，基本面賣方市場支撐短線反彈；第三，今日 AI 盲盒追蹤澳洲超市龍頭 Woolworths 遭 AI 增強型網攻一週損失 1.8 億澳元、蒸發逾 40 億澳元市值，將 AI 資安破壞正式推升為影響生鮮供應鏈與消費通膨的總經灰犀牛。</aside>
+      </section>
+
+      <!-- ═══ 第 2 頁｜宏觀定價（1/2）：美股期指反彈迎戰 ORCL／PPI／MU，Yardeni 對決 Fed 點陣圖 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（1/2）｜美股期指止跌小彈迎戰 ORCL／PPI／MU，Yardeni 押注 2027 僅升 1 碼對決 Fed 點陣圖</h2>
+        <ul>
+          <li>
+            <strong>連兩週收黑後週日晚期指小彈、亞太早盤普遍走高</strong>：上週道瓊 <strong>-3.5%</strong>、標普 500 <strong>-3.2%</strong>（均連兩週收黑）、那指 <strong>-2.5%</strong>，受 Nscale 資料中心停建疑慮拖累，<strong>輝達週跌逾 8%</strong>、Anthropic -3.5%、Alphabet -5.6%；週日晚道指期 <strong>+181 點（+0.4%）</strong>、標普 +0.4%、那指 +0.3%，週一亞太日經 <strong>+1.54%</strong>、KOSPI <strong>+1.99%</strong>、Kosdaq +2.09%、恆生期指 22,451（前收 22,227）。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-futures-rebound-wall-street-losing-week-yardeni-ppi-orcl-mu-2026-12-14.html">[Wiki]</a> <a href="../../wiki/us-market-1586-dow-plunge-nov-cpi-37pct-nscale-ai-selloff-2026-12-11.html">[Nscale 停建 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>Ed Yardeni vs Fed 點陣圖分歧</strong>：Yardeni 指市場恐慌「Fed 緊縮＋舉債 AI 榮枯釀衰退」過度，預估 <strong>2027 年 Fed 僅升息 1 次</strong>（低於官員點陣圖 2 次／4.6%）且科技七雄估值已具吸引力；本週聚焦 <strong>12/14 盤後 Oracle、12/15 08:30 ET 11 月 PPI、12/17 Micron</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-futures-rebound-wall-street-losing-week-yardeni-ppi-orcl-mu-2026-12-14.html">[Wiki]</a> <a href="../../wiki/us-fed-1209-hike-2027-dot-plot-46pct-shutdown-2026-12-10.html">[12/10 Fed Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 1: 美股週線跌幅 vs 期指／亞太反彈 vs 2027 利率分歧 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="美股週線失血、期指亞太早盤反彈與Yardeni對決Fed點陣圖對照">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">華爾街週初止血座標：上週科技股重挫後，本週靠 ORCL／PPI／MU 裁決利率分歧</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">上週週線失血（連兩黑）</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">道瓊 -3.5%｜標普 -3.2%</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">那指 -2.5%｜NVDA 週跌逾 8%</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">GOOGL -5.6%｜ANT -3.5%（Nscale）</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="330" y="70" fill="#6ee7b7" font-size="15" font-weight="700">期指與亞太早盤反彈</text>
+          <text x="330" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">道指期 +0.4%｜日經 +1.54%</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">標普期 +0.4%／那指期 +0.3%</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">KOSPI +1.99%｜恆生期 22,451</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">2027 升息預期大對決</text>
+          <text x="618" y="98" fill="#fde047" font-size="15.5" font-weight="700">Yardeni 1 碼 vs Fed 2 碼</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">12/14 ORCL｜12/15 11月 PPI</text>
+          <text x="618" y="148" fill="#94a3b8" font-size="13.5">12/17 Micron 檢驗記憶體循環</text>
+        </svg>
+        <div class="callout">
+          <strong>［觀點衝突標記｜2027 利率預期差］</strong>Fed 12/09 官方點陣圖指向 2027 年 4.6%（再升 2 碼），但 Yardeni 押注僅升 1 碼且不發生 AI 信貸崩盤；若 12/15 11 月 PPI 仍顯黏著且 ORCL／MU 未見 AI 資本支出收縮，市場將對「鷹派升息 vs 盈利韌性」進行再平衡定價。
+        </div>
+        <aside class="notes">上週華爾街在 Nscale 資料中心停建跟 Fed 鷹派點陣圖的雙重夾殺下連兩週收黑，輝達單週更重挫超過 8%。不過週日晚間美股期指已經止穩小彈，日韓股市週一早盤也強彈 1.5% 到 2%；接下來全市場盯緊 Yardeni 跟聯準會誰對誰錯——今天盤後看甲骨文、週二看 11 月 PPI 通膨、週四看美光財報。</aside>
+      </section>
+
+      <!-- ═══ 第 3 頁｜國際匯市與大宗避險資產：道富 2027 黃金展望（65% 看 $4,000–$4,750） ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>二、國際匯市與避險資產｜道富發布 2027 黃金展望：65% 機率看 $4,000–$4,750，央行 875 噸買盤抗衡 Fed 升息</h2>
+        <ul>
+          <li>
+            <strong>道富（State Street）2027 年底現貨黃金三情境機率分配</strong>：<strong>基準情境（65% 機率）</strong>上看 <strong>$4,000–$4,750／盎司</strong>；<strong>空頭情境（25% 機率）</strong>為 <strong>$3,250–$4,000／盎司</strong>（反映激進升息、高實質利率或通膨快速回落）；<strong>多頭情境（10% 機率）</strong>上看 <strong>$4,750–$5,500／盎司</strong>（對應 Fed 提前轉向降息）。
+            <span class="supplement">🔗 來源：<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPTlJFamtjRURSYkRycGlfVFRsVFh5SkhFZHFjalpDYklGSk9aSE5HSnU5dHhVdVB3QVpucHM0TUUxaHNtTmg3SFZYYmJqaTJxWFk0VE00NzJTNnlyRU1BVTNoU0VVUVJQVWlNQWFmeno2YzJvYk9Qd29od2JXdFpvYy0yeFFnMDJ3UkhfMnhhb3JYM3JPNkV5dDV4dllESDRJS21pcndVR3ZoNE1tVEl5cXc2TVVKTlMyWVFBdA?oc=5" target="_blank" rel="noopener">[investingLive / State Street]</a> <a href="../../wiki/state-street-gold-4000-4750-2027-central-banks-fed-2026-12-14.html">[Wiki]</a> <a href="../../wiki/brent-plunges-6pct-iran-war-vote-gold-rebounds-dxy-cmbs-2026-12-12.html">[12/12 金價反彈 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{Fed 升息＋強勢 DXY＋高實質殖利率} \longleftrightarrow \text{2027 全球央行 875 噸淨買盤 ＋ 中國零售需求} \longrightarrow \text{結構性實體買盤終將壓過貨幣逆風（65\% 看 \$4,000–\$4,750）}$$
+          </li>
+        </ul>
+        <!-- SVG Chart 2: 道富 2027 黃金三情境機率模型 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="道富投資管理2027年底現貨黃金三情境機率分布：空頭25%、基準65%、多頭10%">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">道富（State Street）2027 年底黃金定價模型：875 噸央行買盤構築結構底線</text>
+          <rect x="28" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">空頭情境（25% 機率）</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">$3,250–$4,000 / oz</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">Fed 激進升息／高實質利率</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">或通膨與風險溢價快速消退</text>
+          <rect x="288" y="44" width="316" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="2" />
+          <text x="302" y="70" fill="#fbbf24" font-size="15" font-weight="700">基準情境（65% 核心機率）</text>
+          <text x="302" y="98" fill="#fde047" font-size="15.5" font-weight="700">$4,000–$4,750 / oz</text>
+          <text x="302" y="124" fill="#e2e8f0" font-size="14">2027 全球央行淨買 875 公噸</text>
+          <text x="302" y="148" fill="#6ee7b7" font-size="13.5">中國零售需求＋儲備配置壓過 Fed 逆風</text>
+          <rect x="616" y="44" width="236" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="630" y="70" fill="#6ee7b7" font-size="15" font-weight="700">多頭情境（10% 機率）</text>
+          <text x="630" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">$4,750–$5,500 / oz</text>
+          <text x="630" y="124" fill="#e2e8f0" font-size="14">Fed 較預期提早重啟降息</text>
+          <text x="630" y="148" fill="#94a3b8" font-size="13.5">美元轉弱與實質殖利率回落</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜黃金多空錨點與 G7 央行催化］</strong>繼 12/11 DXY 創高引發金價急殺 2.5%、12/12 反彈 1.2% 後，道富明確將 <strong>$3,250–$4,000</strong> 定調為鷹派空頭盤整區、<strong>$4,000–$4,750</strong> 為 65% 主升區；本週 <strong>12/17–12/18 ECB（2.50%→2.75%）、BOE、BOJ</strong> 若推動非美利差收斂並壓抑 DXY，將加速金價由短線逆風切回結構買盤軌道。
+        </div>
+        <aside class="notes">黃金上週歷經強勢美元壓盤急殺 2.5% 後立刻強彈 1.2%，道富今天發布的 2027 展望給了市場很清晰的機率座標：他們給了高達 65% 的機率看好金價明年底回到 4,000 到 4,750 美元，核心理由是全球央行每年 875 公噸的結構性買盤和中國民間購金力道，長期足以對抗聯準會升息帶來的短期顛簸。</aside>
+      </section>
+
+      <!-- ═══ 第 4 頁｜全球科技主線（1/2）：OpenAI 攜手 Jony Ive 首款消費硬體延至 2027 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（1/2）｜OpenAI 首款消費 AI 硬體延至 2027 年亮相，蘋果訴訟與營收減速夾擊 IPO</h2>
+        <ul>
+          <li>
+            <strong>$65 億併購 io 後攜手 Jony Ive 打造無螢幕 AI 音箱，公開亮相自 2026 延至 2027</strong>：《Fortune》12/11 披露原訂今年公開展示的消費級硬體確定延後至 <strong>2027 年</strong>（OpenAI 婉拒說明原因）；彭博 7 月揭露該裝置為可攜式<strong>無螢幕智慧音箱</strong>，主打擬人化居家 AI 互動。
+            <span class="supplement">🔗 來源：<a href="https://ccc.technews.tw/2026/12/14/openai-first-consumer-ai-hardware-delayed-2027/" target="_blank" rel="noopener">[TechNews / Fortune / Reuters]</a> <a href="../../wiki/openai-consumer-ai-hardware-jony-ive-delayed-2027-2026-12-14.html">[Wiki]</a> <a href="../../wiki/openai-nov-revenue-slowdown-enterprise-miss-42pct-2026-12-13.html">[12/13 OpenAI 營收 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>蘋果商業機密訴訟陰影 ＋ 2027 IPO 前商業化重擔集中純軟體</strong>：7 月曝光前數日，<strong>蘋果已對 OpenAI 及兩名前蘋果員工提告竊取商業機密</strong>；疊加 11 月企業營收低於目標 <strong>42%</strong>（月增僅 1%、年化停滯 $500 億），硬體遞延將推遲台鏈聲學／端側晶片拉貨並考驗 IPO 估值多元性。
+            <span class="supplement">🔗 來源：<a href="https://ccc.technews.tw/2026/12/14/openai-first-consumer-ai-hardware-delayed-2027/" target="_blank" rel="noopener">[TechNews]</a> <a href="../../wiki/openai-consumer-ai-hardware-jony-ive-delayed-2027-2026-12-14.html">[Wiki]</a> <a href="../../wiki/openai-gpt-6-3-astra-audio-motion-3x-usage-ipo-race-2026-12-12.html">[GPT-6.3 補貼 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 3: OpenAI 2027 IPO 前雙線承壓拆解 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="OpenAI 2027 IPO前軟體營收失速與消費級硬體延後雙線壓力結構">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">OpenAI 商業化雙線承壓：軟體補貼戰未歇，Jony Ive 消費硬體再延至 2027 年</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">硬體入口時程遞延</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">2026 亮相 → 延至 2027</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">$65 億併 io／Jony Ive 無螢幕音箱</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">遭蘋果提告竊取商業機密</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">軟體企業營收失速（11 月）</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">企業端 -42%｜月增僅 +1%</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">年化營收停滯 ~$500 億美元</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">被迫推 GPT-6.3 免費 3 倍額度</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">供應鏈與 IPO 外溢</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">蘋果 2nm 生態領跑硬體</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">邊緣聲學／端側 SoC 放量後移</text>
+          <text x="618" y="148" fill="#94a3b8" font-size="13.5">純軟體變現壓力拉高上市折價</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜AI 原生硬體難題 vs 蘋果 2nm 供應鏈節奏］</strong>對比昨日蘋果 iPhone 18／18e／Air 2 啟動台積電 2nm 備貨（2027 Q1 量產），OpenAI 跨界硬體受制智財訴訟與量產門檻延至 2027 年，印證邊緣 AI 終端短期仍由具備系統製造護城河的傳統硬體巨頭掌握主導權。
+        </div>
+        <aside class="notes">OpenAI 今天又傳出消費級硬體變數：原本今年要亮相、花 65 億美元買下 Jony Ive 新創打造的無螢幕 AI 智慧音箱，現在確定延後到 2027 年，加上還背著蘋果的商業機密官司。對比昨天剛爆出 11 月企業營收低於目標 42%，OpenAI 在明年 IPO 前等於軟硬兩線同時承壓。</aside>
+      </section>
+
+      <!-- ═══ 第 5 頁｜全球科技主線（2/2）：三菱重工等日本 57 企成立 FAST 核融合聯盟 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（2/2）｜三菱重工等日本 57 企業成立 FAST 核融合聯盟，KDDI GPU＋AI 模擬拚 2035 運轉</h2>
+        <ul>
+          <li>
+            <strong>57 家跨產業巨頭集結「FAST 聯盟」，AI 算力反哺核融合反應爐研發</strong>：星光引擎（Starlight Engine）結合<strong>三菱重工、戶田建設、藤倉、古河電氣、關西電力、瑞穗、MUFG</strong> 等 57 企，導入 <strong>Preferred Networks AI 實體模擬</strong>與 <strong>KDDI GPU 算力</strong>壓縮開發週期。
+            <span class="supplement">🔗 來源：<a href="https://technews.tw/2026/12/14/57-japanese-companies-form-fast-alliance-target-fusion-reactor-by-2035/" target="_blank" rel="noopener">[TechNews]</a> <a href="../../wiki/japan-57-companies-fast-fusion-alliance-ai-2035-2026-12-14.html">[Wiki]</a> <a href="../../wiki/texas-345m-nuclear-grants-x-energy-fermi-ai-power-2026-12-13.html">[德州核能補助 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>資金結構與 1 兆日圓總預算落差</strong>：已獲 METI 補貼 <strong>233 億日圓</strong>，民間累計募資 <strong>86 億日圓</strong>（7 月 60.6 億＋本次戶田建設與 JIC VGI 25.45 億），獲高市早苗納 17 項戰略領域並於 11/26 提《核融合促進法案》；目標 <strong>2028–29 動工、2035 運轉、2038 發電</strong>，惟距 <strong>1 兆日圓</strong>總需求仍具龐大缺口。
+            <span class="supplement">🔗 來源：<a href="https://technews.tw/2026/12/14/57-japanese-companies-form-fast-alliance-target-fusion-reactor-by-2035/" target="_blank" rel="noopener">[TechNews]</a> <a href="../../wiki/japan-57-companies-fast-fusion-alliance-ai-2035-2026-12-14.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 4: 日本 FAST 核融合聯盟資金結構與時程 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="日本57企FAST核融合聯盟結構：86億民間募資、233億政府補貼與1兆日圓總預算時程">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">AI × 核融合雙向飛輪：日本 57 企結盟拚 2035 運轉，惟 1 兆日圓預算仍待籌措</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="42" y="70" fill="#38bdf8" font-size="15" font-weight="700">57 企 AI × 產業鏈生態</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">KDDI GPU ＋ Preferred AI</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">三菱重工／藤倉／古河／關電</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">瑞穗／MUFG／三井不動產入列</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">資金現實 vs 總預算規模</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">募 86 億＋補貼 233 億日圓</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">全案總經費估需 1 兆日圓</text>
+          <text x="330" y="148" fill="#fca5a5" font-size="13.5">現有資金距商轉需求仍差逾 96%</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="618" y="70" fill="#6ee7b7" font-size="15" font-weight="700">戰略立法與商轉時間軸</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">2035 運轉 → 2038 發電</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">2028–29 動工／2040s 商用</text>
+          <text x="618" y="148" fill="#94a3b8" font-size="13.5">11/26 提核融合促進法案護航</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜美日 AI 基載電力近遠期分工］</strong>昨日德州 TANEO 砸 $3.45 億力挺 X-energy SMR 與 Fermi AP1000 園區，主攻「2020 年代末直供資料中心」；日本則由國家隊結合 KDDI GPU 模擬跨代押注「2035–2038 核融合」。短線僅利多日系模擬算力與超導光纖材料題材，尚無法解渴 2027 年缺電難題。
+        </div>
+        <aside class="notes">呼應昨天美國德州砸 3.45 億美元蓋資料中心專用核電園區，日本今天則是集結三菱重工、KDDI、藤倉、瑞穗等 57 家大企業成立核融合快速聯盟，用 AI 跟 GPU 模擬加速反應爐設計，目標 2035 年運轉、2038 年發電。不過總預算要 1 兆日圓、目前只募到 86 億日圓，屬於超長線國家戰略題材，短線無法解決 2027 年的缺電瓶頸。</aside>
+      </section>
+
+      <!-- ═══ 第 6 頁｜台股大盤與供應鏈（1/3）：費半飆 4.24% 帶動台指期夜盤彈 779 點 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台股與供應鏈（1/3）｜費半飆 4.24% 帶動台指期夜盤強彈 779 點收 37,301，週跌 4,149 點後融資降溫</h2>
+        <ul>
+          <li>
+            <strong>上週狂瀉 4,149.07 點（-10.13%）收 36,814.39，夜盤率先彈 779 點（+2.13%）</strong>：週五費半勁揚 <strong>4.24%</strong> 收 <strong>9,167.840 點</strong>（<strong>MU +6.62%、ASML +5.30%、Meta +5.85%、台積電 ADR +2.07%、NVDA +1.56%</strong>），帶動台指期夜盤強彈至 <strong>37,301 點</strong>。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9938195" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-stock-sox-4pct-tx-night-rebound-779-pts-2026-12-14.html">[Wiki]</a> <a href="../../wiki/tw-stock-36814-plunge-2065-pts-ai-datacenter-pause-odms-2026-12-12.html">[12/12 台股 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>融資減肥利多短線反彈，惟須提防 2027 年 Fed 再升 2–3 碼</strong>：台新投顧總經理黃文清指大盤距前低 <strong>35,442 點</strong>僅約 1,372 點且<strong>融資水位已降</strong>，黃仁勳聽證衝擊已部分消化，惟明年升息與通膨預期偏鷹仍考驗權值股帶量站穩動能。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9938195" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-stock-sox-4pct-tx-night-rebound-779-pts-2026-12-14.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 5: 台股技術水位與週五美股領漲共振 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="台股上週跌4149點後技術支撐35442點、週五費半漲4.24%與台指期夜盤收37301點">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">台股反彈前哨：週跌 10.13% 融資減肥後，費半 +4.24% 點火夜盤收復 37,301</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">上週修正深度與防線</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">週跌 4,149 點（-10.13%）</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">週五收 36,814.39｜融資水位降</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">下檔關鍵前低支撐：35,442 點</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="330" y="70" fill="#6ee7b7" font-size="15" font-weight="700">費半與權值 ADR 止穩</text>
+          <text x="330" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">SOX +4.24%（9,167.84）</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">MU +6.62%｜ASML +5.30%</text>
+          <text x="330" y="148" fill="#6ee7b7" font-size="13.5">TSMC ADR +2.07%｜NVDA +1.56%</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">台指期夜盤強彈訊號</text>
+          <text x="618" y="98" fill="#fde047" font-size="15.5" font-weight="700">+779 點（+2.13%）收 37,301</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">領先現貨約 487 點反彈空間</text>
+          <text x="618" y="148" fill="#fca5a5" font-size="13.5">惟須防 Fed 2027 升 2–3 碼緊縮</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜籌碼清洗與反彈壓力區間］</strong>週五台指期夜盤收 37,301 點對應現貨約 <strong>+1.3%</strong> 開高動能；若今日權值股帶量站穩並誘發外資 96,653 口期空回補，短線反彈可望上看 <strong>37,500–38,000 點（+1.8% 至 +3.2%）</strong>；若量能萎縮且跌破 36,500，則須防回測 <strong>35,442</strong> 前波低點。
+        </div>
+        <aside class="notes">經歷上週大跌 4,149 點、跌幅超過一成的震撼教育後，週五美股費城半導體指數強漲 4.24%、台積電 ADR 漲 2.07%，帶動台指期夜盤大彈 779 點收在 37,301 點；加上大盤融資水位已經下降，今天台股現貨具備強烈的技術反彈條件，不過法人也提醒明年聯準會偏鷹的資金壓力還沒解除。</aside>
+      </section>
+
+      <!-- ═══ 第 7 頁｜台股大盤與供應鏈（2/3）：台積電 Q1 成熟製程漲約一成、瑞昱啟動第二波漲價 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台股與供應鏈（2/3）｜韓廠縮產推升「賣方市場」：傳台積電 Q1 漲一成、瑞昱明年 1 月第二波漲價</h2>
+        <ul>
+          <li>
+            <strong>供應鏈傳台積電（2330）明年 Q1 成熟製程漲約 10%，部分代工廠評估「不只漲一次」</strong>：因<strong>韓國晶圓代工廠縮減成熟製程產能</strong>，訂單轉流向台灣與大陸推升供需吃緊；業者評估即使 AI 動能略放緩，產能利用率與降價也將是大半年以後之事。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9937893" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-foundry-tsmc-10pct-ic-design-realtek-q1-price-hike-2026-12-14.html">[Wiki]</a> <a href="../../wiki/us-match-act-china-fabs-umc-psmc-orders-tw-equip-2026-12-10.html">[MATCH 法案轉單 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>瑞昱（2379）等 IC 設計明年 1 月啟動「第二次漲價」</strong>：今年已調價一次（僅部分低階單流失），明年 1 月為反映代工與 OSAT 委外封測成本攀升「沒有打算踩煞車」；惟無法順利轉嫁者恐面臨「終端量縮＋成本上升」雙重擠壓。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9937893" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-foundry-tsmc-10pct-ic-design-realtek-q1-price-hike-2026-12-14.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{韓廠縮減成熟製程產能 ＋ OSAT 封測成本攀升} \longrightarrow \text{台積電 2027 Q1 成熟製程傳漲約 10\%} \longrightarrow \text{瑞昱等 IC 設計明年 1 月第二波調價轉嫁，定價權分化毛利率}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜晶圓漲價 10% 與 IC 設計轉嫁分流］</strong>台積電成熟製程 Q1 傳漲一成搭配先前 MATCH 法案驅動歐日轉單聯電（ASP +10%）／力積電（報價 +10%–20%），直接反證半導體基本面未崩盤；對下游 IC 設計廠而言，若順利轉嫁漲幅（如瑞昱網通高階規格），有助維持毛利率穩定，反之低階消費性 IC 恐承壓 1–2 個百分點毛利壓縮。
+        </div>
+        <aside class="notes">比技術面反彈更重要的是基本面報價傳來硬底氣：供應鏈傳出因為韓國晶圓廠縮減產能、訂單轉來台灣與中國大陸，台積電明年第一季成熟製程還要漲價一成，連帶讓瑞昱等 IC 設計大廠準備在明年 1 月啟動「第二次漲價」轉嫁成本，證明半導體市場根本還在賣方市場。</aside>
+      </section>
+
+      <!-- ═══ 第 8 頁｜台股大盤與供應鏈（3/3）：台鏈多空防衛戰總匯 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台股與供應鏈（3/3）｜台鏈多空防衛戰總匯：賣方定價權＋蘋果 2nm 備貨對沖外資空單壓力</h2>
+        <ul>
+          <li>
+            <strong>多方三大基本面支柱（跨日知識庫實證）</strong>：
+            <ul>
+              <li><strong>晶圓定價權與營收創高</strong>：台積電 11 月營收 <strong>5,619 億（+63.5% YoY）</strong>，且 2027 Q1 成熟製程傳續漲 <strong>~10%</strong>、IC 設計啟動第二波調價。</li>
+              <li><strong>蘋果 2nm 淡季緩衝與特化放量</strong>：蘋果 2027 春季三機啟動 2nm A20／A20 Pro 備貨；勝一（EPS 6.82 元）、永光（+41%）、三福化（CoWoS 倍增）、長興（稅前 +50.7%）獲利強勁。</li>
+            </ul>
+            <span class="supplement">🔗 來源：<a href="../../wiki/tw-foundry-tsmc-10pct-ic-design-realtek-q1-price-hike-2026-12-14.html">[晶圓漲價 Wiki]</a> <a href="../../wiki/tw-apple-spring-3-iphones-tsmc-2nm-a20-supply-chain-2026-12-13.html">[蘋果 2nm Wiki]</a> <a href="../../wiki/tw-ai-specialty-chemicals-testing-cpo-confs-2026-12-13.html">[特化與法說 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>空方核心壓力與本週檢驗關卡</strong>：外資期貨淨空單仍高居 <strong>96,653 口</strong>（連六賣 501.88 億），疊加 2027 Fed 升息 2–3 碼預期與東南亞資料中心放緩；本週 <strong>12/15 雍智、12/17 光環、12/18 先進光</strong>法說會直接檢驗北美 CSP ASIC 測試與 CPO 實單。
+            <span class="supplement">🔗 來源：<a href="../../wiki/tw-stock-sox-4pct-tx-night-rebound-779-pts-2026-12-14.html">[台股反彈 Wiki]</a> <a href="../../wiki/tw-stock-36814-plunge-2065-pts-ai-datacenter-pause-odms-2026-12-12.html">[12/12 外資空單 Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照｜台股基本面防線 vs 流動性逆風］</strong>當前台股呈現「基本面晶圓漲價＋2nm 備貨向上」撞上「總經鷹派點陣圖＋外資期空近十萬口向下」的典型高波動結構；選股聚焦具漲價轉嫁力（台積電、高階 IC 設計）、CoWoS 特化耗材及 12/15–18 法說實單驗證標的。
+        </div>
+        <aside class="notes">把過去幾天的資料拼在一起看，台股現在正站在多空拉鋸的轉折點：多頭有台積電 11 月創高營收、明年 Q1 漲價一成、蘋果 2 奈米春季備貨跟特化廠獲利翻倍；空頭則是外資近十萬口期貨空單與聯準會明年緊縮預期。本週二到週五雍智、光環和先進光的法說會，將是驗證 AI 測試跟 CPO 實單的最佳試金石。</aside>
+      </section>
+
+      <!-- ═══ 第 9 頁｜🔮 AI 焦點盲盒（1/2）：澳洲 Woolworths 遭 AI 增強網攻損失 1.8 億澳元 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（1/2）｜澳洲超市龍頭 Woolworths 遭 AI 網攻損失 1.8 億澳元（市值蒸發逾 40 億）</h2>
+        <ul>
+          <li>
+            <strong>入選理由：AI 增強型網攻首度重創大型實體民生零售，將網路攻擊量化為斷鏈與通膨風險</strong>：澳洲最大連鎖超市 <strong>Woolworths</strong> 週一（12/14）向 ASX 揭露，12/08 爆發的 <strong>AI 增強型網路攻擊浪潮</strong>已釀成預估 <strong>1.8 億澳元（$180m）</strong>損失（核心超市部門佔 <strong>1.4 億澳元</strong>），線上商店仍離線且<strong>無復原時間表</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-woolworths-180m-ai-cyberattack-supply-chain-2026-12-14.html">[Wiki]</a> <a href="../../wiki/blindbox-maryland-ai-cyber-emergency-17-states-gates-principal-2026-12-12.html">[17 州 AI 網攻 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>1,400 萬顧客個資、逾 20 套內部系統癱瘓與生鮮農產拋售</strong>：此前曾外洩約 <strong>1,400 萬筆</strong>顧客紀錄；最新外流文件揭露逾 <strong>20 套內部系統</strong>（庫存、標籤、中央 CCTV、烤雞數位溫控）遭擊垮改採人工替代，近五日股價累跌<strong>逾 9%</strong>（市值蒸發<strong>遠超 40 億澳元</strong>，競爭對手 Coles 逆勢上漲），農民被迫折價拋售取消訂單。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-woolworths-180m-ai-cyberattack-supply-chain-2026-12-14.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 I/II｜從公部門外溢至高頻民生消費體系］</strong>對照 12/12 全美 17 州失業網遭 AI 網攻癱瘓，今日 Woolworths 證明 AI 自動化攻擊已具瞬間擊垮實體零售 ERP／冷鏈的能力，且在聖誕消費旺季前夕直接轉化為真實營收蒸發與農業現金流衝擊。
+        </div>
+        <aside class="notes">今天的 AI 焦點盲盒來自南半球，而且非常有警世意味：澳洲最大連鎖超市 Woolworths 今天早上公告，上週遭受 AI 增強型網攻後，一週內已經損失 1.8 億澳元、五天市值蒸發超過 40 億澳元，超過 20 套內部系統跟線上商城全部癱瘓至今還沒恢復，連帶逼得澳洲農民必須折價拋售被取消的生鮮蔬果。</aside>
+      </section>
+
+      <!-- ═══ 第 10 頁｜🔮 AI 焦點盲盒（2/2）：Woolworths 網攻跨市場外溢矩陣與「資安通膨」 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（2/2）｜跨市場外溢矩陣：「資安通膨」轉嫁消費者，與 G7 抗通膨戰線正面碰撞</h2>
+        <ul>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{AI 增強型網攻癱瘓 Woolworths 逾 20 套系統} \longrightarrow \text{全澳數十億美元經濟代價＋強制升級加密標準} \longrightarrow \text{資安合規成本轉嫁消費者推升通膨，並擠壓中小企業}$$
+          </li>
+        </ul>
+        <!-- SVG Chart 6: Woolworths AI 網攻三線外溢風險矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="澳洲Woolworths AI網攻三線外溢矩陣：企業虧損40億市值、資安通膨轉嫁與中小企業監管衝擊">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">AI 增強網攻外溢矩陣：單週 $1.8 億損失背後的「資安通膨」與結構性強制監管</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">企業價值與供應鏈打擊</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">虧 $1.8 億｜蒸發逾 $40 億</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">5 日股價跌逾 9%｜20+ 系統癱瘓</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">生鮮農產折價拋售／Coles 受惠</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">「資安通膨」總經傳導</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">AMP 估全澳代價數十億</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">升級高強度加密標準拉高成本</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">成本轉嫁消費者干擾央行降息</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="618" y="70" fill="#6ee7b7" font-size="15" font-weight="700">監管升級與產業分化</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">零信任／PQC 加密剛需</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">高合規門檻擠壓中小企業競爭</text>
+          <text x="618" y="148" fill="#38bdf8" font-size="13.5">迫使 G20 各國強化 AI 安全立法</text>
+        </svg>
+        <div class="callout">
+          <strong>［盲盒外溢評估 II/II｜資安成本通膨化與防禦剛需］</strong>AMP 首席經濟學家 Shane Oliver 點出關鍵結構風險：企業大幅調升資安加密標準的 Capex 最終將轉嫁物價，令全球核心通膨更具黏著性；同時也推升資安軟體、實體備份與後量子加密（PQC）硬體晶片之長期預算佔比。
+        </div>
+        <aside class="notes">經濟學家 Shane Oliver 的警告點出了這顆盲盒最大的金融意涵：當 AI 網攻讓全澳洲數十家企業付出數十億美元代價，企業為了自保被迫大幅提高加密跟資安資本支出，這些成本最後都會轉嫁給消費者形成「資安通膨」，剛好跟這週歐美日央行拼命升息壓通膨的政策形成對撞。</aside>
+      </section>
+
+      <!-- ═══ 第 11 頁｜短線催化劑雷達 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>六、短線催化劑雷達（Catalysts）｜ORCL／11 月 PPI／MU 財報、G7 央行決議與台股 37,301 多空攻防</h2>
+        <ul>
+          <li>
+            <strong>12/14（週一）台股 37,301 期指收復戰 ＆ 美股盤後 Oracle 財報 ＆ 邁阿密 G20 美越協議</strong>
+            <span class="supplement">📌 核心指標：觀察費半 +4.24% 與台指期夜盤 +779 點能否帶動台積電及權值股放量回補外資 96,653 口空單；美股盤後 Oracle 驗證企業 AI 雲端支出；G20 追蹤美越原產地防洗條款。</span>
+            <span class="supplement">📊 台股量化影響：若現貨放量站穩 37,301 之上，反彈有望先看 37,500–38,000（+1.8% 至 +3.2%）；若量縮遇壓或 ORCL 財測不如預期，慎防回測 35,442–36,000 前波低點支撐。</span>
+          </li>
+          <li>
+            <strong>12/15（週二）美國 11 月 PPI（08:30 ET）＆ 川習晚宴 ＆ 雍智法說；12/17–18 MU 財報與 ECB／BOE／BOJ 決議</strong>
+            <span class="supplement">📌 核心指標：週二 11 月 PPI 檢驗 Yardeni（2027 僅升 1 碼）vs Fed（2 碼）與道富黃金區間；川習會確認 1/10 休戰展延；雍智／光環／先進光法說驗 ASIC／CPO 實單；週四 Micron 與 ECB（2.75% 預期）／BOE／BOJ 定調年末流動性，接續 2027/01 晶圓與 IC 設計漲價生效。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜多空對決總結與戰術守則］</strong>本週呈現「Yardeni 估值看多＋費半反彈＋晶圓漲價 10%」對撞「Fed 鷹派點陣圖＋OpenAI 軟硬雙壓＋AI 資安通膨威脅」之高波動格局；操作上嚴控槓桿，聚焦 <strong>具 Q1 漲價定價權之晶圓代工／高階 IC 設計、蘋果 2nm 鏈、CoWoS 特化耗材及法說實單驗證標的</strong>。
+        </div>
+        <aside class="notes">最後總結本週高強度催化劑日程：今天開盤看台股能不能順著夜盤大彈 779 點收復 37,300 之上，今晚美股盤後緊盯甲骨文財報；明天週二早上看 11 月美國 PPI 通膨跟雍智法說，晚上看川習邁阿密晚宴；週四週五則是美光財報撞上歐英日三大央行年終利率決議以及光環、先進光法說，戰術上仍應聚焦有漲價與實單護城河的晶圓、特化與蘋果 2nm 鏈，嚴控槓桿迎接高波動週。</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'fade',
+      width: 1200,
+      height: 720,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 1.5,
+      center: false
+    });
+  </script>
+</body>
+</html>
