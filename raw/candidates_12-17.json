@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-17T08:30:17.075064+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+      "published_at": "2026-12-17T08:16:38+08:00",
+      "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+      "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Australia Dec. Inflation Expectations Fall to Lowest Since July",
+      "published_at": "2026-12-17T08:06:30+08:00",
+      "summary": "Australia’s expected inflation rate fell to 4.8% in December, the lowest level since July 2026, according to a survey released by the Melbourne Institute.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/australia-dec-inflation-expectations-fall-to-lowest-since-july"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Ex-Proskauer partner sues law firm over firing, seeks $100 million - Reuters",
+      "published_at": "2026-12-17T07:15:45+08:00",
+      "summary": "Ex-Proskauer partner sues law firm over firing, seeks $100 million Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZVZNZHBfNURJRG1QUUthU1JfQVlZU0ZjSWdkY3pVbWlQY3pOOXM5a2drUFRQU2NkVEtqV2JBVVIxbUVnMzNyaWVRWTNZeXoxTVQzQTFyWUliS2dFbGtwQUx6Tjd0SFdCNnpGMUQ4Um5oVFMxdmNsb2pMb2dZeW5DbUtlY21jX0loYTdPRDZFQUpOaHAxRnM2S2lZRDRidnR4SUJSbE02QU1yVEpyV0hXMFgxRUFuczRU?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "published_at": "2026-12-17T07:48:39+08:00",
+      "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+      "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
+      "published_at": "2026-12-17T05:51:37+08:00",
+      "summary": "Pablo Hernandez de Cos got the final nod from European leaders to take over as European Central Bank president next year.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/de-cos-gets-eu-leaders-green-light-to-succeed-lagarde-at-ecb"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say - Reuters",
+      "published_at": "2026-12-17T07:00:45+08:00",
+      "summary": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHotY04xVXdXcWwzd3A1bjcxbUNBbGdNNzVFQ05kdmd5dU9YTUlVMGExbmhWYmR6YUZUY2xacDdYVVFiZnJwdFV3clJPT2ZZN2J2TTVWczdhb1BvYUdQend2Tl9vSzdRcmExcXNQbWRyS0hDbXNJaE9zdEJWMkVuS3FGWi1kLThheFVfWnk0TDUxME1wU1F2aFpCWHhpQXBZLXVnUWZDdEg?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
+      "published_at": "2026-12-17T03:02:28+08:00",
+      "summary": "The 18,000-seat venue will sit next to Universal's newest theme park, Epic Universe, in Orlando.",
+      "url": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
+      "published_at": "2026-12-17T07:45:38+08:00",
+      "summary": "A rebound in tech shares lifted the major averages on Wednesday, and the S&P 500 managed to cling to its year-to-date advance.",
+      "url": "https://www.cnbc.com/2026/12/16/thursdays-big-stock-stories-whats-likely-to-move-the-market.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "New Zealand’s Sluggish Expansion Suggests Gradual RBNZ Hikes",
+      "published_at": "2026-12-17T05:49:41+08:00",
+      "summary": "New Zealand’s economic growth undershot estimates in the three months through September, reinforcing expectations that the central bank will take a gradual approach to interest-rate hikes in coming months.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/new-zealand-economy-grew-less-than-forecast-on-soft-spending"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters",
+      "published_at": "2026-12-17T06:58:44+08:00",
+      "summary": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "兆豐證輔導登豐12月18日掛牌上櫃 深耕高效能電源管理技術",
+      "published_at": "2026-12-17T05:13:26+08:00",
+      "summary": "電源管理IC設計廠登豐微電子（7872）將於12月18日正式掛牌上櫃，每股承銷價18.88元，由兆豐證券擔任主辦承銷商。登豐長期深耕顯示卡、主機板與遊戲機市場，產品已打入輝達（NVIDIA）、聯想及任天堂（Nintendo）等國際大廠供應鏈；2026年前三季在業外損益由虧轉盈帶動下，稅後淨利達5,746萬元、年增約55%，每股盈餘（EPS）1.92元。",
+      "url": "https://money.udn.com/money/story/11074/9945028"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "費半勁揚近6% 法人：台股留意5日線反壓",
+      "published_at": "2026-12-17T08:00:34+08:00",
+      "summary": "美股16日反彈收紅，費城半導體指數勁揚近6%，輝達與台積電美國存託憑證（ADR）反彈收漲3.41%、5.04%；但美國參...",
+      "url": "https://money.udn.com/money/story/5612/9945123"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "As Pols Cheer Texas Nvidia Computer Chip Plant, Other Cities Offer Warning - Newsweek",
+      "published_at": "2026-12-17T08:23:00+08:00",
+      "summary": "As Pols Cheer Texas Nvidia Computer Chip Plant, Other Cities Offer Warning Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbldUSUdxX1BVTnczUlE4V0JhblI5RmdveWp5aTJaYkk5Y3dhdjFJTk1wMHVZZ0RmaGVaeGp6dmVLenV4VzhuUmZCOTNodlZvd25Ic3NRNWJ3MENmaTRhZlAtQklyeEtXUzVFckJxcDU0VGlrYllxdk9kanJXZWpVZ2xYdnpOZVhsQTlqMkMxeVJsOVVoX2lwRnh6aXNTd0RWOGdvSnZ1WXdPa3c?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "耐特12月17日掛牌上市 拓展半導體及 AI 應用",
+      "published_at": "2026-12-17T05:11:53+08:00",
+      "summary": "高性能複合材料廠耐特（8058）將於12月17日正式掛牌上市，承銷價每股59.8元，由兆豐證券擔任主辦承銷商。耐特自1988年創立以來，專注於高性能複合材料領域，憑藉客製化配方設計與材料改性技術，累積跨產業應用經驗，近年積極拓展半導體及AI伺服器相關材料，2026年前三季半導體材料營收占比已突破兩成，持續朝高階材料市場邁進。",
+      "url": "https://money.udn.com/money/story/11074/9945023"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "川普同意銷陸更多晶片 AI 鏈振奮 鴻海、廣達等受惠",
+      "published_at": "2026-12-17T03:22:40+08:00",
+      "summary": "G20峰會美國時間15日落幕，外媒報導，美國總統川普在與中國大陸國家主席習近平會面後，川普同意將向大陸出口更多晶片，並擴大半導體領域合作。",
+      "url": "https://money.udn.com/money/story/5612/9944851"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "China’s military sought banned Nvidia chips for shadowy air base, records show - The Washington Post",
+      "published_at": "2026-12-17T08:07:11+08:00",
+      "summary": "China’s military sought banned Nvidia chips for shadowy air base, records show The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWnNoVnlTQ3ZMU1VNTV9aQXBreG9NRVdSNlhMd1hWOFowaDZKUXdWM3BjX09NSEZSMlg2ZEtqUW9WODExYW1nbjEzQUVMcEw5MF9CN0N0QV9jTlhkb1BjbGNYamlLOVpzN1p6X2lYTUtlODVBaDJsTGxWOGdkaWt6NkRwb2pIcGN3cDhTajdxcVZNQm81bUlGSTVHQXlPb2dadXpMcFFsb3AxU2duVko3cHBnZGZvZzVKZG1QWDl3?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "湧德明年業績拚增20%",
+      "published_at": "2026-12-17T00:28:02+08:00",
+      "summary": "湧德（3689）昨（16）日舉行法說會，財務長李永銘表示，受惠AI帶動伺服器、交換器與集線器等產品需求暢旺，明年營收將成長20%。",
+      "url": "https://money.udn.com/money/story/11074/9944490"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "聯電射三箭擴大投資布局 資本支出調高至1,389億元",
+      "published_at": "2026-12-17T02:15:05+08:00",
+      "summary": "聯電擴產再踩油門，昨（16）日董事會通過將資本預算規模擴大至1,389.26億元，不到兩個月追加361.45億元，增幅達35.2%，並攜手新加坡先進封裝廠Silicon Box，以及向旗下ASIC設計服務與IP廠智原取得無線矽智財授權及技術服務。",
+      "url": "https://money.udn.com/money/story/5612/9944832"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia CEO discloses more extramarital affairs - NBC News",
+      "published_at": "2026-12-17T08:02:48+08:00",
+      "summary": "Nvidia CEO discloses more extramarital affairs NBC News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNzdoTkpFRzlJbFNBcnZYTzBwRTMzYTY1MEY4Z1hGZ2ptT1k3WlNHS0lpS3MzOG9FVDlZVThDMHI5VFhBUS1UU0FKWlk0azlKM1B4NW5NcTdWXzNTd3p6V3VtVFY5SElRcmRMLWlHWG1wNjlaTll0TlprMnlWSWFtanpIQmRxXzdqNjY3dVRpSFhLcFhGdmxieFlMeHlVYVlwRFg5cg?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "能率衝營運 雙軌並進",
+      "published_at": "2026-12-17T00:28:01+08:00",
+      "summary": "能率創新（5392）昨（16）日召開法說會，財務長周哲毅指出，集團積極搶攻AI機器人市場，旗下轉投資機器人公司Agility Robotics與Mantis Robotics近期均有業務進展，未來將以投資、代理雙軌策略並進，有信心明年營收將優於今年。",
+      "url": "https://money.udn.com/money/story/11074/9944489"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "京元電現增 擬籌234億",
+      "published_at": "2026-12-17T02:10:27+08:00",
+      "summary": "測試大廠京元電昨（16）日公告，董事會拍板現金增資案，擬發行15萬張新股，以昨日收盤價156.5元計算，市值約當234.75億元，惟實際募得金額仍待定價後決定，將用於購置機器設備及廠務工程，以迎接明年輝達新一代AI晶片及雲端服務供應商（CSP）自研晶片放量帶來的測試商機。",
+      "url": "https://money.udn.com/money/story/5612/9944825"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips - AP News",
+      "published_at": "2026-12-17T07:28:00+08:00",
+      "summary": "California police chase uncovers more than $200M worth of stolen Nvidia chips AP News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "熱門減重針「猛健樂」不只能瘦身，研究：嚴重感染死亡風險銳減 60%",
+      "published_at": "2026-12-17T08:30:17+08:00",
+      "summary": "一項刊登於權威醫學期刊《英國醫學期刊》（The BMJ）的最新研究指出，熱門糖尿病與減重藥物 tirzepat […]",
+      "url": "https://technews.tw/2026/12/17/study-mounjaro-weight-loss-reduces-infection-death-risk/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+      "published_at": "2026-12-17T07:18:14+08:00",
+      "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
+      "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "published_at": "2026-12-17T08:21:58+08:00",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "融資循環成形？Anthropic 傳籌資買 GPU、輝達擔保",
+      "published_at": "2026-12-17T08:25:00+08:00",
+      "summary": "AI 前沿實驗室 Anthropic 傳出正在與金融機構洽談約 170 億美元融資，計劃用於採購輝達（Nvid […]",
+      "url": "https://finance.technews.tw/2026/12/17/anthropic-in-talks-for-17-billion-financing-to-buy-nvidia-chips/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+      "published_at": "2026-12-17T07:11:24+08:00",
+      "summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
+      "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "published_at": "2026-12-17T06:01:11+08:00",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "離赤道愈遠愈好，研究：前十大宜居國家九個在北歐",
+      "published_at": "2026-12-17T08:21:34+08:00",
+      "summary": "隨著全球暖化加劇，極端高溫、洪水、乾旱及森林野火日益威脅人類生活，氣候條件可能成為未來人口遷移的重要考量。全球 […]",
+      "url": "https://technews.tw/2026/12/17/the-further-from-the-equator-the-better-study-finds-9-of-the-top-10-most-livable-countries-are-in-northern-europe/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+      "published_at": "2026-12-17T06:45:46+08:00",
+      "summary": "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
+      "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "published_at": "2026-12-17T04:48:54+08:00",
+      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "埃及推兒童 AI 憲章，列出 4 類風險並區分法例與指引",
+      "published_at": "2026-12-17T08:20:19+08:00",
+      "summary": "埃及通訊及資訊科技部推出《埃及負責任 AI 保護兒童國家憲章》2026 年第一版。據當地媒體報導，憲章涵蓋教育 […]",
+      "url": "https://technews.tw/2026/12/17/egypt-introduces-ai-charter-for-children/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
+      "published_at": "2026-12-17T06:00:23+08:00",
+      "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "published_at": "2026-12-17T04:40:00+08:00",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Tests New Highs - FXEmpire",
+      "published_at": "2026-12-17T08:19:28+08:00",
+      "summary": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Tests New Highs FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN0dqMGxKTG9LTHptWGJiSnZfQ0xwcXVCY05GdU5xVEVmRDdwckJnclNVZFdwLW01amN6OGxoYXh0TG1ady00YXF2bjg1d1QtM0pxUHNOVkkwMTdFcjlJNzYwY1VIUTZ3XzhjNU1MZkwxZXBrUXo5cGNTUW5vM19zSkJNMzBwckp2S05OR19fdUpwSGs2YTU4Y0pmOTEzNldRd1dPM18wM2pCMUZmWC1wWnhOSnFyTmpxVFhGZFM5NzNoUWJKREhFd2hn?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet",
+      "published_at": "2026-12-17T08:27:43+08:00",
+      "summary": "CNBC's Jim Cramer said investors considering owning Anthropic for the long term, should wait for a pullback.",
+      "url": "https://www.cnbc.com/2026/12/16/jim-cramer-says-hes-eyeing-anthropic-but-wouldnt-pull-the-trigger-just-yet.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Global Funds Favor Japan Stocks as 2027 Playbooks Move Beyond AI",
+      "published_at": "2026-12-17T08:07:42+08:00",
+      "summary": "Japanese stocks are emerging as a favorite among global strategists and money managers for next year, outshining their Asian peers as the search for returns broadens beyond artificial intelligence.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/global-funds-favor-japan-stocks-as-2027-playbooks-move-beyond-ai"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Six Weeks That Will Decide Namibia's Oil Future - Crude Oil Prices Today | OilPrice.com",
+      "published_at": "2026-12-17T08:00:00+08:00",
+      "summary": "Six Weeks That Will Decide Namibia's Oil Future Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ2cxNnVsUHhVcFBCbXlUb2o0S0IwTTlKSkc4YTVBT0xySml1Q254M2o2RS15T1ZIRW4zaG5TRG1paEFHZmdYa1R3X0lyWlRYRkpwcFROcE1MdXNMdHEyQjQydWdIU2F2cVhaZXFXU0t5RUFMaXFVcmY3TmVYLUtHNWJtOUFMN2lQb2FYcGh0X1NRWkHSAZgBQVVfeXFMUGZiSXN1cWFPTjNVQ3FUZEhLZm5PZnQ0bGhfTGprVklKLUEzOGF1YzRVdlAtV2JiSkhtbGhvSk0wQnFDVTQyT1dEdUZWUEpiYUhBa3hIbkhicU8za2Q5UGxNMU1yTlVVUWJydXNzN1Fzd3JwcERFV2F4R01RNTJoZFZOaFpnNDFtQnFxSXNaalhsT0dIczJOVFU?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Stock futures inch higher as S&P 500 fights to maintain 2026 gains: Live updates",
+      "published_at": "2026-12-17T08:18:03+08:00",
+      "summary": "Traders are digesting the tech-led rebound while concerns about rate hikes and cybersecurity continued to weigh on sentiment.",
+      "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Gold Steadies After Falling on Strong Dollar and Rate-Hike Bets",
+      "published_at": "2026-12-17T07:54:50+08:00",
+      "summary": "Gold steadied, after a strong dollar and expectations the Federal Reserve will hike interest rates further pushed the precious metal lower on Wednesday.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength - Bloomberg",
+      "published_at": "2026-12-17T07:54:50+08:00",
+      "summary": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzZzR0tpS0JSSkk0cmpDR3Qwc0lFS09IWENhS2FNLUxvVzhiRXo2WDhvdU9sRVZQbjNXZ2lTYTlXRnNsenBxWTIxTm5rMFNYcFRVbjA2eFVjdmsxRzdrdDVnb3VUX0ZaMUQ4SGtYQ0lsNThZT3JDeS13bWxOZElSbFIwNnBhRmRJdUowbzkzcV8xS0hod2hiS0NHWmVwdklUMk9IQ21yVy1JR29ZYkZza3JSNUlBUQ?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Pipeline Firms Push Congress to Overhaul US Transport Rules",
+      "published_at": "2026-12-17T07:36:41+08:00",
+      "summary": "Six of the largest US oil and fuel pipeline operators are urging congressional energy leaders to allow them to secure long-term shipping contracts on existing infrastructure, arguing the move would encourage investment in aging crude pipes.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/pipeline-firms-push-congress-to-overhaul-us-transport-rules"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Dollar Hits 22-Month High: Why Wheat, Corn, Cattle and Gold Feel the Pain - Barchart.com",
+      "published_at": "2026-12-17T07:25:30+08:00",
+      "summary": "Dollar Hits 22-Month High: Why Wheat, Corn, Cattle and Gold Feel the Pain Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONmZxVVl1ZmpFX3lDSWtydHJWUjZJM19RbkJPWDBfVnNyc3dnQXlmMWNjV0JnSmtITnBGbUM0cDBPS1EwVWdrZDNoU1NrTTI4VGlRUkR2WDhtaXIzTUdOU1dvcnZVU29qYy1kZ1lzbHBtWU5CcUllOGtoSGNvaGFUT2VBRWdNSEZ1NFlzazhDOU5ZejRrcG4zRmtUN3h2SFpqWUlmOGNYMFhjTFozdVRQTXBMX24?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "published_at": "2026-12-17T08:01:01+08:00",
+      "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
+      "published_at": "2026-12-17T08:18:08+08:00",
+      "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administrati...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
+      "published_at": "2026-12-17T08:01:58+08:00",
+      "summary": "Two leaders first spoke in December 1999 when concerns over civilian victims of Russia’s war in Chechnya were growing Tony Blair wished to “create a firm basis for doing business” with Vladimir Putin despite international concerns over civilian casualties in Russia’s war against Chechnya at the t...",
+      "url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Lower the bar for compensation for those wrongfully convicted, says Law Commission",
+      "published_at": "2026-12-17T08:01:58+08:00",
+      "summary": "Proposed changes set out ‘principled and humane response’ to miscarriages of justice including removal of caps on payments People who have been wrongfully convicted should no longer have to prove their innocence to get compensation, the Law Commission is urging. Currently, people who have had the...",
+      "url": "https://www.theguardian.com/law/2026/dec/17/compensation-wrongfully-convicted-law-commission"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
+      "published_at": "2026-12-17T08:01:58+08:00",
+      "summary": "Average mean temperature expected to be about 10.25C, beating record set last year This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an extraordinary time in UK climate history”. In the past 11 and a half months there ha...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
+      "published_at": "2026-12-17T07:44:59+08:00",
+      "summary": "Killing of San Francisco paraeducator by off-duty federal officer has sparked widespread scrutiny and vigils The family of the San Francisco educator killed by an off-duty US Customs and Border Protection (CBP) agent has released a statement saying she struggled with “psychological challenges” an...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ as Woolworths CEO hopes online shopping back ‘well before Easter’",
+      "published_at": "2026-12-17T07:43:47+08:00",
+      "summary": "A wave of cyber-attacks has targeted more than 30 Australian organisations, government departments and agencies in recent weeks, with Woolworths online shopping to remain down until 2027. Follow the latest news about data breaches today. Parliamentary inquiry weighing up Australia’s preparedness...",
+      "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "National Park Service announces visitors can now carry firearms in public federal buildings",
+      "published_at": "2026-12-17T07:20:51+08:00",
+      "summary": "Rule change is a further expansion of gun rights across national park system and in general under Trump administration Visitors to US national parks are now allowed to carry firearms inside publicly accessible areas of federal buildings such as visitor centers, the National Park Service announced...",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+      "published_at": "2026-12-17T07:09:10+08:00",
+      "summary": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in...",
+      "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Supreme court to consider whether New Jersey law limiting ammunition is legal",
+      "published_at": "2026-12-17T07:07:00+08:00",
+      "summary": "Case presents the court with another chance to address scope of gun rights, which it has broadened in other rulings The US supreme court agreed on Wednesday to weigh the legality of ⁠a New Jersey law ⁠limiting how much ammunition a ​gun’s magazine can hold, giving the justices another chance to a...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Final Victorian election results show Coalition to rely on One Nation, Greens or Labor to pass legislation",
+      "published_at": "2026-12-17T06:50:11+08:00",
+      "summary": "Liberals and Nationals fall short of 21 seats needed for upper house majority as results for Legislative Council declared Victorian election results: map and seat counts See all our Victoria state election coverage The Victorian Coalition government will need support from One Nation, the Greens o...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/victorian-election-results-final-upper-house-coalition-one-nation-greens-labor-ntwnfb"
+    }
+  ]
+}

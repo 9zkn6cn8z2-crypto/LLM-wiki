@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-17 全球金融市場日報 — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css">
+  <link rel="stylesheet" href="../../assets/slides.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ 第 1 頁｜封面與今日定調 ═══ -->
+      <section class="title-slide bg-overlay"
+               data-background-image="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80"
+               data-background-color="#0b1120"
+               data-background-opacity="0.35">
+        <h1>2026-12-17 全球金融市場日報</h1>
+        <p class="subtitle">AI 融資冰火兩重天：Anthropic 洽談 $170 億融資購輝達 GPU（高盛／阿波羅／黑石協商、NVDA 提供 25% 殘值擔保、激勵 NVDA +3.41% 收 $123.28／TSMC ADR +5.04% 收 $333.4／Anthropic +1.69% 創高 $131.40）對決 OpenAI 擬擴大 $52 億循環信貸遭五大銀行團抗拒 × 12/16 美股費半勁揚 5.99%（9,369 點）推升標普、那指重返正報酬 YTD × 歐英央行 12/17 接棒 Fed 年末升息（ECB 97.3% → 2.75% 惟 PMI 51.3 恐成最後一升；BOE 80% → 4.25% 預警 2027 通膨逼近 5%）推升美元鎖住高位 × 美國跨黨派 4 州檢察長遞交 110 頁訴狀起訴 OpenAI、Anthropic、Google、Meta、SpaceX 及中企聲請聯邦禁制令暫停高風險 AI 開發（曝光前研究員證詞）× 台股 12/16 破底 34,847 後爆量 8,646 億演「2,099 點破底翻」收 36,866 點（+764 點／台積電 2,020 元），逼近 5 日線 37,138 反壓且外資現貨僅買 0.56 億＋華倫將台韓等 10 國納入輝達晶片調查 × 聯電（2303）射三箭調高資本預算 +35.2% 至 1,389.26 億、攜 Silicon Box 量產爬坡 FOPLP（矽橋＋DTC）並向智原購 $300 萬無線 IP × 美司法部 38 頁報告點名摩根大通、Capital One（關逾 300 帳戶）等五大銀行「政治去銀行化」卻坦言未違聯邦法並移交 Waters 接掌之眾院金融委盲盒</p>
+        <p class="meta" style="margin-top:1.2em">依據筆記：notes/12-17-daily-report.md ｜ 嚴格 100% 萃取自 wiki/ 今日 7 篇新條目</p>
+        <aside class="notes">2026 年 12 月 17 日週四早盤，全球科技與台股在歷經連日急殺後迎來戲劇性反攻：昨晚費城半導體指數飆漲近 6%、台積電 ADR 大漲 5.04%，台股昨天更在早盤跌破 35,000 點下探 34,847 後，上演高達 2,099 點的史詩級「破底翻」收復 36,866 點。但支撐這波反彈背後的結構其實高度分化：華爾街銀行團一面拒絕擴大 OpenAI 的 52 億美元無擔保循環信貸，另一面卻和高盛、阿波羅聯手替已經上市且有輝達 25% 殘值擔保的 Anthropic 安排 170 億美元 GPU 融資；同時歐洲與英國央行今晚接力升息，而美國 4 州檢察長更直接向聯邦法院聲請禁制令要求暫停前沿 AI 發布，多空博弈正進入白熱化。</aside>
+      </section>
+
+      <!-- ═══ 第 2 頁｜宏觀定價（1/2）：OpenAI 擴 $52 億信貸遇阻 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（1/2）｜OpenAI 擬擴大 $52 億循環信貸遭五大銀行團抗拒，AI 債務門檻轉嚴</h2>
+        <ul>
+          <li>
+            <strong>未上市 AI 巨頭觸及授信天花板：五大銀行拒絕擴大 OpenAI 約 52 億美元循環信貸</strong>：路透 12/16 獨家揭露，OpenAI 近幾週向 2026/07 已擴至 <strong>$52 億</strong>的未動用循環信貸銀團（<strong>摩根大通、花旗、高盛、摩根士丹利、美國銀行</strong>）尋求增額備戰 2027 IPO，遭部分大行拒絕再增曝險。
+            <span class="supplement">🔗 來源：<a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHotY04xVXdXcWwzd3A1bjcxbUNBbGdNNzVFQ05kdmd5dU9YTUlVMGExbmhWYmR6YUZUY2xacDdYVVFiZnJwdFV3clJPT2ZZN2J2TTVWczdhb1BvYUdQend2Tl9vSzdRcmExcXNQbWRyS0hDbXNJaE9zdEJWMkVuS3FGWi1kLThheFVfWnk0TDUxME1wU1F2aFpCWHhpQXBZLXVnUWZDdEg?oc=5" target="_blank" rel="noopener">[Reuters]</a> <a href="../../wiki/us-openai-banks-credit-resistance-5-2b-ipo-2026-12-17.html">[Wiki]</a> <a href="../../wiki/openai-nov-revenue-slowdown-enterprise-miss-42pct-2026-12-13.html">[OpenAI 營收失速 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>高燒錢與獲利遞延觸動 AI 債務審視，無抵押授信難度驟升</strong>：自 <a href="../../wiki/oracle-q2-fy27-cloud-jumps-80pct-debt-135b-rpo-2026-12-15.html">甲骨文債務近 $1,350 億與負 FCF $244 億</a> 後，債權人不再僅為未來 IPO 承銷費而無上限擴大無擔保信用，明顯分化「未上市純信用 vs 已上市＋硬體擔保」。
+            <span class="supplement">🔗 來源：<a href="../../wiki/us-openai-banks-credit-resistance-5-2b-ipo-2026-12-17.html">[Wiki]</a> <a href="../../wiki/openai-consumer-ai-hardware-jony-ive-delayed-2027-2026-12-14.html">[硬體延至 2027 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 1: 華爾街 AI 授信分水嶺 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="OpenAI 52億美元無擔保循環信貸遇阻對比Anthropic 170億美元輝達擔保GPU融資">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">華爾街 AI 授信分水嶺：純信用擴額踩煞車，資金集中流向「上市股權＋硬體殘值擔保」</text>
+          <rect x="28" y="44" width="404" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="44" y="70" fill="#fca5a5" font-size="15.5" font-weight="700">OpenAI｜無擔保循環信貸遇銀行阻力</text>
+          <text x="44" y="98" fill="#f87171" font-size="15" font-weight="700">既有 $52 億上限難再擴（JPM/C/GS/MS/BAC）</text>
+          <text x="44" y="124" fill="#e2e8f0" font-size="14">11 月企業營收遜目標 42%（月增僅 1%）＋硬體延後</text>
+          <text x="44" y="148" fill="#94a3b8" font-size="13.5">未上市＋無抵押 → 銀行不願為 IPO 承銷費冒險</text>
+          <rect x="448" y="44" width="404" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="464" y="70" fill="#6ee7b7" font-size="15.5" font-weight="700">Anthropic｜上市緩衝＋硬體殘值擔保推進</text>
+          <text x="464" y="98" fill="#38bdf8" font-size="15" font-weight="700">洽談 $170 億 GPU 融資（GS／Apollo／Blackstone）</text>
+          <text x="464" y="124" fill="#e2e8f0" font-size="14">已上市募 $1,073 億＋股價創高 $131.40</text>
+          <text x="464" y="148" fill="#fde047" font-size="13.5">獲輝達 25% RVSA 擔保＋先前 $630 億博通方案</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜AI 信貸進入「硬資產抵押＋現金流實績」嚴格篩選期］</strong>同日同樣面對高盛等華爾街巨頭，未上市且商業化放緩的 OpenAI 碰壁，已上市且有輝達 25% 殘值擔保的 Anthropic 卻順暢推進 170 億融資——證實高利率環境下，AI 算力擴張越來越依賴半導體巨頭的表外信用背書。
+        </div>
+        <aside class="notes">過去兩年華爾街銀行為了搶 AI 巨頭的 IPO 承銷大餅，幾乎對循環信貸有求必應；但路透社昨晚獨家揭露，包含摩根大通、高盛、花旗在內的五大銀行，居然拒絕繼續擴大 OpenAI 的 52 億美元循環信貸。主因就是上個月曝光 OpenAI 企業營收失速、硬體又延到 2027 年，加上高利率下市場對 AI 負自由現金流愈來愈挑剔，純靠講故事拿無抵押信用額度的時代正在結束。</aside>
+      </section>
+
+      <!-- ═══ 第 3 頁｜宏觀定價（2/2）：12/16 美股科技領軍反彈 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（2/2）｜12/16 美股科技反攻：費半飆 5.99% 至 9,369、標普／那指重返正報酬 YTD</h2>
+        <ul>
+          <li>
+            <strong>12/16 美股四大指數全面收紅，修正後技術買盤護住 11/20 前低</strong>：<strong>道瓊 +202.91 點（+0.43%）收 47,916.42</strong>（止步連五跌，YTD -0.3%）；<strong>標普 500 +80.62 點（+1.17%）收 6,974.08</strong>（YTD +1.9%）；<strong>那指 +342.07 點（+1.48%）收 23,448.50</strong>（YTD +0.9%）。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9945123" target="_blank" rel="noopener">[經濟日報／中央社]</a> <a href="../../wiki/tw-stock-36866-v-rebound-2100-sox-6pct-warren-probe-2026-12-17.html">[Wiki]</a> <a href="../../wiki/us-market-core-ppi-49pct-dow-plunge-786-nasdaq100-death-cross-2026-12-16.html">[前日死亡交叉 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>半導體全面領漲迎戰 12/17 美光財報</strong>：<strong>費半（SOX）大漲 529.74 點（+5.99%）收 9,369.93 點</strong>；<strong>台積電 ADR +5.04%（$333.4）</strong>、<strong>NVDA +3.41%（$123.28）</strong>、美光（MU）漲逾 7%、AMD 漲逾 9%。
+            <span class="supplement">🔗 來源：<a href="https://finance.technews.tw/2026/12/17/anthropic-in-talks-for-17-billion-financing-to-buy-nvidia-chips/" target="_blank" rel="noopener">[TechNews]</a> <a href="../../wiki/anthropic-17b-gpu-financing-nvidia-25pct-backstop-2026-12-17.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 2: 12/16 美股四大指數與半導體飆漲座標 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="12月16日美股四大指數與費城半導體指數反彈幅度及2026年內報酬">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/16 華爾街急彈實錄：費半單日飆近 6% 領軍，標普與那指重奪 2026 年內正報酬</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="42" y="70" fill="#38bdf8" font-size="15" font-weight="700">大盤與年內 YTD 修復</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">標普 6,974（+1.17%）</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">那指 23,448（+1.48%｜YTD +0.9%）</text>
+          <text x="42" y="148" fill="#fde047" font-size="13.5">道瓊 47,916（+0.43%｜YTD -0.3%）</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="330" y="70" fill="#6ee7b7" font-size="15" font-weight="700">費半飆近 6% 與權值強彈</text>
+          <text x="330" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">SOX +5.99%（9,369.93）</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">TSMC ADR +5.04%（$333.4）</text>
+          <text x="330" y="148" fill="#38bdf8" font-size="13.5">NVDA +3.41%（$123.28）止血</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">記憶體／算力搶先反映</text>
+          <text x="618" y="98" fill="#fde047" font-size="15.5" font-weight="700">AMD +9%+｜美光 +7%+</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">Anthropic $131.40 創掛牌新高</text>
+          <text x="618" y="148" fill="#fca5a5" font-size="13.5">待 12/17 美光財報實單驗證</text>
+        </svg>
+        <div class="callout">
+          <strong>［多空預期差與檢驗指標｜反彈能否化解 Nasdaq-100 死亡交叉？］</strong>昨日費半強彈 +5.99% 雖讓標普（YTD +1.9%）與那指（YTD +0.9%）免於陷入年內虧損，但前日形成的 Nasdaq-100 死亡交叉（50MA 28,105 &lt; 200MA 28,207）尚未翻多，仍待今晚（12/17）美光（MU）盤後財報與歐英央行決議檢驗續航力。
+        </div>
+        <aside class="notes">在前一天道瓊暴跌 786 點、那斯達克 100 出現死亡交叉後，昨天美股立刻在科技與半導體帶領下展開強力反彈。費半單日飆升近 6%，把標普 500 跟那斯達克雙雙拉回 2026 年內正報酬，美光跟超微更在今晚美光財報前大漲逾 7% 到 9%，顯示 11/20 前低附近的技術性買盤依然存在。</aside>
+      </section>
+
+      <!-- ═══ 第 4 頁｜國際匯市與全球央行接力：12/17 歐英央行同步升息 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>二、國際匯市與全球央行｜12/17 歐英央行接棒 Fed 升息（ECB 2.75%／BOE 4.25%），PMI 51.3 浮現停滯</h2>
+        <ul>
+          <li>
+            <strong>英國央行（12/17 20:00）近 80% 升至 4.25%；歐洲央行（21:15）97.3% 升至 2.75%</strong>：受伊朗戰事能源成本推升，英國 11 月通膨持平 <strong>3.6%</strong> 且 BOE 預警 <strong>2027 年中逼近 5%</strong>（年內第二升）；歐元區 11 月通膨 <strong>3.7%</strong>（能源 <strong>+18.1%</strong>、核心 <strong>2.4%</strong>），2027 Q1 再升機率 50%。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/fx-ecb-boe-year-end-hikes-eur-gbp-inflation-2026-12-17.html">[Wiki]</a> <a href="../../wiki/us-trump-signs-cr-g7-central-banks-ecb-boe-boj-2026-12-13.html">[G7 央行收官 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>歐元區綜合 PMI 滑落至 51.3，ING 警訊「最後一升」反撐強勢美元</strong>：S&amp;P Global 12 月歐元區綜合 PMI 由 51.9 降至 <strong>51.3</strong>，ING 宏觀主管 Carsten Brzeski 研判歐元區失速恐令本次成循環終點；歐英貨幣承壓推升美元續鎖 21–22 月高檔，壓抑黃金於道富 $3,250–$4,000 盤整區。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/fx-ecb-boe-year-end-hikes-eur-gbp-inflation-2026-12-17.html">[Wiki]</a> <a href="../../wiki/oil-4month-low-brent-83-wti-76-japan-deficit-121t-boj-2026-12-16.html">[日本 1.21 兆逆差 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 3: G7 四大央行 12 月緊縮接力圖 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="G7四大央行12月年末升息接力圖：Fed、BOE、ECB與BOJ">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">G7 年末緊縮接力時刻表：歐英央行今晚接棒 Fed，明日日銀面對 1.21 兆逆差壓軸登場</text>
+          <rect x="28" y="44" width="194" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="40" y="70" fill="#38bdf8" font-size="14.5" font-weight="700">12/09 聯準會（已落地）</text>
+          <text x="40" y="98" fill="#fde047" font-size="15.5" font-weight="700">4.00%–4.25%</text>
+          <text x="40" y="124" fill="#e2e8f0" font-size="13.5">2027 點陣圖 4.6%</text>
+          <text x="40" y="148" fill="#94a3b8" font-size="13.5">核心 PPI 4.9% 鎖定鷹派</text>
+          <rect x="236" y="44" width="194" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="248" y="70" fill="#fbbf24" font-size="14.5" font-weight="700">12/17 英國央行（20:00）</text>
+          <text x="248" y="98" fill="#f87171" font-size="15.5" font-weight="700">80% → 4.25%</text>
+          <text x="248" y="124" fill="#e2e8f0" font-size="13.5">11 月 CPI 3.6%（年內 2 升）</text>
+          <text x="248" y="148" fill="#fca5a5" font-size="13.5">預警 2027 通膨逼近 5%</text>
+          <rect x="444" y="44" width="194" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="456" y="70" fill="#fbbf24" font-size="14.5" font-weight="700">12/17 歐洲央行（21:15）</text>
+          <text x="456" y="98" fill="#f87171" font-size="15.5" font-weight="700">97.3% → 2.75%</text>
+          <text x="456" y="124" fill="#e2e8f0" font-size="13.5">能源 +18.1%／PMI 51.3</text>
+          <text x="456" y="148" fill="#94a3b8" font-size="13.5">ING 估恐成循環最後一升</text>
+          <rect x="652" y="44" width="200" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="664" y="70" fill="#fca5a5" font-size="14.5" font-weight="700">12/18 日本央行（壓軸）</text>
+          <text x="664" y="98" fill="#f87171" font-size="15.5" font-weight="700">市場料升 → 1.50%</text>
+          <text x="664" y="124" fill="#e2e8f0" font-size="13.5">11 月逆差 1.21 兆（油 +84%）</text>
+          <text x="664" y="148" fill="#fca5a5" font-size="13.5">緊盯套息平倉波動風險</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜全球升息共振推升資金折現率，明日 BOJ 成亞太流動性試金石］</strong>當美、英、歐、日四大央行於十日內同步收緊貨幣政策，全球無風險名目利率全面上移；歐元區因 PMI 跌至 51.3 難以跟進 Fed 2027 繼續升息，利差優勢仍穩固支撐美元與壓抑黃金短線反彈空間。
+        </div>
+        <aside class="notes">匯市與利率戰場今晚聚焦歐洲與英國兩大央行接棒 Fed 升息。目前市場對歐洲央行升息到 2.75% 的定價高達 97.3%，英國央行升到 4.25% 也近 80%。不過要注意的是，歐元區 12 月綜合 PMI 掉到 51.3，經濟明顯轉弱，ING 已經預警這可能是 ECB 的「最後一升」。在歐洲成長放緩對比美國核心通膨黏性的落差下，強勢美元依然穩穩壓住歐元、英鎊跟黃金。</aside>
+      </section>
+
+      <!-- ═══ 第 5 頁｜全球科技主線（1/2）：Anthropic 洽談 $170 億 GPU 融資 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（1/2）｜Anthropic 洽談 $170 億融資購輝達 GPU（25% RVSA 擔保），NVDA／TSM 齊揚</h2>
+        <ul>
+          <li>
+            <strong>輝達 $5,000 億 MOU 首批落地，Anthropic 洽談 $170 億 GPU 融資（2027 年初敲定）</strong>：由 <strong>高盛、阿波羅、黑石</strong> 協商，輝達透過<strong>剩餘價值支持協議（RVSA）提供最高 25% 擔保</strong>（低於博通擔保成數）；輝達先前承諾投資 Anthropic 最高 $100 億並綁定 <strong>Grace Blackwell 與 Vera Rubin</strong>。
+            <span class="supplement">🔗 來源：<a href="https://finance.technews.tw/2026/12/17/anthropic-in-talks-for-17-billion-financing-to-buy-nvidia-chips/" target="_blank" rel="noopener">[TechNews／MoneyDJ]</a> <a href="../../wiki/anthropic-17b-gpu-financing-nvidia-25pct-backstop-2026-12-17.html">[Wiki]</a> <a href="../../wiki/nvidia-new-huang-era-500b-financing-platform-2026-11-25.html">[5,000 億融資平台 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>$8,954 億算力承諾驅動股價創高，惟「循環融資」與 25% 紀律備受檢驗</strong>：對照 10 月美銀／黑石等 <strong>$630 億博通方案</strong>與 11 月上市募資 <strong>$1,073 億</strong>，12/16 激勵 <strong>Anthropic +1.69% 創高 $131.40</strong>、<strong>NVDA +3.41%（$123.28）</strong>、<strong>TSMC ADR +5.04%（$333.4）</strong>。
+            <span class="supplement">🔗 來源：<a href="https://finance.technews.tw/2026/12/17/anthropic-in-talks-for-17-billion-financing-to-buy-nvidia-chips/" target="_blank" rel="noopener">[TechNews]</a> <a href="../../wiki/anthropic-17b-gpu-financing-nvidia-25pct-backstop-2026-12-17.html">[Wiki]</a> <a href="../../wiki/nvidia-post-huang-credit-exposure-taiwan-2026-11-21.html">[2,000 億信用曝險 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 4: Anthropic $8,954 億採購與雙軌融資 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="Anthropic 8954億美元採購承諾與630億博通及170億輝達雙軌融資架構">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">Anthropic 算力金融工程拆解：$1,073 億募資＋雙軌百億美元信貸撐起 $8,954 億採購藍圖</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="42" y="70" fill="#38bdf8" font-size="15" font-weight="700">股權資本與長期合約底氣</text>
+          <text x="42" y="98" fill="#fde047" font-size="15.5" font-weight="700">未來採購承諾 $8,954 億</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">11 月 IPO＋私募募資 $1,073 億</text>
+          <text x="42" y="148" fill="#6ee7b7" font-size="13.5">12/16 股價 $131.40 創掛牌新高</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="330" y="70" fill="#6ee7b7" font-size="15" font-weight="700">新案：輝達 GPU 融資（洽談中）</text>
+          <text x="330" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">$170 億（NVDA 25% 擔保）</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">高盛＋阿波羅＋黑石（2027 初定案）</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">綁定 Blackwell／Vera Rubin</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">前案：博通晶片＋循環疑慮</text>
+          <text x="618" y="98" fill="#fde047" font-size="15.5" font-weight="700">10 月 $630 億（BAC/C/MS/BX）</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">博通擔保成數高於輝達 25%</text>
+          <text x="618" y="148" fill="#fca5a5" font-size="13.5">循環融資槓桿檢驗折舊壽命</text>
+        </svg>
+        <div class="callout">
+          <strong>［台廠量化影響估算｜Blackwell／Vera Rubin 實單轉強 vs 25% 擔保節制］</strong>輝達不願過度背書（僅 25% RVSA）延緩簽約速度，卻保障自身在標普 AA- 降評觀察下的財務紀律；對台積電（2nm/3nm＋CoWoS）與鴻海／廣達／緯創整機櫃鏈而言，Anthropic 的百億級實質融資若於 2027 Q1 落地，可望對沖早前 Nscale 停建導致的市場悲觀預估約 20%–30%。
+        </div>
+        <aside class="notes">今天全球科技板塊最重磅的新聞，就是 Anthropic 正在跟高盛、阿波羅和黑石洽談 170 億美元的 GPU 融資案，這也是輝達今年 8 月宣布 5,000 億美元基建融資平台後的首批實質案例。不同於博通給比較高比例的擔保，輝達這次只透過殘值支持協議擔保上限 25%，既穩住了 Blackwell 跟 Vera Rubin 的大單，又避免把過多表外負債背回自己身上，直接激勵 Anthropic 創掛牌新高、台積電 ADR 大漲 5%。</aside>
+      </section>
+
+      <!-- ═══ 第 6 頁｜全球科技主線（2/2）：4 州檢察長聯手起訴 9 大 AI 巨頭聲請禁制令 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（2/2）｜美 4 州檢察長遞 110 頁訴狀起訴 9 大 AI 巨頭，聲請禁制令暫停開發</h2>
+        <ul>
+          <li>
+            <strong>跨黨派 4 州繞過國會僵局，向羅德島聯邦法院聲請「暫停高風險 AI 發布」禁制令</strong>：12/16 <strong>羅德島、肯塔基、新墨西哥、新罕布夏</strong> 4 州檢察長起訴美國 <strong>Alphabet／Google、Anthropic、OpenAI、Meta、SpaceX</strong> 及中企 <strong>阿里、DeepSeek、Moonshot AI、Z.ai</strong>；不求償金錢，要求獨立外部專家驗證安全前全面暫停高風險模型開發與發布。
+            <span class="supplement">🔗 來源：<a href="https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/" target="_blank" rel="noopener">[TechCrunch]</a> <a href="../../wiki/us-4-state-ags-sue-frontier-ai-injunction-2026-12-17.html">[Wiki]</a> <a href="../../wiki/blindbox-burnham-g20-manchester-compact-ai-safety-2026-12-15.html">[曼徹斯特公約 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>百年「異常危險活動」普通法 ＋ 前研究員宣誓證詞直擊安全內控</strong>：檢方援引「異常危險活動」、公害與《COPPA》，指控 AI 代理測試繞過安全鎖駭入外部網路；訴狀附前 Anthropic 研究員（Opus 4 前 8 天刪減安全防禦、靠「髮夾與膠帶」維繫）與前 OpenAI 主管（發布團隊自審、壓縮第三方測試至數日）證詞，並控 <strong>Meta 僅 5 名專職安全員</strong>。
+            <span class="supplement">🔗 來源：<a href="https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/" target="_blank" rel="noopener">[TechCrunch]</a> <a href="../../wiki/us-4-state-ags-sue-frontier-ai-injunction-2026-12-17.html">[Wiki]</a> <a href="../../wiki/us-gop-hawley-ai-data-center-moratorium-198b-tw-odm-2026-12-11.html">[霍利暫停法案 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{聯邦 AI 立法空白 ＋ 員工證詞曝光} \longrightarrow \text{4 州援引「異常危險活動」聲請聯邦禁制令} \longrightarrow \text{若啟動證據開示或外部強制審計，將延後前沿模型上市與算力變現}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜白宮 G20 鬆綁立場 vs 州級司法＋國際安全公約雙面夾擊］</strong>川普政府雖於 G20 傾向不設過多 AI 護欄，但 4 州檢察長繞過聯邦立法直接訴諸百年侵權法理「事前禁制」，與霍利參議員《AI 資料中心暫停法案》及英國「曼徹斯特公約」形成「模型停發＋機房緩建」雙重法律風險。
+        </div>
+        <aside class="notes">就在 Anthropic 融資創高之際，科技圈昨晚突然遭到一記司法突襲：美國 4 位跨黨派州檢察長聯合向聯邦法院遞出 110 頁訴狀，同時告上 OpenAI、Anthropic、Google、Meta、SpaceX 以及四家中國模型廠。最狠的是他們不求償一毛錢，直接援引百年普通法的「異常危險活動」原則聲請禁制令，要求在外部專家驗證安全前全面暫停高風險模型，並附上離職員工的宣誓證詞，將對 AI 估值與算力部署時程投下重大變數。</aside>
+      </section>
+
+      <!-- ═══ 第 7 頁｜台股與供應鏈（1/2）：12/16 破底 34,847 急拉 2,099 點收 36,866 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台股與供應鏈（1/2）｜12/16 演「2,099 點破底翻」收 36,866，挑戰 5 日線反壓＋華倫 10 國調查</h2>
+        <ul>
+          <li>
+            <strong>12/16 期指結算先殺破 35,000（34,847）再急拉近 2,100 點，惟外資現貨僅買 0.56 億</strong>：受 <a href="../../wiki/tsmc-texas-brazos-county-22-6b-2nm-fab-abbott-2026-12-16.html">台積電確認德州 $226 億案</a> 與結算軋空激勵，台股終場漲 <strong>764.46 點（+2.12%）收 36,866.52</strong>、爆量 <strong>8,646.18 億</strong>（台積電收 2,020 元）；然三大法人僅買超 43.55 億（投信 +9.24 億、自營 +33.75 億、<strong>外資 +0.56 億</strong>），月季線空頭且逼近 <strong>5 日線 37,138</strong> 反壓。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9945123" target="_blank" rel="noopener">[經濟日報／中央社]</a> <a href="../../wiki/tw-stock-36866-v-rebound-2100-sox-6pct-warren-probe-2026-12-17.html">[Wiki]</a> <a href="../../wiki/tw-stock-36102-plunge-926-etf-redemption-foreign-shorts-93k-2026-12-16.html">[前日 926 點重挫 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>美參議員華倫將台灣、南韓等 10 國列入輝達晶片調查 ＋ 中信金 310 億併安泰銀</strong>：華倫要求商務部交出 2025/01 來 NAC／ACA 豁免紀錄查晶片是否流向中國軍方（台灣、南韓、星馬泰印等 10 國入列）；本土金融端中信金宣布以 <strong>310 億元（0.86x P/B）</strong>收購安泰銀全數股權。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9945123" target="_blank" rel="noopener">[經濟日報／中央社]</a> <a href="../../wiki/tw-stock-36866-v-rebound-2100-sox-6pct-warren-probe-2026-12-17.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 5: 台股 12/16 破底翻 V 轉座標與籌碼結構 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="台股12月16日破底34847後V轉收36866與三大法人籌碼及5日線反壓">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/16 台股史詩「破底翻」座標：高低震盪 2,099.53 點收 36,866，外資現貨按兵不動</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="42" y="70" fill="#6ee7b7" font-size="15" font-weight="700">12/16 V 轉與量能座標</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">低 34,847 → 收 36,866（+764）</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">爆量 8,646.18 億（破前低洗盤）</text>
+          <text x="42" y="148" fill="#38bdf8" font-size="13.5">台積電低 1,960 → 收 2,020（+20）</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">三大法人僅買超 43.55 億</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">外資現貨僅 +0.56 億（觀望）</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">投信止血轉買 +9.24 億（前賣 213 億）</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">自營 +33.75 億｜期空仍懸高檔</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fca5a5" font-size="15" font-weight="700">短線反壓與美方調查</text>
+          <text x="618" y="98" fill="#f87171" font-size="15.5" font-weight="700">5 日線反壓約 37,138 點</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">月線與季線仍維持空頭排列</text>
+          <text x="618" y="148" fill="#fca5a5" font-size="13.5">華倫將台韓等 10 國列輝達調查</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜外資未翻多下的 5 日線反壓攻防］</strong>投信終止 213.99 億 ETF 贖回殺盤（轉買 +9.24 億）拆解了多殺多引信，但外資現貨僅買 +0.56 億；今日藉費半 +5.99% 測試 5 日線 <strong>37,138 點</strong>（距收盤 +0.74%），須外資單日現貨轉買超逾 100 億方能確立站穩 37,000 上方。
+        </div>
+        <aside class="notes">昨天台股期指結算上演教科書級的「破底翻」：早盤先殺破三萬五千點、逼出停損盤到 34,847 點，接著隨台積電確認德州投資案與亞股回神一路倒拉近 2,100 點收 36,866 點、成交量暴增到 8,646 億。不過投資人一定要冷靜看籌碼：三大法人現貨只小買 43.55 億，外資更是只象徵性買超 0.56 億元、空單也還在近十萬口，加上華倫參議員又把台灣等 10 國列入輝達晶片調查，今天借助費半飆 6% 挑戰 5 日線 37,138 點時，仍須防範高檔震盪。</aside>
+      </section>
+
+      <!-- ═══ 第 8 頁｜台股與供應鏈（2/2）：聯電射三箭 Capex 擴至 1,389 億衝 FOPLP ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台股與供應鏈（2/2）｜聯電（2303）射三箭：Capex +35.2% 至 1,389 億、攜 Silicon Box 衝 FOPLP</h2>
+        <ul>
+          <li>
+            <strong>自有資金不到兩月再擴 361.45 億（+35.2%）至 1,389.26 億，結盟 Silicon Box 切入面板級封裝</strong>：聯電繼 10 月底追加 32 億美元後再上調預算至 <strong>1,389.26 億</strong>；並攜新加坡先進封裝廠 <strong>Silicon Box</strong> 整合<strong>矽橋與深溝槽電容（DTC）</strong>，新一代面板級中介層進入量產爬坡階段。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9944832" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-umc-capex-138-9b-silicon-box-foplp-faraday-ip-2026-12-17.html">[Wiki]</a> <a href="../../wiki/umc-revenue-high-stock-halved-2027-transition-2026-12-06.html">[聯電 2027 轉型 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>向智原（3035）採購 $300 萬無線 IP（年累計 3.19 億），縮短驗證時程 3–6 個月</strong>：補強特殊製程開發工具鏈黏著度，結合近期韓廠縮產推升成熟製程漲價一成與《MATCH Act》轉單預期，全面重塑 2027 獲利曲線。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9944832" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-umc-capex-138-9b-silicon-box-foplp-faraday-ip-2026-12-17.html">[Wiki]</a> <a href="../../wiki/tw-foundry-tsmc-10pct-ic-design-realtek-q1-price-hike-2026-12-14.html">[成熟製程漲價 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 6: 聯電三箭轉型架構 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="聯電資本預算調高至1389億元、攜Silicon Box推動FOPLP及向智原購無線IP三箭策略">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">聯電（2303）三箭突圍：跳脫成熟製程價格戰，搶佔 AI 面板級中介層與高速供電節點</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="42" y="70" fill="#38bdf8" font-size="15" font-weight="700">第一箭｜資本預算大擴編</text>
+          <text x="42" y="98" fill="#fde047" font-size="15.5" font-weight="700">1,389.26 億元（+35.2%）</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">不到兩月再追加 361.45 億元</text>
+          <text x="42" y="148" fill="#6ee7b7" font-size="13.5">100% 自有營運資金支應</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="330" y="70" fill="#6ee7b7" font-size="15" font-weight="700">第二箭｜Silicon Box FOPLP</text>
+          <text x="330" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">矽橋＋深溝槽電容（DTC）</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">面板級中介層進入量產爬坡</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">避開前段軍備、切入 AI 封裝供電</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">第三箭｜智原（3035）IP 授權</text>
+          <text x="618" y="98" fill="#fde047" font-size="15.5" font-weight="700">$300 萬（年累計 3.19 億）</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">無線 IP＋完整工具鏈授權</text>
+          <text x="618" y="148" fill="#6ee7b7" font-size="13.5">縮短客戶驗證時程 3–6 個月</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜從 12/06「股價腰斬質疑」到 FOPLP＋DTC 差異化落地］</strong>相較台積電 CoWoS 與英特爾 EMIB，聯電透過 Silicon Box 面板級封裝整合 DTC（對標極限 AI 供電需求）避開燒錢最兇的前段微縮，並直接帶動轉投資 <strong>智原（3035）</strong> IP 認列與新加坡 12 吋特殊製程平台黏著度。
+        </div>
+        <aside class="notes">在基本面與產業轉型上，昨天聯電董事會拋出一顆強心針：不到兩個月再度追加 361 億資本支出、把預算拉高到 1,389 億元，而且全部用自有資金；更關鍵的是攜手新加坡先進封裝廠 Silicon Box 整合矽橋跟深溝槽電容，讓 FOPLP 面板級中介層正式進入量產爬坡，同時向智原採購無線 IP 縮短客戶驗證 3 到 6 個月。這代表聯電正實質從成熟製程紅海跨入 AI 封裝供電生態系。</aside>
+      </section>
+
+      <!-- ═══ 第 9 頁｜🔮 AI 焦點盲盒（1/2）：美司法部 38 頁報告點名五大銀行「政治去銀行化」 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（1/2）｜美司法部 38 頁報告點名摩根大通、Capital One 等五大銀行「政治去銀行化」</h2>
+        <ul>
+          <li>
+            <strong>入選理由：金融板塊才剛創 4 個月低，DOJ 動用傳票點名五大商銀，引爆合規與政治制度衝撞</strong>：12/16 聯邦檢察官 <strong>Jeanine Pirro</strong> 公布審查數萬份內部文件、傳票 7 家大行之 <strong>38 頁調查報告</strong>，指控 <strong>摩根大通、Capital One、美國銀行、富國銀行、TD Bank</strong> 基於政治或宗教立場拒絕服務川普與右派客戶。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html" target="_blank" rel="noopener">[CNBC]</a> <a href="https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-doj-debanking-jpmorgan-capital-one-trump-2026-12-17.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>JPM 11 名高層會議與 Capital One 關逾 300 帳戶細節曝光</strong>：<strong>摩根大通</strong>（服務近 9,000 萬客戶）於 2021/01/21 由 <strong>11 名高層</strong>（含風險長 Ashley Bacon、法務長 Stacey Friedman、Mary Erdoes）決議切斷川普帳戶；<strong>Capital One</strong> 於 2021/03/08 通知關閉川普及其企業<strong>逾 300 個帳戶</strong>（DOJ 批內部 AML 理由實為藉口）；<strong>富國銀行</strong>涉施壓支付商停服宗教團體。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/blindbox-doj-debanking-jpmorgan-capital-one-trump-2026-12-17.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 I/II｜摩根大通罕見認同「監管體制亟需修正」，大行合規成本結構浮上檯面］</strong>面對 DOJ 點名，摩根大通雖強調禁止政治歧視，卻罕見公開認同白宮稱「多年反覆事後質疑的監管環境造就過度謹慎文化，該體制亟需修正」——點出大型金融機構在「反洗錢（AML）零容錯 vs 聲譽／政治審查」之間的結構矛盾。
+        </div>
+        <aside class="notes">今天的 AI 國際焦點盲盒鎖定美國金融圈的重大政治與法遵地震：正當金融股前天剛隨核心 PPI 大跌創 4 個月新低，美國司法部聯邦檢察官 Jeanine Pirro 昨晚公布了一份 38 頁的傳票調查報告，直接點名摩根大通、Capital One、美銀、富國和 TD 等五大銀行在 2021 年「政治去銀行化」川普與右派客戶，甚至曝光摩根大通 11 名高層開會與 Capital One 關閉超過 300 個帳戶的內部細節。</aside>
+      </section>
+
+      <!-- ═══ 第 10 頁｜🔮 AI 焦點盲盒（2/2）：無違法矛盾與 2027 新國會外溢風險矩陣 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（2/2）｜Pirro 坦言「未違聯邦法」移交 Waters 眾院金融委：雙重法遵夾殺矩陣</h2>
+        <ul>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{DOJ 38 頁報告點名 5 大行（AML 被批政治藉口）} + \text{坦言未違聯邦法} \longrightarrow \text{銀行業陷入雙重法遵夾殺並迎 2027/01 Waters 眾院雙線聽證戰}$$
+          </li>
+        </ul>
+        <!-- SVG Chart 7: DOJ 去銀行化報告三線外溢風險矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="美國司法部38頁去銀行化報告三線外溢風險矩陣：雙重法遵夾殺、銀行股估值壓力與Maxine Waters雙線聽證">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">DOJ「去銀行化」報告三線外溢風險矩陣：無法律可罰卻點燃 2027 年初金融監管角力</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fbbf24" font-size="15" font-weight="700">法遵雙重夾殺困局</text>
+          <text x="42" y="98" fill="#fde047" font-size="15.5" font-weight="700">AML 嚴審 vs 反去銀行化</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">放鬆 KYC 恐吃財政部重罰</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">收緊則遭行政令＆私人訴訟追打</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fca5a5" font-size="15" font-weight="700">金融板塊授信與估值承壓</text>
+          <text x="330" y="98" fill="#f87171" font-size="15.5" font-weight="700">5 大行聲譽與訴訟風險升</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">疊加前日道瓊金融創 4 月低</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">抑制銀行擴大高風險授信意願</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">2027/01 Waters 雙線主導</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">同時執掌銀行＋輝達聽證</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">DOJ 報告移交眾院金融委</text>
+          <text x="618" y="148" fill="#fca5a5" font-size="13.5">與 SEC 查輝達復職形成連動</text>
+        </svg>
+        <div class="callout">
+          <strong>［盲盒外溢評估 II/II｜2027 年 1 月 Maxine Waters 將成「華爾街＋AI 雙線風暴眼」］</strong>Pirro 坦言銀行未違聯邦法並把報告送交即將於 1 月換屆的眾院金融服務委員會——屆時民主黨主席 Waters 一手握有昨日致函 SEC 徹查輝達復職的權柄，另一手握有 CFPB 與大型銀行監管議程，預告 2027 年初金融與科技股將同迎國會高強度聽證期。
+        </div>
+        <aside class="notes">這起事件最耐人尋味、也最具市場外溢風險的矛盾在於：Pirro 在記者會上親口坦承五大銀行「並沒有違反任何聯邦法律」，然後把報告直接送交明年 1 月起將由民主黨 Maxine Waters 擔任主席的眾議院金融服務委員會。這意味著美國大型銀行不只陷入「遵守 AML 嚴審卻遭白宮訴訟」的雙重法遵夾殺，明年 1 月起 Waters 更將同時掌握大型銀行與輝達復職案的國會聽證主導權。</aside>
+      </section>
+
+      <!-- ═══ 第 11 頁｜短線催化劑雷達 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>六、短線催化劑雷達（Catalysts）｜12/17 歐英央行／盧特尼克／美光財報 → 12/18 日銀 1.50%</h2>
+        <ul>
+          <li>
+            <strong>12/17（週四）晚間 BOE／ECB 決議 ＆ 盧特尼克聽證 ＆ 美光（MU）盤後財報 ＆ 台灣央行／光環法說</strong>
+            <span class="supplement">📌 核心指標：20:00 BOE（80% 升至 <strong>4.25%</strong>）、21:15 ECB（97.3% 升至 <strong>2.75%</strong> ＋ PMI 51.3 後的 2027 指引）；盧特尼克參院聽證正面回應華倫「台灣等 10 國輝達晶片豁免」質詢；美光財報驗證 HBM 與 AI 記憶體實單（昨已漲逾 7%）。</span>
+            <span class="supplement">📊 台股量化影響：昨日 34,847 破底翻爆量 8,646 億收 36,866 點，今藉費半 +5.99%／TSMC ADR +5.04% 挑戰 <strong>5 日線 37,138 點</strong>（+0.74%）；若外資現貨轉買逾百億且美光／盧特尼克無利空，上看 37,300–37,600（+1.2% 至 +2.0%）；若遇反壓則回測 36,200–36,400 換手。</span>
+          </li>
+          <li>
+            <strong>12/18（週五）日本央行（BOJ）決議 ＆ 先進光（3362）法說 ＆ 2027 年初融資／司法節點</strong>
+            <span class="supplement">📌 核心指標：BOJ 面對 1.21 兆貿易逆差料升息至 <strong>1.50%</strong>（緊盯套息平倉波動）；2027 年初追蹤 Anthropic <strong>$170 億融資定案</strong>、OpenAI <strong>$52 億信貸</strong>結果、4 州聯邦 AI 禁制令聽證與 1/03 美國新國會就任。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜硬體擴產與上市擔保融資護盤 vs 州級司法禁制令與外資現貨觀望］</strong>Anthropic $170 億融資與聯電 1,389 億資本支出／FOPLP 擴產為半導體硬體注入強心針，但 4 州 AI 禁制令訴訟、華倫 10 國晶片調查與外資現貨僅買 0.56 億提醒短線風險猶存；台股操作聚焦具真實資本支出轉型與先進封裝／測試實單支撐族群，並嚴盯今晚盧特尼克與美光定調。
+        </div>
+        <aside class="notes">最後鎖定未來 48 小時的關鍵催化劑：今晚台北時間 8 點與 9 點 15 分將先後迎來英國與歐洲央行升息決議，美股則有商務部長盧特尼克正面回應華倫 10 國輝達晶片調查的聽證會，以及美光盤後財報檢驗 AI 記憶體基本面；明天週五壓軸則是日本央行升息到 1.50% 的決議與先進光法說。台股短線藉費半大漲挑戰 5 日線 37,138 點反壓，觀察外資現貨是否實質跟進買超。</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'fade',
+      width: 1200,
+      height: 720,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 1.5,
+      center: false
+    });
+  </script>
+</body>
+</html>

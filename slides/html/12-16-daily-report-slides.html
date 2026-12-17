@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-16 全球金融市場日報 — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css">
+  <link rel="stylesheet" href="../../assets/slides.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ 第 1 頁｜封面與今日定調 ═══ -->
+      <section class="title-slide bg-overlay"
+               data-background-image="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80"
+               data-background-color="#0b1120"
+               data-background-opacity="0.35">
+        <h1>2026-12-16 全球金融市場日報</h1>
+        <p class="subtitle">美國 11 月核心 PPI 月增 0.4%、年增 4.9% 擊沉華爾街（道瓊暴跌 786 點收 47,713 轉負 -0.7% YTD、標普 -1.30% 收 6,893、那指 -0.87% 轉負 -0.6% YTD、Nasdaq-100 觸發「死亡交叉」50MA 28,105 &lt; 200MA 28,207），亞股週三承壓（日經 -1.9%、Kospi -2.42%）× 原油無視荷姆茲風險挫至四個月新低（Brent $83.17／WTI $76.08）、DXY 守 105.8 壓抑金價於 $3,680–$3,704，日本 11 月石油進口飆 84% 致逆差擴至 1.21 兆日圓催逼 12/18 日銀升息（1.50%）× 輝達（NVDA）跌破 $120 創 2025/05 來新低（$119.18–$119.22，較 10/06 高點腰斬 50%、蒸發 $2.9 兆），NYT 揭白宮國安官員促成黃仁勳復職、川普稱憂「雷曼風暴重演」與怕轉投中國（眾院要求 SEC 徹查）× SpaceX 亞利桑那 6GW「Colossus 3」獲 7:2 土地授權（$500 億／36 億電網升級＋24GWh 儲能，鴻海、緯創迎單）× 台股重挫 926 點收 36,102（投信賣 213.99 億因應 ETF 贖回、外資空單 9.34 萬口、台積電 ADR -1.79%／夜盤 35,788）迎 12/16 期指結算守望 35,442 前低 × 德州州長宣布台積電選定布拉索斯郡評估 $226 億 2nm 新廠（對照雍智／永光 2027 擴產實單）× 美國 $1.14 兆 NDAA 眾院 212–216 再度觸礁面臨 65 年斷鏈與《MATCH Act》歸零危機盲盒</p>
+        <p class="meta" style="margin-top:1.2em">依據筆記：notes/12-16-daily-report.md ｜ 嚴格 100% 萃取自 wiki/ 今日 7 篇新條目</p>
+        <aside class="notes">2026 年 12 月 16 日週三早盤，市場迎來總經與籌碼的雙重壓力測試：昨晚美國 11 月整體 PPI 雖然月減 0.1%，但核心 PPI 飆上 4.9% 年增率、月增是預期的兩倍，直接把道瓊打跌 786 點、與那指雙雙把今年漲幅吐光，那斯達克 100 更正式出現 50 日均線跌破 200 日線的「死亡交叉」。同時輝達跌破 120 美元創去年 5 月來新低、台股昨天因為投信 ETF 贖回被迫大砍 213 億元，今天期指結算要測試 35,442 前低；不過在美系實體基建端，SpaceX 亞利桑那 6GW 園區與台積電德州 226 億美元新廠評估案同步推進，為中長線台廠供應鏈提供硬體底氣。</aside>
+      </section>
+
+      <!-- ═══ 第 2 頁｜宏觀定價（1/2）：11 月核心 PPI 飆 4.9% 擊沉華爾街 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（1/2）｜11 月核心 PPI 飆 4.9% 擊沉華爾街，道瓊暴跌 786 點與那指雙轉負</h2>
+        <ul>
+          <li>
+            <strong>11 月美國 PPI 呈「整體降、核心熱」剪刀差（BLS 數據）</strong>：整體 PPI 受汽油單月大跌 <strong>15.6%</strong> 拖累而月減 <strong>-0.1%</strong>；但<strong>核心 PPI 月增 +0.4%</strong>（追平 10 月、為市場預期 <strong>+0.2%</strong> 兩倍），<strong>12 個月年增高達 4.9%</strong>，鎖定 10 年期美債殖利率於 <strong>4.84%</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-market-core-ppi-49pct-dow-plunge-786-nasdaq100-death-cross-2026-12-16.html">[Wiki]</a> <a href="../../wiki/us-futures-rebound-wall-street-losing-week-yardeni-ppi-orcl-mu-2026-12-14.html">[Yardeni 對決點陣圖 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>12/15 美股四大指數全面收黑，道瓊／那指 2026 YTD 雙雙翻黑</strong>：<strong>道瓊 -786.04 點（-1.62%）收 47,713.51</strong>（YTD 轉負 <strong>-0.7%</strong>，金融股創 8 月初新低）；<strong>標普 -91.12 點（-1.30%）收 6,893.46</strong>（YTD 剩 <strong>+0.7%</strong> vs 10 月高點 +14%）；<strong>那指 -202.32 點（-0.87%）收 23,106.43</strong>（YTD 轉負 <strong>-0.6%</strong>）；<strong>費半 -45.90 點（-0.52%）收 8,840.19</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-market-core-ppi-49pct-dow-plunge-786-nasdaq100-death-cross-2026-12-16.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 1: 11月PPI剪刀差與美股2026 YTD反轉 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="美國11月PPI整體降溫與核心4.9%剪刀差暨道瓊那指2026年內報酬轉負">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">通膨預期差再定價：11 月核心 PPI 4.9% 粉碎寬慰幻覺，道瓊與那指吐光 2026 年漲幅</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fbbf24" font-size="15" font-weight="700">11 月 BLS PPI 剪刀差</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">核心 +0.4% MoM｜4.9% YoY</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">核心月增達市場預期 +0.2% 兩倍</text>
+          <text x="42" y="148" fill="#6ee7b7" font-size="13.5">整體 -0.1% MoM（汽油跌 15.6%）</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fca5a5" font-size="15" font-weight="700">12/15 美股收盤表現</text>
+          <text x="330" y="98" fill="#f87171" font-size="15.5" font-weight="700">道瓊 -786 點（47,713）</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">標普 6,893（-1.30%）｜那指 -0.87%</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">費半 -0.52%（8,840）｜10Y 4.84%</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">2026 YTD 報酬大逆轉</text>
+          <text x="618" y="98" fill="#f87171" font-size="15.5" font-weight="700">道瓊 -0.7%｜那指 -0.6%</text>
+          <text x="618" y="124" fill="#fde047" font-size="14">標普 YTD 僅剩 +0.7%</text>
+          <text x="618" y="148" fill="#94a3b8" font-size="13.5">10 月初高點曾達 +14%</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜Yardeni 樂觀劇本破滅，點陣圖鷹派定價回歸］</strong>昨日尚有 Yardeni 押注 2027 僅升息 1 碼與甲骨文財報暖場，但今日核心 PPI +0.4%（年增 4.9%）直接把市場拉回 Fed 4.6% 點陣圖與 CME 85% 升息路徑，道瓊與那指年內報酬正式翻黑，顯示高利率對股票風險溢價的擠壓仍在進行中。
+        </div>
+        <aside class="notes">昨天市場還寄望甲骨文財報加上降溫的 PPI 可以讓股市止穩，結果開獎出來的核心 PPI 月增 0.4%、年增率高達 4.9%，是市場預期的兩倍。這直接把道瓊工業指數打跌 786 點，道瓊跟那斯達克今年以來的漲幅雙雙轉為負值，標普 500 今年也只剩下 0.7% 的微薄正報酬。</aside>
+      </section>
+
+      <!-- ═══ 第 3 頁｜宏觀定價（2/2）：Nasdaq-100「死亡交叉」與市場結構分化 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（2/2）｜Nasdaq-100 現「死亡交叉」，ORCL 飆近 10% 難救廣譜拋售與亞股補跌</h2>
+        <ul>
+          <li>
+            <strong>Nasdaq-100 觸發技術面「死亡交叉（Death Cross）」</strong>：據 FactSet 數據，12/15 那斯達克 100 指數 50 日均線（<strong>28,105.68</strong>）跌破 200 日均線（<strong>28,207.54</strong>），負乖離達 <strong>101.86 點</strong>，確立短中期趨勢轉空；SoFi 策略師 Liz Thomas 示警 AI 交易仍有下檔空間且「容錯空間極為狹窄」。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-market-core-ppi-49pct-dow-plunge-786-nasdaq100-death-cross-2026-12-16.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>科技分化＋白宮歸因＋亞股週三承壓</strong>：雖 <strong>Oracle（ORCL）+9.8%</strong> 撐住標普科技股僅跌 ~1%，但 <strong>Nvidia -3.56%</strong> 與金融／工業領跌大盤；川普將跌勢歸咎 11 月民主黨期中選舉勝選（指選後標普跌近 9%）。週三（12/16）早盤<strong>日經 225 跌 1.9%（Topix 跌逾 2%）、南韓 Kospi 跌 2.42%</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-market-core-ppi-49pct-dow-plunge-786-nasdaq100-death-cross-2026-12-16.html">[Wiki]</a> <a href="../../wiki/oracle-q2-fy27-cloud-jumps-80pct-debt-135b-rpo-2026-12-15.html">[ORCL 財報 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{核心 PPI 4.9\%} + \text{Nasdaq-100 死亡交叉（50MA 28,105 &lt; 200MA 28,207）} \longrightarrow \text{系統性去槓桿壓過個股財報利多} \longrightarrow \text{亞股補跌並考驗台股 35,442 防線}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［多空預期差與檢驗指標｜財報好卻拉不動大盤的警訊］</strong>當 Oracle 繳出雲端 +80%、大漲近 10% 仍無法止住標普與那指收黑時，代表市場定價邏輯已從「檢驗 AI 需求」切換至「利率與技術面停損主導」。關注今晚（12/16）<strong>美國 11 月零售銷售</strong>及明日（12/17）<strong>美光（MU）財報</strong>能否重塑買氣。
+        </div>
+        <aside class="notes">從技術面來看，昨天最值得警惕的訊號是那斯達克 100 指數的 50 日線正式跌破 200 日線，形成「死亡交叉」。即便甲骨文單日暴漲將近一成，還是救不了輝達跌破 120 美元跟金融股重挫，今天早上日股跟韓股開盤也分別下跌約 1.9% 與 2.4%。</aside>
+      </section>
+
+      <!-- ═══ 第 4 頁｜國際匯市與大宗避險資產：原油四個月低、日本貿易逆差 1.21 兆日圓、金價守 $3,700 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>二、國際匯市與避險資產｜油價跌破 $84 創四個月低，日本石油進口飆 84% 貿易逆差 1.21 兆催逼 BOJ</h2>
+        <ul>
+          <li>
+            <strong>2027 過剩預期打壓油價創四個月新低；DXY 守 105.8 鎖金價於 $3,680–$3,704</strong>：無視荷姆茲風險與沙烏地減產，<strong>Brent 跌 $1.61（-1.9%）收 $83.17／桶</strong>（8/6 來低）、<strong>WTI 跌 $1.44（-1.9%）收 $76.08／桶</strong>（8/5 來低）；DXY 盤旋 <strong>105.75–105.93</strong>，<strong>現貨金</strong>微彈止穩 <strong>$3,680–$3,704</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.bloomberg.com/news/articles/2026-12-15/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation" target="_blank" rel="noopener">[Bloomberg]</a> <a href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxPU0plalBreVZxTk1aSHpUVUxublRPUFNWSUlpblFabHBjODY1TXdocmxmYVlCbTVzekwwbUJJa2xJOW80YWxGRGEtamlDUEJCTnRZbjBCNXdoS1dUcFZybW5GOFpBZkZPRG5aNjFXWERhYklJa042WlFQZ09TZEtMSUI4TldaUTVJeHpMSEwtUVFiZkU1QURhcWdsLXZQbzNsdEo1Z2EzNnZ3T2lhcHNKM09TcGYwZ0JjNUM2amdrcl8yMmc2QTlhTGVnVFBKc1N0cno0b1dQeEVLNHFvYlZUTU1mdW0?oc=5" target="_blank" rel="noopener">[TradingView]</a> <a href="../../wiki/oil-4month-low-brent-83-wti-76-japan-deficit-121t-boj-2026-12-16.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>日本 11 月貿易逆差擴大至 1.21 兆日圓（$74.8 億），石油進口飆 84% 迎 12/18 日銀決議</strong>：出口僅年增 <strong>11.5%</strong>（2 月來最慢、遜預期 15.1%，對北美驟降至 +6.8%、對西歐 +2.5%，唯晶片出口 <strong>+47.2%</strong>）；進口飆增 <strong>27.5%</strong>（<strong>石油 +84%</strong>、晶片 +58.3%），推升 12/18 BOJ 升息至 <strong>1.50%</strong> 迫切性；印尼央行亦面臨弱印尼盾考驗。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/oil-4month-low-brent-83-wti-76-japan-deficit-121t-boj-2026-12-16.html">[Wiki]</a> <a href="../../wiki/state-street-gold-4000-4750-2027-central-banks-fed-2026-12-14.html">[道富 2027 黃金 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 2: 原油四個月低 × 金價拉鋸 × 日本貿易逆差 1.21 兆日圓 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="布蘭特與WTI原油創四個月新低、黃金守3700美元與日本11月貿易逆差擴大至1.21兆日圓">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">商品與亞匯剪刀差：油價因 2027 過剩挫至 4 月低，日本能源進口飆 84% 催逼日銀升息</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="42" y="70" fill="#38bdf8" font-size="15" font-weight="700">能源去化戰爭溢價（-1.9%）</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">Brent $83.17｜WTI $76.08</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">雙創 8 月初以來四個月最低</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">IEA 2027 過剩蓋過荷姆茲風險</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">美元強勢 vs 黃金止穩</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">金價 $3,680–$3,704</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">DXY 105.75–105.93（21 月高）</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">仍處道富 $3,250–$4,000 盤整區</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fca5a5" font-size="15" font-weight="700">日本 11 月貿易逆差（2025/01 最大）</text>
+          <text x="618" y="98" fill="#f87171" font-size="15.5" font-weight="700">逆差 1.21 兆日圓（$74.8 億）</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">出口 +11.5%（晶片 +47.2%）</text>
+          <text x="618" y="148" fill="#fca5a5" font-size="13.5">進口 +27.5%（石油 +84%）迎 BOJ</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜油價跌破 $84 卻救不了日本能源帳單，12/18 BOJ 幾乎別無選擇］</strong>油價跌至 $83 雖舒緩表層 PPI，但 11 月前積累的伊朗戰事油價加上弱日圓（逼近 162）已重創日本貿易帳（石油進口 +84%）；面對 12/18 日銀預期升息至 1.50%，須嚴防日銀釋出 2027 鷹派指引引爆套息交易平倉波動。
+        </div>
+        <aside class="notes">匯市與商品市場今天呈現明顯剪刀差：國際油價因為 2027 年供給過剩預期跌到四個月新低，布蘭特跌到 83.17 美元；但日本今天清晨公布的 11 月貿易逆差卻擴大到 1.21 兆日圓，主因就是伊朗戰事跟弱日圓讓石油進口金額暴增 84%，這幾乎把禮拜五日本央行升息到 1.50% 的壓力推到最高點。</aside>
+      </section>
+
+      <!-- ═══ 第 5 頁｜全球科技主線（1/2）：輝達跌破 $120 腰斬（蒸發 $2.9 兆）與白宮復職內幕 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（1/2）｜輝達破 $120 腰斬（蒸發 $2.9 兆），NYT 揭白宮國安促復職＆川普提「雷曼風暴」</h2>
+        <ul>
+          <li>
+            <strong>NVDA 收 $119.18–$119.22 創 2025/05 來新低，全數回吐復職漲幅並蒸發近 2.9 兆美元</strong>：較 10/06 高點<strong>腰斬 50%</strong>、跌破 11/20 前低 $125.53（11/23 復職曾飆 31%），總市值失守 3 兆美元；StoneX 將目標價由 <strong>$270 砍至 $200</strong>（LSEG 中位數 $230）。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/nvidia-below-120-nyt-white-house-reinstatement-trump-lehman-2026-12-16.html">[Wiki]</a> <a href="../../wiki/tw-stock-rebound-nvidia-huang-reinstated-sox-surge-2026-11-24.html">[11/23 復職 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>白宮國安團隊介入內幕曝光 ＋ SEC 徹查壓力升溫</strong>：NYT 揭 11 月由 <strong>DNI Jay Clayton</strong> 牽線輝達外部律師（Patrick E. Gibbs）與副總統國安顧問 <strong>Cliff Sims</strong> 向董事會保證黃仁勳無國安威脅；川普 G20 稱介入是怕「2008 雷曼風暴重演」且憂對黃過苛恐「轉投中國」，眾院 <strong>Maxine Waters</strong> 隨即致函 SEC 查復職揭露與內線交易。
+            <span class="supplement">🔗 來源：<a href="https://finance.technews.tw/2026/12/16/trump-nvidia-personnel-lehman-crisis-jensen-huang-china/" target="_blank" rel="noopener">[TechNews／FT]</a> <a href="../../wiki/nvidia-below-120-nyt-white-house-reinstatement-trump-lehman-2026-12-16.html">[Wiki]</a> <a href="../../wiki/nvidia-delayed-10q-sec-doj-megaspeed-jensen-1dollar-2026-12-10.html">[10-Q 傳票 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 3: 輝達股價腰斬軌跡與治理折價壓力 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="輝達股價自10月高點腰斬跌破120美元蒸發2.9兆美元與白宮介入SEC調查時間軸">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">輝達「復職溢價」歸零實錄：白宮背書轉化為 SEC 治理折價，市值跌破 3 兆美元</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">股價與市值座標</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">12/15 收 $119.22（-3.56%）</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">較 10/06 高點腰斬 50%（-$2.9 兆）</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">跌破 11/20 前低 $125.53 失守 $3T</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">NYT 揭白宮介入與川普談話</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">DNI Clayton ＋ 范斯顧問 Sims</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">向輝達律師保證無違法促復職</text>
+          <text x="330" y="148" fill="#fca5a5" font-size="13.5">川普：怕雷曼重演＆黃轉投中國</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">監管與華爾街修正</text>
+          <text x="618" y="98" fill="#f87171" font-size="15.5" font-weight="700">Waters 促 SEC 查內線交易</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">StoneX 砍目標價 $270 → $200</text>
+          <text x="618" y="148" fill="#94a3b8" font-size="13.5">12/17 盧特尼克參院出口聽證</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜需求未垮但治理折價主導，基本面與股價出現極端背離］</strong>昨日 Oracle 6.5 小時加價 12% 轉售 GPU 證明算力仍缺，但 NVDA 卻破底跌破 $120——市場正針對「白宮政治介入、Megaspeed 調查、SEC 揭露審查與對中出口不確定性」課徵結構性治理折價，短線看 12/17 盧特尼克參院聽證定調。
+        </div>
+        <aside class="notes">輝達股價昨天跌破 120 美元、收在 119.2 美元，較 10 月高點剛好腰斬、市值蒸發 2.9 兆美元。這不是因為 GPU 沒人買，而是公司治理折價全面引爆：紐約時報揭露白宮國安官員曾介入向董事會保證促成黃仁勳復職，川普也在 G20 直言是為了避免「雷曼風暴重演」跟怕黃仁勳轉投中國，結果立刻引來民主黨致函 SEC 要求調查是否涉內線交易與揭露違規。</aside>
+      </section>
+
+      <!-- ═══ 第 6 頁｜全球科技主線（2/2）：SpaceX 亞利桑那 6GW「Colossus 3」獲 7:2 放行 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（2/2）｜SpaceX 亞利桑那 6GW「Colossus 3」獲 7:2 放行，$500 億＋24GWh 儲能帶旺鴻海、緯創</h2>
+        <ul>
+          <li>
+            <strong>科奇斯縣 7:2 批准特殊用途授權，用地翻倍至 1,351 英畝（$500 億／6GW）</strong>：分四期興建最多 <strong>9 座 AI 算力中心</strong>（目標 <strong>2028 年啟用</strong>）；若電力審批順利最快 <strong>2027 年 4 月</strong>啟動一期，<strong>僅一期新增算力即逾 SpaceX 現有整個艦隊規模一半</strong>。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9942402" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/spacex-colossus-3-arizona-50b-6gw-honhai-wistron-2026-12-16.html">[Wiki]</a> <a href="../../wiki/spacex-goldman-apollo-44b-bonds-nvidia-ai-chips-2026-11-22.html">[Saturn SPV $440 億 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>自籌 $36 億電網升級＋24GWh 儲能破解阻力，鴻海／緯創美國製造迎單</strong>：SpaceX 主動掏 $36 億升級當地電網並建 <strong>24GWh 電池儲能</strong>＋應急天然氣發電；不僅落實 $440 億發債「僅限地面運行」條款，更為<strong>鴻海（2317）、緯創（3231）</strong>美國 L6–L10 整機櫃及儲能／電源鏈帶來長單暖身。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9942402" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/spacex-colossus-3-arizona-50b-6gw-honhai-wistron-2026-12-16.html">[Wiki]</a> <a href="../../wiki/nvidia-vera-rubin-rent-only-taiwan-odm-l10-us-manufacturing-2026-12-12.html">[台廠 L10 美國製造 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 4: SpaceX Colossus 3 規模與台廠傳導 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="SpaceX亞利桑那Colossus 3投資500億美元與6GW算力及24GWh儲能帶動鴻海緯創接單">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">SpaceX「Colossus 3」工程破冰：自建 24GWh 儲能＋$36 億電網換取 7:2 放行，2027/04 拚一期動工</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="42" y="70" fill="#38bdf8" font-size="15" font-weight="700">亞利桑那 6GW 園區規格</text>
+          <text x="42" y="98" fill="#fde047" font-size="15.5" font-weight="700">$500 億（逾 1.6 兆台幣）</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">1,351 英畝｜四期最多 9 座中心</text>
+          <text x="42" y="148" fill="#6ee7b7" font-size="13.5">2027/04 一期新增算力 &gt; 現艦隊 50%</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="330" y="70" fill="#6ee7b7" font-size="15" font-weight="700">破解社區「搶電阻力」範本</text>
+          <text x="330" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">$36 億電網升級＋24GWh 儲能</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">搭配應急天然氣發電確保供電</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">兌現 Saturn SPV $440 億地面條款</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">台廠美國製造受惠鏈</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">鴻海（2317）｜緯創（3231）</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">AI 伺服器 L6–L10 整機櫃長單</text>
+          <text x="618" y="148" fill="#94a3b8" font-size="13.5">同步帶動電源管理與儲能硬體</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜自備儲能換路條，反制 Nscale 停建與霍利凍結案］</strong>對比 Nscale 停建與霍利提案 20MW 暫停法案要求「電價不得轉嫁居民」，SpaceX 以 36 億升級電網＋24GWh 儲能開出繞道公式；若電力審批於 2027 Q1 順利過關，將對鴻海、緯創北美產能稼動率帶來顯著實單挹注。
+        </div>
+        <aside class="notes">相較於這幾天市場擔心資料中心遇到搶電跟環評阻力而停建，馬斯克的 SpaceX 示範了新解法：亞利桑那州「Colossus 3」園區以 7 比 2 過關，除了投入 500 億美元打造 6GW、最多 9 座算力中心外，SpaceX 主動掏出 36 億美元升級當地電網並配置 24GWh 超大型儲能，最快明年 4 月動工，也讓鴻海跟緯創進入接單暖身期。</aside>
+      </section>
+
+      <!-- ═══ 第 7 頁｜台股與供應鏈（1/2）：投信賣 213.99 億因應 ETF 贖回、外資空單 9.34 萬口迎結算 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台股與供應鏈（1/2）｜投信狂賣 213.99 億因應 ETF 贖回！台股挫 926 點收 36,102 迎 12/16 結算</h2>
+        <ul>
+          <li>
+            <strong>12/15 價跌量增重挫 926.11 點收 36,102.06 點，投信被動砍股成主兇</strong>：成交值放大至 <strong>6,019.83 億元</strong>，台積電盤中破 2,000 元驚險收守 <strong>2,000 元</strong>（日月光 -4.27%）；三大法人合計賣超 <strong>298.42 億元</strong>（<strong>投信 -213.99 億</strong>因 ETF 贖回變現、外資 -89.77 億、自營 +5.34 億），外資淨空單升至 <strong>93,429 口</strong>、台幣貶至 <strong>33.118 元</strong>。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9942655" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-stock-36102-plunge-926-etf-redemption-foreign-shorts-93k-2026-12-16.html">[Wiki]</a> <a href="../../wiki/tw-stock-37028-sox-drops-3pct-tsmc-adr-g20-2026-12-15.html">[12/15 37,028 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>隔夜 ADR 與夜盤續壓，今日（12/16）期指結算考驗 35,442 前低</strong>：隔夜台積電 ADR <strong>-1.79%</strong>、日月光 ADR <strong>-4.03%</strong>、SK 海力士 ADR <strong>-5.38%</strong>，拖累<strong>台指期夜盤跌 196 點收 35,788 點</strong>（台積期夜盤 -9 點收 <strong>1,990 點</strong>）；法人指本週下半週須守 <strong>35,442 前低</strong>，12 月下旬外資放假後料由投信與集團作帳拚反彈。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9942655" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-stock-36102-plunge-926-etf-redemption-foreign-shorts-93k-2026-12-16.html">[Wiki]</a> <a href="../../wiki/tw-stock-sox-4pct-tx-night-rebound-779-pts-2026-12-14.html">[35,442 前低 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 5: 台股投信ETF贖回籌碼與35,442攻防 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="12月15日台股重挫926點投信大賣213.99億與外資空單9.34萬口對照35442前低防線">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">台股結算日籌碼壓力測試：投信 ETF 贖回變現 -213.99 億疊加 9.34 萬口外資空單</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">12/15 現貨與匯率</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">36,102.06（-926.11 點）</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">量能放大 6,019.83 億元</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">台積電收守 2,000｜台幣 33.118</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">三大法人結構反轉</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">投信大賣 213.99 億元</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">外資賣 89.77 億（合計 -298.42 億）</text>
+          <text x="330" y="148" fill="#fca5a5" font-size="13.5">外資淨空單 +1,497 口至 93,429 口</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">12/16 結算防線座標</text>
+          <text x="618" y="98" fill="#f87171" font-size="15.5" font-weight="700">夜盤 35,788（-196 點）</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">TSMC ADR -1.79%｜台積夜 1,990</text>
+          <text x="618" y="148" fill="#6ee7b7" font-size="13.5">多頭必守前波低點 35,442 點</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜12/16 結算測試 35,442 前低］</strong>夜盤 35,788 點暗示現貨開盤即測試 <strong>35,600–35,850</strong>；若 <strong>35,442</strong> 前低與台積電 2,000 元能於結算後企穩、外資空單減碼，搭配 12 月下旬投信／集團作帳有望回彈 <strong>36,400–36,700（+1.0% 至 +1.7%）</strong>；反之若有效跌破 35,442 引發新一輪 ETF 贖回潮，須提防下探 <strong>34,800–35,000</strong>。
+        </div>
+        <aside class="notes">昨天台股又大跌 926 點收在 36,102 點，這次殺盤最大力道竟然不是外資，而是投信單日狂賣 213.99 億元——主要因為投資人擔憂風險大量贖回 ETF 變現，迫使投信經理人被動賣股。加上外資空單攀升到 9.34 萬口、台指期夜盤跌到 35,788 點，今天 12 月合約結算將直接考驗台積電 2,000 元整數關與 35,442 前波低點。</aside>
+      </section>
+
+      <!-- ═══ 第 8 頁｜台股與供應鏈（2/2）：台積電選定德州布拉索斯郡評估 $226 億 2nm 新廠＋雍智／永光實單 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台股與供應鏈（2/2）｜台積電選定德州布拉索斯郡評估 $226 億 2nm 廠，雍智／永光 2027 實單報喜</h2>
+        <ul>
+          <li>
+            <strong>德州州長宣布台積電選定布拉索斯郡評估 2nm 園區（與亞利桑那內部競比）</strong>：投入 <strong>226 億美元（約 7,480 億台幣）</strong>、占地 <strong>3,200–3,232 英畝</strong>、創造至少 <strong>2,099 職缺</strong>（均薪 $13.3 萬、潛在建置 2027–2031），College Station 學區 6–0 通過 20 年約 <strong>$3.54 億 JETI 減稅</strong>，仍待州府核准及董事會終審。
+            <span class="supplement">🔗 來源：<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQenV4aUlZMVIwN1U5cFN0OUsxekRRWkNxajJFNTUxbUFTSFNwQ1d6R3lfZDZ5aWNIYmU4UTljVnpJdGI1UHU4WHRfTlBiV2FSX3ZkWmI0bE5fRWxZR0dvMm9zdS0yeFliNUJVYk1HdlItYVBnX1NMNXhmSUVYWUY0RVBQR08ya0NjRXh4M3BRdVhWaFBtcTIzVDNmbnNsMk9LTm14NnZqXzJNcGE5clB6YWQ2ckQ?oc=5" target="_blank" rel="noopener">[Bloomberg]</a> <a href="../../wiki/tsmc-texas-brazos-county-22-6b-2nm-fab-abbott-2026-12-16.html">[Wiki]</a> <a href="../../wiki/cnn-us-struggles-replicate-taiwan-chip-culture-2026-12-15.html">[CNN 美製造極限 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>本土半導體實單報喜：雍智（6683）明年營收拚增逾 50% 破 40 億、永光 Q1 出貨</strong>：雍智受惠探針卡整卡＋美系大廠直委，前段載板占比攀至 <strong>55%–60%</strong>、2027 Capex 跳增至 <strong>逾 4 億</strong>（原 0.6–1 億）；<strong>永光（1711）</strong>先進封裝光阻新產線明年 Q1 出貨。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/11074/9942073" target="_blank" rel="noopener">[經濟日報／雍智]</a> <a href="https://money.udn.com/money/story/5612/9942543" target="_blank" rel="noopener">[經濟日報／永光]</a> <a href="../../wiki/tw-stock-36102-plunge-926-etf-redemption-foreign-shorts-93k-2026-12-16.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 6: 台積電德州評估與台灣測試特化2027擴產 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="台積電德州布拉索斯郡226億美元2奈米新廠評估與雍智永光2027年資本支出擴張">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">半導體產能雙軸：台積電德州 $226 億 2nm 評估（亞利桑那競比）vs 台鏈 2027 擴產實單</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="42" y="70" fill="#38bdf8" font-size="15" font-weight="700">台積電德州布拉索斯郡案</text>
+          <text x="42" y="98" fill="#fde047" font-size="15.5" font-weight="700">$226 億｜2nm+（3,232 英畝）</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">學區 6–0 通過 $3.54 億 JETI 減稅</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">2027–2031 建置｜2,099+ 職缺</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">州際競比與毛利率紀律</text>
+          <text x="330" y="98" fill="#f87171" font-size="15.5" font-weight="700">對標亞利桑那 $2,650 億／10 廠</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">台積重申評估中、保留競比彈性</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">控管美工程師僅台 1/10 與 2x 成本</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="618" y="70" fill="#6ee7b7" font-size="15" font-weight="700">本土測試／光阻 2027 爆發</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">雍智明年營收 +50% 破 40 億</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">Capex 翻 4x 逾 4 億｜前段 60%</text>
+          <text x="618" y="148" fill="#38bdf8" font-size="13.5">永光先進封裝光阻 2027 Q1 出貨</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜州際補貼競逐下的台積電定價紀律］</strong>昨日 CNN 點破美國 2030 市占上限僅 22%，今日德州即端出 $3.54 億減稅與 3,232 英畝搶親；台積電把德州與亞利桑那擺上內部競比檯面，有助於壓低美廠 2 倍成本劣勢，同時本土測試（雍智）與特化（永光）已見 2027 Q1 明確拉貨能見度。
+        </div>
+        <aside class="notes">就在昨天 CNN 報導美國半導體工程師密度只有台灣十分之一、2030 市占上限僅 22% 後，德州州長今天立刻端出 3,232 英畝跟 3.54 億美元減稅優惠搶親，宣布台積電選定布拉索斯郡評估 226 億美元的 2 奈米新廠。不過台積電口風非常謹慎，強調還在評估且要跟亞利桑那內部競比。同時昨天台灣本土法說會也傳出捷報：雍智明年資本支出翻四倍破 4 億、營收拚大增五成破 40 億元，永光先進封裝光阻也將在明年 Q1 出貨。</aside>
+      </section>
+
+      <!-- ═══ 第 9 頁｜🔮 AI 焦點盲盒（1/2）：美國 $1.14 兆 NDAA 眾院 212–216 再度觸礁 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（1/2）｜美國 $1.14 兆 NDAA 眾院 212–216 再度觸礁，65 年不斷鏈神話瀕臨破滅</h2>
+        <ul>
+          <li>
+            <strong>入選理由：一週內兩度封殺，自 1961 年起連續 65 年必過法案面臨換屆斷鏈與對中晶片法案停擺</strong>：12/15 眾院以 <strong>212–216</strong> 否決推進 <strong>$1.14 兆美元</strong> NDAA 程序規則（雖週一已拆離 FISA 第 702 條款），<strong>4 名共和黨保守派（Massie、Spartz、Davidson、Burchett）</strong> 聯手民主黨封殺（接續上週 197–224 挫敗）。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-us-house-ndaa-114t-fails-212-216-iran-war-2026-12-16.html">[Wiki]</a> <a href="../../wiki/us-house-ndaa-197-224-failure-chip-export-bills-in-peril-2026-12-11.html">[12/11 197–224 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>伊朗戰爭近千億美元支出僵局 ＋ 2027 年 1 月共和黨將失眾院多數</strong>：民主黨領袖 Hakeem Jeffries 與 Adam Smith 拒絕為 2026/02/28 開戰迄今耗資近 <strong>1,000 億美元</strong>的伊朗戰事續撥款，要求納戰事限制；川普威脅行使<strong>總統否決權</strong>，參院領袖 John Thune 坦言協議「難以成形」。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-us-house-ndaa-114t-fails-212-216-iran-war-2026-12-16.html">[Wiki]</a> <a href="../../wiki/us-trump-signs-cr-g7-central-banks-ecb-boe-boj-2026-12-13.html">[乾淨 CR Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 I/II｜政治倒數與《MATCH Act》晶片管制法案命懸一線］</strong>雖乾淨 CR（至 2027/03/19）避開了政府關門，但 2027/01 民主黨接掌眾院前的有效立法工作天僅剩數日；NDAA 一旦跨年斷鏈，原本搭便車的《MATCH Act》等對中半導體法案將隨第 119 屆國會落幕而歸零。
+        </div>
+        <aside class="notes">今天的 AI 國際盲盒聚焦華府一場極罕見的憲政與國防立法僵局：規模 1.14 兆美元、自 1961 年來連續 65 年每年必過的國防授權法 NDAA，今天凌晨在眾院以 212 比 216 一週內第二度遭到封殺！即使議長強森把 FISA 監聽條款拆掉也沒用，因為民主黨拒絕為將近千億美元的伊朗戰爭繼續開空白支票，而共和黨 1 月就要交出眾院多數，時間已經所剩無幾。</aside>
+      </section>
+
+      <!-- ═══ 第 10 頁｜🔮 AI 焦點盲盒（2/2）：NDAA 觸礁跨市場外溢風險矩陣 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（2/2）｜$1.14 兆 NDAA 觸礁跨市場外溢矩陣：晶片立法歸零 × 軍工遞延 × 油價去溢價</h2>
+        <ul>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{伊朗戰爭支出近 \$1,000 億} + \text{212–216 再封殺 \$1.14 兆 NDAA} \longrightarrow \text{1 月換屆前晶片管制（MATCH Act）與軍工預算斷鏈風險，並壓低中東原油溢價}$$
+          </li>
+        </ul>
+        <!-- SVG Chart 7: NDAA 觸礁三線外溢風險矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="美國1.14兆NDAA國防授權法觸礁三線外溢風險矩陣：晶片管制歸零、軍工預算遞延與油價戰爭溢價去化">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">65 年國防法案斷鏈危機外溢矩陣：半導體立法窗口倒數、軍工遞延與能源溢價出清</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fbbf24" font-size="15" font-weight="700">對中晶片立法恐歸零</text>
+          <text x="42" y="98" fill="#fde047" font-size="15.5" font-weight="700">MATCH Act 搭車受阻</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">1 月換屆重議、陸廠管制延宕</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">重擔轉回 BIS 行政臨時新規</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fca5a5" font-size="15" font-weight="700">軍工與軍事 AI 預算延宕</text>
+          <text x="330" y="98" fill="#f87171" font-size="15.5" font-weight="700">$1.14 兆撥款打破 65 年慣例</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">衝擊明年 Q1 自主系統與太空案</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">合約釋單與核准時程向後遞延</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="618" y="70" fill="#6ee7b7" font-size="15" font-weight="700">中東戰爭財源受掣肘</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">壓縮 Brent $83.17 溢價</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">1/3 民主黨將推伊朗停撥款</text>
+          <text x="618" y="148" fill="#38bdf8" font-size="13.5">有助緩和 2027 年初表層油價</text>
+        </svg>
+        <div class="callout">
+          <strong>［盲盒外溢評估 II/II｜國會癱瘓將把出口管制推向白宮行政單邊化］</strong>若 NDAA 因伊朗戰爭死結跨年未過，原本靠立法推進的《MATCH Act》將暫時撤出戰場，市場對中國成熟製程與設備廠的監管聚焦將全面回歸商務部（BIS）行政新規（如昨日 Oracle RPO 被臨時新規剔除），放大明日（12/17）盧特尼克參院聽證的政策權重。
+        </div>
+        <aside class="notes">這顆盲盒對金融市場有三條直接傳導線：第一，原本掛在 NDAA 底下的對中晶片出口管制法案，包含堵死中國廠維修漏洞的 MATCH Act，如果在 1 月初民主黨接掌眾院前沒過關就會直接歸零；第二，1.14 兆國防預算一旦破紀錄斷鏈，明年第一季的軍工跟 AI 軍事採購撥款也會受阻；第三，國會反對繼續燒錢打伊朗，也直接跟今天跌破 84 美元的布蘭特原油互相呼應。</aside>
+      </section>
+
+      <!-- ═══ 第 11 頁｜短線催化劑雷達 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>六、短線催化劑雷達（Catalysts）｜12/16 結算＆零售銷售 → 12/17 MU／盧特尼克／央行 → 12/18 日銀</h2>
+        <ul>
+          <li>
+            <strong>12/16（週三）台指期 12 月合約結算 ＆ 美國 11 月零售銷售（Retail Sales）</strong>
+            <span class="supplement">📌 核心指標：台股檢驗台積電 <strong>2,000 元</strong>、大盤 <strong>35,442 前低</strong>、外資 <strong>93,429 口空單</strong>換倉及投信 ETF 贖回潮是否趨緩；美股聚焦 11 月零售銷售能否在核心 PPI 4.9% 後支撐終端需求。</span>
+            <span class="supplement">📊 台股量化影響：夜盤 -196 點（35,788）預告早盤回測 35,600–35,800；若結算後 35,442 守穩且外資空單減碼，下旬投信作帳有望彈回 36,400–36,700（+1.0% 至 +1.7%）；若有效跌破 35,442 則須防技術性停損測 34,800–35,000。</span>
+          </li>
+          <li>
+            <strong>12/17–12/18（週四／五）台灣央行 ＆ 美光（MU）財報 ＆ 盧特尼克聽證 ＆ ECB／BOE／BOJ 決議 ＆ 光環／先進光法說</strong>
+            <span class="supplement">📌 核心指標：12/17 美光財報驗證 HBM 需求救火費半與 Nasdaq-100 死亡交叉；盧特尼克參院聽證說明 BIS 行政管制與台積電德州／亞利桑那擴產；12/18 日銀（料升至 <strong>1.50%</strong>）迎戰日本 1.21 兆逆差與 USD/JPY 162 紅線；追蹤光環／先進光 CPO 展望與 2027/01/03 美國新國會換屆。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜核心通膨＋治理折價壓盤 vs 實體擴產與台灣測試／特化實單］</strong>美股因核心 PPI 4.9%、Nasdaq-100 死亡交叉與 NVDA 治理折價陷入年線保衛戰，但 SpaceX 亞利桑那 6GW、台積電德州 $226 億評估與雍智／永光 2027 擴產印證硬體週期仍在推進；台股操作嚴守 35,442 風險線，逢低聚焦具備真實 Capex 與 2027 出貨能見度之測試／封裝材料與美系整機櫃鏈。
+        </div>
+        <aside class="notes">最後整理未來三天的決戰點：今天週三台指期結算直接面對 35,442 前波低點保衛戰，晚間美國則公布 11 月零售銷售；明天週四迎來台灣央行理監事會、歐洲與英國央行決議、美光盤後財報，以及美國商務部長盧特尼克的參院聽證會；週五壓軸則是日本央行面對 1.21 兆貿易逆差的 1.50% 升息考驗，以及光環、先進光接棒釋出 CPO 展望。</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'fade',
+      width: 1200,
+      height: 720,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 1.5,
+      center: false
+    });
+  </script>
+</body>
+</html>
