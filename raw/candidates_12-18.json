@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-18T08:30:15.444451+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
+      "published_at": "2026-12-18T05:13:23+08:00",
+      "summary": "Stellantis said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\"",
+      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
+      "published_at": "2026-12-18T08:07:39+08:00",
+      "summary": "Major indices were up big with the Nasdaq Composite gaining more than 4% on Thursday.",
+      "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Britain Prepares for a More Frugal Christmas This Year",
+      "published_at": "2026-12-18T08:01:00+08:00",
+      "summary": "British households are planning to spend less over Christmas than a year ago, with confidence appearing to be dented by the effects of conflict in the Middle East.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/britain-prepares-for-a-more-frugal-christmas-this-year"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "A day of Republican defiance exposes the limits of Trump's power - Reuters",
+      "published_at": "2026-12-18T07:52:12+08:00",
+      "summary": "A day of Republican defiance exposes the limits of Trump's power Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVjhWM3NZYktldU5kN1QzQlh2X05YSmhEcGlhTldXdWYxWmN1cUw1X0dVRlN4MWE4YVNQd3BzNDdYblZQS2tfT2RPcV9nbHBFQkJjODExZWliQWJnVkRXYTdfY21TX21NUkNtY1p4QlJqRDhFY1JxOXdvLWRTSnluV0ZkeHJ6SC1RZjF1ejk3cmxTeHROZ2VVZkkyeDJGck1yMmozYzdBVQ?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "published_at": "2026-12-18T03:58:18+08:00",
+      "summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
+      "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "published_at": "2026-12-18T08:00:10+08:00",
+      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Thailand’s Pledge of Painless Deficit Cuts Rests on Rosy Outlook",
+      "published_at": "2026-12-18T08:00:00+08:00",
+      "summary": "Thailand aims to cut its budget shortfall in half over the next few years without a painful tax hike. Economists are skeptical it can deliver.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/thailand-s-pledge-of-painless-deficit-cuts-rests-on-rosy-outlook"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Nike misses sales estimates as record China slump clouds Hill's turnaround - Reuters",
+      "published_at": "2026-12-18T07:44:40+08:00",
+      "summary": "Nike misses sales estimates as record China slump clouds Hill's turnaround Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWJ2cms3SUc0REhHNlZsX0Q1OEswTGtXOURJa3M0dUI3YUFpYXcxMjhuUHUxSjRRVXBIdHpvTVpSbUw1dkFFWlB4c1plYzJhY0UwWkJkQ196bFN2RVl3ZjFIYVF4NXpEWTVkMkRaWV9rd0I0ZEtub3AyV1c0bjgxeVdONjR5U3VSX0pTLVhhSjRKSW5yR3VETThLRklYM3lNZ1R0Zlgzd3BjOTNWTFhHSHV5NXY2UzVmUjAwMU5jSnhKZENoZFUtRG1VVkk?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
+      "published_at": "2026-12-18T03:03:51+08:00",
+      "summary": "\"Avengers: Doomsday,\" from Disney and Marvel, and \"Dune: Part Three\" from Warner Bros. both debut in theaters on Friday.",
+      "url": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
+      "published_at": "2026-12-18T07:53:32+08:00",
+      "summary": "The Dow Industrials rose more than 1,000 points and the Nasdaq Composite leapt 4% as a tech-driven rally lifted the major averages on Thursday.",
+      "url": "https://www.cnbc.com/2026/12/17/fridays-big-stock-stories-whats-likely-to-move-the-market.html"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "富邦證券輔導森森燒肉12月18日登錄興櫃 營收獲利同步成長",
+      "published_at": "2026-12-18T06:43:11+08:00",
+      "summary": "富邦證券輔導的森森燒肉（7982）12月18日登錄興櫃交易，主協辦券商以每股50元認購。森森燒肉以提供優質餐飲體驗為核心，結合標準化作業與多品牌差異化經營策略，持續深耕餐飲市場。近年來，森森燒肉積極拓展營運版圖，旗下品牌據點已涵蓋新北、桃園、新竹、臺中、臺南及高雄等主要都會區，逐步建立具規模化發展潛力的連鎖餐飲體系。",
+      "url": "https://money.udn.com/money/story/11074/9947552"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "費半飆8%、台積電ADR漲7% 台股吹響續攻號角",
+      "published_at": "2026-12-18T08:06:34+08:00",
+      "summary": "AI概念股賣壓告一段落，美股科技股強勢反彈，輝達股價飆漲近12%，費半指數勁揚逾8%，台積電ADR大漲逾7%，為台股多頭...",
+      "url": "https://money.udn.com/money/story/5612/9947601"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Commerce Secretary Howard Lutnick grilled over NVIDIA chip smuggling - NBC News",
+      "published_at": "2026-12-18T08:16:08+08:00",
+      "summary": "Commerce Secretary Howard Lutnick grilled over NVIDIA chip smuggling NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGxEd241Y1FqdXp4NXVZMGpsbWZtQ3EySVRHRkt2VDNTTEt6ZmdOR2tid0cyakhmNTRUSEFMOE9iTkRCVjRfbE5ScjBldG5iZXVYRm9GQ0RsX3ZNX1FqQkNhbzdRcGJqdi1VVW9KNXdsTXBSWk5YNlhFdUt0cHUxckVmS1ZnamFlN1VMRHRqdjRlWDA0YmFCdDNBdzBXeUtDV2VqR0tudkN6Q19YWkhGQi1hVmJtMlNkYURVazVFdnJ6UQ?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "撼訊私募 威剛全吃 取得4.92%股權",
+      "published_at": "2026-12-17T23:31:09+08:00",
+      "summary": "顯卡廠撼訊（6150）昨（17）日公告發行私募2,500張，由記憶體模組大廠威剛全數認購，每股價格68.63元，較昨日收盤價91元折價約24.58%，募集逾1.71億元，威剛藉此取得撼訊4.92%股權。",
+      "url": "https://money.udn.com/money/story/11074/9947014"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "台灣客赴韓破200萬人次 Klook 統計台灣女性新玩法與景點爆紅招數",
+      "published_at": "2026-12-18T07:36:49+08:00",
+      "summary": "台灣觀光客赴韓熱度在2026年創下歷史新高。根據韓國觀光公社台北支社公布最新統計，2026年10月台灣訪韓人次已正式突破200萬大關，穩居韓國第三大國際客源國。交通部觀光署統計今年台灣人赴韓旅遊逆勢狂飆，前3季達182.5萬人次、年增33.8%，成長幅度是整體出境市場的2.2倍。",
+      "url": "https://money.udn.com/money/story/5612/9947579"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips - The Guardian",
+      "published_at": "2026-12-18T08:05:39+08:00",
+      "summary": "Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQWFjb3ZWTjFMbm9CeVoxSmVTUnFPTFRqUnN1aFJ0WXhBS1hJU0RRTmFnY0xoTEtpNTdnUDBYWjBvelRIaDRveGwwVmVOdmg1TzdLd19JSmxud2o2WV9TdE9HeXpCdUczTmo5dmFrMi1USmpGaWFEY1hJTWM5eVJCMFl0dV8zWExWcVpKOA?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "科明29日上櫃 每股50元",
+      "published_at": "2026-12-17T23:24:43+08:00",
+      "summary": "眼科白內障設備大廠科明（7881）將於12月29日轉上櫃掛牌，上櫃前競價拍賣結果昨（17）日出爐，得標加權平均價格45.15元，公開申購今截止，每股承銷價50元。科明看好白內障手術旺季商機，預期12月營收將維持高檔。",
+      "url": "https://money.udn.com/money/story/11074/9946986"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "德州 AI 用電卡關 影響180GW算力 衝擊緯創、鴻海、廣達等出貨",
+      "published_at": "2026-12-18T02:57:23+08:00",
+      "summary": "德州電力可靠度委員會（ERCOT）周三提交給州監管機關的簡報顯示，原訂明年4月「完成資料中心接電申請」的規劃確定泡湯，變成明年4月「才開始審」，高達180GW的AI算力恐受影響，最快要延到2028年才有望陸續啟動新建設，牽動緯創、鴻海、廣達、英業達等供應鏈後續出貨。",
+      "url": "https://money.udn.com/money/story/5612/9947278"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Howard Lutnick deflected blame for Nvidia’s chip scandal. Here is who he said was responsible - The Hill",
+      "published_at": "2026-12-18T07:57:00+08:00",
+      "summary": "Howard Lutnick deflected blame for Nvidia’s chip scandal. Here is who he said was responsible The Hill",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVk9GUXFLallXbFVnZmJ6cng5ZjI0SHFYZWJMQk5lX2lCcGpqN3p6cWlocFg3UjQ1aWdfcDFxSk1yTlZ0QTdsaldoSHZFaXVnUU92ZE92S1BSSVlzNnFjTmFoNzRxWGRTSExhV1pBY01nTlUtYVB2d2ptaEZFS2hPalA3TkV1aXU1Q1NWREFSbXFtRktvU29adlo1d9IBoAFBVV95cUxPX0NtTmVORDhCa3dNTGstV1VxdzA1eEFleVBLV21wTXd3QjRmbnhiZFRXSDlqWkJOMW5mNzhvZHllVGhaUFJGQ296Qm84R2NTcksyVmdrcFhEVnJlc3k0WnhJMjBuY1lmcXZmbmtIX3dBSDcyR0JiZjdqc1g5OVZOa1F0MzU4c1VIQk5VWFFLVnZsRy1icTgzYjNZR1VyakJV?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "櫃買公布最新規定 注意暨處置制度修正上路",
+      "published_at": "2026-12-17T23:24:37+08:00",
+      "summary": "為適時提醒投資人注意交易風險，櫃買中心繼8月10日縮短處置期間及撮合作業時間後，持續檢討精進相關監理措施，並參與「注意暨處置制度專家小組會議」，作為檢討相關制度參考。",
+      "url": "https://money.udn.com/money/story/11074/9946988"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "緯創董座林憲銘看新雲端業 市場發展太快衝擊資金鏈",
+      "published_at": "2026-12-18T02:55:25+08:00",
+      "summary": "新雲端業者（NeoCloud）近期開始出現資金斷鏈風險，緯創董事長林憲銘昨（17）日認為，AI資金面臨的主要問題不是斷鏈，而是整體AI市場發展節奏太快，有些業者可能因此受衝擊，未來一至兩年新雲端業者將進入整頓期，部分廠商甚至可能消失，但這有利整體AI算力市場發展邁向更健康的階段。",
+      "url": "https://money.udn.com/money/story/5612/9947285"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Lutnick Says Nvidia Risks Penalties, Huang Affair Merits Probe - Bloomberg.com",
+      "published_at": "2026-12-18T07:54:56+08:00",
+      "summary": "Lutnick Says Nvidia Risks Penalties, Huang Affair Merits Probe Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNUxBUW05M2hmbHlrSldDdUxYZHg5OXg4N1RoUVdPci1MQjRmWGZIaTV5V1dDMmNTdmRCSnpVYmstWnZLQW8yWkJfbWhGTFZoSDZGWl94V3VjZ0IxdGdlVjBZN3ozLUJUS0FYNW14cDdYbEVwTGNkWFhHRU91dThsNklxdnF5bzJGSnpoOElSeVhjSEJZZ3BXYmlzWHViSVJFWkpEODVRUGVWSHNfRko1Uzdn?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "僅 1 公釐見方、焦距 0.1 公釐，早稻田大學以「超穎透鏡」完成 AR 隱形眼鏡光學原理驗證",
+      "published_at": "2026-12-18T08:30:04+08:00",
+      "summary": "早稻田大學研究團隊為 AR 隱形眼鏡邁出關鍵一步。該團隊提出結合「無限遠成像」原理與「超穎透鏡」（metale […]",
+      "url": "https://technews.tw/2026/12/18/ar-contact-lenses/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
+      "published_at": "2026-12-18T07:38:41+08:00",
+      "summary": "CNBC’s Jim Cramer said Uber and Lyft face a bumpy road ahead as growing competition from robotaxis threatens their future earnings power.",
+      "url": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "published_at": "2026-12-18T06:16:36+08:00",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "貝森特：輝達 H200 是美國銷中最先進晶片，未來門檻將提高",
+      "published_at": "2026-12-18T08:25:22+08:00",
+      "summary": "美國財政部長貝森特表示，美國不會向中國出售比輝達（NVIDIA）H200 更先進的人工智慧（AI）晶片，但隨著 […]",
+      "url": "https://technews.tw/2026/12/18/nvidias-h200-is-most-advanced-chip-us-will-sell-to-china-but-limit-will-rise/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+      "published_at": "2026-12-18T07:33:36+08:00",
+      "summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
+      "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "published_at": "2026-12-18T04:58:38+08:00",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "央行升息半碼、大幅鬆綁房市管制，關鍵問答一次看",
+      "published_at": "2026-12-18T08:20:07+08:00",
+      "summary": "中央銀行 17 日舉行第 4 季理監事會，決議升息半碼，符合市場預期，同時大幅鬆綁房市管制。央行升息半碼考量為 […]",
+      "url": "https://finance.technews.tw/2026/12/18/central-bank-rate-hike-housing-controls-easing-qa/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Jim Cramer says now is the time to scoop up shares of Amazon. Here's why",
+      "published_at": "2026-12-18T07:27:26+08:00",
+      "summary": "CNBC’s Jim Cramer said Amazon’s stock is poised for a breakout.",
+      "url": "https://www.cnbc.com/2026/12/17/jim-cramer-says-now-is-the-time-to-scoop-up-shares-of-amazon.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "published_at": "2026-12-18T04:52:29+08:00",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "紅矮星 GJ 725A 系統偵測到罕見低頻電波訊號，來源或為未知巨行星",
+      "published_at": "2026-12-18T08:16:16+08:00",
+      "summary": "距地球僅 11.5 光年的紅矮星 GJ 725A 周圍，天文學家偵測到一束極低頻無線電訊號，創下太陽系外恆星系 […]",
+      "url": "https://technews.tw/2026/12/18/coherent-radio-emission-lofar-gj-725a/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "published_at": "2026-12-18T07:21:06+08:00",
+      "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "published_at": "2026-12-18T03:55:41+08:00",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "WTI rises above $80.00 as Iran steps up attacks on shipping, crude oil inventories drop - FXStreet",
+      "published_at": "2026-12-18T08:18:53+08:00",
+      "summary": "WTI rises above $80.00 as Iran steps up attacks on shipping, crude oil inventories drop FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObjU3dWVuOTNiT1NIN09tNWdhV3BkUFF0UmJlcURoNmF4WU14aHBaMHlWanJpbmZjcG9aSlV4SndNQ0VTVGkydzEtZ0tzaV9lSFJaeXotU2NMcVAtb2RHdjhOdWgtM3BIVWhZZWZEN0UydmQ0MURwWUZ4VzdRdDB6dkQtN2hPYldtTlItVEZNMXlvQVh4VHY3RVJUbHk3akFxemFlY3N4UEZIMVVmM2NQaFR5NDV1WDlYdHFzR1NiWGoteTBJc3c?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "SMBC Nikko Set to Regain Top Yen Bond Ranking After Six Years",
+      "published_at": "2026-12-18T08:09:03+08:00",
+      "summary": "Sumitomo Mitsui Financial Group Inc.’s brokerage arm is set to top yen bond rankings for the first time since 2020, tapping demand from retail investors and overseas borrowers. Mizuho Securities Co., the leader for the past three years, is poised to slip to fourth.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/smbc-nikko-set-to-regain-top-yen-bond-ranking-after-six-years"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns - Bloomberg.com",
+      "published_at": "2026-12-18T08:00:00+08:00",
+      "summary": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYVFucEhDZm9MUGxLcGkta3lncmZSSXRBdlRVNjlXMUNoeG1NYmdMZWJzUFJPQTY0NXl1Z2ZZZDdzSjh3dFM3QmVxTklhaGpNNC0zVlhFLTZSczRWMUZ5bnBGbGdqR3NvckxCSTFQV2doZnhPWGxadFRkbVRfSmVOQS1rYjJwVGVRVkJpMWtCZDNhLU5kblNWWlBwOWVhSnAwcF9Rc296QzRQLXQwak1V?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Philippine Short-End Bonds Set for Catch-Up Rally as Oil Falls",
+      "published_at": "2026-12-18T08:00:59+08:00",
+      "summary": "Shorter-dated Philippine government bonds are primed to catch up with a rally in longer maturities in 2027 as cooling inflation sets the stage for interest-rate cuts, analysts say.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/philippine-short-end-bonds-set-for-catch-up-rally-as-oil-falls"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Wheat, corn rise; soy climbs as dollar eases and crude oil surges - TradingView",
+      "published_at": "2026-12-18T07:50:15+08:00",
+      "summary": "Wheat, corn rise; soy climbs as dollar eases and crude oil surges TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTnhyU1FUMzB3RWhCRUtFV0E1M1NERHQzdnFBXzVMWC1Oalg1Uzd1eVNtM01sWGljLTlKbnc2ZTZVS05PMTNnaDJSaThKclZJVXk4UU4yT2xOY0R5bDc5UEpiQVo4X2Rjem1UQy1tNS10bUVFY25Ud0pNTjJtNDhKN3phNk5nMC1CZGtmUnctYUZieDJZaEFYaURYdm5ZWHE0NmJoaUdrYlhVR29qR09OdFZibDg2Qk9jUE9jNmwxRUdDeVR1VFpOSGp0MWtJUQ?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Crude Oil Prices Rise in Middle East, 17 Dec 2026 - CMB News",
+      "published_at": "2026-12-18T07:23:03+08:00",
+      "summary": "Crude Oil Prices Rise in Middle East, 17 Dec 2026 CMB News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMFdTdzJXbXlpTkJ0Y2hpM19IbF9Cd3Z0cWEteWJMUHVRTmFWSHpINmpiQW1ITENnbG9LdnBaSjJJcWxtOVdTLVNNSDF4RXdyNHF1ZnlrR1hON3ZucVA1VVBZWWVuSmtqTWtmVUExR3c0VUZYSGhCRlE0N3dXaC1qUWI0dVZqdWFObFFMTnQ0SmVDZUp3VXc?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
+      "published_at": "2026-12-18T07:47:15+08:00",
+      "summary": "Condominium prices in central Tokyo’s most expensive neighborhoods are dropping, breaking a boom that started in 2024, as the likelihood of more interest rate hikes by the Bank of Japan weighs on the real estate market.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/prime-tokyo-condo-prices-fall-as-boj-rate-hike-outlook-weighs"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold rebounds to near $3,700 on weaker US Dollar, hawkish Fed expectations cap gains - FXStreet",
+      "published_at": "2026-12-18T07:20:04+08:00",
+      "summary": "Gold rebounds to near $3,700 on weaker US Dollar, hawkish Fed expectations cap gains FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLTVDR0lLN2VYZ29qbUlUMUVUek1SNHJxZWNRTDY5X0FSNG56TmtEQkZMeGZyNmtldDJORHQtWWNpOTlfNWJrSFg3OEw3ZlJfZy1yVEhxUm9mWmlqZnJYazA1ZFFEVHJtRnd3UHZHZ3Y2VTh6ZWpNcXNJeFBKVXRPV0o1MTk0bHh4TW9DTU54anRFaHA3dWpERzZodDllcnRxd3VxMzRDd3U4UTlrM0N6TDNkdW9PckdLRllIVG5QSk9NX3c?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
+      "published_at": "2026-12-18T07:33:05+08:00",
+      "summary": "Japan’s consumer inflation accelerated to the fastest pace in a year due to a jump in electricity costs, further backing the case for the Bank of Japan to raise its benchmark interest rate later in the day.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-inflation-picks-up-on-electricity-costs-ahead-of-boj"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "AMERICAN ENERGY SNAPSHOT: ChapStick Crude, Ohio’s Oil Boom and Alaska’s Comeback - EnergyNow.com",
+      "published_at": "2026-12-18T07:00:02+08:00",
+      "summary": "AMERICAN ENERGY SNAPSHOT: ChapStick Crude, Ohio’s Oil Boom and Alaska’s Comeback EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWFRkUDVCR3RZX1RpU1ppdUdhY2E2dFFfTU1qWTJRYmFiV3lkemJpelNmTzhPVXBLQi12bHUxUG9QQldvN1duS3JPdC1GRUlQVjEzWGg3bVhDU2NJRGNtNU9Ma2pSYkU1YUNkZ1pwZDVHbFNtTXBRSUhVZ2FYWDRWNFZoZmZMZmhfSTZ3RzNrZ1Zmb1dzaloyclN5NEsybVUzeFJCUzJPeU9EREU?oc=5"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
+      "published_at": "2026-12-18T08:19:57+08:00",
+      "summary": "Epstein files bill automatically becomes law despite president’s veto after Senate and House pass measure by significantly higher margins than the two-thirds required Full report: US House and Senate override Trump’s veto of Epstein bill to make it law without his approval Sign up for the Breakin...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Louisiana immigrant detention center failed to provide prenatal care, federal watchdog finds",
+      "published_at": "2026-12-18T07:48:50+08:00",
+      "summary": "After surprise inspection, inspector general found pregnant detainees were not taken to OB-GYN for over two months A southern Louisiana detention facility failed to provide urgent and essential prenatal care to pregnant detainees, a new report by federal inspectors found, following an unannounced...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/louisiana-immigration-jail-ice-pregnant-detainees"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "LaGuardia traffic controllers not fired for leaving early on night of deadly crash, union says",
+      "published_at": "2026-12-18T07:38:32+08:00",
+      "summary": "Inspector general’s office said on Tuesday that the two air traffic controllers had been fired Two ⁠air traffic controllers who were on duty but not present during a deadly ground collision at ⁠New York’s LaGuardia ⁠airport ​in March were not fired, a union representing them said on Thursday. The...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/laguardia-crash-air-traffic-controllers"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Trump once again becomes his own worst enemy with inexplicable Epstein veto",
+      "published_at": "2026-12-18T07:11:40+08:00",
+      "summary": "Instead of quietly letting it pass, US president set himself up for historic override by both House and Senate US politics – live Some of Donald Trump’s decisions are on brand. Others defy conventional wisdom and turn out to be ahead of the game. Even his most baffling moves can usually be explai...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Higher benefits for people who have paid into system under Burnham’s plan",
+      "published_at": "2026-12-18T06:52:16+08:00",
+      "summary": "Prime minister says those who lose jobs will get more than people who have never been in work in welfare shake-up People who lose their jobs will get higher benefits compared with those who have never been in work, Andy Burnham has said as he used his 10-year plan to outline a radically different...",
+      "url": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+      "published_at": "2026-12-18T06:51:33+08:00",
+      "summary": "Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison Get our breaking news email , free app or daily news podcast Daniel Duggan faces up to 65 years in prison and will appear before a US court as soon as Friday, the United States Department of Ju...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "published_at": "2026-12-18T05:58:47+08:00",
+      "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a...",
+      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "‘We’ve lost honor’: acting FDA head grilled by staff on vaccines and peptides",
+      "published_at": "2026-12-18T05:11:18+08:00",
+      "summary": "Sara Brenner says measles is spreading ‘around the world, not just the US’ in response to question on US outbreak and vaccines Sara Brenner, the new acting commissioner of the US Food and Drug Administration (FDA), faced difficult questions from staff on Thursday about her history on vaccines and...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/sara-brenner-fda-vaccines-measles-staff-meeting"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – as it happened",
+      "published_at": "2026-12-18T04:13:32+08:00",
+      "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She has been a care worker for a decade, she...",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
+      "published_at": "2026-12-18T04:11:32+08:00",
+      "summary": "PM’s sweeping vision for UK also includes national care service, reduced-price public transport and more council housing Andy Burnham has promised to “build a more hopeful” Britain as he set out his sweeping plan for the country, which drew immediate concern from Buckingham Palace over his commit...",
+      "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
+    }
+  ]
+}
