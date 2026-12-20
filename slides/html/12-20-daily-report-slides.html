@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-20 全球金融市場日報 — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css">
+  <link rel="stylesheet" href="../../assets/slides.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ 第 1 頁｜封面與今日定調 ═══ -->
+      <section class="title-slide bg-overlay"
+               data-background-image="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80"
+               data-background-color="#0b1120"
+               data-background-opacity="0.35">
+        <h1>2026-12-20 全球金融市場日報</h1>
+        <p class="subtitle">12/23 核心 PCE 前哨戰與「台灣十企入黑名單＋AI 籌資降溫」多空總體檢：彭博預告 Fed 擬看穿 11 月核心 PCE 月增微降至 +0.2%（年增仍達 3.3%–3.4%）、堅守 4.00%–4.25% 與 2027 年 4.6% 路徑 × 富邦陳奕光對決鷹調押注汽油 $3.48／時薪 3.0%／10Y 4.91% 促明年由緊轉鬆、喊台股上看 55,000（五大 CSP 明年 Capex 破 $1 兆、美科技 EPS +45%），惟示警「鬼故事超跌」與 IG 信用利差 × BIS 28 頁黑名單揭台灣 10 企 2 人入列（優必達牽動輝達 1 億投資／Take-Two／正崴友崴／數產署、德晉 3466 前員工涉案擬申請除名、Alprotek 與瑞仕通加註 FDPR 註腳 4、智邦 2345 急切華運物流撞名）× 台廠 2026 海外 ECB／GDR 籌資飆破 $276 億（6x YoY，聯發科 $39 億含輝達 $35 億、廣達 $22 億 GDR）面臨台股回檔 ＞20% 與限空令之 2027 審核趨嚴 × Anthropic 12/21 入 Nasdaq-100 前夕封殺下代 Opus 外部預訓練研究（防算力乘數外流＋自白暗中降級），遭 Tim Sweeney／David Sacks 與社群 291:8 砲轟 × 伊朗 IRGC 稱單日引爆荷姆茲 4 艘油輪（含 2 艘觸雷）威脅無視護航 × 以色列特拉維夫反艾森科特新政府暴動釀 29 警傷 20 被捕動搖中東降溫內閣盲盒</p>
+        <p class="meta" style="margin-top:1.2em">依據筆記：notes/12-20-daily-report.md ｜ 嚴格 100% 萃取自 wiki/ 今日 7 篇新條目</p>
+        <aside class="notes">2026 年 12 月 20 日週日早報，今天我們為下週一開盤與週三美國核心 PCE 決戰提前完成多空全景掃描：美國總經方面，聯準會釋出將看穿單月通膨小幅放緩、堅守高利率的訊號，但富邦投顧陳奕光卻以四大數據押注 2027 年政策由緊轉鬆並喊出台股 5 萬 5 千點；同時台股供應鏈面臨兩記重拳——美國 BIS 實體清單驚見 10 家台廠與 2 名個人入列（包含優必達、德晉與智邦撞名風波），且今年飆破 276 億美元的海外籌資熱潮在明年恐面臨高點修正與限空令帶來的審核趨嚴；加上 Anthropic 入主那斯達克 100 前夕爆出社群反彈、伊朗稱荷姆茲 4 艘油輪爆炸以及以色列特拉維夫暴動，讓明日開盤充滿結構性博弈。</aside>
+      </section>
+
+      <!-- ═══ 第 2 頁｜宏觀定價（1/2）：12/23 核心 PCE 前哨戰 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（1/2）｜12/23 核心 PCE 前哨：Fed 擬「看穿」單月降至 +0.2%，堅守 4.6% 路徑</h2>
+        <ul>
+          <li>
+            <strong>12/23 美國 11 月 PCE 共識預期：核心月增放緩至 +0.2%，惟年增仍高達 3.3%–3.4%</strong>：BEA 將於下週三公布 11 月 PCE；彭博調查預期核心 PCE 月增自連續 +0.3% 微降至 <strong>+0.2%</strong>，但年增仍停留 <strong>3.3%–3.4%</strong>（整體 PCE 約 <strong>3.7%</strong>），遠高於 Fed <strong>2.0%</strong> 目標。
+            <span class="supplement">🔗 來源：<a href="https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge" target="_blank" rel="noopener">[Bloomberg]</a> <a href="../../wiki/us-fed-core-pce-moderation-higher-rates-2026-12-20.html">[Wiki]</a> <a href="../../wiki/us-fed-1209-hike-2027-dot-plot-46pct-shutdown-2026-12-10.html">[12/9 升息與 4.6% 點陣圖 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>華許與威廉斯釋鷹派基調：看穿單月降溫、堅守 4.00%–4.25% 與 2027 年 4.6%</strong>：官員點名服務業黏性、荷姆茲能源傳導與 AI 基建需求三大支撐，不因單月數據放緩而動搖緊縮路徑。
+            <span class="supplement">🔗 來源：<a href="https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge" target="_blank" rel="noopener">[Bloomberg]</a> <a href="../../wiki/us-fed-core-pce-moderation-higher-rates-2026-12-20.html">[Wiki]</a> <a href="../../wiki/gold-3657-dxy-21month-high-106-brent-oil-weekly-6pct-2026-12-19.html">[DXY 106 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 1: 12/23 核心 PCE 前哨與政策預期座標 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="12月23日美國核心PCE共識預期與聯準會鷹派看穿立場對照">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/23 美國 11 月 PCE 前哨座標：單月預期降溫難改聯準會「更高、更久」定價</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="42" y="70" fill="#38bdf8" font-size="15" font-weight="700">11 月 PCE 共識預期（12/23）</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">核心月增 +0.2%（前 +0.3%）</text>
+          <text x="42" y="124" fill="#fca5a5" font-size="14">核心年增仍達 3.3%–3.4%</text>
+          <text x="42" y="148" fill="#fde047" font-size="13.5">整體 PCE 年增約 3.7%（vs 2% 目標）</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fca5a5" font-size="15" font-weight="700">Fed 政策錨定（12/9 升息後）</text>
+          <text x="330" y="98" fill="#f87171" font-size="15.5" font-weight="700">基準 4.00%–4.25%｜2027 4.6%</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">華許／威廉斯：看穿單月降溫</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">服務黏性＋能源＋AI 投資撐需求</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">跨資產定價傳導</text>
+          <text x="618" y="98" fill="#fde047" font-size="15.5" font-weight="700">DXY 強勢守穩 106 高檔</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">黃金承壓測試 $3,657／$3,590</text>
+          <text x="618" y="148" fill="#fca5a5" font-size="13.5">高槓桿 Neocloud 融資承壓</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜強勢美元 DXY 破 106 續航力取決於 12/23 PCE 年增是否低於 3.3%］</strong>昨日美元指數突破 106（21 個月新高）壓低現貨黃金至 $3,657；若下週三核心 PCE 年增仍死守 3.4% 以上且無顯著冷卻，1 月再度升息定價恐升溫並壓抑台股年底外資回補動能。
+        </div>
+        <aside class="notes">先看下週最重要的美國總經事件——下週三 12 月 23 日 BEA 將公布 11 月 PCE 物價指數。雖然經濟學家共識預期核心 PCE 月增率會從連續幾個月的 0.3% 微幅放緩到 0.2%，但年增率仍然高達 3.3% 到 3.4%、整體 PCE 也還在 3.7% 左右，距離 2% 目標相當遙遠。因此彭博指出包括聯準會主席華許和紐約聯儲總裁威廉斯，都已經釋出會看穿這波單月降溫、繼續維持 4.00% 到 4.25% 緊縮與明年 4.6% 點陣圖的明確訊號。</aside>
+      </section>
+
+      <!-- ═══ 第 3 頁｜宏觀定價（2/2）：富邦陳奕光多空對決 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（2/2）｜富邦陳奕光對決鷹調：四大指標押注 2027「由緊轉鬆」vs 示警 IG 利差</h2>
+        <ul>
+          <li>
+            <strong>富邦投顧董事長陳奕光列四大指標，研判 2027 年美國政策有機會「由緊轉鬆」</strong>：(1) 美國汽油由 10 月 $4.50 降至 <strong>$3.48／加侖</strong>；(2) 11 月非農時薪年增降至 <strong>3.0%</strong>（2022 年來新低）；(3) 升息後 10 年債殖利率反降至 <strong>4.91%</strong>；(4) Fed 長期目標與 PCE 利差擴至 <strong>1.4%</strong>（遠高於 15 年均值 <strong>1.09%</strong>），具下修空間。
+            <span class="supplement">🔗 來源：<a href="https://finance.technews.tw/2026/12/20/taiwan-stocks-ghost-stories-oversold-fubon-55000-stock-selection/" target="_blank" rel="noopener">[TechNews／今周刊]</a> <a href="../../wiki/tw-fubon-2027-taiex-55000-ai-capex-credit-risk-2026-12-20.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>風險警訊：Neocloud 加速淘汰整併、IG 信用利差警戒與「鬼故事超跌」</strong>：4.00%–4.25% 高利率將逼退缺乏現金流的 Neoclouds；歷史上當<strong>投資等級債（IG）信用利差加速擴大</strong>時標普 500 往往同步修正，遇市場「鬼故事」多時慎防過度槓桿。
+            <span class="supplement">🔗 來源：<a href="https://finance.technews.tw/2026/12/20/taiwan-stocks-ghost-stories-oversold-fubon-55000-stock-selection/" target="_blank" rel="noopener">[TechNews／今周刊]</a> <a href="../../wiki/tw-fubon-2027-taiex-55000-ai-capex-credit-risk-2026-12-20.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{汽油 \$3.48＋時薪 3.0\%＋10Y 4.91\%＋利差 1.4\%} \longrightarrow \text{2027 降息空間浮現} \longleftrightarrow \text{IG 信用利差擴大風險} \longrightarrow \text{控管槓桿、聚焦一線低負債資產}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜彭博 Fed 看穿降溫（鷹派）vs 富邦實質利差 1.4%（轉鬆）］</strong>華爾街緊盯服務業黏性與 3.3%–3.4% 核心 PCE 維持鷹調，而富邦投顧則著眼 10 年債殖利率不升反降至 4.91% 與汽油回落押注政策轉向；兩者關鍵驗金石在於 12/23 PCE 與荷姆茲油價會否反撲。
+        </div>
+        <aside class="notes">就在聯準會高唱鷹調之際，富邦投顧董事長陳奕光今天提出了一套截然不同的總經劇本：他指出美國汽油價格已經從 10 月高點 4.5 美元跌到 3.48 美元，11 月時薪年增率降到 3% 的 2022 年來新低，而且 12 月升息後十年債殖利率反而降到 4.91%，聯準會長期目標和 PCE 的利差也拉大到 1.4% 高於長期均值，明年還是有機會由緊轉鬆。不過他也特別提醒，高利率下 Neocloud 業者會加速淘汰，只要看到投資等級債信用利差加速擴大，就是美股修正與鬼故事超跌的警訊。</aside>
+      </section>
+
+      <!-- ═══ 第 4 頁｜大宗避險與地緣：荷姆茲 4 艘油輪爆炸 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>二、大宗避險與地緣｜伊朗稱單日引爆荷姆茲 4 艘油輪（含 2 艘觸雷）威脅無視護航</h2>
+        <ul>
+          <li>
+            <strong>IRGC 單日戰報：荷姆茲海峽 4 艘油輪爆炸起火（其中 2 艘觸及水雷）</strong>：伊朗革命衛隊海軍與 IRNA 稱，於海峽東西水域執法封鎖期間鎖定關閉 AIS、航經禁航水道及未授權 STS 原油轉駁船隻，造成 4 艘油輪爆炸起火。
+            <span class="supplement">🔗 來源：<a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLWZmVUliR1k1MlFFcHZoeUJiVk9KM0YtUElDVjhUa044R0I1NDhFU2VqelVvYWdxNmlvWHdGaXJ2bEFDN0tiTHpUT1cxcTBZUVdjYmVQQVlQUG5qS0xiM0JuTTJnUUhFNEQyb2Q0WEZ1S2NSQUdJcGJFeHVIbDl3MGJFVUFEbmZS0gGcAUFVX3lxTE9pZ0pfYjRlQVg0OGRISHRYY0tPRVc2LTdFblZiakhTODVjSThVa2N0VF9zWFJ5WXFRNXRQNVVNVkxDWUNua0xtSG40amhKUnIwaFVWUkpVV2tsWWFOc3o2aTd4bkhZcjNia3V3NlFWVkV0TkJNVVp4by1wXzM5bnRrdE1IT0dzbXh1MlNTeGVsYUFpanZSU0dyYS1LYg?oc=5" target="_blank" rel="noopener">[Chosunbiz/Google News]</a> <a href="../../wiki/oil-hormuz-4-tankers-exploded-iran-crackdown-2026-12-20.html">[Wiki]</a> <a href="../../wiki/gold-3657-dxy-21month-high-106-brent-oil-weekly-6pct-2026-12-19.html">[Brent +6.2% Wiki]</a></span>
+          </li>
+          <li>
+            <strong>強硬宣戰護航機制 vs 獨立核實落差</strong>：IRGC 揚言「任何國旗都不是護身符，任何軍事護航皆不構成通行許可」；雖獨立海事分析師指船名與保險確認細節仍稀缺（存資訊戰迷霧），但水雷威脅已在低 SPR（2.671 億桶）下撐高能源溢價。
+            <span class="supplement">🔗 來源：<a href="../../wiki/oil-hormuz-4-tankers-exploded-iran-crackdown-2026-12-20.html">[Wiki]</a> <a href="../../wiki/oil-wti-above-80-iran-hormuz-eia-drawdown-2026-12-18.html">[WTI 破 $80 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 2: 荷姆茲水雷衝突與能源／通膨傳導鏈 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="伊朗稱荷姆茲海峽4艘油輪爆炸含2艘觸雷對油價與美國汽油抗通膨之衝擊">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">荷姆茲衝突升級拆解：4 艘油輪爆炸（2 艘觸水雷）如何威脅「汽油 $3.48 降息劇本」</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">IRGC 單日戰報（12/20）</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">4 艘油輪爆炸（2 艘觸雷）</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">鎖定關 AIS／未授權 STS 轉駁</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">宣告「軍事護航不構成通行許可」</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">資訊迷霧 vs 實體風險</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">船名／保險細節仍待獨立核實</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">Brent 前日週漲 6.2% 守 $89–$90</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">美國 SPR 僅剩 2.671 億桶低檔</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">對總經與航運外溢</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">戰時航運保費溢價再上調</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">若油價重登 $95+ 衝擊汽油價</text>
+          <text x="618" y="148" fill="#fca5a5" font-size="13.5">直接反駁「由緊轉鬆」降息假設</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜直接威脅「布蘭特守 $89–$90」與富邦「汽油 $3.48 抗通膨」紅利］</strong>昨日布蘭特原油剛因波斯灣襲船單週上漲 6.2%；今日伊朗更拋出「2 艘油輪觸及水雷」的重大升級說法，週一亞洲早盤須緊盯勞合社保費與期油開盤是否跳空突破 $91–$92 壓力。
+        </div>
+        <aside class="notes">大宗商品市場在週末出現了新的戰火升溫訊號：伊朗革命衛隊海軍宣布在荷姆茲海峽封鎖執法行動中，單日有 4 艘油輪爆炸起火，其中 2 艘甚至據報觸及水雷，並強硬警告任何軍事護航都不構成通行許可。雖然獨立海事分析師提醒目前具體船名與保險確認細節還很稀缺、存在戰報資訊戰迷霧，但水雷風險疊加美國低戰略儲備，足以讓布蘭特油價維持高檔溢價，直接考驗剛才富邦投顧押注汽油降價帶動降息的樂觀假設。</aside>
+      </section>
+
+      <!-- ═══ 第 5 頁｜全球科技主線（1/2）：Anthropic 封殺 Opus 預訓練研究 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（1/2）｜Anthropic 入那指前夕封殺下代 Opus「預訓練研究」，遭 291:8 砲轟</h2>
+        <ul>
+          <li>
+            <strong>12/21 入 Nasdaq-100 前夕封鎖外部研究：將輔助上限鎖定於 Claude Opus 5.5</strong>：共同創辦人 Sam McCandlish 宣布下代 Opus 將封鎖外部 LLM 預訓練研究（防對手與中國藉「<strong>算力乘數</strong>」以<strong>更少晶片</strong>達同等算力），並呼籲立法強制所有前沿商實施 <strong>60–90 天等待期</strong>。
+            <span class="supplement">🔗 來源：<a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/" target="_blank" rel="noopener">[TechCrunch]</a> <a href="../../wiki/anthropic-restricts-pretraining-research-compute-multipliers-2026-12-20.html">[Wiki]</a> <a href="../../wiki/anthropic-surges-12pct-2-trillion-market-cap-nasdaq100-2026-12-19.html">[Anthropic $2兆 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>自白「暗中降級」前科引爆 291：8 怒火，Tim Sweeney／David Sacks 痛批反競爭</strong>：McCandlish 承認先前曾上線未告知用戶便削弱回應的隱形護欄；社群 374 則討論高達 <strong>291 則反對（僅 8 則贊成）</strong>，白宮沙皇 Sacks 諷其將商業競爭包裝成安全危機換取壟斷，Epic CEO 指其對內毫不設限。
+            <span class="supplement">🔗 來源：<a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/" target="_blank" rel="noopener">[TechCrunch]</a> <a href="../../wiki/anthropic-restricts-pretraining-research-compute-multipliers-2026-12-20.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{封殺下代 Opus 外部預訓練＋自白暗中降級} \longrightarrow \text{開發者 291:8 抵制＋白宮 Sacks 反壟斷砲火} \longrightarrow \text{12/21 入 Nasdaq-100 後面臨高估值信任考驗}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜雙面效應：短期開發者信任受損，中長期揭示演算法效率 vs 硬體需求角力］</strong>雖然 QQQ 被動資金仍將於 12/21 開盤湧入破 $2 兆的 Anthropic，但公司自曝恐懼「算力乘數（省晶片）」與白宮正面衝突，恐使週一輝達／台積電先進製程鏈出現 ±1%–2% 消息面拉鋸。
+        </div>
+        <aside class="notes">科技主線最戲劇性的轉折發生在剛突破兩兆美元市值、明天一早就要納入那斯達克 100 指數的 Anthropic：共同創辦人 McCandlish 在週五突然宣布，下一代 Opus 模型會全面封鎖外部的 LLM 預訓練研究，理由是怕對手或中國找到用更少晶片達成同樣算力的「算力乘數」，甚至坦承過去曾暗中對用戶降級模型品質。結果在開發者社群引爆 291 比 8 的壓倒性砲轟，連白宮 AI 沙皇 David Sacks 與 Epic 執行長 Tim Sweeney 都公開痛批這是藉安全之名筑反競爭護城河。</aside>
+      </section>
+
+      <!-- ═══ 第 6 頁｜全球科技主線（2/2）：五大 CSP 破 $1 兆 Capex vs Neocloud 洗牌 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（2/2）｜五大 CSP 2027 Capex 破 $1 兆（美科技 EPS +45%）vs Neocloud 淘汰</h2>
+        <ul>
+          <li>
+            <strong>富邦拆解 2027 AI 基本面：五大 CSP 資本支出破 $1 兆，美科技股 EPS 估增 45%</strong>：2027 上半年 AI 訂單已大致底定，下半年則與 2028 備貨及資料中心建置排程連動（屬<strong>需求遞延而非消失</strong>），且 AI 投入資本報酬率（ROIC）優於 2000 年網路泡沫。
+            <span class="supplement">🔗 來源：<a href="https://finance.technews.tw/2026/12/20/taiwan-stocks-ghost-stories-oversold-fubon-55000-stock-selection/" target="_blank" rel="noopener">[TechNews／今周刊]</a> <a href="../../wiki/tw-fubon-2027-taiex-55000-ai-capex-credit-risk-2026-12-20.html">[Wiki]</a> <a href="../../wiki/us-ercot-texas-180gw-ai-power-delay-wistron-honhai-quanta-2026-12-18.html">[德州 180GW 遞延 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>高利率篩選效應：Neocloud 加速併購出清 vs 一線 CSP 長單通吃</strong>：在 4.00%–4.25% 資金成本下，體質弱的 Neocloud 面臨淘汰，資源進一步向北美五大雲端巨頭集中。
+            <span class="supplement">🔗 來源：<a href="../../wiki/tw-fubon-2027-taiex-55000-ai-capex-credit-risk-2026-12-20.html">[Wiki]</a> <a href="../../wiki/us-bis-blacklists-47-entities-megaspeed-indonesia-2026-12-19.html">[緯創 223 億擴產 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 3: 2027 AI 算力資本支出與雙軌分化 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="2027年美國五大CSP資本支出破1兆美元與Neocloud高利率洗牌對照">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">2027 AI 基建雙軌分化：一線 CSP 破兆擴張 vs 高槓桿 Neocloud 淘汰出清</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="42" y="70" fill="#6ee7b7" font-size="15" font-weight="700">北美五大 CSP 長單引擎</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">2027 Capex 突破 $1 兆</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">2027 H1 已確認｜H2 建置遞延</text>
+          <text x="42" y="148" fill="#38bdf8" font-size="13.5">非消失：連動 2028 備貨週期</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="330" y="70" fill="#38bdf8" font-size="15" font-weight="700">獲利與 ROIC 驗證</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">2027 美科技 EPS 估 +45%</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">ROIC 明顯優於 2000 網泡期</text>
+          <text x="330" y="148" fill="#6ee7b7" font-size="13.5">台上市櫃企業獲利維持成長</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fca5a5" font-size="15" font-weight="700">融資篩選與信用紅線</text>
+          <text x="618" y="98" fill="#f87171" font-size="15.5" font-weight="700">Neocloud 加速淘汰整併</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">緊盯 IG 信用利差擴大風險</text>
+          <text x="618" y="148" fill="#fca5a5" font-size="13.5">鬼故事頻傳易觸發市場超跌</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜完全印證緯創「NeoCloud 整頓 1–2 年、Tier-1 CSP 直達 2028」與德州電力遞延］</strong>富邦投顧拆解 2027 下半年建置遞延與 Neocloud 洗牌，與昨日緯創砸 223.45 億擴產說法及 12/18 德州 ERCOT 180GW 電網審查延至 2028 互相印證，確認 AI 硬體需求呈現「強者恆強」結構。
+        </div>
+        <aside class="notes">而在算力基本面的長線檢驗上，富邦投顧指出美國五大雲端巨頭 2027 年的資本支出合計將突破 1 兆美元，2027 年上半年 AI 訂單已經確認，下半年受到資料中心電力與建置進度影響屬於遞延而非消失，預估明年美國科技股 EPS 將大增 45%，投入資本報酬率也比 2000 年網路泡沫時期健康。只是在高利率環境下，新興的 Neocloud 業者會被加速淘汰整併，資源將更集中在北美 Tier-1 巨頭手上。</aside>
+      </section>
+
+      <!-- ═══ 第 7 頁｜台股與供應鏈（1/2）：BIS 47 黑名單驚見 10 家台廠 2 人 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台股與供應鏈（1/2）｜BIS 28 頁黑名單驚見 10 台廠 2 人（優必達／德晉／FDPR 註腳 4）</h2>
+        <ul>
+          <li>
+            <strong>47 個實體中台灣占 10 企 2 人（逾 1/4）：優必達、德晉列管，Alprotek 與瑞仕通加註 FDPR 註腳 4</strong>：含天虎、飛虎、華運、長頴、商富、德晉（3466）、速朋、優必達台灣（＋彭志龍、王凱平），EAR 採「預設拒絕」；Alprotek 與瑞仕通遭批查核誤導加註「註腳 4（FDPR）」。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9950775" target="_blank" rel="noopener">[經濟日報 總覽]</a> <a href="https://money.udn.com/money/story/5612/9950769" target="_blank" rel="noopener">[優必達]</a> <a href="https://money.udn.com/money/story/5612/9950771" target="_blank" rel="noopener">[公部門與友崴]</a> <a href="../../wiki/tw-10-firms-bis-entity-list-ubitus-dejin-accton-2026-12-20.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>優必達寒蟬效應、德晉申請除名 ＆ 智邦（2345）急切割華運物流撞名風波</strong>：優必達（輝達投約 1 億、客戶含任天堂／Take-Two／數產署／華碩／正崴友崴 128 台 H100）牽動合作鏈；德晉澄清前員工王凱平 7 月已免職；智邦澄清與華運別名 Accton 無關並全面暫停華運物流作業。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9950772" target="_blank" rel="noopener">[經濟日報 德晉/智邦]</a> <a href="../../wiki/tw-10-firms-bis-entity-list-ubitus-dejin-accton-2026-12-20.html">[Wiki]</a> <a href="../../wiki/us-bis-blacklists-47-entities-megaspeed-indonesia-2026-12-19.html">[昨日 47 實體 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 4: BIS 台灣 10 企 2 人結構與供應鏈隔離網 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="美國BIS實體清單中台灣10家企業與2名個人結構及優必達德晉智邦應對圖">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">BIS 28 頁黑名單台灣曝光（47 實體占 12 個）：兩大類管制與本土算力網緊急隔離</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">EAR 預設拒絕＋FDPR 註腳 4</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">8 企 2 人＋2 企 FDPR 註腳 4</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">天虎／飛虎／華運／長頴／商富</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">Alprotek／瑞仕通（查核誤導 FDPR）</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">優必達（Ubitus）合作鏈牽連</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">輝達約 1 億投資｜Sony／騰訊</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">任天堂／Take-Two／數產署／華碩</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">正崴友崴 128 台 H100 聲明切割</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">上市櫃急清查與申請除名</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">德晉（3466）申請 Delisting</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">指前員工王凱平 7 月已遭免職</text>
+          <text x="618" y="148" fill="#38bdf8" font-size="13.5">智邦急切華運（Accton 撞名更正）</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜週一二線涉案／撞名股短線承壓 ±2%–4%，長線加速訂單向潔淨大廠集中］</strong>昨日僅聚焦東南亞 Megaspeed，今日明細證實台灣竟占黑名單逾四分之一；明日開盤德晉（3466）承壓最重，智邦（2345）、華碩（2357）與正崴（2392）須觀察法遵澄清能否迅速止穩外資賣壓。
+        </div>
+        <aside class="notes">回到台灣供應鏈，今天最重要的獨家重磅消息是美國商務部 18 日公布的 47 個黑名單實體明細曝光，台灣竟然多達 10 家企業與 2 名個人入列，佔總數超過四分之一！除了天虎、華運等多家物流與貿易商，還包括上櫃公司德晉科技、被加註嚴格 FDPR 註腳 4 的 Alprotek 與瑞仕通，以及曾獲輝達約新台幣一億元投資、客戶涵蓋任天堂與 Take-Two 的雲端遊戲與算力商優必達。目前德晉已聲明前員工王凱平在 7 月就已經被免職並申請除名，智邦也因為英文別名撞名華運物流緊急宣布全面暫停合作並申請更正。</aside>
+      </section>
+
+      <!-- ═══ 第 8 頁｜台股與供應鏈（2/2）：海外籌資 $276 億後降溫 & 台股 55,000 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台股與供應鏈（2/2）｜2026 海外籌資 $276 億（6x）後 2027 趨嚴 &amp; 富邦喊明年上 55,000</h2>
+        <ul>
+          <li>
+            <strong>2026 台廠海外 ECB／GDR 吸金破 276 億美元（約去年 6 倍）創史詩紀錄</strong>：指標案包含 <strong>聯發科（2454）$39 億 CB</strong>（輝達認購 $35 億創境外最大單筆投資）、<strong>廣達（2382）$22 億 GDR</strong>（台灣最大 GDR，今年共 4 筆破 $10 億）、<strong>鴻海（2317）$12.5 億 CB</strong> 與 <strong>創意（3443）$6.25 億 CB</strong>。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9950762" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-overseas-fundraising-27-6b-ecb-gdr-2027-headwinds-2026-12-20.html">[Wiki]</a> <a href="../../wiki/tw-nanya-tech-302-8b-capex-micron-three-shadows-2026-12-19.html">[南亞科 3,028 億 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>三大逆風壓抑 2027 籌資條件 vs 富邦看明年台股挑戰 55,000 點</strong>：台股自 10 月高點跌逾 <strong>20%</strong>、放空限制阻礙可轉債 Delta 避險，外資投行一致預警明年定價趨嚴；惟富邦看好企業獲利與美科技 EPS +45% 支撐長多格局。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9950762" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-overseas-fundraising-27-6b-ecb-gdr-2027-headwinds-2026-12-20.html">[Wiki]</a> <a href="../../wiki/tw-fubon-2027-taiex-55000-ai-capex-credit-risk-2026-12-20.html">[富邦 55,000 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{2026 海外籌資 \$276 億（6x）} + \text{台股自高點跌 ＞20\% 暨限空令} \longrightarrow \text{2027 年 ECB／GDR 審核轉嚴} \longleftrightarrow \text{已完成籌資龍頭搶占擴產先機}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照｜聯發科／廣達／鴻海／南亞科提前備彈 vs 2027 未籌資廠商估值折價］</strong>聯發科、廣達、鴻海與昨日砸 3,028 億 Capex 的南亞科（完成 787 億私募）均已搶在 2026 年高檔鎖定銀彈；進入 2027 年後，限空令與 IG 信用利差風險將使缺乏大股東護體的中小廠融資難度倍增。
+        </div>
+        <aside class="notes">在資本結構面上，經濟日報整理彭博數據顯示台灣科技硬體鏈今年透過海外可轉債和 GDR 累計籌資超過 276 億美元，是去年的 6 倍之多，包括聯發科 39 億美元可轉債、廣達 22 億美元 GDR 與鴻海 12.5 億美元可轉債。但隨著台股從 10 月高點修正超過兩成，加上上月加強限制放空讓可轉債基金難以進行避險，各大外資投行都警告明年台廠海外發債條件會明顯更嚴苛，這也凸顯今年已經提前完成籌資的一線大廠更具財務護城河。</aside>
+      </section>
+
+      <!-- ═══ 第 9 頁｜🔮 AI 焦點盲盒（1/2）：以色列特拉維夫暴動 29 警傷 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（1/2）｜以色列特拉維夫反新政府暴動 29 警傷 20 被捕，動搖艾森科特內閣</h2>
+        <ul>
+          <li>
+            <strong>入選理由：僅維持一週的「後納坦雅胡時代」中東和平紅利恐遭街頭抗爭逆轉</strong>：艾森科特（Gadi Eisenkot）12/12 上任曾帶動布蘭特原油單日暴跌 6% 至 $84.77；僅一週後，納坦雅胡 12/19 發動全國示威動搖聯合政府合法性。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-tel-aviv-protests-29-police-injured-eisenkot-2026-12-20.html">[Wiki]</a> <a href="../../wiki/brent-plunges-6pct-iran-war-vote-gold-rebounds-dxy-cmbs-2026-12-12.html">[12/12 布蘭特暴跌 6% Wiki]</a></span>
+          </li>
+          <li>
+            <strong>29 警傷、20 被捕、議長遭圍堵 ＋ 阿拉伯少數族裔政黨裂痕擴大</strong>：7,000–8,000 名示威者封鎖特拉維夫阿亞隆高速公路縱火丟石塊；納坦雅胡痛批新內閣依賴阿拉伯政黨 <strong>Ra'am</strong>（阿拉伯裔占人口 20%）欠缺「猶太多數」，國會議長 Matan Kahana 遭圍堵，多起街頭反阿拉伯襲擊引發安全部長嚴詞警告「私刑紅線」。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-tel-aviv-protests-29-police-injured-eisenkot-2026-12-20.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 I/II｜政治鐘擺一旦失控，12/12 市場拋售的中東戰事溢價恐全數回補］</strong>加薩與黎巴嫩戰事未歇下，艾森科特內閣依賴 Ra'am 黨維繫脆弱多數；一旦街頭暴動升級或 Ra'am 因族群暴力撤回支持，以色列政壇隨時陷入憲政癱瘓或重啟鷹派軍事路線。
+        </div>
+        <aside class="notes">今天的 AI 國際焦點盲盒帶大家看以色列突發的重大政局動盪：上週 12 月 12 日前參謀總長艾森科特組閣接替納坦雅胡時，市場因為期待中東衝突降溫曾讓布蘭特原油單日暴跌 6%。但短短一週後，納坦雅胡昨天號召 7 到 8 千名支持者在特拉維夫發動抗爭，甚至封鎖阿亞隆高速公路縱火與向警方投擲石塊，造成 29 名警察受傷、20 人被捕，連新任國會議長都被示威者圍堵在住所內，嚴重考驗這屆仰賴阿拉伯少數族裔政黨支撐的新內閣穩定度。</aside>
+      </section>
+
+      <!-- ═══ 第 10 頁｜🔮 AI 焦點盲盒（2/2）：三線外溢風險矩陣 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（2/2）｜以色列政局裂痕與荷姆茲危機共振——三線外溢風險矩陣</h2>
+        <ul>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{特拉維夫 29 警傷＋族群暴力} \longrightarrow \text{艾森科特內閣弱化／停火斡旋受阻} \longrightarrow \text{與荷姆茲 4 艘油輪爆炸共振推升油價＋鎖死 Fed 降息＋干擾以色列晶片研發}$$
+          </li>
+        </ul>
+        <!-- SVG Chart 5: 以色列政局裂痕三線外溢風險矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="以色列特拉維夫反新政府暴動對中東油價、美國通膨利率與以色列半導體研發網之三線外溢風險">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">以色列「和平紅利破局」三線外溢矩陣：能源二次溢價、Fed 路徑與晶片研發聚落</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">1. 中東停火逆轉與油價共振</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">回吐 12/12 艾森科特跌幅</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">疊加荷姆茲 4 艘油輪爆炸事件</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">恐推升 Brent 重測 $95–$100</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">2. 華府外交受阻與通膨黏性</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">加薩／黎巴嫩停火窗口縮小</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">延長能源與航運保費通膨壓力</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">強化 Fed 12/23 PCE 後鷹派立場</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">3. 半導體互連與網安研發</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">Intel／NVDA Mellanox 重鎮</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">阿亞隆交通癱瘓與罷工風險</text>
+          <text x="618" y="148" fill="#38bdf8" font-size="13.5">牽動高速互連與全球資安排程</text>
+        </svg>
+        <div class="callout">
+          <strong>［盲盒外溢評估 II/II｜雙線中東衝擊考驗 12/23 核心 PCE 後之全球資產定價］</strong>「特拉維夫內閣危機＋荷姆茲水雷威脅」若在本週同步惡化，不僅直接粉碎能源通膨降溫期待、鎖死 Fed 降息空間，亦對全球高速互連晶片與資安研發基地投下營運干擾變數。
+        </div>
+        <aside class="notes">這場特拉維夫抗爭的外溢效應可以拆成三條傳導線：第一，以色列內閣若陷入癱瘓，加薩與黎巴嫩停火談判難度驟增，將與今天荷姆茲 4 艘油輪爆炸形成共振，把原油風險溢價重新推向 95 到 100 美元；第二，油價與運價反彈會直接強化聯準會在本週三核心 PCE 後維持高利率的理由；第三，特拉維夫與海法地區是英特爾與輝達 Mellanox 高速互連晶片及全球資安研發重鎮，一旦國內抗爭擴大到交通癱瘓或全國罷工，也將對科技研發排程構成擾動。</aside>
+      </section>
+
+      <!-- ═══ 第 11 頁｜短線催化劑雷達 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>六、短線催化劑雷達（Catalysts）｜12/21 BIS 十台廠實盤＆Anthropic 入那指 → 12/23 PCE 裁決</h2>
+        <ul>
+          <li>
+            <strong>2026-12-21（週一）亞美股開盤：10 家 BIS 黑名單台廠實盤測試 ＆ Anthropic 入 Nasdaq-100／荷姆茲油價</strong>
+            <span class="supplement">📌 核心指標：德晉（3466）、智邦（2345）、華碩（2357）、正崴（2392）開盤籌碼反應，及台股 1.02 兆換手後能否攻克月線 38,849；美股緊盯 QQQ 被動買盤對決 Anthropic 291:8 抵制，與 WTI／Brent 開盤報價。</span>
+            <span class="supplement">📊 台股量化影響：若智邦等澄清獲買單且台積電守 2,125 元，台股有望挑戰 <strong>38,850–39,300</strong>（+1.1% 至 +2.2%）；若 BIS 寒蟬效應擴大與油價跳升壓抑風險胃納，防回測 <strong>37,900–38,200</strong> 支撐（-0.6% 至 -1.4%）。</span>
+          </li>
+          <li>
+            <strong>2026-12-23（週三）美國 11 月核心 PCE 物價指數 ＆ 跨週 IG 信用利差／以色列 Knesset 測試</strong>
+            <span class="supplement">📌 核心指標：核心 PCE 月增是否如期降至 +0.2%、年增是否守 3.3%–3.4%（正面裁決 Fed 鷹派看穿 vs 富邦轉鬆論戰）；並追蹤美國投資等級債信用利差與以色列 Ra'am 黨動態。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜五大 CSP $1 兆 Capex＋台股 55,000 願景 vs 10 台廠入黑名單＋籌資趨嚴＋荷姆茲水雷］</strong>長線基本面（2027 美科技 EPS +45%）與短線合規、融資及地緣逆風劇烈碰撞；週一開盤嚴控槓桿部位，優先配置合規潔淨且已完成籌資之 Tier-1 供應鏈，避開高風險轉運鏈與高槓桿 Neocloud 曝險。
+        </div>
+        <aside class="notes">最後為大家統整明後天到下週三的關鍵催化劑作戰地圖：週一早上開盤首盯台灣 10 家 BIS 黑名單與相關澄清股——包括德晉、智邦、華碩與正崴的籌碼反應，觀察加權指數在經歷上週五一兆元換手後能否藉台積電穩盤挑戰月線 38,849 點；晚間美股則迎來 Anthropic 正式納入那斯達克 100 指數與社群抵制輿論的正面交鋒，以及油市對荷姆茲 4 艘油輪爆炸的開盤定價。到了週三 12 月 23 日，美國 11 月核心 PCE 數據將直接為聯準會鷹派與富邦投顧轉鬆兩派論戰一錘定音。</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'fade',
+      width: 1200,
+      height: 720,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 1.5,
+      center: false
+    });
+  </script>
+</body>
+</html>

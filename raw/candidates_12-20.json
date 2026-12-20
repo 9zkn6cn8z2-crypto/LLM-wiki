@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-20T08:30:21.956396+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+      "published_at": "2026-12-20T07:05:22+08:00",
+      "summary": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces.",
+      "url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+      "published_at": "2026-12-20T05:00:00+08:00",
+      "summary": "The Federal Reserve’s favored gauge of underlying inflation probably moderated last month, yet likely not enough for policymakers to consider a detour from their path of higher interest rates.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America - Reuters",
+      "published_at": "2026-12-20T07:52:25+08:00",
+      "summary": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up",
+      "published_at": "2026-12-20T05:56:50+08:00",
+      "summary": "Vance once again criticized the Republican establishment for cozying up to big business at the expense of everyday Americans.",
+      "url": "https://www.cnbc.com/2026/12/19/vance-young-conservatives.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Trump’s Jensen Huang China-Flip Scenario Has Precedent: New Economy",
+      "published_at": "2026-12-19T19:45:01+08:00",
+      "summary": "History shows the long-term damage that can come from chasing away talent amid a Washington political furor.",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-19/trump-s-jensen-huang-china-flip-scenario-has-precedent-new-economy"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "UK's Prince William takes his Earthshot Prize to Australia in 2027 - Reuters",
+      "published_at": "2026-12-20T07:03:58+08:00",
+      "summary": "UK's Prince William takes his Earthshot Prize to Australia in 2027 Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRGxUYjNMZVhZMElFWXdMQU1NME9sTS1GSXNZUzNCMXVMNEF4QXJwQWN2dmRhUk0xQXQzVUxYeWphdldhVnc5MmhJWWJBN3lQS2g5blFZeGkxVVZtNW5pbnNYT0xrZkUtSE40TkhLSGRmRnBJM3loaldqc3pQSV8xRVQxWjZPYkRkd0RsZ0M1d2NKeFpvVUs2QmtvMXhlM2lTTjMxTXBPZm5LdDdSdTR2Q0txcG80cGM?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "published_at": "2026-12-20T02:19:58+08:00",
+      "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
+      "published_at": "2026-12-19T18:00:00+08:00",
+      "summary": "The European Central Bank and Bank of Japan raised interest rates a week after a similar move by the US Federal Reserve as monetary officials in the world’s top economies aim to curb inflation.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage - Reuters",
+      "published_at": "2026-12-20T06:42:47+08:00",
+      "summary": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmpwaDVhdy1WejhueHpEb2NOVnM4SjRsOV9kN0oxNW5XdUZ5X3NfcGdwYTAwSmV4OTlBRlRTVmNfQU9IY2FvNWZzY0lHRURacmFkeEpTMjZ1eWVkdEoxaTZmbjhPWjMzMzBsY1JoVHNhTFRlM0x0Y0V4NmFXZGpUcGxwRlVLWmhPQi1zSzdQOG84Ty1nc2dZLVJkNHROV2RzcDhoQXF6dF9nODdiQlh4UGNjMG1LOTI0ME1Wd21OdjdleG8?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
+      "published_at": "2026-12-19T23:30:01+08:00",
+      "summary": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
+      "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "富邦證券輔導中欣實業登錄興櫃",
+      "published_at": "2026-12-19T14:48:25+08:00",
+      "summary": "富邦證券輔導的中欣實業（7979），18日登錄興櫃，主協辦券商的認購價格為每股新台幣27元。中欣實業為特力集團（2908）旗下子公司，以多元通路經營、營建工程整合及修繕維運服務三大業務體系為核心，提供建築物全生命周期整合服務。",
+      "url": "https://money.udn.com/money/story/11074/9950369"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "AI 風向轉變、股市重挫 台廠明年海外籌資難度增",
+      "published_at": "2026-12-20T01:48:19+08:00",
+      "summary": "台灣業者今年搭上人工智慧（AI）投資熱潮，海外籌資金額創歷史新高，但近來市場對AI投資能否持續愈來愈有疑慮，股市也大幅回檔，明年籌資恐不如今年順遂。",
+      "url": "https://money.udn.com/money/story/5612/9950762"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Wells Fargo resets Nvidia stock price target - TheStreet",
+      "published_at": "2026-12-20T07:47:00+08:00",
+      "summary": "Wells Fargo resets Nvidia stock price target TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRnNoQ1dYeFA4bzRuVkFoMTdtb0l3eTJJSVJQSzV3R0VxVzNzTmhkNi03VE41WFJLLVplWi1UbHpNTFZLYkxSZFlPeTFhd28wdThpTWdtZTFSTUtoczFyY2s3Nk5UTzlUNDlxeVYyUGEyOUVVaW41U1ExRUktbDFfTnJfV2VsbEFGbnpiVDg4TFc?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "美認定違規轉供先進半導體、AI 伺服器 國安黑名單驚見十家台廠",
+      "published_at": "2026-12-20T01:33:48+08:00",
+      "summary": "據聯邦公報18日公布的28頁文件，負責監督出口管制的美國商務部以國安及技術轉移風險疑慮為由，將47個對象列入出口管制實體清單。台灣共十家企業與兩名個人入列。",
+      "url": "https://money.udn.com/money/story/5612/9950775"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia admits control failures as Trump defends Huang - AFP.com",
+      "published_at": "2026-12-20T07:24:59+08:00",
+      "summary": "Nvidia admits control failures as Trump defends Huang AFP.com",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wYVV6RUt6VFo3SFVQWGRTX2VFbzVDRS1YSHNyV2NmYnJLNTFRa2E0TGVHVDZWOTNlVFJxbFBOREhGN0pIQVR1dXpzUQ?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "優必達遭納入美國實體管制清單 恐掀寒蟬效應",
+      "published_at": "2026-12-20T01:30:20+08:00",
+      "summary": "優必達為台灣創業家郭榮昌在2007年創立，由無線多媒體起家，後續將版圖延伸到雲端遊戲平台，全球知名的任天堂、SEGA、卡普空、近期風靡全球的GTA 6開發商母公司Take Two都是優必達客戶，AI崛起，優必達更獲得輝達約新台幣1億元策略性投資，衝刺AI算力服務，拓展新版圖。",
+      "url": "https://money.udn.com/money/story/5612/9950769"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Better AI Stock for 2027: Nvidia vs. Anthropic - Nasdaq",
+      "published_at": "2026-12-20T07:05:00+08:00",
+      "summary": "Better AI Stock for 2027: Nvidia vs. Anthropic Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WUmUyNnZTMHE0aHd4aXJFZ2gwbmNCT0tBN3o5cUdKRTc5a0gtcDZ3NE1kSkxnNkZkbDBWTER0VE44dEFUSHRMYjhTOVZ5aHNmSGM2dlhDci1EaUFOcVh3c0hTTmxpcVZ2cjc5SUhsOUZTVy1DQ0Q5eF9xVlk?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "優必達遭列入美國安黑名單 合作關係多 公部門也受牽連",
+      "published_at": "2026-12-20T01:23:56+08:00",
+      "summary": "日商優必達及台灣分公司本次被美國商務部列入實體管制清單，優必達在台灣合作夥伴及客戶眾多，與科技公司、政府公部門如數發部數產署、教育部等也有往來，優必達被列入管制清單，可能會牽動相關廠商與優必達在AI領域合作關係。",
+      "url": "https://money.udn.com/money/story/5612/9950771"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Broadcom CEO sends a strong warning to Nvidia investors - TheStreet",
+      "published_at": "2026-12-20T07:03:00+08:00",
+      "summary": "Broadcom CEO sends a strong warning to Nvidia investors TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUXhJVjA3WmdzLVh0OVhZeWEyMEpyUVgtdlNXMFZnRUlEX0djdkZKUncxdGZnM1d4LVhpZkhIMGJ1RVU3VlJKTUVVNUN1OHpDN0o4dUp0SWZyWTJneFQ4d19iZjAtU2ItNDdQWm54SFBrYnhycUpVWkctanZkMlRjc0pLZHpjRFh6WGVqTk1aS1VwVlV6OUVwNnNCLW0wSUU?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "遭列美實體出口管制黑名單 德晉喊冤：被前員工行為波及",
+      "published_at": "2026-12-20T01:22:03+08:00",
+      "summary": "德晉科技遭美國商務部工業與安全局（BIS）列入實體出口管制清單，德晉昨（19）日發布重大訊息指出，該公司長期遵守國內外貿易與出口管制法令，從未從事任何未經授權之受管制晶片或伺服器出口與轉運業務，此次實屬前員工個人不良行徑無端波及。",
+      "url": "https://money.udn.com/money/story/5612/9950772"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "AI’s Turbulent 2026: Rogue Agents, an Intensifying U.S.-China Tech Race and Nvidia’s Scandal - Broadband Breakfast",
+      "published_at": "2026-12-20T06:55:30+08:00",
+      "summary": "AI’s Turbulent 2026: Rogue Agents, an Intensifying U.S.-China Tech Race and Nvidia’s Scandal Broadband Breakfast",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZVdha21Lb3RxWlJOV2xlMjItVGM3dGVwc3ppakdKU3pGQzF3cGNfSWZxV2h6NkR0WUhXMDZra3ljemNfZVg2Nmc4Y2JuNG1vWGlxQk5OZVIxQ0NtbUFpdVBydk5IUGt6clZBT2pMeWxMVlhaV2c1NC1QVDBEUG5PeTlxWXN3WWJTanRBNW41THFrYVlSNFBLX1BkNExUdjV2eDRsdlVkVVg1Qmh6NUgzbFBweEMtUldTdXRR?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "技嘉24日舉行尾牙 輝達議題受矚目",
+      "published_at": "2026-12-20T00:17:12+08:00",
+      "summary": "AI伺服器供應商技嘉將在24日舉行「2026年度技嘉科技集團旺年會」，今年適逢技嘉40周年，以「40技嘉・因你發光」為主題，回顧今年的成果，迎接嶄新的一年。近期輝達（NVIDIA）台鏈問題備受注目，但技嘉今年尾牙未安排媒體訪問技嘉董事長葉培城。",
+      "url": "https://money.udn.com/money/story/5612/9950790"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "Joytel 創辦人推新創 SNX，宣稱以 AI 打造去中心化軌道網路並自建兩座美國地面站",
+      "published_at": "2026-12-20T08:30:23+08:00",
+      "summary": "網路與光纖業者 Joytel 創辦人 Mark Marques 近日公布新事業 SNX（Space Netwo […]",
+      "url": "https://technews.tw/2026/12/20/joytel-founder-launches-snx-ai-satellite-constellations/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "published_at": "2026-12-20T04:43:28+08:00",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "台股鬼故事變多時，指數就可能超跌！富邦投顧喊明年上 5 萬 5，怎麼選股一表看",
+      "published_at": "2026-12-20T08:00:38+08:00",
+      "summary": "展望明年，富邦投顧董事長陳奕光認為，美國聯準會貨幣政策將「由緊轉鬆」，而受惠 AI 投資效益持續發酵，有益企業 […]",
+      "url": "https://finance.technews.tw/2026/12/20/taiwan-stocks-ghost-stories-oversold-fubon-55000-stock-selection/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "published_at": "2026-12-19T22:59:19+08:00",
+      "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "published_at": "2026-12-20T04:05:57+08:00",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "宇宙 22 億歲時就已成形，天文學家確認目前已知最遙遠的大質量星系團",
+      "published_at": "2026-12-20T00:00:58+08:00",
+      "summary": "星系團是宇宙中由大量星系、氣體與暗物質組成的大型結構，研究其形成與演化，有助於了解宇宙大尺度結構的成長。研究團 […]",
+      "url": "https://technews.tw/2026/12/20/most-distant-massive-galaxy-cluster-ever-discovered/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+      "published_at": "2026-12-19T14:00:01+08:00",
+      "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+      "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "為何女性普遍比男性長壽？大型研究曝新線索：血中「酪胺酸」偏高恐讓男性少活 0.91 年",
+      "published_at": "2026-12-20T00:00:55+08:00",
+      "summary": "一項分析超過 27 萬人資料的大型研究發現，血液中「酪胺酸」濃度較高，與男性預期壽命較短有關，遺傳分析推估可能 […]",
+      "url": "https://technews.tw/2026/12/20/higher-tyrosine-concentration-associated-shorter-lifespan-men/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "大霹靂後 13 億年即「熄火」，天文團隊確認已知最古老靜止星系群",
+      "published_at": "2026-12-20T00:00:49+08:00",
+      "summary": "天文學家發現一個極為古老的星系群，其中一個星系在宇宙大霹靂後僅 13 億年就已停止形成新恆星，鄰近的數個星系卻 […]",
+      "url": "https://technews.tw/2026/12/20/universe-stopped-star-formation-subaru-telescope-earliest-galaxy-group/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "德晉遭美列入出口管制實體清單，重訊強調為前員工個人行為",
+      "published_at": "2026-12-19T21:30:12+08:00",
+      "summary": "美國商務部工業與安全局（BIS）於18日宣布，新增47個實體列入出口管制「實體清單」（Entity List） […]",
+      "url": "https://finance.technews.tw/2026/12/19/dejin-added-to-u-s-export-control-entity-list/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "AI 比價成購物新常態，零售商面臨顧客跳槽危機",
+      "published_at": "2026-12-19T16:30:31+08:00",
+      "summary": "最新研究指出，人工智慧正從購物助手變成零售商維繫顧客關係的新變數。隨著越來越多消費者在購物時使用 AI 比價、 […]",
+      "url": "https://technews.tw/2026/12/19/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "〈大衛像〉都已經 500 歲了，為何 Netflix 電影拿來開玩笑還會被告？",
+      "published_at": "2026-12-19T16:00:51+08:00",
+      "summary": "還記得 Netflix 動作電影〈鬼影特攻：以暴制暴〉（Six Underground）中，有一幕是劇中角色在 […]",
+      "url": "https://technews.tw/2026/12/19/why-is-netflix-being-sued-over-jokes-about-michelangelo-david/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Iran says 4 tankers exploded in Strait of Hormuz amid maritime crackdown - Chosunbiz",
+      "published_at": "2026-12-20T07:10:00+08:00",
+      "summary": "Iran says 4 tankers exploded in Strait of Hormuz amid maritime crackdown Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLWZmVUliR1k1MlFFcHZoeUJiVk9KM0YtUElDVjhUa044R0I1NDhFU2VqelVvYWdxNmlvWHdGaXJ2bEFDN0tiTHpUT1cxcTBZUVdjYmVQQVlQUG5qS0xiM0JuTTJnUUhFNEQyb2Q0WEZ1S2NSQUdJcGJFeHVIbDl3MGJFVUFEbmZS0gGcAUFVX3lxTE9pZ0pfYjRlQVg0OGRISHRYY0tPRVc2LTdFblZiakhTODVjSThVa2N0VF9zWFJ5WXFRNXRQNVVNVkxDWUNua0xtSG40amhKUnIwaFVWUkpVV2tsWWFOc3o2aTd4bkhZcjNia3V3NlFWVkV0TkJNVVp4by1wXzM5bnRrdE1IT0dzbXh1MlNTeGVsYUFpanZSU0dyYS1LYg?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Japan Lays Groundwork for Revival of Its Tiny Options Market",
+      "published_at": "2026-12-20T08:00:00+08:00",
+      "summary": "Efforts to boost Japan’s tiny listed options market could finally start paying off.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - Forex.com",
+      "published_at": "2026-12-20T06:56:06+08:00",
+      "summary": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk Forex.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTlNxZkt6TGhtbUQ3WElNUzBVX3NhRTZtbGVHQWxzb3p0YWdmcTd2elItMnRzVlZuc3ZFX05GMzJXOWJjSVZvbkoxZ3lhamZLTVdPeXFzLTFaTkJCSnNGLXNFaUNtcVVtVWNVdHN6NURqU1M0MWtPS2YwM3ZabTREQUpMRFktdWRpSEtHRXNFc19nSTlsTVZvbUkzdnBLUDJlRVcyaUlBc1VZRzVCTE1Wc1RaSmpVaFNQeWFyNWpmUmdLUQ?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+      "published_at": "2026-12-20T04:00:00+08:00",
+      "summary": "Hedge funds are taking a bigger role in purchasing high-grade corporate bonds as Wall Street increasingly leans on fast-money buyers to absorb an unprecedented wave of AI debt.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "GBP/USD, DAX Forecast: Two trades to watch - Forex.com",
+      "published_at": "2026-12-20T06:35:32+08:00",
+      "summary": "GBP/USD, DAX Forecast: Two trades to watch Forex.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVUd4VlVYWF96ZmdlWkNTSGVjUWVDd3Y1MDVOR2h1V0tTMlNjYXJ4TzVETEw2RXBQaXdDYmJiUDVZTGY2U3lHVHV3blEyRkJYTzhuYll2ekYyemlMNEZTOVdhSVBVSklVMVpWMUVpVXJFSVF4aTB0Sy0yNmZlRW1OTHNOMlFSQW5NbWg0djA3TzZFeEhiUndjdXh3?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+      "published_at": "2026-12-19T21:00:01+08:00",
+      "summary": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
+      "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Gensler Sees Office Demand Returning in 2027",
+      "published_at": "2026-12-20T02:33:05+08:00",
+      "summary": "Gensler Co-CEOs Elizabeth Brink and Jordan Goldstein join Bloomberg This Weekend for C-Suite Saturday to discuss the architecture firm’s 2027 design forecast, highlighting renewed demand for office space and how artificial intelligence is transforming the design process. Speaking with Lisa Mateo,...",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-19/gensler-sees-office-demand-returning-in-2027-video"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Oil set for weekly gain on ME tanker attacks - Business Recorder",
+      "published_at": "2026-12-20T05:19:18+08:00",
+      "summary": "Oil set for weekly gain on ME tanker attacks Business Recorder",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SN2J0U3djLVBLTlRMU1BSUzdRcjFXeWtkVzdnZy1iLWU3TFpGbkk0dTNaWG04QkEzZDBaUXlNUVlBWkZOZVpkU3BnQzNzNkJTTktZLTR30gFWQVVfeXFMT1I3YnRTd2MtUEtOVExTUFJTN1FyMVd5a2RXN2dnLWItZTdMWkZuSTR1M1pYbThCQTNkMFpReU1RWUFaRk5lWmRTcGdDM3M2QlNOS1ktNHc?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says",
+      "published_at": "2026-12-19T20:20:21+08:00",
+      "summary": "Coons said he expected a hearing on the war's origins, citing the conflict as one example of the Trump administration's failure to work with long-term partners.",
+      "url": "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
+      "published_at": "2026-12-20T02:06:37+08:00",
+      "summary": "Pointed offers a strategic twist to the news quiz format, testing not just players’ knowledge of the news but also their confidence in their answers. Join Bloomberg’s Lisa Mateo, Christina Ruffini and Tim Stenovec as they play and check out the quiz for yourself at Bloomberg.com (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-19/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+      "published_at": "2026-12-20T07:43:01+08:00",
+      "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even thousands of year...",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
+      "published_at": "2026-12-20T07:39:51+08:00",
+      "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Sydney has been revealed as the 2027 host city for the Earthshot prize , the prestigious environmental award founded by Pr...",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "King Charles to give Christmas message from Highgrove home for first time",
+      "published_at": "2026-12-20T07:16:17+08:00",
+      "summary": "Annual broadcast will give viewers glimpses of Gloucestershire property interior, which is not open to the public The king’s Christmas message has been recorded at his Highgrove home for the first time. KIng Charles, 78, has varied the location for his traditional festive speech to the country an...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+      "published_at": "2026-12-20T06:47:05+08:00",
+      "summary": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump administration’s campaign against alleged drug tr...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+      "published_at": "2026-12-20T06:46:48+08:00",
+      "summary": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and 20 rioters were arrested on Saturday, as protests by supporters of former prime minister Benjamin Netanyahu in Tel Aviv against his newly...",
+      "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+      "published_at": "2026-12-20T06:38:37+08:00",
+      "summary": "Organizers reportedly play pre-recorded cheers as critics disrupt remarks at event founded by late Charlie Kirk JD Vance was met with a mix of cheers and loud boos at Turning Point USA’s annual convention in Phoenix, Arizona, on Saturday, fueling further speculation about the viability of his lik...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+      "published_at": "2026-12-20T04:11:49+08:00",
+      "summary": "PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said unauthorised briefings against King Charles must “stop immediately” as the row over his plan to abolish the House of Lords deepened on Saturday....",
+      "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Police and courts crack down on France’s pre-Christmas protests",
+      "published_at": "2026-12-20T03:19:10+08:00",
+      "summary": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters on Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a critical shopping d...",
+      "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Glasgow indoor carnival to shut for winter after woman critically injured on ride",
+      "published_at": "2026-12-20T03:06:48+08:00",
+      "summary": "Two others also in hospital following ‘horrific’ incident at Irn-Bru Carnival held at Scottish Event Campus An indoor carnival in Glasgow will not reopen this winter after a fairground ride accident left three people hurt, including a 44-year-old woman with life-threatening injuries. A nine-year-...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
+      "published_at": "2026-12-20T02:33:53+08:00",
+      "summary": "‘I have prayed for this case,’ Judge Javier Bailey II said, as he vacated conviction of Andrew Hayes for 2007 killing A Memphis judge has gone viral for delivering an emotional speech while vacating the conviction of a man who spent nearly 20 years in prison for a crime he did not commit, telling...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years"
+    }
+  ]
+}

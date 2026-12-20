@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-19T08:30:14.139740+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+      "published_at": "2026-12-19T01:50:23+08:00",
+      "summary": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
+      "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing health insurance CEO",
+      "published_at": "2026-12-19T07:42:32+08:00",
+      "summary": "Prosecutors recommended a life sentence, and Mangione's lawyers asked for no more than 25 years in prison.",
+      "url": "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Colombia Unexpectedly Increases Key Interest Rate to 12.5%",
+      "published_at": "2026-12-19T02:26:47+08:00",
+      "summary": "Colombia’s central bank raised interest rates in a split decision, surprising most analysts, as policymakers put the fight against stubborn inflation ahead of concerns about slowing growth.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/colombia-unexpectedly-increases-key-interest-rate-to-12-5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster - Reuters",
+      "published_at": "2026-12-19T08:00:20+08:00",
+      "summary": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+      "published_at": "2026-12-18T23:57:44+08:00",
+      "summary": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
+      "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+      "published_at": "2026-12-19T07:35:23+08:00",
+      "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+      "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Turkey Central Bank to Continue Current Policy Framework in 2027",
+      "published_at": "2026-12-19T02:25:40+08:00",
+      "summary": "Turkey’s central bank will maintain the tenets of its policy framework in the year ahead, as it aims to kickstart a stalled disinflation process and reverse a sharp decline in foreign-exchange reserves.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/turkey-central-bank-to-continue-current-policy-framework-in-2027"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "UN to pick caretaker chief after no deal on secretary-general, diplomat says - Reuters",
+      "published_at": "2026-12-19T07:39:41+08:00",
+      "summary": "UN to pick caretaker chief after no deal on secretary-general, diplomat says Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjVrcG00a3FQYjhSckFVYWVSeXhGcWE3WUZqeEtESE51dE5WaDJSNHJVZUVBbmJ0V1pCRmxuNjRkUF9Rb0RrTm9LdzVjdm5ERHk1bFFrRVY5Z2lYazd1WWxyem1aUXFKMUdteV92SjRqdWctczFDSzZ1bW8tTndEUzI1aVdmWWhUR2tiOW1SUzdtZHVIc3g4djJwRWRQTUxKdjBIQUpBbkRHNldmUjl4UTBpYVppVkYw?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "published_at": "2026-12-18T23:21:21+08:00",
+      "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+      "published_at": "2026-12-19T07:14:06+08:00",
+      "summary": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
+      "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "華電網明年動能強勁 看好AI、後量子加密商機加持",
+      "published_at": "2026-12-18T23:31:26+08:00",
+      "summary": "資通訊服務整合商華電聯網（6163）看好主權AI與算力基建系統整合、後量子加密（PQC）軟硬體服務兩大業務動能攀升，加上大型智慧交通專案認列，明年大型交通、公部門標案在手訂單能見度高，看好2027年營收成長強勁。",
+      "url": "https://money.udn.com/money/story/11074/9949270"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "美光示警記憶體三陰影籠罩 台廠戒備",
+      "published_at": "2026-12-19T02:58:53+08:00",
+      "summary": "記憶體大廠美光17日美股盤後公布上季財報與本季展望佳，但未能滿足部分投資人的高度期待，公司坦言，美國晶片出口管制、資料中心監管與融資問題及消費市場疲弱，已影響記憶體需求展望。",
+      "url": "https://money.udn.com/money/story/5612/9949473"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "DOJ sought to question Commerce official over Nvidia chip smuggling probe - The Journal Record",
+      "published_at": "2026-12-19T08:22:08+08:00",
+      "summary": "DOJ sought to question Commerce official over Nvidia chip smuggling probe The Journal Record",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWmJHZTBPSmxKdmkxbTdWbWcwV1hZUUpBZnZ6bjkxVmR6emE1dmh6elRINVY1LUhrX3NlWmQ2WmtKWkdyZWtuQVJEcVlvWHpCVUV3WHg2cVhCYmRjRVY2bEYwcFo4Z1o2aDNXZnBzUUMxV2ZaX1BibzhNM0k0OEY3enVPTE9waVZxdHFiZ0QtRFV1ajV0bVctb253?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "興櫃一周回顧／巨生醫漲逾三成居冠",
+      "published_at": "2026-12-18T23:26:19+08:00",
+      "summary": "台股本周破底後翻紅，觀察本周376家興櫃股表現，雖然下跌家數多於上漲，但整體平均漲幅達0.2%，其中新劑型新藥開發商巨生醫（6827）以超過三成漲幅成為興櫃周漲幅王。",
+      "url": "https://money.udn.com/money/story/11074/9949275"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "記憶體罩陰影…南亞科沒在怕 加碼資本支出",
+      "published_at": "2026-12-19T02:55:41+08:00",
+      "summary": "台塑集團旗下DRAM大廠南亞科昨（18）日公告，董事會通過2027年資本支出預算案，上限為3,028億元，較今年大增3.34倍，不僅是公司歷來最大手筆，更寫下台灣記憶體產業史上單一年度最大資本支出紀錄，展現大舉搶進AI記憶體市場的雄心。",
+      "url": "https://money.udn.com/money/story/5612/9949488"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia’s Madison Huang Turns on Charm to Rebuild Father’s Status - Bloomberg",
+      "published_at": "2026-12-19T07:46:10+08:00",
+      "summary": "Nvidia’s Madison Huang Turns on Charm to Rebuild Father’s Status Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjlueDBEajVqNXpFdkJ3d0dJVHpmWXlZMm4wSnJSOVpRYVpPX2ZyanNUTFJBUFgydnpBSmxPTUp6UENKWGpnc1FtaE9vMVN3bG9oUzExODFRNXpvZHpndkRuTlRjMU8tZWdQdEphU1pmTW5qZ19QZXNzaGUycldkZmVTcDhQazA4cnliOGhVRERvQnQ1dWpBMndwR25sNENMNUFFbm11YjBpRU5DMy1kZENxMWVXQQ?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "應廣新品效應2027發酵",
+      "published_at": "2026-12-18T23:08:37+08:00",
+      "summary": "微控制器（MCU）廠應廣（6716）昨（18）日舉行法說會，公司表示，今年研發了不少產品，預期明年應可轉化為實質營收貢獻，目前掌握的晶圓代工產能應可應付市場需求，年度毛利率以維持四成左右為目標。應廣前11月合併營收13.91億元，年增42.3%；前三季歸屬母公司業主淨利2.04億元，每股純益6.94元。",
+      "url": "https://money.udn.com/money/story/11074/9949363"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "南亞科大擴產 三優勢添底氣",
+      "published_at": "2026-12-19T02:54:05+08:00",
+      "summary": "記憶體景氣多空交戰，向來投資審慎的台塑集團，為何此時敢放手讓南亞科大舉擴產？業界分析，南亞科手握三大優勢，包括瞄準國際大廠無暇兼顧的利基市場、全球儲存及網通大咖入股助陣，以及搶搭AI客製化晶片（ASIC）風潮，為這波大擴產增添底氣。",
+      "url": "https://money.udn.com/money/story/5612/9949490"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Howard Lutnick’s Nvidia Chip Diversions - WSJ",
+      "published_at": "2026-12-19T07:39:47+08:00",
+      "summary": "Howard Lutnick’s Nvidia Chip Diversions WSJ",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZmJJT2JQUDA4aENOMlRaWWRpb2pwbFVHT296SGN2MkZpUVpSQkNGOUg1TzRVY2FiT09JbGVZRktLTDRSSHdUVlZmYzZQU2FkaER1T2pUMF9XelU1RHVybjRDM2hBcUxXazhyeUZZQ3NZTVhNMGhqOTZIUnBPYldwUGc5Y3JsMTlQZExrWkM0b2FObExxVkpwV2pyRlV5Q0FZaW1PUENJcXJZM3FMYVdoY3dpUWxlYnNUS3NPTWZuMjBpcjY2TGpTWG5uLTN3aFotNWFabDhtSzAtR3cwRE1QRQ?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "華星光11月每股純益0.85元 意藍0.42元",
+      "published_at": "2026-12-18T23:06:15+08:00",
+      "summary": "光通訊廠華星光（4979）遭列注意股票，昨（18）日應主管機關要求，公告自結11月歸屬母公司業主淨利1.22億元，年增19.6%，每股純益0.85元。華星光受惠800G ZR模組出貨量快速提升，加上單價較400G成長數倍，價量齊揚，帶動營收、獲利快速成長。",
+      "url": "https://money.udn.com/money/story/11074/9949368"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "緯創砸223億 布局海內外",
+      "published_at": "2026-12-19T02:53:46+08:00",
+      "summary": "代工大廠緯創昨（18）日宣布擴大全球投資，將在台灣、美國、墨西哥、越南等地投入223.45億元，衝刺AI伺服器研發中心及新產能製造布局。",
+      "url": "https://money.udn.com/money/story/5612/9949491"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Trump says he communicates with Nvidia CEO Jensen Huang 'through representatives' - Anadolu Ajansı",
+      "published_at": "2026-12-19T07:37:50+08:00",
+      "summary": "Trump says he communicates with Nvidia CEO Jensen Huang 'through representatives' Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN2FTbFJILWxMeExQMjZzSHl2ajlfZTJkS0Ywa2k3ZDcybXA1YXc2VzZVVURfeXlGQ3Y2MEZjLWVFZ0c4WjRZOWZubjh0N2RwNjBWeHh1MkNwUVFGLUlwZjFOWndtVkZMRldRbWFjUndsekJScFk0Rm1CX0t4c2VxY1o4Mm82amVtVjk5RWhWQWdXNkFBSmlVSFdKTVlIT2tKMEJjTF83MlpXZU02cmEyc3gxWDhvVWpi?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "ICEYE 雷達衛星結合 LUMI 超級電腦，加速洪災野火應變",
+      "published_at": "2026-12-19T08:30:09+08:00",
+      "summary": "芬蘭衛星業者 ICEYE 4 日以 SpaceX 獵鷹九號火箭再發射三顆合成孔徑雷達（SAR）衛星。擴充衛星星 […]",
+      "url": "https://technews.tw/2026/12/19/covering-the-fastest-computers-in-the-world-and-the-people-who-run-them-18/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "published_at": "2026-12-19T06:13:40+08:00",
+      "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "published_at": "2026-12-19T07:43:27+08:00",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "台股股災逼出「真金」股！光看在手訂單就知底氣超厚，卡位遭錯殺好股",
+      "published_at": "2026-12-19T08:00:48+08:00",
+      "summary": "台股大跌超過萬點，市場人心惶惶，但這波無差別下殺，勢必有個股遭到錯殺。而從財報中的「在手訂單」金額觀察，則有機 […]",
+      "url": "https://finance.technews.tw/2026/12/19/taiwan-stock-crash-solid-stocks-order-backlogs-oversold/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "published_at": "2026-12-19T05:38:05+08:00",
+      "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
+      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "published_at": "2026-12-19T06:19:44+08:00",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "十款 AI 皮膚癌檢測 App 實測，沒有一款能同時通過準確度門檻",
+      "published_at": "2026-12-19T00:00:59+08:00",
+      "summary": "美國西北大學（Northwestern University）醫學團隊近期進行的一項研究指出，市面上 10 款 […]",
+      "url": "https://technews.tw/2026/12/19/stop-trusting-ai-dermatology-apps/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "published_at": "2026-12-19T05:27:34+08:00",
+      "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "published_at": "2026-12-19T04:48:26+08:00",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "最年輕「死亡」星系仍藏大量氣體，恆星停產之謎加深",
+      "published_at": "2026-12-19T00:00:25+08:00",
+      "summary": "天文學家在目前已知最早停止形成恆星的星系周圍，發現了大量可用來形成新恆星的氣體。這個名為 RUBIES-UDS […]",
+      "url": "https://technews.tw/2026/12/19/massive-gas-reserves-persist-around-a-dead-galaxy/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+      "published_at": "2026-12-19T05:26:06+08:00",
+      "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "published_at": "2026-12-19T00:00:00+08:00",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Brent rises 6.2% in week to Dec 18 after tanker attacks - Nation Thailand",
+      "published_at": "2026-12-19T07:53:00+08:00",
+      "summary": "Brent rises 6.2% in week to Dec 18 after tanker attacks Nation Thailand",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ncFcxcWdtOHlDSmFRdEhnSWVMd1g4T2gzdFJpeGpEc0s4TUF5S3FCODFXS0lOVGxQSFdobFViWDBVU0FBMW1RWWxGWHpZRGE3ZzI5MDlkRm9aQXkyRDA0?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
+      "published_at": "2026-12-19T07:56:31+08:00",
+      "summary": "Diagonal Therapeutics Inc. filed for a US initial public offering, positioning the drug developer to potentially be among the first listings slated for the new year.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold and silver slide as U.S. dollar rebounds and Wall Street extends rally – Kitco PM Report - Kitco",
+      "published_at": "2026-12-19T06:36:19+08:00",
+      "summary": "Gold and silver slide as U.S. dollar rebounds and Wall Street extends rally – Kitco PM Report Kitco",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeTVOVXhwbklPYmt4akg4eE15Q0R3bGk4amJyNVRibkJsVHExLXhwbWloRTk5aDBuVEEySldKb09Ya0s5aWQxcFo3VWNWN0RiMGttOS0zcEwza0VpN05FS0JSNXhrbHV0ay1zemU1cXRvVVpUMFd0NlhJVnhSbFN2eC1RS0loQTdHQWFlMDVGSnFtUkRRVmt0aFQ4VU1tSzhNblp3ekQ3bzhocE8zSXh3MlA5R2dkUzA?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
+      "published_at": "2026-12-19T07:28:20+08:00",
+      "summary": "Luigi Mangione was sentenced to 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson, in an act that the judge said was an “ideological assassination” designed to send a message about the healthcare system. Molly Smith has more (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "South Bow to Take Over Grand Rapids Pipeline in $640MM Deal, Ending Legal Fight - Hart Energy",
+      "published_at": "2026-12-19T06:13:32+08:00",
+      "summary": "South Bow to Take Over Grand Rapids Pipeline in $640MM Deal, Ending Legal Fight Hart Energy",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWjlhbHFERFAzWWI2WENUU3N3Z3ZKbnhhZzRXN2dTUEJCekRLNjl2RXAxREYtYlR4Rk5MMm5qRDFpRlRrVk9ublhVdGRLQkswZU9jUTVEUGJSeWRFdzIwVWlwc293WEJzS3ZiaW54WllNYy0zNkxZcDJmbExyajFXRkZIb2p2NUg3OHpOTi1PRTk5Nnd4MEJBZFd2NXppeGJTMGc?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Michaels CEO on Seasonal Crafts and Analog Experiences",
+      "published_at": "2026-12-19T07:15:50+08:00",
+      "summary": "Michaels CEO David Boone said seasonal craft sales are up 20% as consumers embrace an “analog lifestyle” and seek to reduce screen time. He described the shift, which has been developing for roughly 18 months, as an ongoing trend, with Gen Z and younger consumers among the fastest-growing age gro...",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/michaels-ceo-on-seasonal-crafts-and-analog-experiences-video"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Crude Prices Slip as Middle East Oil Flows Remain Resilient - Nasdaq",
+      "published_at": "2026-12-19T06:03:00+08:00",
+      "summary": "Crude Prices Slip as Middle East Oil Flows Remain Resilient Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnBwM281cU5GT0ljSmZ4NzFSVXdMSGh3Q3dVWG1fTVkxQjRlRUwtNm93eGJXTFZFd0RiT3p2cGZ6aVhmeUhuNDE0dng4UkdIeXNVamhEYld5TE1Pam5JNHVhbWpIdXJxR0E5dTUzVEdBaGtZMjNtQlEzYV9tSmJldm9WczNNNW1JeTlxMGxHVmRhQQ?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+      "published_at": "2026-12-19T05:47:27+08:00",
+      "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
+      "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+      "published_at": "2026-12-19T07:14:46+08:00",
+      "summary": "The US Securities and Exchange Commission finalized a measure Friday to scrap a decades-old rule that ensured investors get the best possible price for their trades.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold 2027 outlook: can XAU/USD regain its shine? - Forex.com",
+      "published_at": "2026-12-19T05:54:56+08:00",
+      "summary": "Gold 2027 outlook: can XAU/USD regain its shine? Forex.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcldrbmY3SDZaT1BaM3dKd2ZBeHFQX0N2TmMzZ044ZFpsTkRJaUdfTFVucW1IX21mNTZnQl9PT0RJTmhvYS1CeGxhdHhmN1lUclZzUlYxb3gzTG1UZllMT0g1UjBmVEgzenR1d2ZJblV3SDB4UUVuQTBfaUlLOXROY3A4T1hpTWJXSFhBVXBVNl8xMVhPNk0ycA?oc=5"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
+      "published_at": "2026-12-19T08:16:00+08:00",
+      "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, as...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – live",
+      "published_at": "2026-12-19T08:09:51+08:00",
+      "summary": "President claims he is ‘taking the heat for something that they would have liked to have done’ one day after 255 Republican lawmakers voted to override his veto Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
+      "published_at": "2026-12-19T08:05:56+08:00",
+      "summary": "Mangione was sentenced to 35 years in prison for killing the UnitedHealthcare CEO, apologizing in court as Brian Thompson’s family spoke about the impact of his death When Luigi Mangione walked into a Manhattan federal courtroom Friday morning, the proceeding marked an end to a two-year saga. Man...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Immigrant detainees sue ICE contractor over wages as low as $3 a shift",
+      "published_at": "2026-12-19T07:26:27+08:00",
+      "summary": "Private prison operator CoreCivic accused of enriching itself by not paying detainees who perform labor nationwide Immigrant detainees are suing private prison operator CoreCivic for wage theft, accusing the company of enriching itself from their labor at two New Mexico immigration detention cent...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Scientists discover first new land mammal in the US for 88 years",
+      "published_at": "2026-12-19T06:38:28+08:00",
+      "summary": "Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountains Scientists have discovered the first new US land mammal in more than 80 years – a species of shrew, previously unknown to biology – in the remote San Juan mountains of south-west Color...",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Luigi Mangione sentenced to 35 years in prison in killing of healthcare CEO – as it happened",
+      "published_at": "2026-12-19T06:00:36+08:00",
+      "summary": "This live blog is now closed. You can read our full report here: Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Woman very seriously injured on ride at Glasgow indoor carnival",
+      "published_at": "2026-12-19T04:55:57+08:00",
+      "summary": "Two others also in hospital after incident at Scottish Event Campus where Irn-Bru Carnival was taking place A 44-year-old woman is in a life-threatening condition after being injured on a ride at an indoor carnival in Glasgow. A nine-year-old girl and a 21-year-old woman are also in hospital afte...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+      "published_at": "2026-12-19T04:48:02+08:00",
+      "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at...",
+      "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "published_at": "2026-12-19T04:06:26+08:00",
+      "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. Th...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "published_at": "2026-12-19T03:23:13+08:00",
+      "summary": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip o...",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+    }
+  ]
+}
