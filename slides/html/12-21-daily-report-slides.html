@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-21 全球金融市場日報 — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css">
+  <link rel="stylesheet" href="../../assets/slides.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ 第 1 頁｜封面與今日定調 ═══ -->
+      <section class="title-slide bg-overlay"
+               data-background-image="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80"
+               data-background-color="#0b1120"
+               data-background-opacity="0.35">
+        <h1>2026-12-21 全球金融市場日報</h1>
+        <p class="subtitle">美股週線翻紅迎耶誕縮短週對決「國會管制＋手機萎縮＋強美元」結構大檢驗：美股週線連三紅（道瓊 +1.2%／標普 +3.3%／那指 +5.5%、亞股日經 +1.45%／Kospi +1%），惟那指仍距高點 -10%（IT -17%），CME 定價 1 月再升息近 83% 對決 Boockvar「資料中心降溫促暫停」論，聚焦 12/23 整體 PCE +3.7% 與 12/24 耶誕行情 × 美參院在 $1.14 兆 NDAA 逾 60 年首卡關後無異議通過五合一 AI 晶片出口管制法案（《AI Overwatch》、《Chip Security》位置驗證、《MATCH》施壓盟友設備商＋《Blade／ECRA》），舒默點名黃仁勳並送眾院最快週一表決 × 台指期夜盤大漲 842 點收 39,571 點（Anthropic +12.78% 收 $155.07、NVDA +2.5% 收 $141.22、美光 -6.22%），台股週一蓄勢挑戰 4 萬關卡（永豐看 37,000–40,000 區間）× 英特爾 18A 月產僅 3 萬片吃緊，Nova Lake 主流高階晶粒由自製 80%–90% 轉單台積電 N2P（2nm），鎖定 2027–2028 前七大客戶並印證 Q3 HPC 占比衝 68% × 高通 LSE 遞件證實全球裁員（含 Alphawave 5%）、記憶體飆漲傷買氣並預警 2027 手機 0% 成長（QCOM -1.3% vs SOX +40%）× 金價守 $3,665 創 2013 來最差年線（-15%）、彭博美元連八週收紅 × 澳洲 AI 網攻橫掃聯邦內政部、Aldi、Kmart（Yotpo 3.5 萬客戶鏈）與逾 60 機構盲盒</p>
+        <p class="meta" style="margin-top:1.2em">依據筆記：notes/12-21-daily-report.md ｜ 嚴格 100% 萃取自 wiki/ 今日 7 篇新條目</p>
+        <aside class="notes">2026 年 12 月 21 日週一開盤戰情早報。本週適逢耶誕節縮短交易週，市場將在樂觀與結構風險之間激烈拉鋸：一方面美股週線連三紅並帶動台指期夜盤大漲 842 點收在 39,571 點、加上英特爾 Nova Lake 高階晶粒轉單台積電 N2P；但另一方面美國參議院剛無異議通過五合一 AI 晶片出口管制法案並送交眾議院最快今日表決，同時高通全球裁員預警明年手機零成長、彭博美元連八紅壓低黃金創 2013 來最差年線，週三還有 11 月 PCE 通膨大考。</aside>
+      </section>
+
+      <!-- ═══ 第 2 頁｜宏觀定價（1/2）：美股週線全紅迎耶誕週與 12/23 PCE 大考 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（1/2）｜美股週線全紅迎耶誕週：CME 定價 1 月升息 83% 迎 12/23 PCE</h2>
+        <ul>
+          <li>
+            <strong>上週美股翻紅、週一亞股開高，惟科技板塊距 52 週高點仍深陷 10%–17% 缺口</strong>：上週道瓊 <strong>+1.2%</strong>、標普 <strong>+3.3%</strong>、那指 <strong>+5.5%</strong>（將道瓊與那指拉回 YTD 正報酬），帶動日經 +1.45%、Kospi +1.0%（Kosdaq +2.03%）；然那指距高點仍低約 <strong>10%</strong>、標普 IT 類股仍低約 <strong>17%</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-wall-street-weekly-gains-fed-jan-83pct-pce-test-2026-12-21.html">[Wiki]</a> <a href="../../wiki/us-market-3day-rally-boj-150-sec-rule611-2026-12-19.html">[三日強彈 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>CME 定價 1 月再升息近 83%，鎖定 12/23 PCE（+3.7%）與 12/24 耶誕行情窗口</strong>：道瓊共識預期週三（12/23）公布之 11 月整體 PCE 月增持平、年增仍高達 <strong>+3.7%</strong>；期貨市場定價 1 月再升息 1 碼機率達 <strong>近 83%</strong>，使週四啟動的 7 日耶誕行情多頭氣勢存疑。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-wall-street-weekly-gains-fed-jan-83pct-pce-test-2026-12-21.html">[Wiki]</a> <a href="../../wiki/us-fed-core-pce-moderation-higher-rates-2026-12-20.html">[Fed 看穿降溫 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 1: 美亞股反彈座標 vs 12/23 PCE 與 1 月 Fed 83% 升息壓頂 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="美股週線反彈與12月23日PCE及1月升息83%定價座標">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">耶誕縮短週總經座標：風險偏好短彈 vs 83% 升息定價與 -17% 科技缺口</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="42" y="70" fill="#6ee7b7" font-size="15" font-weight="700">上週美股＆週一亞盤動能</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">那指 +5.5%｜標普 +3.3%</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">道瓊 +1.2%（重返 YTD 正數）</text>
+          <text x="42" y="148" fill="#38bdf8" font-size="13.5">日經 +1.45%｜Kospi +1.0%</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">高檔距離與修正深度</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">那指距 52 週高仍 -10%</text>
+          <text x="330" y="124" fill="#fca5a5" font-size="14">標普 IT 類股仍低約 -17%</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">12/24 起步 7 日耶誕行情存疑</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fca5a5" font-size="15" font-weight="700">利率定價與 PCE 決戰</text>
+          <text x="618" y="98" fill="#f87171" font-size="15.5" font-weight="700">CME 1 月升息機率 ~83%</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">12/23 整體 PCE 估 +3.7% YoY</text>
+          <text x="618" y="148" fill="#fca5a5" font-size="13.5">MoM 持平難動搖鷹派基調</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜整體 PCE +3.7% 數據完全印證昨日彭博「Fed 看穿單月降溫」預告］</strong>昨日彭博已預告 11 月核心 PCE 月增雖料微降至 +0.2%，但整體 PCE 仍盤旋 3.7%；在 83% 升息定價下，週三數據若未明顯低於共識，科技股距高點 10%–17% 的修正缺口恐難一次收復。
+        </div>
+        <aside class="notes">先看全球總經與美股大格局：上週美股寫下亮眼反彈，道瓊、標普和那斯達克分別上漲 1.2%、3.3% 與 5.5%，把月初的跌幅收復回年度正報酬，今天早上日經也大漲 1.45%。但不要被短線反彈迷惑，那斯達克與標普科技類股距離 52 週高點都還低 10% 到 17%，而且期貨市場定價聯準會明年 1 月再升息 1 碼的機率高達近 83%，全市場都在盯著本週三公布的 11 月 PCE 通膨數據。</aside>
+      </section>
+
+      <!-- ═══ 第 3 頁｜宏觀定價（2/2）：Boockvar 資料中心降溫論 vs Fed 鷹派路徑 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（2/2）｜Boockvar「資料中心降溫暫停論」vs Fed 堅守 4.6% 路徑</h2>
+        <ul>
+          <li>
+            <strong>OnePoint BFG 投資長 Peter Boockvar：高資金成本若放緩資料中心建置，1 月應暫停升息</strong>：Boockvar 指出評估 Capex 對總體經濟衝擊「得實際數算資料中心數量」；若較高利率拖慢建置或科技股持續去槓桿，將壓低 2027 年通膨動能。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-wall-street-weekly-gains-fed-jan-83pct-pce-test-2026-12-21.html">[Wiki]</a> <a href="../../wiki/us-ercot-texas-180gw-ai-power-delay-wistron-honhai-quanta-2026-12-18.html">[德州 180GW 延後 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>聯準會鷹派定調未鬆口：12/9 升息後堅守 4.00%–4.25% 與 2027 年 4.6% 點陣圖</strong>：Fed 主席華許與紐約聯儲總裁威廉斯直指服務業黏性、能源風險與 AI 基建需求猶存，拒絕因單月數據微降而轉鴿。
+            <span class="supplement">🔗 來源：<a href="../../wiki/us-fed-core-pce-moderation-higher-rates-2026-12-20.html">[Fed 看穿降溫 Wiki]</a> <a href="../../wiki/tw-fubon-2027-taiex-55000-ai-capex-credit-risk-2026-12-20.html">[富邦 Neocloud 淘汰 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{基準利率 4.00\%–4.25\%（83\% 估 1 月再升）} \longrightarrow \text{墊高融資成本、加速 Neocloud 淘汰} \longrightarrow \text{Boockvar 促 1 月暫停 vs 華許堅守 4.6\%}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜Boockvar「Capex 減速促暫停」vs 華許「AI 基建撐需求堅守 4.6%」］</strong>Boockvar 點出了利率與 AI 基建的二階反饋：如果聯準會真因「資料中心建設放緩」而在 1 月暫停升息，雖然緩解市場折現率壓力，卻同時意味一線外伺服器與基建訂單將加速洗牌。
+        </div>
+        <aside class="notes">市場對 1 月聯準會動向出現有趣的邏輯交鋒：OnePoint BFG 投資長 Peter Boockvar 在 CNBC 指出，聯準會如果看到科技股去槓桿與高資金成本正在拖慢資料中心建設速度，1 月其實應該暫停升息，因為算力擴張降速會直接冷卻 2027 年的通膨動能；但聯準會主席華許目前仍將 AI 投資視為支撐經濟與高利率的理由。這個反饋機制將決定明年一線與二線 AI 供應鏈的訂單分化。</aside>
+      </section>
+
+      <!-- ═══ 第 4 頁｜大宗避險與匯市：金價守 $3,665 創 2013 來最差年線（-15%） ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>二、大宗避險與匯市｜金價守穩 $3,665 卻邁向 2013 來最差年線（-15%），彭博美元連八週收紅</h2>
+        <ul>
+          <li>
+            <strong>現貨黃金週一亞盤守於 $3,665／盎司，年跌約 15% 寫 2013 年來最差年線</strong>：金價上週再跌約 <strong>2%</strong>，今年迄今累計下挫約 <strong>15%</strong>，正向 2013 年（當年暴跌約 27%）以來最慘年度表現逼近。
+            <span class="supplement">🔗 來源：<a href="https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data" target="_blank" rel="noopener">[Bloomberg]</a> <a href="../../wiki/gold-3665-bloomberg-dollar-8week-streak-worst-year-since-2013-2026-12-21.html">[Wiki]</a> <a href="../../wiki/gold-3657-dxy-21month-high-106-brent-oil-weekly-6pct-2026-12-19.html">[DXY 106 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>彭博美元現貨指數締造「連八週上漲」紀錄，墊高非美購金門檻</strong>：在 Fed 鷹派升息與 1 月 83% 續升預期撐腰下，強勢美元貫穿第四季，交易員屏息等待 12/23 美國 PCE 數據決定年末方向。
+            <span class="supplement">🔗 來源：<a href="https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data" target="_blank" rel="noopener">[Bloomberg]</a> <a href="../../wiki/gold-3665-bloomberg-dollar-8week-streak-worst-year-since-2013-2026-12-21.html">[Wiki]</a> <a href="../../wiki/state-street-gold-4000-4750-2027-central-banks-fed-2026-12-14.html">[道富 2027 展望 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 2: 彭博美元連八週走強 vs 黃金 2013 年來最差年線 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="彭博美元指數連八週上漲壓抑黃金年跌15%創2013年來最差表現">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">貴金屬與匯市錯位：彭博美元「連八紅」壓出黃金 13 年最慘年線（-15%）</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="42" y="70" fill="#38bdf8" font-size="15" font-weight="700">強勢美元主軸（FX）</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">彭博美元連 8 週收紅</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">DXY 站穩 106（21 個月新高）</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">Fed 鷹派＋日銀未超鷹撐美日利差</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fca5a5" font-size="15" font-weight="700">現貨黃金座標（XAU/USD）</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">亞盤 $3,665｜週跌約 2%</text>
+          <text x="330" y="124" fill="#f87171" font-size="14">2026 年累跌 ~15%（2013 來最差）</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">受困道富 Fed 鷹派區間 $3.25k–$4k</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">12/23 PCE 與油價牽制</text>
+          <text x="618" y="98" fill="#fde047" font-size="15.5" font-weight="700">守 $3,600 vs 戰 $3,700</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">荷姆茲衝突鞏固高通膨／高利率</text>
+          <text x="618" y="148" fill="#fca5a5" font-size="13.5">強美元亦壓抑外資回補亞股彈性</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜荷姆茲危機反而鞏固高利率與強美元，壓抑黃金反彈空間］</strong>雖昨日伊朗稱荷姆茲 4 艘油輪爆炸增添地緣風險，但油價高檔反而強化 Fed 維持 4.00%–4.25% 以上高利率的理由，導致彭博美元連八週收紅、黃金繼續被壓在道富設定的 $3,250–$4,000 鷹派壓抑區間內。
+        </div>
+        <aside class="notes">在匯市與大宗商品方面，彭博報導今天早盤現貨黃金雖然在 3,665 美元附近止穩，但上週又跌了大約 2%，今年以來累計跌幅已經達到 15%，正邁向 2013 年以來最差的年度表現。核心壓力就是彭博美元現貨指數連續第八週收紅，高實質利率與強勢美元讓不生息的黃金持續失血，週三美國 PCE 數據將決定美元會不會連九紅。</aside>
+      </section>
+
+      <!-- ═══ 第 5 頁｜全球科技主線（1/2）：美參院一致通過五合一晶片法案 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技監管（1/2）｜美參院一致通過五合一 AI 晶片管制法案送交眾院，點名黃仁勳</h2>
+        <ul>
+          <li>
+            <strong>$1.14 兆 NDAA 逾 60 年首卡關後，參院「無異議一致同意」單獨火速通過並送眾院最快週一表決</strong>：打包 <strong>《AI Overwatch Act》</strong>（禁高階 AI 晶片輸往中伊古北韓）、<strong>《Chip Security Act》</strong>（強制位置驗證）、<strong>《MATCH Act》</strong>（禁敵國設備並懲罰未跟進盟友）暨 <strong>《Blade／ECRA 罰則加重法案》</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html" target="_blank" rel="noopener">[CNBC Technology]</a> <a href="../../wiki/us-senate-passes-ai-chip-export-control-package-nvidia-match-2026-12-21.html">[Wiki]</a> <a href="../../wiki/us-lutnick-senate-brick-chips-smuggled-china-nvidia-2026-12-18.html">[GPS 變磚 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>Megaspeed 醜聞與質詢盧特尼克引爆跨黨派圍剿，舒默喊「對輝達豎起巨大停止標誌」</strong>：Warren、Cotton 與舒默聯手出擊，正式串接先前 BIS 47 實體與台灣 10 企清單，將晶片位置驗證與盟友設備商同步寫入國會法案。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html" target="_blank" rel="noopener">[CNBC Technology]</a> <a href="../../wiki/us-senate-passes-ai-chip-export-control-package-nvidia-match-2026-12-21.html">[Wiki]</a> <a href="../../wiki/us-match-act-china-fabs-umc-psmc-orders-tw-equip-2026-12-10.html">[MATCH 轉單 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 3: 美參院五合一 AI 晶片出口管制法案結構與台股影響 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="美國參議院一致通過五合一AI晶片出口管制法案機制與台廠影響">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">參院「無異議」五合一晶片法案快軌過關：從設計、設備到定位全面封鎖</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">AI Overwatch＋Chip Security</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">禁頂規晶片＋強制位置驗證</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">Warren／Banks＋Cotton 聯手</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">嚴防 Megaspeed 類第三地走私</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">MATCH＋Blade／ECRA 罰則</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">盟友設備連坐＋加重刑罰</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">施壓荷日設備商同步斷供中國</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">NDAA 卡關後改採獨立快軌</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">眾院本週表決與台鏈分化</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">最快週一（12/21）進眾院</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">壓抑 NVDA／設備廠評價</text>
+          <text x="618" y="148" fill="#38bdf8" font-size="13.5">強化聯電／力積電非紅轉單</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜短線壓抑輝達／設備鏈 ±2%–4%，中線延續成熟製程非紅轉單］</strong>參院將 NDAA 卡關的晶片管制條款剝離獨立過關並火速送交眾院，正式把盧特尼克上週四預告的「晶片定位」立法化；週一須緊盯眾院表決動態對輝達與設備股之短線衝擊。
+        </div>
+        <aside class="notes">科技政策面迎來週末最震撼的消息：雖然 1.14 兆美元的國防授權法案在眾議院意外卡關，但美國參議院昨天晚間以「無異議一致同意」的方式，把原本夾帶的晶片管制條款全部抽出，打包成五合一綜合法案單獨通過並直接送交眾議院，最快今天週一就會表決。內容涵蓋禁運高階 AI 晶片的 AI Overwatch 法案、強制晶片內建位置驗證的晶片安全法案，以及綁定盟友設備商同步封鎖中國的 MATCH 法案，舒默甚至公開喊話要對輝達豎起停止標誌。</aside>
+      </section>
+
+      <!-- ═══ 第 6 頁｜全球科技產業鏈（2/2）：高通裁員警訊 2027 手機零成長 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技產業（2/2）｜高通證實全球裁員（含 Alphawave 5%）！記憶體漲價壓出 2027 手機零成長</h2>
+        <ul>
+          <li>
+            <strong>高通 12/18 向倫敦證交所遞件證實全球裁員，新併購事業 Alphawave 裁減約 5%</strong>：延續執行長艾蒙 10 月績效精簡預告，去年併購的英國高速傳輸晶片商 Alphawave 亦難逃縮編。
+            <span class="supplement">🔗 來源：<a href="https://technews.tw/2026/12/21/qualcomm-layoffs-are-the-least-of-the-stocks-worries/" target="_blank" rel="noopener">[TechNews／MoneyDJ]</a> <a href="../../wiki/qualcomm-layoffs-memory-surge-smartphone-0pct-2027-ai-polarization-2026-12-21.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>AI 虹吸記憶體漲價反噬消費電子：高通估 2027 手機 0% 成長，年跌 -1.3% 跑輸 SOX +40%</strong>：9 月漲價難抵蘋果掉單與終端買氣萎縮，QCOM 12/18 收 $168.85（YTD -1.3%），與費半 +40% 形成極端 K 型分裂。
+            <span class="supplement">🔗 來源：<a href="https://technews.tw/2026/12/21/qualcomm-layoffs-are-the-least-of-the-stocks-worries/" target="_blank" rel="noopener">[TechNews／MoneyDJ]</a> <a href="../../wiki/qualcomm-layoffs-memory-surge-smartphone-0pct-2027-ai-polarization-2026-12-21.html">[Wiki]</a> <a href="../../wiki/tw-nanya-tech-302-8b-capex-micron-three-shadows-2026-12-19.html">[美光三大陰影 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{AI 基建吸納記憶體產能推升價格} \longrightarrow \text{手機 BOM 成本飆漲、2027 市場 0\% 成長} \longrightarrow \text{高通裁員、QCOM 年跌 1.3\% vs SOX +40\%}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜手機 IC 設計與消費性 NAND/DRAM 承壓，資金加速集中 AI／HPC 權值］</strong>高通看淡 2027 手機零成長，直接呼應美光點出的消費疲弱與日本 SSD 砍價六成；台股須防範純手機供應鏈估值折價，同時印證台積電將重心壓在 68% HPC 業務的絕對正確性。
+        </div>
+        <aside class="notes">而在半導體基本面的另一端，今天卻出現了極端兩極化的警訊：手機晶片龍頭高通 18 日向倫敦證交所遞件證實正在全球展開裁員，就連去年剛買下的英國高速傳輸晶片商 Alphawave 也要裁掉約 5% 人力。關鍵原因正是今年 AI 基建瘋狂搶佔產能導致記憶體價格飆漲，墊高了消費性電子成本並反噬手機買氣，高通直接預警 2027 年全球手機市場將呈零成長，股價今年以來不漲反跌 1.3%，和費半大漲四成形成強烈對比。</aside>
+      </section>
+
+      <!-- ═══ 第 7 頁｜台股與供應鏈（1/2）：台指期夜盤大漲 842 點收 39,571 挑戰 4 萬關卡 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台股與供應鏈（1/2）｜美股連 3 紅激勵台指期夜盤漲 842 點收 39,571，伺機挑戰 4 萬關卡</h2>
+        <ul>
+          <li>
+            <strong>12/18 美股三連紅：Anthropic +12.78% 創高、NVDA +2.5% vs 美光重挫 6.22%、台積 ADR -0.56%</strong>：道瓊收 49,574（+1.23%）、標普 7,301（+1.46%）、那指 24,888（+1.92%）、費半守穩 10,194（+0.14%）；Anthropic 收 $155.07、輝達 $141.22，惟美光跌至 $806.37。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9952311" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-stock-futures-surge-842-eyeing-40000-wall-street-3day-rally-2026-12-21.html">[Wiki]</a> <a href="../../wiki/tw-stock-38437-ftse-trillion-vol-foreign-buy-207b-tsmc-2125-2026-12-19.html">[12/18 台股 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>台指期夜盤暴漲 842 點收 39,571 點，永豐投顧區間看 37,000–40,000 點</strong>：夜盤站回 39,000 大關，惟永豐投顧警告 1 月初美國新國會開議前，AI 資料中心／晶片管制與輝達變數將令 4 萬關卡震盪加劇。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9952311" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-stock-futures-surge-842-eyeing-40000-wall-street-3day-rally-2026-12-21.html">[Wiki]</a> <a href="../../wiki/tw-10-firms-bis-entity-list-ubitus-dejin-accton-2026-12-20.html">[BIS 十台廠 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{美股連 3 紅＋SOX 守萬點} \longrightarrow \text{台指期夜盤 +842 點收 39,571} \longrightarrow \text{開盤直測 40,000 關卡，惟受美光 -6.22\%、BIS 名單與參院法案測試}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜跳空越過月線（38,849）後，觀察 39,409–40,000 量能與族群輪動］</strong>夜盤 39,571 點已領先現貨（38,437 點）逾千點；週一開高後須防部分獲利了結，並嚴密檢視記憶體（受美光 -6.22% 拖累）與 BIS 十家列管／撞名股籌碼消化。
+        </div>
+        <aside class="notes">回到台股盤前戰情，上週五美股連三紅且費半守穩萬點之上，帶動台指期夜盤大漲 842 點收在 39,571 點，一舉站回 39,000 大關，今天週一開盤台股將直接向四萬點整數大關發起挑戰。不過個股內部明顯分歧，Anthropic 與輝達收高，但美光又大跌 6.22%、台積電 ADR 也微跌 0.56%，加上永豐投顧提醒明年 1 月新國會將至、還有台灣 10 家企業入 BIS 黑名單的實盤測試，四萬點前震盪勢必加劇。</aside>
+      </section>
+
+      <!-- ═══ 第 8 頁｜台股與供應鏈（2/2）：英特爾 Nova Lake 轉單台積電 N2P ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台股與供應鏈（2/2）｜英特爾 18A 月產僅 3 萬片吃緊，Nova Lake 主流高階轉單台積電 N2P</h2>
+        <ul>
+          <li>
+            <strong>外資預期逆轉：Nova Lake 主流／高階運算晶粒由 80%–90% 自製改採台積電 N2P（2nm）</strong>：受限英特爾 18A 月產僅約 <strong>3 萬片</strong>（Fab 52／D1X），英特爾僅將入門款留用 18A-P（14A 拚 2028 量產），2027–2028 年可望穩居 <strong>台積電前七大客戶</strong>。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9952089" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tsmc-n2p-intel-nova-lake-compute-tile-outsourcing-2026-12-21.html">[Wiki]</a> <a href="../../wiki/tw-apple-spring-3-iphones-tsmc-2nm-a20-supply-chain-2026-12-13.html">[蘋果 2nm A20 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>台積電 Q3 HPC 占比衝 68% 創高，全球半導體提前於 2026 年破 $1 兆</strong>：台積電估 2030 年市場達 $1.5 兆（<strong>AI+HPC 占 55%</strong> vs 手機 <strong>20%</strong>），A13 與背面供電 A12 預計 <strong>2029 年</strong>量產。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9952089" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tsmc-n2p-intel-nova-lake-compute-tile-outsourcing-2026-12-21.html">[Wiki]</a> <a href="../../wiki/tsmc-texas-brazos-county-22-6b-2nm-fab-abbott-2026-12-16.html">[德州 2nm 廠 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 4: 英特爾 Nova Lake 轉單 N2P 與台積電結構座標 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="英特爾Nova Lake轉單台積電N2P製程與台積電HPC占比68%路線圖">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">先進製程勝負分水嶺：英特爾 18A 產能瓶頸迫使 Nova Lake 高階晶粒外包 N2P</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fbbf24" font-size="15" font-weight="700">英特爾產能瓶頸與分工</text>
+          <text x="42" y="98" fill="#fde047" font-size="15.5" font-weight="700">18A 月產僅約 3 萬片</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">原估自製 80–90% 改分散風險</text>
+          <text x="42" y="148" fill="#94a3b8" font-size="13.5">入門留 18A-P｜14A 拚 2028 量產</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="330" y="70" fill="#6ee7b7" font-size="15" font-weight="700">台積電 N2P 接單紅利</text>
+          <text x="330" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">通吃 Nova Lake 主流高階</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">鎖定 2027–28 前七大客戶</text>
+          <text x="330" y="148" fill="#38bdf8" font-size="13.5">疊加蘋果 2nm A20 雙引擎稼動</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">台積電 2030 結構路線</text>
+          <text x="618" y="98" fill="#38bdf8" font-size="15.5" font-weight="700">Q3 HPC 占比衝 68% 新高</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">2030 半導體 $1.5T（AI 55%）</text>
+          <text x="618" y="148" fill="#6ee7b7" font-size="13.5">A13／背面供電 A12 2029 量產</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜台積電 2nm 家族通吃蘋果與英特爾高階單，實質化解 18A 搶單疑慮］</strong>在昨日台積電 ADR 僅微跌 0.56% 下，今日爆出英特爾主力 Nova Lake 高階晶粒轉單 N2P，不僅為台積電（2330）穩守 2,125 元提供強心針，亦與高通手機 0% 成長對比出 HPC 68% 占比之護城河。
+        </div>
+        <aside class="notes">而今天台股挑戰四萬點最大的基本面王牌，來自經濟日報揭露的英特爾最新轉單動向：原本外資以為英特爾 Nova Lake 處理器會有 80% 到 90% 的運算晶粒由自家 18A 家族生產，但因為英特爾 18A 月產能只有約 3 萬片、嚴重吃緊，英特爾決定把主流與高階運算晶粒委由台積電 2 奈米家族的 N2P 製程代工，自己只保留入門款，這將讓英特爾在 2027 到 2028 年繼續穩居台積電前七大客戶，配合台積電第三季 HPC 占比已衝上 68%，徹底化解 18A 搶單疑慮。</aside>
+      </section>
+
+      <!-- ═══ 第 9 頁｜🔮 AI 焦點盲盒（1/2）：澳洲內政部／Aldi／Kmart 遭 AI 網攻 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（1/2）｜AI 驅動網攻橫掃澳洲：內政部、Aldi 與 Kmart 淪陷，逾 60 機構中箭</h2>
+        <ul>
+          <li>
+            <strong>入選理由：主責全國網安的澳洲聯邦「內政部」被迫拔線下線，危機一週內從單店擴為國家級破防</strong>：繼上週 Woolworths 蒸發逾 40 億澳元市值後，連關鍵基礎設施主責部會都在聖誕假期前夕中箭，累計逾 60 家機構淪陷。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-australia-ai-cyber-attacks-home-affairs-aldi-kmart-2026-12-21.html">[Wiki]</a> <a href="../../wiki/blindbox-woolworths-180m-ai-cyberattack-supply-chain-2026-12-14.html">[Woolworths 12/14 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>60+ 機關連環駭＋Yotpo 3.5 萬跨國客戶破口，官方發布聖誕 AI 駭客警報</strong>：內政部、總檢察長室、NSW 警隊相繼遭駭；Woolworths 多州缺貨、Aldi 內網受創，Kmart 等逾 12 零售商因評論／忠誠度平台 <strong>Yotpo（服務 100 國 ＞3.5 萬企業）</strong> 遭駭外洩個資。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-australia-ai-cyber-attacks-home-affairs-aldi-kmart-2026-12-21.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 I/II｜「AI 網攻工具化＋聖誕假期監控減員」揭示全球企業年底資安最脆弱窗口］</strong>澳洲網安部長 Tony Burke 與澳洲信號局（ASD）示警未來數月網攻將顯著激增，證明 AI 已大幅壓低大規模滲透與供應鏈攻擊門檻。
+        </div>
+        <aside class="notes">今天的 AI 焦點盲盒帶大家追蹤一場正在澳洲引爆的國家級資安危機：上週我們才剛看到超市龍頭 Woolworths 遭到 AI 網攻蒸發逾 40 億澳元市值，短短一週後，事件竟迅速失控擴大到超過 60 家澳洲機構，甚至連負責全澳網路安全的聯邦「內政部」都在週日被迫把部分線上系統下線隔離！同時 Aldi 內網遭駭、Kmart 與超過 12 家品牌則因第三方雲端平台 Yotpo 遭攻破而客戶資料外洩。</aside>
+      </section>
+
+      <!-- ═══ 第 10 頁｜🔮 AI 焦點盲盒（2/2）：三線外溢風險矩陣 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（2/2）｜Yotpo 3.5 萬跨國 SaaS 破口與資安通膨——三線外溢風險矩陣</h2>
+        <ul>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{AI 增強網攻工具化＋假期減員} \longrightarrow \text{內政部＋60+ 機構＋Yotpo（3.5 萬企業 SaaS）連環破防} \longrightarrow \text{跨國零售斷鏈風險＋資安剛性預算與保費通膨}$$
+          </li>
+        </ul>
+        <!-- SVG Chart 5: 澳洲國家級 AI 網攻浪潮三線外溢矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="澳洲AI驅動網攻橫掃內政部與Yotpo第三方SaaS平台之三線外溢風險矩陣">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">澳洲 AI 網攻「國家級擴散」三線外溢：SaaS 骨牌、資安軍備與零售斷鏈通膨</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">1. SaaS 供應鏈跨國骨牌</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">Yotpo 橫跨 100 國 3.5 萬企</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">單點外掛遭駭波及 12+ 品牌</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">嚴防歐美聖誕電商高峰擴散</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="330" y="70" fill="#38bdf8" font-size="15" font-weight="700">2. 剛性資安軍備預算升級</text>
+          <text x="330" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">印證美股資安族群領漲邏輯</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">連網安主責內政部都拔線自保</text>
+          <text x="330" y="148" fill="#38bdf8" font-size="13.5">加速零信任／AI 防禦與 PQC 落地</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">3. 實體斷鏈與資安通膨</text>
+          <text x="618" y="98" fill="#fde047" font-size="15.5" font-weight="700">Woolworths 全澳多州缺貨</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">網路險保費與合規成本全面上調</text>
+          <text x="618" y="148" fill="#94a3b8" font-size="13.5">延長全球服務與零售端通膨黏性</text>
+        </svg>
+        <div class="callout">
+          <strong>［盲盒外溢評估 II/II｜直接呼應馬里蘭州 17 州網攻與上週美股資安股強彈］</strong>Yotpo 服務全球 100 國超過 3.5 萬家企業，使這波 AI 駭客潮具備跨國擴散潛力；對投資配置而言，資安正從「可選軟體支出」徹底轉為「主權與企業生存剛需」。
+        </div>
+        <aside class="notes">這波澳洲危機的外溢效應可以分成三條線看：第一，Kmart 被駭暴露出第三方 SaaS 平台 Yotpo 的單點風險，它服務全球百國 3 萬 5 千家企業，聖誕採購週一旦擴散到歐美將十分棘手；第二，連主責網安的聯邦部會都得關閉門戶自保，直接驗證了上週美股反彈中資安類股強勢領漲的剛性買盤；第三，Woolworths 多州缺貨與網路險保費跳漲，正把「資安通膨」轉化為實質營運成本。</aside>
+      </section>
+
+      <!-- ═══ 第 11 頁｜短線催化劑雷達 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>六、短線催化劑雷達（Catalysts）｜12/21 台股 4 萬關卡＆眾院表決 → 12/23 PCE（+3.7%）</h2>
+        <ul>
+          <li>
+            <strong>2026-12-21（週一）台股開盤 40,000 點攻防 ＆ 美國眾議院 AI 晶片法案表決</strong>
+            <span class="supplement">📌 核心指標：台股能否隨夜盤 39,571 點突破 39,409 前高與 40,000 關卡（台積電受 N2P 轉單激勵 vs 美光 -6.22%／BIS 十台廠實盤壓力）；美股緊盯眾院是否依舒默呼籲表決參院五合一法案，考驗輝達（$141.22）與設備股評價。</span>
+            <span class="supplement">📊 台股量化影響：若台積電強彈撐盤且 BIS 衝擊可控，指數有望上攻 <strong>39,600–40,100</strong>（+3.0% 至 +4.3%）；若眾院快速過關疊加記憶體賣壓，防高檔回測 <strong>38,850 月線至 39,200</strong> 換手。</span>
+          </li>
+          <li>
+            <strong>2026-12-23（週三）美國 11 月 PCE 物價指數 ＆ 12/24（週四）7 日耶誕行情／Yotpo 資安監測</strong>
+            <span class="supplement">📌 核心指標：檢驗整體 PCE 是否如道瓊共識維持月增持平、年增 +3.7%（裁決 CME 83% 1 月升息定價與彭博美元連八紅／黃金 $3,665 方向），並追蹤 Yotpo（3.5 萬客戶鏈）歐美假期資安風險。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜台積 N2P 轉單＋夜盤 +842 點衝 4 萬 vs 參院五合一法案＋高通手機 0%＋美元八連紅］</strong>半導體 K 型分化與政治監管來到高點：配置優先鎖定具定價權之先進製程／AI HPC（N2P 受惠鏈）與剛性資安防禦，嚴格避開高槓桿消費電子與高合規風險轉運鏈。
+        </div>
+        <aside class="notes">最後彙整耶誕縮短交易週的三道關鍵催化劑：第一是今天週一台股開盤，台指期夜盤大漲 842 點收 39,571 點，配合英特爾 N2P 轉單利多，將直接測試四萬點關卡與美光、BIS 黑名單的賣壓消化；晚間美股則看眾議院是否立刻表決參院通過的五合一晶片管制法案。第二是週三的美國 11 月 PCE 數據，年增預估 3.7% 將直接裁判 1 月升息 83% 的定價與連八紅美元的續航力；第三則是週四啟動的七日耶誕行情與聖誕假期資安風險監測。</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'fade',
+      width: 1200,
+      height: 720,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 1.5,
+      center: false
+    });
+  </script>
+</body>
+</html>

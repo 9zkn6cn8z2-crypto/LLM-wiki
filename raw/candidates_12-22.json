@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-22T08:30:16.694608+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Capital One to buy Cars.com for about $993 million",
+      "published_at": "2026-12-22T05:05:55+08:00",
+      "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "published_at": "2026-12-22T08:27:37+08:00",
+      "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Venezuela Overhauls Tax Laws in Bid to Attract Investment",
+      "published_at": "2026-12-22T05:12:40+08:00",
+      "summary": "Venezuela’s National Assembly approved a sweeping overhaul of the country’s tax laws Monday, scrapping a series of levies, easing the burden on businesses and offering incentives to repatriate capital as the government seeks to attract investment and revive the economy.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/venezuela-scraps-levies-on-businesses-in-sweeping-tax-overhaul"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight - Reuters",
+      "published_at": "2026-12-22T08:15:15+08:00",
+      "summary": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG8xVmYxSXB2OVp2N2dqdHB2LThMZURKazRzM3VtR1U1MUFEMzVMREJLV0V5WmVKelhFRTJ4Z2kwdW0wTDFIRU1uWmhvOE9YQ1I4SVVBLU9jTk1lSE1LNm5TWVhnbXVLM25VdWlnMjVtMC1Sd1NrZGs5OEh4S2g3bkIydVpMQnJ3a1dpMmpoSWthR3lTOGtDRkVMNXNfNDNKYTV2bld5TTRuQXRKMFZ5b0VCYm9vV3FJSXdFcG5mV2dfTVJYR0p3MU5Zcw?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Stock futures tick higher as investors assess the tech rally's staying power: Live updates",
+      "published_at": "2026-12-22T08:18:46+08:00",
+      "summary": "On Monday, the S&P 500 posted its best four-day winning stretch since April 2025.",
+      "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Argentine Economy Flatlines Ahead of Milei’s Reelection Bid",
+      "published_at": "2026-12-22T03:15:00+08:00",
+      "summary": "Argentina’s economy stagnated in October, adding to the challenges facing President Javier Milei ahead of his reelection bid next year.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/argentine-economy-flatlines-ahead-of-milei-s-reelection-bid"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters",
+      "published_at": "2026-12-22T08:04:07+08:00",
+      "summary": "Wall St closes higher for fourth straight day as Alphabet, Meta climb Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+      "published_at": "2026-12-22T07:37:11+08:00",
+      "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "French Lawmakers Ask Constitutional Council to Review Budget",
+      "published_at": "2026-12-22T02:13:11+08:00",
+      "summary": "France’s Constitutional Council received requests to review the 2027 state budget and the social security budget filed by the prime minister and lawmakers, according to documents published on the top court’s website.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/french-lawmakers-ask-constitutional-council-to-review-budget"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
+      "published_at": "2026-12-22T07:37:30+08:00",
+      "summary": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "綠色證券認證 44家獲標章",
+      "published_at": "2026-12-22T02:25:38+08:00",
+      "summary": "櫃買中心表示，第一屆綠色證券認證已完成評估，並經「綠色證券認證審議委員會」審議。本屆受評公司共1,935家，包括上市公司1,054家（不含金融保險業31家）及上櫃公司881家（不含金融業九家），符合標章授予條件者計44家，占受評公司2.27%，其中一級標章26家、二級標章18家。",
+      "url": "https://money.udn.com/money/story/11074/9953979"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "首屆綠色證券認證結果揭曉 44家上市櫃公司獲證",
+      "published_at": "2026-12-22T08:21:47+08:00",
+      "summary": "台灣證券交易所公布，首屆綠色證券認證審議結果，包含25家上市公司、19家上櫃公司，合計44家上市櫃公司獲得認證，其中26...",
+      "url": "https://money.udn.com/money/story/5612/9954552"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "House unanimously passes microchip export overhaul amid Nvidia scandal - Courthouse News",
+      "published_at": "2026-12-22T08:28:31+08:00",
+      "summary": "House unanimously passes microchip export overhaul amid Nvidia scandal Courthouse News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYWM5Q2tWSmp4WmRlM3EwM3JwZUZEVFBMbzZ2SjluVGxyWFR6OFo5OVg4ZERQZHdFOW5pNTRqeGtvQ0pUS3Nxc0duUTFrZ0RjR05zaTE2eFNTaHNLZlFpbVlGSXlJaDNwOFZfd2UtREJVQUNzNW1mWVJmWFVaYXpMX255S3VxdjIycUtzaVhmbXpyOVJ0YWpyODVZYnpCaUZ0UGtwRk9wUWdHM09vVzNZ?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "綠色證券認證助企業籌資 提升國際能見度",
+      "published_at": "2026-12-22T02:23:56+08:00",
+      "summary": "觀察本屆認證結果，本次獲證公司涵蓋14個產業別，以綠能環保業14家（占31.8%）最多，其次為半導體業十家（22.7%）及光電業五家（11.4%），前三大產業合計占65.9%；其餘依序為電腦及周邊設備業三家，運動休閒業、鋼鐵工業各二家，居家生活、建材營造、汽車工業、航運業、觀光餐旅、通信網路業、電子通路業及電子零組件業各一家，本次認證有四家公司是依歐盟永續分類標準認列綠色收入，顯示我國企業的綠色經濟活動已能與國際標準接軌；另依市場別觀察，上櫃獲證公司中一級標章計12家，占上櫃獲證家數逾六成，顯示上櫃市場於綠色經濟活動的發展潛力。",
+      "url": "https://money.udn.com/money/story/11074/9953978"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "國巨公告資安事件 表示營運未受重大影響",
+      "published_at": "2026-12-22T08:16:56+08:00",
+      "summary": "被動元件大廠國巨*（2327）22日公告資安事件，指出公司部分雲端資料庫系統疑似遭非法入侵，經啟動資安防禦機制，並聯手外部專業資安團隊處置，目前事件已獲有效控制，尚未發現個資外洩跡象，初步評估對公司營運及財務狀況無重大影響。",
+      "url": "https://money.udn.com/money/story/5612/9954536"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia's $1T AI Playbook for 2025-27 - Briefs Finance",
+      "published_at": "2026-12-22T08:22:00+08:00",
+      "summary": "Nvidia's $1T AI Playbook for 2025-27 Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ1hHcldBZUMzenNxWTA4c29EQ2xXMVowVVNjSFBWVmNfbTJkWlBiZG40MmVyRkoxWVZETXBaSGNSQlR5djBURzRvVkJoTEZrb1JnY3k2Ym5pWE81czN1aUZpbnNYZ0JidGtBUDMtTTJiNU5QQUR2X0hlMGx0anl2TjFQdWxMdVlhNmdibm12MVI?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "茂訊樂觀強固電腦業務",
+      "published_at": "2026-12-22T01:33:08+08:00",
+      "summary": "茂訊（3213）昨（21）日舉行法說會，公司表示，樂觀2027年營運，系統事業（強固電腦）能見度比2026年好，已看到三年甚至五年後的專案，惟實際下單仍須待各國政府預算討論、國會通過後才落地，周期較長；PC通路業務則較保守，預期2027年將是AI PC面臨商業化考驗的一年。",
+      "url": "https://money.udn.com/money/story/11074/9953884"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "費半跌0.67% 投顧：台股聚焦量能與美通膨數據",
+      "published_at": "2026-12-22T08:07:00+08:00",
+      "summary": "美股21日主要指數多數收高，但費城半導體指數下跌0.67%；台指期夜盤跌12點，收39880點，台積電ADR上漲0.84...",
+      "url": "https://money.udn.com/money/story/5612/9954523"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock - The Motley Fool",
+      "published_at": "2026-12-22T08:00:00+08:00",
+      "summary": "Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaTdtMVRBY1lDQ192NTFrNjV1dkxZMEduRGdMaWxKUndCckpzbUl1Y2IzMXB2b1BfbUlZN1g0eGpZdFByN0Z1d09nUnc1T3RvSkI2dktfM3ZnTlFzTnFVdWpOeFBSVXFvR1B1aFlnbE9tdDNoWVJRQzVGRGgyUi1rQ2VlZnJGekd3VW5qbEo2MmRKd2dDU0FJaVZJbktpTHNnUURSZW1LVnhvSF9kWjg0ZFBwQlhadw?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "立凱電擴產 搭非紅浪潮",
+      "published_at": "2026-12-22T01:32:59+08:00",
+      "summary": "磷酸鐵鋰正極材料廠立凱-KY（5227）昨（21）日舉行法說會，董事長張聖時看好，該公司將迎接非紅轉單商機，全力衝刺台南廠建置，預計明年3月開始試運行，首期鋰鐵材料前驅體產線設計年產2.5萬噸。",
+      "url": "https://money.udn.com/money/story/11074/9953886"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "OpenAI 籌錢難 算力擴張恐受阻 牽動鴻海、廣達等協力廠出貨",
+      "published_at": "2026-12-22T03:59:52+08:00",
+      "summary": "OpenAI籌錢愈來愈難。繼股權募資碰壁後，貸款機構也因日益擔心這家ChatGPT開發商的償債能力，收緊以晶片為擔保的融資條件。若銀彈籌措不順，恐拖累OpenAI擴張算力腳步，進而降低對鴻海、廣達、緯創等協力廠拉貨力道，不利產業發展。",
+      "url": "https://money.udn.com/money/story/5612/9954167"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Illegal migrants at center of $200M Nvidia chip heist used aliases in attempt to evade police: prosecutors - New York Post",
+      "published_at": "2026-12-22T08:00:00+08:00",
+      "summary": "Illegal migrants at center of $200M Nvidia chip heist used aliases in attempt to evade police: prosecutors New York Post",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVkg3dVo0cDJCWEotWGd6ZXFxaUNtSml1dklqUHpld0Q2Vm5sYTZYei16Y2tNTWE5SGtPX2x1X0VuTy1GYVJnckZ5a0ZBWERlY2dfN0c4QTRRM3p2ZHhfN3h1OTN3YmhTb0Jtc2NXU0c0TDlHT0VDZ051QzRENGJJUDlOV3M2YzBENkRFOWZ0OGgwbk5MWURoNUZxSWxyNDg?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "學者投書《自然》，警告人類別再「折磨」AI 不然會有報應",
+      "published_at": "2026-12-22T08:30:22+08:00",
+      "summary": "加州大學聖地牙哥分校（UC San Diego）哈勒奇奧盧資料科學研究所（HDSI）的 Mikhail Bel […]",
+      "url": "https://technews.tw/2026/12/22/humans-must-stop-torturing-ai-for-the-sake-of-their-own-safety-experts-warn-in-a-chilling-essay/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "published_at": "2026-12-22T05:55:48+08:00",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "「DeClaude」爭議未歇，Anthropic 新推出 Opus / Sonnet 5.6 雙模型",
+      "published_at": "2026-12-22T08:29:00+08:00",
+      "summary": "面對「DeClaude」風波，Anthropic 21 日新推出 Claude Opus 5.6 與 Clau […]",
+      "url": "https://technews.tw/2026/12/22/anthropic-launches-opus-5-6-and-sonnet-5-6/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays",
+      "published_at": "2026-12-22T08:12:34+08:00",
+      "summary": "CNBC’s Jim Cramer said Cisco Systems and Arista Networks are compelling cybersecurity plays.",
+      "url": "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "published_at": "2026-12-22T05:35:40+08:00",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "廣達伺服器事業交棒，研發出身趙茂贊明年 1/5 接任",
+      "published_at": "2026-12-22T08:20:24+08:00",
+      "summary": "代工大廠廣達執行副總經理暨雲達科技總經理楊麒令主掌伺服器事業，21 日下午發信給員工，宣布 2027 年 1 […]",
+      "url": "https://finance.technews.tw/2026/12/22/quanta-server-business-handover-chiu-mao-tsan-takeover/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+      "published_at": "2026-12-22T07:25:01+08:00",
+      "summary": "CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
+      "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "published_at": "2026-12-22T04:14:47+08:00",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "美國國會 331 比 0 通過強化晶片出口管制，輝達中國市場面臨新一輪挑戰",
+      "published_at": "2026-12-22T08:15:18+08:00",
+      "summary": "根據 CNBC 報導，美國第119屆國會於當地時間2026年12月21日完成閉幕前的重要立法。眾議院以331比 […]",
+      "url": "https://finance.technews.tw/2026/12/22/us-congress-passes-stricter-chip-export-controls-by-331-0-vote/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+      "published_at": "2026-12-22T06:51:35+08:00",
+      "summary": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
+      "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "published_at": "2026-12-22T03:30:00+08:00",
+      "summary": "Pricing will remain the same for both models.",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "澳大學找到碘氧化鉍薄膜晶體近乎完美對齊方法，光偵測器照光訊號為無光時十萬倍",
+      "published_at": "2026-12-22T08:10:30+08:00",
+      "summary": "澳洲皇家墨爾本理工大學（RMIT）找到讓二維半導體碘氧化鉍（BiOI）薄膜晶體方向一致排列的方法，以此製成的光 […]",
+      "url": "https://technews.tw/2026/12/22/a-tiny-crystal-breakthrough-could-unlock-a-new-generation-of-semiconductors/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Dollar weakens, gold and silver fall, metals show mixed performance, LME tin leads gains, coke falls for four days, crude oil posts four-day winning streak [Overnight Market] - Shanghai Metals Market",
+      "published_at": "2026-12-22T08:22:00+08:00",
+      "summary": "Dollar weakens, gold and silver fall, metals show mixed performance, LME tin leads gains, coke falls for four days, crude oil posts four-day winning streak [Overnight Market] Shanghai Metals Market",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPdU1qcXdmN0pLUUVjVGZaMk52Mk5NZVBQdVF1NjF4aTJyNWNZS1RVUElYRmU2b3o2czdRVERaN2E1dGFXUHhiUGU0RFpaZ0xoM0ZjY2xTdGtudk92Z29SWHktRVdGU0VxN1dweEtiSXlKRlk0M2pSeENOSXBLcUZKRzV6YTZ5SWk1bERtY0NpUjI0SHljNndFQ0pZXy14WmtQY1NWV1N0TjVXRG1idjhaU2x1MFpnckhIM3N6WG00N3NfSkxaVmRNRFczR0gyblRjcU5pdk9ETnhrYVlwWGFGd2dVOGRGa1NkNXBUdjhOSnlUYURWVlJ0bi1kanVqQV9sQk9OZTc1NTM5a1M4X3FDUHkwcW1qWUxwV2FINDFJMi1DS2szVkkzVVdpRmFCVDlpODRJSExnbEhaakJXZUtQZjNScnNreG00NC0zdmpyMXFhUTByX0c2S3NXcHpDVk0?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+      "published_at": "2026-12-22T07:45:50+08:00",
+      "summary": "Gold held a loss as a recent rise in energy prices revived inflation concerns, sending US Treasury yields and the opportunity cost of holding the metal higher.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Christmas Week Rally Faces Inflation and Liquidity Risks - FXEmpire",
+      "published_at": "2026-12-22T07:50:56+08:00",
+      "summary": "Christmas Week Rally Faces Inflation and Liquidity Risks FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSzQ5SXlubDhEam9oX2ZGWmhCMUNUc3FZeVlOdnpaZzF2LWxZUERXbWN5SjFSQnAyY0d6MUlpOHJ5TERvLTFXNGFLQ2FHSGRLR2s2S193ak51Z0tZVjVaUzBiX2hyaHg2Y05pS3ZxaHAwUGtCMF85eUJsUnhvcXduTE9ud3VMTTI2SVl2cFVydVM0RlFwX21HUWNaVWh5cEw5bl9taWEwSHBqRnlycExtUnRwdFdpMmJBOUE?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Nike ends lifetime deal with Kevin Durant",
+      "published_at": "2026-12-22T07:13:58+08:00",
+      "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+      "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 22",
+      "published_at": "2026-12-22T07:02:32+08:00",
+      "summary": "Oil steadied, with attacks on ships in the Middle East and a meeting between Israel’s new leader and President Donald Trump in focus.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "SpaceX launches Starship in bid for first full rocket recovery",
+      "published_at": "2026-12-22T06:25:09+08:00",
+      "summary": "SpaceX launched its giant Starship rocket, aiming to pull off an unprecedented feat by returning both stages of the spacecraft to their launch site.",
+      "url": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
+      "published_at": "2026-12-22T07:00:00+08:00",
+      "summary": "The chief executive of South Korea’s Meritz Financial Group Inc. repeats a mantra so often that it’s emblazoned on the company’s webpage: a minority shareholder’s share is worth just as much as a major owner’s.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/korea-turns-to-ceo-behind-1-800-rally-to-fix-its-stock-market"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "N.D. Officials Tally Up to 2.2 MMbbl Disrupted by Tainted Crude, Source Still Unknown - Hart Energy",
+      "published_at": "2026-12-22T07:32:13+08:00",
+      "summary": "N.D. Officials Tally Up to 2.2 MMbbl Disrupted by Tainted Crude, Source Still Unknown Hart Energy",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbXViWEkxN3o0NHNMV091c2dCdzJRRjhZQ29MNkZSSkFBNWZWTWk3bnl0YnNHaVlmYjZNZlBrZGYyZ25jR2V4aEhZVWtpY19GOWtYdlRET3VKeGxaSDFkTTl0TDB1aFBESmhJbWctN1JtUXNQcG14R1BhTWlzUHV2SnEzLTl2UEVlZTZNSWJtYmN5YWJUY0VJUW95S1haVlFLeFBTVUhHTVRVenp0TUFZX0Vkbw?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "published_at": "2026-12-22T06:08:11+08:00",
+      "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Chinese-Built Railway Offers Hope to Malaysia’s Poor East Coast",
+      "published_at": "2026-12-22T07:00:00+08:00",
+      "summary": "For Ahmad Nazri Che Omar, the opening this month of a railway linking Malaysia’s impoverished northeast to its prosperous west coast couldn’t come soon enough.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/chinese-built-railway-offers-hope-to-malaysia-s-poor-east-coast"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
+      "published_at": "2026-12-22T08:22:56+08:00",
+      "summary": "House votes 331-0 to support measure that approves AI chip export controls as Nvidia scandal roils Trump administration; unclear if US president will sign it into law House passes export-control bill in emphatic rebuke to Trump Sign up for the Breaking News US email OpenAI and Anthropic are plann...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
+      "published_at": "2026-12-22T07:33:40+08:00",
+      "summary": "The outgoing Colorado Republican congresswoman delivered a scripture-filled farewell speech, saying she plans to remain politically active Outgoing Colorado congresswoman Lauren Boebert resigned Monday, delivering a scripture-referencing final address, saying “I’m not done fighting, and I have ab...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "California sues DraftKings for allegedly running illegal sports betting platform",
+      "published_at": "2026-12-22T06:34:24+08:00",
+      "summary": "Rob Bonta, the state attorney general, had penned an opinion stating that fantasy sports games constitute betting California’s attorney general sued DraftKings on Monday, arguing that ⁠the popular online platform’s daily fantasy sports contests are illegal under state law and must be shut down in...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Inspectors had already shut two rides at Glasgow funfair where woman was badly injured",
+      "published_at": "2026-12-22T06:27:16+08:00",
+      "summary": "Health and Safety Executive attended Irn-Bru Carnival day before ride cart reportedly overturned on to people Safety inspectors shut down two rides at a funfair in Glasgow the day before a serious accident on a third ride left a woman with life-threatening injuries. Three people, including a nine...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+      "published_at": "2026-12-22T05:56:46+08:00",
+      "summary": "Catherine Pollard takes up role for two months as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain The UN security council was forced on Monday to appoint a caretaker secretary general for an initial two months as the British decision to block Lana Nusseibeh, the candidate...",
+      "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+      "published_at": "2026-12-22T05:56:24+08:00",
+      "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence techn...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Sydney Swans players foreshadow defamation against lawyers of women accusing them of sexual assault",
+      "published_at": "2026-12-22T05:41:01+08:00",
+      "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans stars Isaac Heeney and Chad Warner have foreshadowed defamation action in the latest chapter of the Pullman hotel scandal. The AF...",
+      "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
+      "published_at": "2026-12-22T05:34:35+08:00",
+      "summary": "Trump praises Musk, who pledged to match shares for child investment accounts, as ‘very spectacular’ Elon Musk and SpaceX have donated billions of dollars’ worth of shares in the rocket and satellite giant to “ Trump accounts ” for US children, Donald Trump announced. Each account holder received...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
+      "published_at": "2026-12-22T04:43:50+08:00",
+      "summary": "Police allege the boy suffered head injury following incident at Seven Hills home on Bulah Way Get our breaking news email , free app or daily news podcast A woman has been charged with domestic violence related murder after the death of a toddler in Sydney’s west. Emergency services were called...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
+      "published_at": "2026-12-22T04:00:57+08:00",
+      "summary": "Escalation follows investigation into alleged sexual misconduct of kissing a student in 2018 The University of Cambridge has escalated its action against its chancellor, Chris Smith, asking him to “step back from all official duties”. The Labour peer and former cabinet minister had already withdr...",
+      "url": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties"
+    }
+  ]
+}

@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-21T08:30:15.853505+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "published_at": "2026-12-20T21:08:38+08:00",
+      "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
+      "published_at": "2026-12-21T08:23:44+08:00",
+      "summary": "The moves come ahead of a holiday-shortened trading week after the three major averages posted weekly gains.",
+      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "China Plans More Proactive Fiscal Policy for 2027, CCTV Says",
+      "published_at": "2026-12-20T13:00:38+08:00",
+      "summary": "China will adopt a more proactive fiscal policy in 2027, China Central Television reported, citing senior official Han Wenxiu, who also said moderate price increases and orderly yuan appreciation would benefit the economy.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/china-plans-more-proactive-fiscal-policy-for-2027-cctv-says"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+      "published_at": "2026-12-21T06:33:00+08:00",
+      "summary": "US Senate passes export-control legislation amid Nvidia concerns Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+      "published_at": "2026-12-20T21:07:37+08:00",
+      "summary": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
+      "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+      "published_at": "2026-12-21T07:45:53+08:00",
+      "summary": "There are meaningless technical indicators, and there are meaningful ones.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Greaves pulls off stunning comeback to advance to third round of World Darts Championship - Reuters",
+      "published_at": "2026-12-21T06:03:43+08:00",
+      "summary": "Greaves pulls off stunning comeback to advance to third round of World Darts Championship Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMExQQmFKQWtKaGdTZzM2WThsUkk2UmIwVHZiVUlBMVRNS2ZuX0JyT1E2cVJ4WVZOUHhTYTVzNW15aDdpUFhOZVl3eTVIM0llcjk4M3B2MGhfdXh3NmZCY05qWVcxY3JoVEE1cFY5VzlTYVVHOFZUc2hmMHQyZWNHaHVNWFFwT3RndGFBaVF6VXlPaDBuc2d5TXgzZkpWcUl6RnQyS0lObjR3WHQyRU0tdU1IVkNtQ0l3TTZmd0d5Y0M?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+      "published_at": "2026-12-20T21:07:07+08:00",
+      "summary": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
+      "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "SpaceX aborts Starship test flight due to fuel leak",
+      "published_at": "2026-12-21T06:39:30+08:00",
+      "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+      "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "SpaceX postpones Starship test flight over launchpad glitch - Reuters",
+      "published_at": "2026-12-21T05:36:57+08:00",
+      "summary": "SpaceX postpones Starship test flight over launchpad glitch Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "擎邦逾11億元新單落袋 獲利加溫",
+      "published_at": "2026-12-21T00:52:36+08:00",
+      "summary": "擎邦（6122）在建工程再加一，拿下聯發科及旭源投資合計11.16億元裝修機電施工包工程案，有助未來營收獲利持續成長。",
+      "url": "https://money.udn.com/money/story/11074/9951866"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "美股連3紅、台指期夜盤漲842點 台股伺機挑戰4萬點關卡",
+      "published_at": "2026-12-21T08:06:57+08:00",
+      "summary": "上週五美股連續第3天反彈，尤其費城半導體指數開低走高收紅，激勵台指期夜盤大漲842點，收39571點，站回39000點大...",
+      "url": "https://money.udn.com/money/story/5612/9952311"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "US Senate passes export-control bill amid Nvidia concerns - The Guardian",
+      "published_at": "2026-12-21T08:19:00+08:00",
+      "summary": "US Senate passes export-control bill amid Nvidia concerns The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "邊緣 AI 需求穩定 維田明年營收拚新高 有望績增雙位數",
+      "published_at": "2026-12-21T00:48:40+08:00",
+      "summary": "工業電腦廠維田（6570）表示，邊緣AI（Edge AI）需求穩定，加上大型專案進展順利，樂觀2027年營收挑戰雙位數成長，可望再創新高。",
+      "url": "https://money.udn.com/money/story/11074/9951826"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "英特爾擴大釋單台積電 Nova Lake 運算模組將採2奈米製程代工",
+      "published_at": "2026-12-21T02:21:40+08:00",
+      "summary": "市場傳出，英特爾考量自家產能吃緊，將擴大委外釋單台積電，其Nova Lake運算模組將採用台積電2奈米家族的N2P製程代工。",
+      "url": "https://money.udn.com/money/story/5612/9952089"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Senate approves AI chip export control laws amid Nvidia scandal - FXStreet",
+      "published_at": "2026-12-21T08:04:57+08:00",
+      "summary": "Senate approves AI chip export control laws amid Nvidia scandal FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV0FQcDI4T0g5MVFNRkZpeTZ5bnc2MVlHaUVzVWNSLUpLREc4TTE5OWM2QkdLRmxoUWQ0ajVOT3R1bnBaOHZkX0czckdlaVBqQTlBV1JHWmNjb3Mzc0gzMG51clFKUjBuY1JuVng3dGVGMGxPQ0ZTR1pRTF9hY3Z0bVlyeTcxZHc3UDk0bTA5dHY1YmxfTi14dUdhWWdybTY1dlBsbTNXVEpPUQ?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "振曜動能升溫 看增一成",
+      "published_at": "2026-12-21T00:46:29+08:00",
+      "summary": "振曜（6143）大客戶今年上半年彩色電子書閱讀器滲透率衝上七成，迎接年底旺季需求，加上大客戶推出電子書閱讀器新機種，法人看好，振曜本季營收可望季增6%，2027年持續看增一成，再創新高。",
+      "url": "https://money.udn.com/money/story/11074/9951831"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "資安防護關鍵技術！QKD 躍明日之星 光通訊族群大啖商機",
+      "published_at": "2026-12-21T02:18:07+08:00",
+      "summary": "AI與量子運算浪潮引爆資安防護商機，繼PQC（後量子密碼學）引爆熱潮後，國際大廠與歐洲正積極投入QKD（量子金鑰分發）技術，躍資安明日之星。",
+      "url": "https://money.udn.com/money/story/5612/9952092"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame - digitimes",
+      "published_at": "2026-12-21T07:33:34+08:00",
+      "summary": "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame digitimes",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOejhRelRDd2lQZ1A1VlkybUlRdUNGSUI0STZsaU1JWlYzV0Zjb2xfeklGbk1fZlVxVkVsNFVFcU5ZNDJueW9oTnNFMmdDUjFReDdydGlORFhYcFl4dW9CNnk3VkhWVzE1eWZxTHo4TnlRUkp1SXdWSExXM2NNYlpQbS13S1QyQQ?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "智寶擴大線下 IP 布局",
+      "published_at": "2026-12-21T00:46:19+08:00",
+      "summary": "動漫遊戲（ACG）IP開發經營商智寶（7824）線下布局再出招，旗下回歸線娛樂攜手優視傳播（MOMO親子台）推出三檔大型動漫IP展演與快閃企劃，活動展期逾百日，助陣第4季末至2027年第1季營運。",
+      "url": "https://money.udn.com/money/story/11074/9951829"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "量子金鑰分發躍明日之星 華通、昇達科獲經部欽點",
+      "published_at": "2026-12-21T02:12:07+08:00",
+      "summary": "QKD（量子金鑰分發）有望成為資安明日之星，經濟部已把QKD視為台灣後續布局量子電腦等新世代技術重點，華通、昇達科是國內「唯二」獲經濟部點名，具備切入QKD量能的廠商，後市看俏。",
+      "url": "https://money.udn.com/money/story/5612/9952099"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Senate passes chip export control bill in wake of Nvidia controversy - The Washington Post",
+      "published_at": "2026-12-21T07:32:59+08:00",
+      "summary": "Senate passes chip export control bill in wake of Nvidia controversy The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSUFpS0l1SmV2b0laMEEtV0VYRjBieTBQcEllckFPWHBPc3ZXcVE5eXFZRzVtZFh3TURyLTY1UGtVQWRJZzVZQzlFdktYRGtIbHFCcmc4MUlQTlktSkZUWGJrUUhaWGs5S0llbjJLWUlFbms5RndWeWNDVk1uV2MyZVoyZFlVQktmdEExNlpmRXFadC1mamRuS3BydjUyaDJrMDMtc2x4LTI3RE9JaWY0ZXk2MUg?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "高通將裁員 手機晶片需求軟、AI 熱潮反成逆風",
+      "published_at": "2026-12-21T08:25:19+08:00",
+      "summary": "全球手機晶片大廠高通（Qualcomm）證實正在全球展開裁員，記憶體價格飆漲衝擊消費性電子產品買氣，加上來自蘋 […]",
+      "url": "https://technews.tw/2026/12/21/qualcomm-layoffs-are-the-least-of-the-stocks-worries/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "published_at": "2026-12-21T05:48:42+08:00",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "新冠病毒出現新變異株，PJ.2.1 與人體細胞結合能力更強",
+      "published_at": "2026-12-21T08:20:36+08:00",
+      "summary": "新冠病毒持續演化，新的變異株仍不斷出現。最近，名為 PJ.2.1 的新變異株已在北美與歐洲多個地區被發現，逐漸 […]",
+      "url": "https://technews.tw/2026/12/21/new-covid-19-variant-pj21-emerges/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "published_at": "2026-12-21T04:06:14+08:00",
+      "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "US Senate passes new chip export controls",
+      "published_at": "2026-12-21T05:05:06+08:00",
+      "summary": "The House could take up the bill on Monday.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "麥基爾團隊打造「細菌活體電腦」，顛覆晶片架構開啟生物運算新可能",
+      "published_at": "2026-12-21T08:10:53+08:00",
+      "summary": "加拿大麥基爾大學領銜的國際研究團隊，近期開發出一種非傳統的「活體電腦」，以細菌取代矽晶片做為運算核心，嘗試破解 […]",
+      "url": "https://technews.tw/2026/12/21/mcgill-university-living-computer-bacteria-replaces-silicon-chips/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "published_at": "2026-12-21T03:30:58+08:00",
+      "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "published_at": "2026-12-21T01:26:34+08:00",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "盤點 2026 年最令人驚豔與失望的科技產品",
+      "published_at": "2026-12-21T08:00:50+08:00",
+      "summary": "2026 年對 PC 產業可說是充滿矛盾的一年。一方面，處理器架構、半導體製程與圖形運算技術都有相當顯著的進步 […]",
+      "url": "https://technews.tw/2026/12/21/2026-best-worst-tech-products/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "published_at": "2026-12-21T00:10:00+08:00",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "AI 攻擊快到來不及修補，「拔插頭」從禁忌變成資安防線",
+      "published_at": "2026-12-21T07:50:52+08:00",
+      "summary": "AI 可能破解現行加密演算法的疑慮還沒消除，現在又爆出新的「核彈級」漏洞。微軟在美國時間 12 月 8 日公布 […]",
+      "url": "https://infosecu.technews.tw/2026/12/21/stars-passing-through-black-hole-accretion-disks-may-trigger-periodic-x-ray-flares/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "伊利諾大學開發 AI 3D 掃描，一般照片 10 秒內量測、誤差 0.1 公釐",
+      "published_at": "2026-12-21T07:40:43+08:00",
+      "summary": "美國伊利諾大學香檳分校研究人員開發以 AI 驅動的 3D 掃描技術，用一般照片即可重建實體物件，不到 10 秒 […]",
+      "url": "https://technews.tw/2026/12/21/forget-expensive-3d-scanners-a-smartphone-camera-and-ai-could-do-the-job/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Brent and WTI Crude Oil Prices Reverse Gains Monday as Global Supply and US PCE Weigh - FXLeaders",
+      "published_at": "2026-12-21T08:11:15+08:00",
+      "summary": "Brent and WTI Crude Oil Prices Reverse Gains Monday as Global Supply and US PCE Weigh FXLeaders",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOE9zSlFQNlU1bEV6SUZIOWUyeTFnVzlRX0VIYnltVlA4SlE1Z2x2a1B0TmFPbTctXzNwX3IzdnRfU0VOcTc3a3ZzUFU0ZHJqUzNNLW1taUR0Z1hPbTZPTVZBeG9xOWFScW5oYVc5cDR2dWpubEFIR0RlUHFTbjFkOWprclFrdVpSWUptNVkxUW5wVXU4VjJjY3JjbF94T09CejdDcXJFWXlKeXptbm9qcXhYeEJMVjdQZUNEbmtRLUk2M1R5MVZJ?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Brad Jacobs, CKX Said to Near $1.5 Billion Private Placement",
+      "published_at": "2026-12-21T08:05:31+08:00",
+      "summary": "Billionaire Brad Jacobs and CKX Lands Inc., a Louisiana land and mineral rights company he’s agreed to take control of, are nearing a deal to raise about $1.5 billion from investors, according to people familiar with the matter.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/brad-jacobs-ckx-said-to-near-1-5-billion-private-placement"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Oil Exports through Hormuz Have Rebounded, At A Cost - Crude Oil Prices Today | OilPrice.com",
+      "published_at": "2026-12-21T08:00:00+08:00",
+      "summary": "Oil Exports through Hormuz Have Rebounded, At A Cost Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVlgxWkpOWUJzdldpMXBPZ05IUDRrUFpHYkhDbG9wTWI0SXoxSF9qOTYyZWFCUkFyb2RBY2hJeUk2QWIyMGJmUlJWWVJDUDUtWGZQRHFpNHhWWXdYb1BfNXB0a19jMUtxRUxhNkJDZXZPR0VTdzR1eEJLZlY5Vk1Vak9pNWhnXzh6bldZS0hUOW5HSHpKZVYydTdR0gGfAUFVX3lxTE9vRXA0WVlMYVk4Nk1QVm1NN2h0eXI5dGRPWnZ5WkJsb0NkZ1phdWNfVmhPbmU0eFMwQVVEdFQwUHFYckxGei1PRlRzWkZVZDd3ZTVScFhReGFmeUFJTThhNERJbm5PNEt4Ty1DdTgwak9wRlRzRUhiMGNGS2VwcF9aejFJN0l4dk95OFVUM3F3eUVEM2FVZUNscDEzYVozVQ?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Slump in China Tech Triggers Record Options Trading in Hong Kong",
+      "published_at": "2026-12-21T08:00:00+08:00",
+      "summary": "Hang Seng Tech Index derivatives are emerging as a bright spot in Hong Kong’s options market, whose overall growth has slowed this year.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/slump-in-china-tech-triggers-record-options-trading-in-hong-kong"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold Price Forecast: Strong Dollar Raises Risk of Another Selloff - FXEmpire",
+      "published_at": "2026-12-21T07:48:30+08:00",
+      "summary": "Gold Price Forecast: Strong Dollar Raises Risk of Another Selloff FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3dUY3l2NDh1M0ZUOEppaDkzdUVfZjJKN0k2TXhjaXdKY09JMlI1c0daMnpGdUIyWElfdjdmN1MyWFJac0dlYzVLbFVWX1dxWUMyUThFTTFIZWNoOW1vbktMaDNUVzAxWWtna2owT1dLSi16X1p1VDFTQVRFZ2lEekRZU1ZHOEQ4WW10bThqc2thRG1CSTJLdlJoUERDU3V3QmMwVV9tWjk4Ym5DaXF4a0dORlJydw?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
+      "published_at": "2026-12-21T07:44:11+08:00",
+      "summary": "Gold steadied as traders assessed the impact of a stronger dollar ahead of key US inflation data this week.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 21",
+      "published_at": "2026-12-21T07:05:12+08:00",
+      "summary": "Oil rose as Iran intensified attacks on shipping in the Middle East and Tehran-backed Houthi rebels targeted a Saudi Arabian port.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Today's fuel prices (December 21): World oil prices are likely to rise. - Vietnam.vn",
+      "published_at": "2026-12-21T07:36:47+08:00",
+      "summary": "Today's fuel prices (December 21): World oil prices are likely to rise. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOU1DUU5Vd0FZa3M1MnVZMWpsQUVBMEp3V3djaUMwZ0c5dXZrSFIxMUF1cDRZeWh1ZkNHbTVVWU1JWXpDaXg0WmdOcW1YWDhIWEloZVRvMVpvNG04UmRFQ3NUNmJfc1BMWGZKMFFVY2xwVUEwX3Jad0ZrMzA2NHcwTVdLSFJlV2g1WW1uUXJ3OA?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Asia Stocks Open Higher Following Wall Street Gain: Markets Wrap",
+      "published_at": "2026-12-21T06:04:44+08:00",
+      "summary": "Asian stocks rose, following gains on Wall Street, as largely positive updates on artificial intelligence projects last week boosted sentiment. Investors shrugged off new US legislation aimed at curbing China’s access to AI technology.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Iran intensifies attacks on Middle East shipping, oil prices rise - Crypto Briefing",
+      "published_at": "2026-12-21T07:32:14+08:00",
+      "summary": "Iran intensifies attacks on Middle East shipping, oil prices rise Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZGZjQ3d4U01IeDdtNS11b0hzdFRtbGktTXI2WHNkaTFNOHM2aEp0azViT1c3YUFVM2pSZi0zVnJOV0dnMzliSUVIc0thWmNOSF9JcW9YYzNXcVV1Z3JfQzZackstQTlzMkRETjdoNjZjZmNBSlA1ZWFtNjBOZVluUFZzLUZSS0tUOE5RZHJpMUV1ODA2WUFz?oc=5"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+      "published_at": "2026-12-21T08:09:06+08:00",
+      "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast Large parts of Australia will face a sweltering lead-up to Christmas as the Bureau of Meteorology issued heatwave warni...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Christmas pudding rises to the occasion as lighter options get their just deserts",
+      "published_at": "2026-12-21T08:01:19+08:00",
+      "summary": "Traditional heavy pud thought to be in steady decline in Britain but Waitrose is reporting strong sales growth Like sending cards and going carolling, it was thought that tucking into a Christmas pudding was a festive tradition in terminal decline as Britons swapped the stodgy pud for lighter tre...",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/21/christmas-pudding-rises-to-the-occasion-waitrose"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "published_at": "2026-12-21T07:32:03+08:00",
+      "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast Thousands of protesters have gathered outside Victoria’s parliament on the first sitting day of the new Coalitio...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "published_at": "2026-12-21T07:07:02+08:00",
+      "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an escalating trade...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+      "published_at": "2026-12-21T04:29:16+08:00",
+      "summary": "Communications aide offered biting criticism of Trump during 2012 election, before becoming ‘a true Maga warrior’ Caroline Wren – a newly appointed White House political and communications staffer, hired to work alongside new press secretary Mike Waltz – is “ a true Maga warrior ”, according to t...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
+      "published_at": "2026-12-21T03:52:11+08:00",
+      "summary": "Outgoing Republican speaker says ‘equities of House needed to be respected’ after 415-5 vote to reverse veto After Congress defied Trump, what happens now with the Epstein files? In one of his last moves before stepping down as the US House speaker, Mike Johnson , a staunch Donald Trump ally, def...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
+      "published_at": "2026-12-21T03:24:32+08:00",
+      "summary": "Exclusive: Anti-obesity policy has been opposed by industry lobbyists and government sources say it is no longer a priority A bold “world-first” government plan to force supermarkets to sell healthier food has stalled after a lobbying campaign against it, prompting fears that it is being axed. It...",
+      "url": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
+      "published_at": "2026-12-21T03:09:32+08:00",
+      "summary": "PM’s ambition to scrap the Lords has provoked a fierce row with the establishment – but perhaps that’s exactly what Burnham wants Keir Starmer started calling the House of Lords “indefensible” back in 2022 – so it can hardly come as too much of a surprise to Labour peers that Andy Burnham would a...",
+      "url": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "published_at": "2026-12-21T03:07:28+08:00",
+      "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Aust...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Labour peers push back on Burnham plan to scrap House of Lords",
+      "published_at": "2026-12-21T02:13:58+08:00",
+      "summary": "Concerns raised over lack of detail and whether it is right priority but others are very supportive of PM’s goal Andy Burnham is facing resistance from some Labour peers over his plan to scrap the House of Lords, with some worried about the timetable and a lack of detail in the proposals. The pri...",
+      "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords"
+    }
+  ]
+}

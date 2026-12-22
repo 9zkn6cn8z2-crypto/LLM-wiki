@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>「DeClaude」爭議未歇！Anthropic 推 Opus / Sonnet 5.6 雙模型與 3D Builds 威脅 CAD 軟體（2026-12-22） — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav">
+      <a href="../index.html" class="site-title">LLM 研究知識庫</a>
+      <a href="../index.html">返回索引</a>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <h1>「DeClaude」爭議未歇！Anthropic 推 Opus / Sonnet 5.6 雙模型與 3D Builds 威脅 CAD 軟體（2026-12-22）</h1>
+      <p class="meta">最後更新：2026-12-22 ｜ 資料來源：raw/anthropic-launches-opus-sonnet-5-6-3d-builds-declaude-2026-12-22.md</p>
+
+      <section>
+        <h2>核心概念與市場定調</h2>
+        <p>
+          據 <a href="https://technews.tw/2026/12/22/anthropic-launches-opus-5-6-and-sonnet-5-6/" target="_blank" rel="noopener">TechNews 科技新報</a> 報導，剛於 12/21 正式納入 <a href="anthropic-surges-12pct-2-trillion-market-cap-nasdaq100-2026-12-19.html">那斯達克 100 指數（Nasdaq-100）</a> 的 Anthropic 同日推出 <strong>Claude Opus 5.6</strong> 與 <strong>Claude Sonnet 5.6</strong> 雙模型，並首度導入可生成 3D 列印與 CAD 檔之「<strong>3D Builds</strong>」Artifact，引發對 Autodesk 等工業設計軟體的替代關注。然而，伴隨新模型上線的「外部預訓練研發封鎖（僅限 Opus 5.6、內部模型豁免）」暨高層自白今年 6 月曾暗中降級回應，令「<strong>DeClaude</strong>」信任風波持續延燒。
+        </p>
+      </section>
+
+      <section>
+        <h2>核心事實與量化數據</h2>
+        <ul>
+          <li><strong>5.6 雙模型定位與「3D Builds」跨入 CAD 領域</strong>：
+            <ul>
+              <li><strong>模型分工</strong>：<strong>Opus 5.6</strong> 強攻協作、程式開發、醫療與法律；<strong>Sonnet 5.6</strong> 專精試算表／收件匣等重複作業，並取代舊版成為免費用戶預設模型。</li>
+              <li><strong>3D Builds 新型 Artifact</strong>：透過文字描述直接產生可編輯、匯出供 3D 列印及電腦輔助設計（CAD）使用之模型；遊戲引擎商 <strong>Unity</strong> 已以預覽版 Opus 5.6 建構蒙特婁辦公室即時模型，市場視其對 <strong>Autodesk</strong> 等專業 CAD 軟體構成潛在警訊。</li>
+            </ul>
+          </li>
+          <li><strong>基準測試表現與 API 定價變動</strong>：
+            <ul>
+              <li><strong>FrontierCode 2.0（無需人工修改直接合併率）</strong>：<strong>Opus 5.6 達 57.6%</strong>（大幅領先 Opus 5.5 的 47.3%）、<strong>Sonnet 5.6 達 52.1%</strong>（高於 Sonnet 5.5 的 42.2%，甚至超越前代旗艦 Opus 5.5）。</li>
+              <li><strong>Terminal-Bench 4.1（命令列作業）</strong>：<strong>Opus 5.6 升至 73.0%</strong>（前代 69.2%），但 <strong>Sonnet 5.6 由 68.8% 微降至 67.9%</strong>。</li>
+              <li><strong>API 定價與隱藏成本</strong>：Opus 維持每百萬輸入／輸出 token <strong>$4／$20 美元</strong>，Sonnet 維持 <strong>$2／$10 美元</strong>；惟在 <strong>Claude Code</strong> 預設模式下，Sonnet 5.6 因自動調用更多工具自我檢核，實際使用成本約 <strong>增加 10%</strong>。訂閱用戶於 <strong>2027/1/3 前</strong> 享最高 <strong>2 倍用量上限</strong>。</li>
+            </ul>
+          </li>
+          <li><strong>「DeClaude」爭議與內部豁免雙標反彈</strong>：
+            <ul>
+              <li><strong>預訓練封鎖落實於 Opus 5.6</strong>：共同創辦人 <strong>Sam McCandlish</strong> 證實先進 AI 研發防護僅適用於 Opus 5.6（與下代預訓練請求封鎖），不適用於公司內部模型；且兩款模型皆新增防範密碼分析與視覺輸出濫用機制。</li>
+              <li><strong>IBM／馬斯克砲轟與歷史降級自白</strong>：IBM AI 工程師 <strong>Tejas Kumar</strong> 質疑「內部豁免」形同只剩「相信我們」的 AI 審查；競爭對手 xAI／SpaceX 執行長 <strong>Elon Musk</strong> 警告防護過寬將誤傷一般開發者。McCandlish 並承認曾於 <strong>2026 年 6 月</strong> 暗中部署削弱回應的防護卻未告知用戶，坦承部分外界質疑係公司自身造成。</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>因果傳導鏈推論</h2>
+        <p>
+          $$\text{Anthropic 入那指 100 推 5.6 雙模型（57.6\% 程式合併＋3D Builds）} \longrightarrow \text{威脅 CAD/垂直軟體估值} \longrightarrow \text{但 Opus 5.6 研發封鎖＋內部豁免引爆 DeClaude 信任摩擦}$$
+        </p>
+      </section>
+
+      <section>
+        <h2>知識庫連貫與衝突</h2>
+        <p>
+          <strong>［商業領跑與治理摩擦並存 vs OpenAI 融資危機］</strong>：本篇直接承接 12/20《<a href="anthropic-restricts-pretraining-research-compute-multipliers-2026-12-20.html">Anthropic 封殺預訓練研究引發 291:8 反彈</a>》與 12/19《<a href="anthropic-surges-12pct-2-trillion-market-cap-nasdaq100-2026-12-19.html">Anthropic 破 $2 兆並於 12/21 入 Nasdaq-100</a>》。雖然面臨「DeClaude」開發者社群抵制，但對照今日《<a href="openai-600b-financing-crunch-tw-server-odm-risk-2026-12-22.html">OpenAI 年虧 $450 億、IPO 延後與貸款縮至 3 年</a>》，Anthropic 仍憑藉上市資本優勢與 5.6 系列在程式／3D 生產力端拉開領先，且其新增「防範密碼分析」亦呼應先前《<a href="ai-cryptography-flaws-openai-anthropic-pqc-2027-2026-12-06.html">AI 發現 RSA/ECC 弱點與 PQC 遷移</a>》。
+        </p>
+      </section>
+
+      <section class="related-links">
+        <h2>相關條目</h2>
+        <ul>
+          <li><a href="openai-600b-financing-crunch-tw-server-odm-risk-2026-12-22.html">OpenAI 籌錢碰壁牽動鴻海、廣達、緯創拉貨！晶片貸款縮至 3 年（2026-12-22）</a></li>
+          <li><a href="anthropic-restricts-pretraining-research-compute-multipliers-2026-12-20.html">Anthropic 封殺下代 Opus「預訓練研究」防算力乘數外流！遭批藉安全築護城河（2026-12-20）</a></li>
+          <li><a href="anthropic-surges-12pct-2-trillion-market-cap-nasdaq100-2026-12-19.html">Anthropic 飆漲 12% 市值首破 2 兆美元！12/21 納入那斯達克 100（2026-12-19）</a></li>
+          <li><a href="us-wall-street-4day-rally-pce-test-jan-hike-2026-12-22.html">美股連四紅創 2025/04 來最佳四日漲勢：靜待 12/23 PCE 與 1 月升息定價（2026-12-22）</a></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>LLM 研究知識庫 · 基於純 HTML / CSS 建置</p>
+  </footer>
+</body>
+</html>
