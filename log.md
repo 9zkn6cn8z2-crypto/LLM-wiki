@@ -597,3 +597,18 @@
 ## [2026-12-22] note & slide | 產出 2026-12-22 全球金融市場日報與 11 頁深度漏斗簡報
 - 嚴格依據 `wiki/` 既有條目萃取產出 `notes/12-22-daily-report.md`，全篇每一論點皆標註 `[條目名稱](../wiki/xxx.html)` 來源標籤，並於文末附上待擴充外部參考文獻與 Ingest 指令。
 - 產出 11 頁宏觀到微觀深度漏斗大綱 `slides/drafts/12-22-daily-report-slides.md` 及 Reveal.js + MathJax 網頁簡報 `slides/html/12-22-daily-report-slides.html`（含封面深色金融背景圖、頁內雙標籤、五張深色內嵌 SVG 圖表【華爾街四連紅 vs 半導體分化與 1 月 4.25%–4.50% 座標、布蘭特 $90.61 推升美債 10Y 重返 5% 與川艾會座標、眾院 331:0 法案三大支柱與台廠影響、OpenAI 融資剪刀差與 200+ Neocloud 洗牌對台廠 ODM 衝擊、聯合國僵局 × 美新國會 1/3 究責阿聯三線外溢矩陣】及具類型標註之 `.callout` 見解卡片）。
+
+## [2026-12-23] ingest | 匯入 2026-12-23 五大類 7 篇財經新聞（含 AI 國際焦點盲盒）
+- 執行 `scripts/fetch_candidates.py` 產出 `raw/candidates_12-23.json`（共 54 則候選新聞），依 `AGENTS.md` 第 5.5 節標準自主遴選 7 篇核心文章存檔至 `raw/`：
+  1. 美國總經與政策：`us-wall-street-sp500-snaps-streak-nvda-aa-minus-pce-test-2026-12-23.md`
+  2. 台股大盤與核心半導體：`tw-stock-falls-853-38667-tsmc-adr-3pct-futures-334-2026-12-23.md`
+  3. 台股大盤與核心半導體：`spacex-starship-double-catch-tw-leo-supply-chain-2026-12-23.md`
+  4. 前瞻科技與台廠供應鏈：`us-trump-noncommittal-ai-chip-export-control-bill-pocket-veto-2026-12-23.md`
+  5. 前瞻科技與台廠供應鏈：`global-semiconductor-sales-record-182-69b-6m-doubling-2026-12-23.md`
+  6. 國際匯市與大宗避險資產：`oil-brent-94-wti-84-hormuz-tanker-fires-uae-iraq-2026-12-23.md`
+  7. 🔮 AI 焦點盲盒：`blindbox-nyc-gig-driver-deactivation-blocked-amazon-uber-instacart-2026-12-23.md`
+- 編譯產出對應 7 篇 `wiki/*.html` 頁面（含 MathJax LaTeX 公式渲染、標準語意標籤與跨日／跨條目雙向交叉連結），並更新 `index.html` 首頁目錄與最新日報簡報連結。
+
+## [2026-12-23] note & slide | 產出 2026-12-23 全球金融市場日報與 11 頁深度漏斗簡報
+- 嚴格依據 `wiki/` 既有條目萃取產出 `notes/12-23-daily-report.md`，全篇每一論點皆標註 `[條目名稱](../wiki/xxx.html)` 來源標籤，並於文末附上待擴充外部參考文獻與 Ingest 指令。
+- 產出 11 頁宏觀到微觀深度漏斗大綱 `slides/drafts/12-23-daily-report-slides.md` 及 Reveal.js + MathJax 網頁簡報 `slides/html/12-23-daily-report-slides.html`（含封面深色金融背景圖、頁內雙標籤、五張深色內嵌 SVG 圖表【12/22 美股修正與 NVDA AA- 降評暨 1 月 85% 升息座標、波斯灣三線遇襲推升 Brent $93.90 與壓抑黃金測 $3,600、SIA 10 月全球半導體銷售 $1,826.9B 五大區域表現與費半背離、SpaceX 星艦雙回收與台廠低軌衛星四雄傳導、紐約停權禁制令與外包限縮三線外溢風險矩陣】及具類型標註之 `.callout` 見解卡片）。

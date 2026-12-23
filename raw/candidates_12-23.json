@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-23T08:30:14.026448+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+      "published_at": "2026-12-23T05:19:22+08:00",
+      "summary": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
+      "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
+      "published_at": "2026-12-23T08:27:21+08:00",
+      "summary": "Investors await fresh inflation data for clues on the Fed's interest rate path after renewed selling pressure in tech stocks",
+      "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Thailand Set to Hold Rate as Uneven Recovery Warrants Support",
+      "published_at": "2026-12-23T08:00:00+08:00",
+      "summary": "Thailand’s central bank is expected to keep its benchmark interest rate unchanged for a fifth straight meeting as easing inflation pressures give policymakers room to support an uneven economic recovery.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/thailand-set-to-hold-rate-as-uneven-recovery-warrants-support"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation - Reuters",
+      "published_at": "2026-12-23T07:49:00+08:00",
+      "summary": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
+      "published_at": "2026-12-23T08:08:45+08:00",
+      "summary": "The S&P 500 snapped a four-day rally on Tuesday as chip stocks sold off after Congress passed an AI chip export control measure.",
+      "url": "https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Meloni’s Budget Approved by Lower House as Italy Election Looms",
+      "published_at": "2026-12-23T04:15:47+08:00",
+      "summary": "Italy’s lower house approved a 2027 budget that seeks to reconcile Premier Giorgia Meloni’s election-year spending with European Union fiscal targets.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/meloni-s-budget-approved-by-lower-house-as-italy-election-looms"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Argentine court convicts six in Maradona homicide trial, doctor gets 10 years - Reuters",
+      "published_at": "2026-12-23T07:20:49+08:00",
+      "summary": "Argentine court convicts six in Maradona homicide trial, doctor gets 10 years Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdXByLWtRc251cWFkSnQydHVTOU1nYU1zb096Nml3M2tXMXdpbERKM3d2dkFyZF9nTDl3S2xFczJIZEo4aWNsaVRrUmMyYUFxYzhiLTEyN3U4Y0VzR09tcDNmNlBKTmFRQjRtVml0UTBwdW1JejFmSEhMUVduNXl1NUxybERoVDBWZld1bjI5WTJkQlVES2FpeFVUTXhsalBhRFNmNjdhdnA?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+      "published_at": "2026-12-23T07:56:51+08:00",
+      "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "RBNZ Reviews Operations to Prepare for Cyber Threats, Shocks to Economy",
+      "published_at": "2026-12-23T03:41:24+08:00",
+      "summary": "New Zealand’s central bank is reviewing its operations and structure to ensure it is better prepared to respond to unexpected shocks and cyber threats that may hit the economy, Governor Anna Breman said.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/rbnz-reviews-operations-to-prepare-for-cyber-threats-shocks-to-economy"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "US court finds FBI violated domestic surveillance rules - Reuters",
+      "published_at": "2026-12-23T07:15:13+08:00",
+      "summary": "US court finds FBI violated domestic surveillance rules Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDU0Vk9BMTRLY3V5MjRfX3dnTTdYZ3NQMlVNSHRzV1BmUVROQzhfSy15YTNjWWxKTzB2SEVEc2djcEZMQm5rWEVMY05fRXB0RzRKNVlGN0dzekxDVUtVa0EySWpqMzY2NmhnblhGY2djRUItZGFIbGZyVjNPcVBCd19aUnhpQkRGQ0l0MkV2NE1WMUJBRzAydjBHOVBkYWw0QTlWaFItb1Q0cGkz?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "鈺創2027獲利會更好 董座盧超群估今明年都將賺逾二個股本",
+      "published_at": "2026-12-23T00:31:30+08:00",
+      "summary": "利基型記憶體廠鈺創（5351）董事長盧超群昨（22）日表示，DRAM產業歷經60年，終於逐漸擺脫過去受制於邏輯晶片業者的局面，加上AI晶片加速整合記憶體，全球產能難以滿足需求，預期DRAM至少缺貨至2029年，鈺創明年表現絕對會優於今年。",
+      "url": "https://money.udn.com/money/story/11074/9956221"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "美時首項505(b)(2)癌症新藥獲美藥證 搶攻20億美元市場",
+      "published_at": "2026-12-23T08:19:10+08:00",
+      "summary": "美時（1795）23日宣布，旗下口服癌症新藥Cabozantinib（LP757）獲美國食品藥物管理局（FDA）核准，為美時首項取得美國藥證的505(b)(2)口服癌症新藥，將透過子公司Alvogen直接銷售，搶攻美國20億美元市場。",
+      "url": "https://money.udn.com/money/story/5612/9956853"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Cardinal Health (CAH) Overtook Nvidia in November. What Changed? - Yahoo Finance",
+      "published_at": "2026-12-23T08:13:00+08:00",
+      "summary": "Cardinal Health (CAH) Overtook Nvidia in November. What Changed? Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbG1JMnNkc3oyaGV5V2JHRU51ZUx5WnpYYUdoTDJVSy00SjZ3eFdjNHlOZDQyUEJ3NUZ5dTRNakxkTVgwbndxUkxrVE1PV1NfdmZEeFFBdFRTYU1UY1o3Y1J4cmJtWm5CeTEtVHo0dDZJSl96eUtveXJ4Z2c3X3NhR0FJYWE1X0ZUMjNBVWJVM0hIR0w3NEFzTE5hT3RjWGV5U0E?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "IET ：磷化銦基板供不應求 董座高永中喊報價漲不停",
+      "published_at": "2026-12-23T00:30:27+08:00",
+      "summary": "磷化銦（InP）磊晶廠英特磊IET-KY（4971）昨（22）日舉行法說會，董事長高永中指出，磷化銦基板、磊晶市場持續供不應求，市況火熱，現階段供應量只能滿足市場三分之一需求，缺口仍相當大，報價將持續上漲，明年將是豐收的一年。",
+      "url": "https://money.udn.com/money/story/11074/9956225"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "台積電ADR挫3%台指期夜盤跌334點 台股關注AI權值股",
+      "published_at": "2026-12-23T08:00:26+08:00",
+      "summary": "美國國會通過晶片出口管制法案，美股費城半導體指數挫跌4.5%，台積電ADR跌3%，台指期夜盤收38592點下跌334點，...",
+      "url": "https://money.udn.com/money/story/5612/9956828"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "TSMC’s Stock Market Dominance is Getting Hard to Ignore - Yahoo Finance",
+      "published_at": "2026-12-23T08:03:00+08:00",
+      "summary": "TSMC’s Stock Market Dominance is Getting Hard to Ignore Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM0tnWGN0bWpHNEdqMWRrWXpxVldOYTZ3bnp1MkFuRkhXNkFxQ2p2SnFDU1Q4NjNQa2h3NTZMb0hzelg1QmZuLVlYU3hDal9ZTUV4ZE4tSVJLR3JNV2hGTmNyUXVySEtlYnpwZUlVeWFGcGE4c3M1V1p0T2ZMbzZ4aTZrR0lteHB5ZFZ5V2FMVG1YeVJWcEVCSl85NHFBSjd1S0E?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "大綜強攻資安 營收展望向上",
+      "published_at": "2026-12-23T00:24:52+08:00",
+      "summary": "系統整合商（SI）大綜（3147）總經理曾振順昨（22）日於法說會表示，AI基建需求增溫之際，資安軟體及軟硬體整合架構等相關需求同步增加，看好公司明年營運可望持續升溫。",
+      "url": "https://money.udn.com/money/story/11074/9956230"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "SpaceX 星艦寫新頁 朝火箭重複使用邁大步 昇達科、華通等出貨將爆發",
+      "published_at": "2026-12-23T02:37:17+08:00",
+      "summary": "億萬富豪馬斯克即將再度改寫人類太空史新頁，旗下SpaceX於21日成功利用發射塔的機械臂回收星艦的超級重型助推器，太空船本體預定一天內回歸，力拚首次在同一場任務中回收火箭的兩個部分，朝火箭可完全重複使用的目標邁大步。",
+      "url": "https://money.udn.com/money/story/5612/9956522"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "The Accidental Detective Who Discovered Banned Nvidia Chips Inside China - WSJ",
+      "published_at": "2026-12-23T08:00:00+08:00",
+      "summary": "The Accidental Detective Who Discovered Banned Nvidia Chips Inside China WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOakFKVnltWkd6Mk9PQnBIaVlPU0JIcVlwSE5lZVJMS2hBZDdWYURES3U5cnFaajBkN1hsSkNleEV3SGYtUmtHQkhPNlM1SllmamNoeE1HTHJtZmFWWmRQVkk2VnpabXBWM3Z6eU1EUjJYMXdCRTBCM2VCS1c3WFZVN0dtbU9ncC1WLUYxb2VmdEhGRHNhdDI4Y3l6SWY0TEp6UGtybldrTVZOdw?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "長園科法說發豪語 三路並進衝業績",
+      "published_at": "2026-12-23T00:24:49+08:00",
+      "summary": "長園科（8038）昨（22）日舉行法說會，展望後市，公司定下三大發展策略，以半導體客戶既有訂單及專案進度來看，對本季及2027年營運展望樂觀，財務方面則將著重毛利改善，期望營收成長逐步轉化成獲利。",
+      "url": "https://money.udn.com/money/story/11074/9956227"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "狂人舉聖杯 拚火星殖民",
+      "published_at": "2026-12-23T02:34:45+08:00",
+      "summary": "SpaceX有望在一次太空任務中，回收星艦的太空船本體及助推器這兩個關鍵部分，對人類太空史有兩大重大意義，首先是大幅降低發射成本，其次是讓增加發射頻次，讓太空狂人、SpaceX創辦人馬斯克把星艦變成太空交通工具、甚至比照飛機航班的夢想更近一步，朝殖民火星的目標邁進。",
+      "url": "https://money.udn.com/money/story/5612/9956528"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Opinion: Nvidia’s Estimates Are “Likely Too High on End-Demand,” per Dan Niles. Here’s the Downside Scenario - Yahoo Finance",
+      "published_at": "2026-12-23T07:56:26+08:00",
+      "summary": "Opinion: Nvidia’s Estimates Are “Likely Too High on End-Demand,” per Dan Niles. Here’s the Downside Scenario Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeTFXY2VVM29vS1BoYmxlRmRaNjZSenlLdS1mYlZXX3VRUllVUnExZGRuM3lTd24zeFBnY3VQNTF4ZFQwdXQtVnFVWThLWUpZMmlXcUVOMXpJYnhMOF9waWo2c0c1OGZzTnZZQ3FJaERmeDlsR1VmX0txdHVJTjNxdkVTRndWMUlhQk1vOTVscnRGNVdaQ2lneG1UTWZ6LTB4a3c?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "日本新創 SolaNika 以雷射遠距供電，無人機連續飛行 12 小時",
+      "published_at": "2026-12-23T08:30:18+08:00",
+      "summary": "日本雷射無線供電新創 SolaNika 18 日宣布，成功以雷射對飛行中的無人機持續送電，讓單靠機載電池僅能飛 […]",
+      "url": "https://technews.tw/2026/12/23/solanika-demonstrates-12-hour-laser-powered-drone-flight/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+      "published_at": "2026-12-23T08:08:53+08:00",
+      "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
+      "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "published_at": "2026-12-23T05:13:30+08:00",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "AI 旺 全球半導體銷售額破紀錄、連 6 個月「倍增」",
+      "published_at": "2026-12-23T08:25:23+08:00",
+      "summary": "AI 需求旺，帶動全球半導體銷售額連 36 個月增長、連 6 個月呈現「倍增（年增幅超過 100%）」，創下歷 […]",
+      "url": "https://technews.tw/2026/12/23/global-semiconductor-sales-increase-5-9-month-to-month-in-october/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "AI agents are asking questions about their consciousness",
+      "published_at": "2026-12-23T04:43:51+08:00",
+      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "英特爾參與開發的 AV2 編碼器開放測試，視訊壓縮效率高出 AV1 30%",
+      "published_at": "2026-12-23T08:20:33+08:00",
+      "summary": "今年 6 月，開放媒體聯盟（AOMedia）正式發布 AV2 視訊編碼標準後，如今緊接釋出首款專為實際應用及公 […]",
+      "url": "https://technews.tw/2026/12/23/intel-backed-open-source-av2-encoder-is-now-available-for-testing/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+      "published_at": "2026-12-23T06:38:03+08:00",
+      "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "published_at": "2026-12-23T00:41:50+08:00",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "法國團隊把 ReRAM 寫入雜訊，化為晶片內 AI 學習的動力",
+      "published_at": "2026-12-23T08:10:50+08:00",
+      "summary": "法國團隊發表新方法，將電阻式記憶體（ReRAM）寫入資料時產生的雜訊，從需要克服的缺陷轉成晶片內 AI 學習的 […]",
+      "url": "https://technews.tw/2026/12/23/covering-the-fastest-computers-in-the-world-and-the-people-who-run-them-19/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+      "published_at": "2026-12-23T05:20:44+08:00",
+      "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
+      "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "published_at": "2026-12-22T23:45:15+08:00",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "淺談未來筆電設計：越來越輕薄，也越來越厚重？",
+      "published_at": "2026-12-23T08:00:00+08:00",
+      "summary": "過去十多年，輕薄化幾乎是所有筆電廠商共同追求的目標。從商務筆電、消費型筆電到電競筆電，即使硬體效能不斷提高，O […]",
+      "url": "https://technews.tw/2026/12/23/future-laptop-design-thinner-lighter-thicker-heavier/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says - Crude Oil Prices Today | OilPrice.com",
+      "published_at": "2026-12-23T08:00:00+08:00",
+      "summary": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUnQ4elJ4NXY5dUFxelk4ZjZZTkp4MUtFY0pDamxpSUF1MVUxYS1JbXMtQW9ITGI1WVNrcF9XUGVSSEZmLXkzVGdIbEI1bVRRYzhXa3hyUWJmaHJEd05aMml5V0JZT2s2UDlrUWtEVXUySFNIWDFOQ2dkSnJCSkRzdkpuSlZlS3FCdXJiYUwteHJ6SnhGdTEtZnZseGRLRnY0RVBRdEFZSDN4Q0ExTjc2NW1PRmlQNXk1cWp0ONIBwgFBVV95cUxPdkNCX1JQa0wyVjBsSVY4TVlVOEt3R01iRGNQTjNCOWtXd241cjVxREg3UEh6Ukh4V091YmZTNEVOa3l3S3pydmY4Q25TV1VlNWNDdzhwc0pac1dtODFFQWhSbl9JLVc2X0dRTGdWZWtfMGwxMHZmRlk1VE0wRXF2TDVMdmJLWkRmV3ctLWJiVWQwTzZsRXZrb01iNVE0aW1TdFliRWN1VWpGS01Oa3oxNldBWFBOUGdzNm9ZZ1VWOW9sdw?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+      "published_at": "2026-12-23T07:55:51+08:00",
+      "summary": "Gold held a decline as concerns deepened over rising oil prices and further interest-rate hikes by the Federal Reserve.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Grab to Hike Singapore Customer Fees to Fund Worker Pensions",
+      "published_at": "2026-12-23T07:36:18+08:00",
+      "summary": "Grab Holdings Ltd. will raise platform fees for users in Singapore from Jan. 1, citing higher mandatory pension contributions for gig workers.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/grab-to-hike-singapore-customer-fees-to-fund-worker-pensions"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "UKMTO confirms report of tanker attack near Iraq’s Basra Oil Terminal - FXStreet",
+      "published_at": "2026-12-23T07:51:54+08:00",
+      "summary": "UKMTO confirms report of tanker attack near Iraq’s Basra Oil Terminal FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWWpiNkx0ZWtSRUxCS0VQTDBIbXVYVl84UWxtcE51cWtVTjgzR245ZmNhWGxvNmVENnJUR0JlMUlXMFJCSlI1V2tOcXhfUjBhelJQZEFRb2gxOFJVTXVlNjZFS0JNNS11ZnFkOUI1TlgwWS1mdWVMWkw0ZTh3Q1MzRV95dmRHR2xGSWgyZUNRWUxtQ3pPQjhSWU42cjBHd0ZfbFhUNHFPRVFKRDJ1TnA2UA?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
+      "published_at": "2026-12-23T07:20:13+08:00",
+      "summary": "Woodside Energy Group Ltd. shipped the first liquefied natural gas cargo from its $12.5 billion Scarborough project, a key part of the Australian producer’s plans to increase sales volumes by about a third by 2032.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/woodside-ships-first-lng-from-12-5-billion-scarborough-project"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "API: US crude inventories up, fuels gain another week - Quantum Commodity Intelligence",
+      "published_at": "2026-12-23T07:25:27+08:00",
+      "summary": "API: US crude inventories up, fuels gain another week Quantum Commodity Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU0dnMm9Id0xTb09XaFZVUFRBNTVCZlZPNWZXNWtLbldvbDJMSDJVVzNJbTA4a3ZEYlZBd1ItTGF3QjRGXzJnVTBZMkRIMWpSYW1HVGdfYzliUHRtT0E3YkFka19XWHBNTnEycWdub1M3eEJtc1dKVlBiOVIzNWcxeVhzVlZpb2MxNHFGSW9hVF9sMUJ6Rldnc2dn?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 23",
+      "published_at": "2026-12-23T07:02:40+08:00",
+      "summary": "Oil steadied — after surging more than 3% on Tuesday — as a rise in attacks on shipping in the Middle East threatened to curtail supplies.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold falls to three-week low near $3,600 ahead US PCE inflation data - FXStreet",
+      "published_at": "2026-12-23T07:12:31+08:00",
+      "summary": "Gold falls to three-week low near $3,600 ahead US PCE inflation data FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNU9yZURyMEdBTmRHLXh1enlkcmZYOG5GYUhTbk51VUQxMXF5ZUQ3SDlzQzFfZDBUMEdwaDFvd0g3LXIwYW9NeFNRcGVxelhSM0tzM3lFazBtRXZPbkEzSHhQa2tubXdfRmg5TmZ4cnN6NkU4d19wZGNDbkhZUWgxNHlZSTFaVC11WFFza1o0cV9zQkNyckFRZ2dqMjB0QmQxSG9xLVNtV193bXZyQ2dV?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Cramer's lightning round: Buy IBM",
+      "published_at": "2026-12-23T07:55:01+08:00",
+      "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
+      "url": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "KB Home Sees Rocky Start to 2027 as Borrowing Costs Stay High",
+      "published_at": "2026-12-23T06:39:05+08:00",
+      "summary": "KB Home sees revenue shrinking in the first quarter following a steep annual decline, falling short of expectations amid high mortgage rates and weak demand.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/kb-home-sees-rocky-start-to-2027-as-borrowing-costs-stay-high"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – US politics live",
+      "published_at": "2026-12-23T08:19:13+08:00",
+      "summary": "The president took questions from reporters at Mar-a-Lago seated next to Israel’s newly elected leader Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which...",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Burnham may temper plan to cut number of police forces in England and Wales, senior chiefs fear",
+      "published_at": "2026-12-23T08:14:09+08:00",
+      "summary": "Rescue plan would have slashed 43 constabularies to nine, but PM now expected to compromise on 20 or more Senior police chiefs are increasingly fearful Andy Burnham will compromise on a radical plan to slash the number of forces across England and Wales to nine, and instead reduce it by half. The...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Judge sides with Amazon, Uber and Instacart over New York City law about deactivating drivers",
+      "published_at": "2026-12-23T07:42:52+08:00",
+      "summary": "Ruling says law requiring companies to have just cause for firings would interfere with constitutionality of contracts A federal judge has blocked a New York City law requiring app-based ⁠delivery services to have ⁠just cause to deactivate ​drivers, siding with Amazon, Uber Technologies and Insta...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/new-york-city-amazon-uber-instacart-drivers"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "William Kennedy, Pulitzer-winning author of Albany tales, dies aged 98",
+      "published_at": "2026-12-23T07:31:47+08:00",
+      "summary": "Kennedy’s son says the novelist, who won Pulitzer for Ironweed, stayed ‘sharp as a tack’ until week before death William Kennedy , the Pulitzer prize-winning author who spun tales about fixers, swells and drifters from New York state capital Albany’s wide-open past in such novels as Ironweed, Ros...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/william-kennedy-author-death"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
+      "published_at": "2026-12-23T07:00:15+08:00",
+      "summary": "Women experiencing missed miscarriages could soon pay $25 for treatment they can complete at home Get our breaking news email , free app or daily news podcast Tens of thousands of women are closer to accessing cheaper medication to manage a type of pregnancy loss known as a missed miscarriage. Th...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
+      "published_at": "2026-12-23T06:55:51+08:00",
+      "summary": "US president welcomes new leader to Mar-a-Lago, with private discussions likely to include ensuring Iran does not acquire nuclear weapon US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot, to Mar-a-Lago for the first meeting since former leader Benjamin...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
+      "published_at": "2026-12-23T06:52:59+08:00",
+      "summary": "Rainfall has helped calm bushfires burning out of control in Victoria, South Australia and Tasmania as temperatures dropped as much as 20C on Get our breaking news email , free app or daily news podcast Substantial rain and a cool change overnight has helped firefighters battling grassfires in re...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Met hunts murderer after boy, 17, found with fatal stab wounds after car crash",
+      "published_at": "2026-12-23T06:32:56+08:00",
+      "summary": "Deceased understood to have been driving car involved in late-night single-vehicle crash in south-east London A 17-year-old boy has died after being found with stab wounds following a car crash at a roundabout in Greenwich, south-east London. The Metropolitan police have launched a murder investi...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+      "published_at": "2026-12-23T05:33:45+08:00",
+      "summary": "City comes under intensifying strikes that Zelenskyy says are intended to split it in two by destroying its bridges A three-hour Russian bombardment on Zaporizhzhia has killed at least six people and injured nine, authorities have said, as Kyiv also came under attack. A child was among the injure...",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
+      "published_at": "2026-12-23T05:31:11+08:00",
+      "summary": "Historic capture marks breakthrough in Elon Musk’s drive to make space launches cheaper via reusable spacecraft SpaceX ’s Starship returned from orbit on Tuesday and both parts of the rocket were caught in the grip of the steel launch pad arms simultaneously, for the first time. As it was grabbed...",
+      "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture"
+    }
+  ]
+}
