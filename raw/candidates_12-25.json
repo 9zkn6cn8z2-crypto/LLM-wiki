@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-25T08:48:50.617098+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+      "published_at": "2026-12-25T08:22:25+08:00",
+      "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Japan’s Cabinet Approves Record $937 Billion Budget for FY2027",
+      "published_at": "2026-12-25T08:29:18+08:00",
+      "summary": "Japanese Prime Minister Sanae Takaichi’s cabinet approved a record $937 billion budget for the next fiscal year to fund ambitious policy initiatives and rising social security and debt-servicing costs.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-cabinet-approves-record-937-billion-budget-for-fy2027"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Meta ordered to halt sales of smart glasses in the Netherlands - Reuters",
+      "published_at": "2026-12-25T08:17:18+08:00",
+      "summary": "Meta ordered to halt sales of smart glasses in the Netherlands Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Business is booming in the year-round Christmas town",
+      "published_at": "2026-12-25T06:35:24+08:00",
+      "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+      "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "BOJ Maintains Rate Hike Path as Tokyo Inflation Reaches Fastest Pace This Year",
+      "published_at": "2026-12-25T07:33:42+08:00",
+      "summary": "Tokyo’s inflation accelerated to the fastest pace this year, keeping the Bank of Japan on track for further interest-rate increases just as the central bank’s busiest year of hikes in nearly four decades comes to a close.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/tokyo-inflation-exceeds-3-keeping-boj-on-track-for-more-hikes"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Cuba on edge as rumors of potential US military action rattle island - Reuters",
+      "published_at": "2026-12-25T08:08:18+08:00",
+      "summary": "Cuba on edge as rumors of potential US military action rattle island Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
+      "published_at": "2026-12-25T02:39:51+08:00",
+      "summary": "U.S. equities closed higher on Thursday as investors bet a year-end comeback will continue during the few days known for a seasonal 'Santa Claus' rally.",
+      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "A £4.5 Billion Surge in Gilt Futures Trading Puzzles Market",
+      "published_at": "2026-12-24T19:39:33+08:00",
+      "summary": "A series of unusually large transactions in Intercontinental Exchange Inc. bond futures contracts has baffled market participants.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/a-4-5-billion-surge-in-gilt-futures-trading-puzzles-market"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+      "published_at": "2026-12-25T07:52:54+08:00",
+      "summary": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Oil slips as Trump eases Iran fears, but set for big annual gain",
+      "published_at": "2026-12-25T02:38:42+08:00",
+      "summary": "Oil eased on Thursday after President Trump ruled out immediate military action against Iran, reducing ​concerns over further disruptions ​to Middle East supply",
+      "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "青雲攻人工智慧解決方案",
+      "published_at": "2026-12-24T23:44:25+08:00",
+      "summary": "青雲（5386）昨（24）日舉行法說會，總經理邱陳振表示，受惠今年記憶體價格飆漲，帶動今年業績表現亮眼，展望2027年，青雲將朝向AI解決方案發展，推升業績進一步成長。",
+      "url": "https://money.udn.com/money/story/11074/9961116"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "川普又替台積加碼 喊斥資4,500億美元在德州設廠",
+      "published_at": "2026-12-25T04:11:58+08:00",
+      "summary": "美國總統川普23日表示，台積電董事長暨總裁魏哲家掌握全球近100%市場，「這些晶片都來自台灣」。他並聲稱，台積電除在亞利桑那州投資3,650億美元，還可能斥資多達4,500億美元在德州設廠。",
+      "url": "https://money.udn.com/money/story/5612/9961337"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Broadcom (AVGO.US) Poised to Overtake NVIDIA as Wall Street’s Top Semiconductor Pick! Partnership with Samsung on Advanced Packaging Aims to Break Through, With AI Bull Market Targeting $600 by 2027? - Moomoo",
+      "published_at": "2026-12-25T08:38:51+08:00",
+      "summary": "Broadcom (AVGO.US) Poised to Overtake NVIDIA as Wall Street’s Top Semiconductor Pick! Partnership with Samsung on Advanced Packaging Aims to Break Through, With AI Bull Market Targeting $600 by 2027? Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaFpYZ1FUQUhMUjNPZkdUQWxxS2dNaGxqWHR6VURad0JCbnlrSGpoemYwYm5XMWlteGRDOHRwelpPbEQ5QUoxOWZsMG5iT29SbHZCNFdOd1V6X25xNk1za0FFLTRCc08tUmxvOEVrbS1YVE5VRWdZdTRvdVVYcktLWGVWSUVHLWRPSy1NT2hYZlZ0YnlSLS1iOGNNWWNyajNWWDNJNw?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "穩懋11月 EPS 1.82元 系微0.53元",
+      "published_at": "2026-12-24T23:15:17+08:00",
+      "summary": "穩懋（3105）遭列注意股票，昨（24）日應主管機關要求，公布自結11月稅後純益7.71億元，年增1.3倍，每股純益1.82元。",
+      "url": "https://money.udn.com/money/story/11074/9961193"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "美中科技戰延燒 晶圓一哥設備擬去稀土化",
+      "published_at": "2026-12-25T04:10:22+08:00",
+      "summary": "美中科技戰由先進AI晶片及半導體設備出口管制，延燒至爭奪稀土資源。中國大陸傳出研議擴大稀土出口管制，甚至可能將使用大陸稀土材料在第三國製造的半導體設備納入管制。",
+      "url": "https://money.udn.com/money/story/5612/9961342"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Singapore firm faces charges in Nvidia chip-smuggling probe - KVOA",
+      "published_at": "2026-12-25T08:34:00+08:00",
+      "summary": "Singapore firm faces charges in Nvidia chip-smuggling probe KVOA",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTVRIbGFSUFhqTVpINDdBUG80eU00T2hUU3NhTXpGWHJlSmVtamtZdFlPWWF0bF9Xd0dNUXVsT2ZjbEdQeFNPRlF5YktZQnFiRlkwVk9CZE9QVHpXRWNrUTJienJkQS1haWwyU0pBMkxnSWFCM0RQcVlnOG1jbVpCNnZ1T2xkaVFDN1FaTEw5MF9xdTI5X0F3cGV6eGhxcXBSMlVXcF9IeHVpVHpKOTVNUXNaQzlicXQ3ek5LYW94Wk1BUmZzM2FJWTllRlpQVlE?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "三一東林攻實體AI應用",
+      "published_at": "2026-12-24T22:49:49+08:00",
+      "summary": "三一東林（3609）加速拓展第二成長曲線，繼頂級豪車改裝事業後，宣布攜手陽明交通大學、成功大學，以第四代HEP+AI技術切入實體人工智慧（Physical AI）領域，搶攻全球兆美元健康照護市場，2027年將加速產品開發及商業化布局。",
+      "url": "https://money.udn.com/money/story/11074/9961240"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "德州半導體人才爭奪戰 白熱化",
+      "published_at": "2026-12-25T04:10:05+08:00",
+      "summary": "台積電、三星、特斯拉與SpaceX爭相卡位布局，德州成為全美半導體與AI硬體人才爭奪最白熱化戰區。由於先進製程製造人才集中亞洲，各廠商在「搶熟手」與「在地育才」面臨不同處境與策略。",
+      "url": "https://money.udn.com/money/story/5612/9961345"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Is this the end for Nvidia in China? - AFR",
+      "published_at": "2026-12-25T08:17:00+08:00",
+      "summary": "Is this the end for Nvidia in China? AFR",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQmREbUNzYWVrY0x1aXdCTnZYdTBSVGNtQWJCalhVQ0tIY3RZcFlHdjkxdGNZSjd0NXNwR2cycWRIQXZTNW1TREo1ZW10cGw3R0dURHV6MWM1UDlfMWZCNXVJb3lWMmwtcDdkcF9VQ1VzYWxKMmpsYVlMMzdtbWxBZlduZTB5R3J0Wnc?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "第一傳動東莞新廠動土",
+      "published_at": "2026-12-24T22:48:24+08:00",
+      "summary": "智慧電動傳動系統整合領導廠商第一傳動科技（7957）昨（24）日宣布，斥資人民幣5.8億元、位於大陸廣東省東莞市橫瀝鎮的新廠正式動土。新廠將整合現有九個廠區，打造兼具全製程一體化、智慧化及綠色永續的現代化製造基地。",
+      "url": "https://money.udn.com/money/story/11074/9961241"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "劍指中俄！外國製電網設備 美擬納入國安審查 台廠迎轉單",
+      "published_at": "2026-12-25T03:58:25+08:00",
+      "summary": "美中貿易戰休兵，科技角力未歇。美國能源部23日端出規則草案，擬將外國製變壓器、逆變器等電網設備納入國安審查，劍指中俄。市場看好，華城、士電、台達電等台廠可望迎來轉單商機。",
+      "url": "https://money.udn.com/money/story/5612/9961297"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Trump responds to report of Nvidia chips in Iranian drones: ‘Not doing much damage' - Fox News",
+      "published_at": "2026-12-25T07:54:39+08:00",
+      "summary": "Trump responds to report of Nvidia chips in Iranian drones: ‘Not doing much damage' Fox News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xbHNGSXBGQWJwSXBab0p5QkNwUmNmVjZWQ3BTdXppdkFJc3lYR3pzWkNVTGxIbVc3Q2pFc0tpQWo1RC1GQVpoRWVuRURzVWVBYmtpY0pn?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "美國擴大晶片出口管制，輝達中國業務添變數",
+      "published_at": "2026-12-25T08:40:19+08:00",
+      "summary": "多年來，輝達（Nvidia）執行長黃仁勳一直將中國視為不容失去的重要市場。如今問題是，他所領導的這家人工智慧（ […]",
+      "url": "https://technews.tw/2026/12/25/us-chip-export-controls-nvidia-china-uncertainty/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "published_at": "2026-12-25T06:32:42+08:00",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "研究：補充維生素 D 有望降 13% 癌症死亡率，但僅對「缺乏者」有效",
+      "published_at": "2026-12-25T08:30:59+08:00",
+      "summary": "維生素 D 缺乏在老年人與癌症患者中相當普遍。許多觀察性研究發現，維生素 D 濃度偏低與較高的癌症死亡風險有關 […]",
+      "url": "https://technews.tw/2026/12/25/vitamin-d-cancer-mortality-reduction-deficient-13-percent/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+      "published_at": "2026-12-25T00:44:04+08:00",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Why tech made us feel insane this year",
+      "published_at": "2026-12-25T00:01:28+08:00",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "美晶片出口管制，分析：中國 DUV 製造技術仍遠落後",
+      "published_at": "2026-12-25T08:20:38+08:00",
+      "summary": "美國國會通過晶片出口管制法案，外界關注對中國半導體產業的影響。半導體研究機構指出，中國主要的深紫外光曝光機（D […]",
+      "url": "https://technews.tw/2026/12/25/us-chip-export-controls-china-duv-manufacturing-lag/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "published_at": "2026-12-25T00:34:28+08:00",
+      "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "published_at": "2026-12-24T23:00:00+08:00",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "綠電搶購潮來了！2030 年大限逼近，台積電恐仍缺百億度再生能源",
+      "published_at": "2026-12-25T08:00:43+08:00",
+      "summary": "今年，不少再生能源業者，都感受到市場對綠能的需求變的急切。寶晶能源董事長蔡佳晉接到企業來電，甚至有半導體企業發 […]",
+      "url": "https://finance.technews.tw/2026/12/25/taiwan-faces-challenges-in-closing-green-energy-gap/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+      "published_at": "2026-12-25T00:11:59+08:00",
+      "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "哈伯太空望遠鏡 20 年觀測揭開妊神星內部結構，岩石核心外裹約 160 公里厚冰層",
+      "published_at": "2026-12-25T00:00:16+08:00",
+      "summary": "天文學家利用 NASA 哈伯太空望遠鏡長達 20 年的觀測資料，透過分析妊神星（Haumea）及其衛星的軌道變 […]",
+      "url": "https://technews.tw/2026/12/25/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+      "published_at": "2026-12-24T21:43:10+08:00",
+      "summary": "Bitmine is down about 51% this year, while ether has fallen 48%.",
+      "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Trump says oil prices are falling, expects further declines - Crypto Briefing",
+      "published_at": "2026-12-25T07:48:47+08:00",
+      "summary": "Trump says oil prices are falling, expects further declines Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWTRqMkxIOGstOGQ5ZWl4Z2J2UEZCYmNXdkNiblZseXVIbmFCYVFwb1RLTVNBYlZDX19RTnBtSzUtRlg4dGM0NW1sdEo0bm5zVTJwY2tuTzdfVVp3NEVWUlhMclVZM241bV9xUWM0WEFUb182eWdra0lDRFBJNU9XZmpuLUUzdGNKb3VCRW1lbw?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+      "published_at": "2026-12-25T07:31:33+08:00",
+      "summary": "Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting the trend to continue next year as the global AI rally loses momentum.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain - DZRH",
+      "published_at": "2026-12-25T07:41:33+08:00",
+      "summary": "Oil steady as Iran fears ease; crude set for 40% annual gain DZRH",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY2VQVzJnbFNDNmhiUmVIOWxOWGItSEw3VUdmd0JFLW0xQTJJYkxTeTVmcnRvRWw2bmQwNDNlSGU5RnNYeVhzZHBXWV9yaXVxYi1lWlpZYVNwcGpXSGdBc1IwbUVHSWRFNjZtb0hkc25QQlA5OXJmYjFBQmt3RTkxSEFLVFBURUJsbWVOUGh1di1mTnZYdS1fRXhB?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
+      "published_at": "2026-12-25T06:48:39+08:00",
+      "summary": "Mexico’s state power utility Comision Federal de Electricidad granted approval to 46 renewable energy projects under its public-private partnership plan, paving the way for more clean energy generation to be added to the country’s strained grid.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "The order marked the third time President Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. https://tinyurl.com/3vnyt9n4 - Facebook",
+      "published_at": "2026-12-25T07:40:27+08:00",
+      "summary": "The order marked the third time President Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. https://tinyurl.com/3vnyt9n4 Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMXNYcUdDMGpNWXBfajRLd2NRNnFpaUo1MGxvUWZHalVWaFdHWmlIZ3JYREFtblFlaDNtSEtDbm1QZS1Ua3dVN01NWlhpUXVxNFpuM204WDlLd2NPTm55YllxVW5KU2tUTWZ2anNZMzhFNmNlYlJQTnpYZ2psWWx0eWh6MmNTYXdRLVFMSFUwVG1meEZPV2NWTGg3MDFPZHZnTFJCWDhSLVZ4UU5WWmxzcGg3VEJhOXE2N1R4WnpEWUFFUXpncWxlRXRNeUNxZTZORXNtUHFlTEtjam80dHc?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+      "published_at": "2026-12-25T02:05:01+08:00",
+      "summary": "Treasury yields are little changed on Thursday as investors weigh the level of inflation and the state of the economy. Trading ends early for Christmas Eve.",
+      "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Bloomberg News Now",
+      "published_at": "2026-12-25T04:00:49+08:00",
+      "summary": "Bloomberg News Now -Wall Street Closes Higher on Christmas Eve -East Coast Braces for Heavy Rain and Strong Winds -High Winds Trigger Ground Stops and Flight Disruptions -US Signals Signing of Chip Export Bill Amid China Truce -Crude Oil and Diesel Prices Pull Back -Ukraine Reports Calm Start to...",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Wall Street Is Betting on Cheaper Oil in 2027. Somebody Had Better Tell Tehran - The Dark Side Of The Boom",
+      "published_at": "2026-12-25T07:30:39+08:00",
+      "summary": "Wall Street Is Betting on Cheaper Oil in 2027. Somebody Had Better Tell Tehran The Dark Side Of The Boom",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RsOHpXb2FyQm9nQ2k5U3NUM3RPM1o1SFdyekhRMEg5Z1JscU9vWkJGdTZUbUhFdjQ4bmRtTkl3WlRUczZrNjU2N2RNXzNtekc3blU4aXVOcEJOX3VZU0dqOWlYbEduTUZJdEJJRjFNMllJcUo2d2NGcWFocGNsX1FIdw?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Strong, Unusually Warm Storm Lashes Northeastern US",
+      "published_at": "2026-12-25T03:06:12+08:00",
+      "summary": "A strong, unusually warm storm system is lashing the Northeastern US with rain and high winds on Christmas Eve, disrupting holiday air travel on one of the busiest days of the year. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Brent crude drops 2.68% as copper jumps 1.89% in Thursday's cross-asset trading - CEO Economy",
+      "published_at": "2026-12-25T06:31:26+08:00",
+      "summary": "Brent crude drops 2.68% as copper jumps 1.89% in Thursday's cross-asset trading CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oZ19MN044VjhaRE9SZDYyczNjQkJHRHJ1NFdRNFhNZDNIVnJhYms0R1htOXIwZTA5b2szMjVuMTB4cTZCWTQwX0tJcGd6WlNMWFpZaUZERHFzVFItTy1lYXB0a3U?oc=5"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "published_at": "2026-12-25T08:33:24+08:00",
+      "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI c...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+      "published_at": "2026-12-25T07:39:50+08:00",
+      "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but Western Australia is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Australians have woken to heavy rain, damaging winds and unseasonably chilly conditions on Ch...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Kate says need for connection ‘never greater’ in Christmas message",
+      "published_at": "2026-12-25T07:31:04+08:00",
+      "summary": "Princess of Wales hails ‘greatest gift’ of supporting others during television broadcast of her annual carol service The Princess of Wales has said the “need for genuine human connection has never been greater” in a Christmas message. Catherine said there were “times when grief, illness, loneline...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/kate-princess-wales-need-connection-never-greater-christmas-message"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
+      "published_at": "2026-12-25T06:56:45+08:00",
+      "summary": "Internal memo said military brass had approved 800 flight mission hours for support for next year Pete Hegseth , the US defense secretary, has approved Pentagon support of US Immigration and Customs Enforcement ( ICE ) deportation flights from the US next year, according to reports on Thursday. A...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+      "published_at": "2026-12-25T06:30:27+08:00",
+      "summary": "Tens of thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US saw their plans snarled by a stormy Christmas Eve that delayed thousands of flights nationwide and caused hazardous road conditions. In the no...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Pedestrian, 18, dies after being hit by marked police car in south London",
+      "published_at": "2026-12-25T04:47:19+08:00",
+      "summary": "Man declared dead at scene of collision in Hayes Lane, Bromley An 18-year-old man has died after being hit by a police car in south London, with the police watchdog launching an investigation into the collision. The Metropolitan police said that at around 6pm on 23 December, two marked police veh...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
+      "published_at": "2026-12-25T02:55:36+08:00",
+      "summary": "Nineteen-year-old held on suspicion of murder after Archie Cruxton found with stab wounds following car crash A 19-year-old man has been arrested on suspicion of murder after a 17-year-old boy was found with stab wounds following a car crash in south-east London. The Metropolitan police said the...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+      "published_at": "2026-12-25T02:55:21+08:00",
+      "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outper...",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Several UK festive swims cancelled over new water safety guidelines",
+      "published_at": "2026-12-25T02:29:53+08:00",
+      "summary": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several festive swims have been cancelled because of new water safety guidelines following fatalities at similar events last year. Swims in Carmarthenshire, Cornwall and Cumbria have all referenc...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Planned strike by tube workers on New Year’s Eve called off",
+      "published_at": "2026-12-25T02:16:54+08:00",
+      "summary": "Union says it has secured ‘sufficient concessions’ from TfL amid dispute over a former worker’s dismissal A planned strike by London Underground workers on New Year’s Eve has been suspended. Members of the Transport Salaried Staffs’ Association (TSSA) union were due to strike on the Piccadilly li...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/planned-strike-tube-workers-new-years-eve-called-off"
+    }
+  ]
+}

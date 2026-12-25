@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-24 全球金融市場日報 — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css">
+  <link rel="stylesheet" href="../../assets/slides.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ 第 1 頁｜封面與今日定調 ═══ -->
+      <section class="title-slide bg-overlay"
+               data-background-image="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80"
+               data-background-color="#0b1120"
+               data-background-opacity="0.35">
+        <h1>2026-12-24 全球金融市場日報</h1>
+        <p class="subtitle">道瓊重返五萬點對決「核心 PCE 3.4% 三年高＋PJM 電網缺口飆 139%＋SpaceX $2,500 億輝達大單」結構戰：12/23 道瓊 +0.65%（50,106）、標普 +0.82%（7,378）、那指 +1.14%（25,028）、費半 +1.75%（9,831），美中貿易休戰延長半年至 7/10 暨川普稱 331:0 晶片法案「恐爆貿易戰」激勵 NVDA +4.4%、資安 ETF（CIBR／HACK）創史高，惟 11 月核心 PCE 升至 3.4%（高於共識 3.3%／整體 3.8%）鎖定 1 月升息 85% 定價且 Macro Risk Advisors 警 2027 年平均回檔風險 21% × 川普稱「無立即攻伊計畫」疊加 EIA 累庫，引爆布蘭特原油挫 3.5% 至 $90.65、WTI 跌破 $81（$81.29），黃金止跌守穩 $3,600（COMEX $3,619.7）× 台股 12/23 重挫 1,396 點失守 38,000 收 37,271（台積 2,065 元、外資反手買超 103.9 億＋期空破 10 萬口），隔夜台積 ADR +0.8% 帶動台指期夜盤狂漲 798 點（+2.14%）醞釀反彈，國安基金揭 9 次護盤繳庫 664 億 × 美國最大電網 PJM 容量缺口飆 139% 至 16.31 GW（備用率僅 8% vs 20.4%），逼 CSP 自建電廠帶旺華城（200 億＋）、士電（600 億＋）、大同、亞力、中興電 × SpaceX 傳 2027 砸 $2,500 億購輝達晶片（AI 成最大營收）兼斥 $168 億建德州 Terafab 攜 Intel 2028 量產，京元電拍板 2027 年 392.03 億 Capex（80.36% 留台）全力採購 AI／HPC 測試機台 × 2027/1 百年最強聖嬰達峰前夕引爆拉美洪災：玻利維亞金礦 36 人受困、巴拉圭宣布全國災難（逾 4 萬戶受創）與巴拿馬運河減載航運盲盒</p>
+        <p class="meta" style="margin-top:1.2em">依據筆記：notes/12-24-daily-report.md ｜ 嚴格 100% 萃取自 wiki/ 今日 7 篇新條目</p>
+        <aside class="notes">2026 年 12 月 24 日平安夜週四早報。美股昨晚在美中貿易休戰延長半年與川普不挺 331:0 晶片管制法案的激勵下強彈，道瓊重返五萬點、輝達大漲 4.4%；但 11 月核心 PCE 年增升至 3.4% 創三年新高，仍將 1 月升息定價鎖在 85%。油價重挫 3.5% 回落至 90.65 美元、台指期夜盤狂漲 798 點醞釀反彈，同日更要緊盯美國 PJM 電網缺口暴增 139% 與 SpaceX 2,500 億美元晶片大單帶動的電力與測試鏈長線商機。</aside>
+      </section>
+
+      <!-- ═══ 第 2 頁｜宏觀定價（1/2）：道瓊重返五萬點＋美中休戰延半年 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（1/2）｜道瓊重返 50,106 點、輝達彈 4.4%！美中貿易休戰延長半年至 7/10 暨川普拒挺晶片法案</h2>
+        <ul>
+          <li>
+            <strong>12/23 美股強彈與 12/24 亞盤開高（平安夜美股提前 13:00 ET 收盤）</strong>：道瓊 <strong>+0.65%（50,106.46）</strong>、標普 <strong>+0.82%（7,378.44）</strong>、那指 <strong>+1.14%（25,028.96）</strong>、費半 <strong>+1.75%（9,831.27）</strong>；NVDA <strong>+4.4%</strong>、AVGO +2.8%、AMD +2.5%，資安 ETF <strong>CIBR／HACK</strong> 雙創史高，週四亞盤日經 +1.05%、Kospi +0.84%、ASX +0.57%。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-wall-street-dow-50k-truce-extended-pce-34pct-2026-12-24.html">[Wiki]</a> <a href="../../wiki/us-wall-street-sp500-snaps-streak-nvda-aa-minus-pce-test-2026-12-23.html">[昨日 AA- 降評 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>美中休戰延至 2027/7/10 對決法案與 1/10 附屬規則懸念</strong>：Bessent／Greer 宣布休戰延長半年（稀土暫停換降稅，MP Materials 衝 +11% 後轉跌 -2%）；川普傳訊 WSJ 批 331:0 法案「恐爆大規模貿易戰」，惟 1/10 到期之 50% 附屬規則暫緩令是否續延未明且內閣分歧猶存。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html" target="_blank" rel="noopener">[CNBC Truce]</a> <a href="../../wiki/us-wall-street-dow-50k-truce-extended-pce-34pct-2026-12-24.html">[Wiki]</a> <a href="../../wiki/us-trump-noncommittal-ai-chip-export-control-bill-pocket-veto-2026-12-23.html">[昨日口袋否決 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 1: 12/23 美股重返五萬點與美中休戰延長半年座標 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="12月23日美股重返五萬點與美中貿易休戰延長半年至7月10日座標">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/23 政策拆彈行情：美中休戰延半年至 7/10 → 道瓊返 50,106＋輝達彈 4.4%</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="42" y="70" fill="#6ee7b7" font-size="15" font-weight="700">美股四大指數齊揚</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">道瓊 50,106 (+0.65%)</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">標普 +0.82%｜那指 +1.14%</text>
+          <text x="42" y="148" fill="#38bdf8" font-size="13.5">費半 +1.75%｜亞盤日韓澳全紅</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="330" y="70" fill="#38bdf8" font-size="15" font-weight="700">晶片反彈與資安創史高</text>
+          <text x="330" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">NVDA +4.4%｜AVGO +2.8%</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">AMD +2.5%｜幾乎收復降評失土</text>
+          <text x="330" y="148" fill="#38bdf8" font-size="13.5">CIBR／HACK 資安 ETF 創史高</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">休戰展延 vs 監管懸念</text>
+          <text x="618" y="98" fill="#fde047" font-size="15.5" font-weight="700">釜山協議延至 2027/7/10</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">川普批 331:0 法案恐爆貿易戰</text>
+          <text x="618" y="148" fill="#fca5a5" font-size="13.5">惟 1/10 附屬規則暫緩仍未明</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜解答昨日「We'll see」政治動機，惟 1/10 附屬規則暫緩與內閣分歧仍留尾巴］</strong>白宮搶在原訂 1/10 大限前兩週宣布美中休戰展延半年，完美解釋川普為何拒絕配合 331:0 法案鎖死對華談判彈性；但商務部長盧特尼克與財長 Bessent 的路線裂痕未消，50% 附屬規則暫緩令是否續延仍將牽動 1 月半導體波動。
+        </div>
+        <aside class="notes">宏觀與美股方面，昨晚道瓊重返五萬點收在 50,106 點，輝達大漲 4.4% 幾乎收復前一天遭標普降評後的失土，最大推手就是美國財長貝森特與貿易代表葛里爾聯手宣布美中貿易休戰延長半年到明年 7 月 10 日，同時川普也在華爾街日報直言國會的 331 比 0 晶片管制法案會重創晶片股並引發大規模貿易戰。這也完全解答了昨天川普只回「We'll see」的政治動機。</aside>
+      </section>
+
+      <!-- ═══ 第 3 頁｜宏觀定價（2/2）：11 月核心 PCE 升至 3.4% 創三年高＆MRA 2027 回檔預警 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（2/2）｜11 月核心 PCE 升至 3.4% 創三年高鎖定 1 月升息，MRA 警 2027 平均回檔 21%</h2>
+        <ul>
+          <li>
+            <strong>11 月核心 PCE 年增升至 3.4%（月增 +0.2%）超共識 3.3%，維持 1 月升息 85% 定價</strong>：整體 PCE 年增 3.8%（月增 +0.1%，低於 10 月上修值 3.9%、高於預期 3.7%），核心 PCE 連 4 月走升並創 2023 年底以來新高，疊加 Q3 GDP 4.3% 強化緊縮壓力。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-wall-street-dow-50k-truce-extended-pce-34pct-2026-12-24.html">[Wiki]</a> <a href="../../wiki/us-fed-core-pce-moderation-higher-rates-2026-12-20.html">[12/20 Fed 軌道 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>Macro Risk Advisors 警 2027「不會輕鬆」：9/10 歷史週期回檔 ≥12%（平均近 21%）</strong>：首席技術策略師 John Kolovos 預估 2027 年標普 500 落於 <strong>6,300–8,000 點</strong> 巨幅震盪，呈現「Q1 走弱、年中見高、下半年轉弱」節奏。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-wall-street-dow-50k-truce-extended-pce-34pct-2026-12-24.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{11 月核心 PCE 3.4\% 創三年高（高於 3.3\% 共識）} \longrightarrow \text{鎖定 1 月 Fed 升息 85\% 定價} \longrightarrow \text{強化 MRA 2027 Q1 估值壓縮與 12\%–21\% 回檔風險}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照｜3.4% 核心 PCE 較偏向昨日 RGA「2027 初續升」警戒，壓縮 MetLife 暫停升息籌碼］</strong>昨日華爾街對 2027 路徑的爭議獲數據裁決——核心 PCE 不降反升至 3.4% 創三年高，意味聯準會主席華許在明年 Q1 升息後立即說服理事會暫停的空間大幅收窄，也替 MRA 預警的 Q1 震盪增添基本面壓力。
+        </div>
+        <aside class="notes">不過昨晚股市反彈的同時，總經通膨指標卻潑了一盆冷水：11 月核心 PCE 年增率跳升到 3.4%，高於市場預期的 3.3%，更創下 2023 年底以來三年新高，讓明年 1 月升息機率穩鎖在 85%。這也驗證了昨天 RGA 投資長的鷹派警告，同時 Macro Risk Advisors 最新報告提醒，歷史類似牛市週期中有九成出現至少 12%、平均近 21% 的回檔，明年第一季得嚴防高利率引發的估值修正。</aside>
+      </section>
+
+      <!-- ═══ 第 4 頁｜大宗與避險資產：布蘭特挫 3.5% 回落 $90.65、WTI 破 $81 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>二、大宗與避險資產｜布蘭特重挫 3.5% 回落 $90.65、WTI 破 $81：川普無意立即攻伊，金價守穩 $3,600</h2>
+        <ul>
+          <li>
+            <strong>白宮降溫＋EIA 累庫＋強美元，油價單日吐回昨日全部漲幅</strong>：川普會見以色列新總理艾森科特後稱美國「無立即計畫」對伊朗動武，加上 EIA 商業原油庫存意外增加與 DXY 守 21 個月高點，12/23 <strong>布蘭特跌 -$3.25（-3.5%）收 $90.65</strong>、<strong>WTI 跌 -$3.05（-3.6%）收 $81.29</strong>（12/24 亞盤破 $81.00）。
+            <span class="supplement">🔗 來源：<a href="https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24" target="_blank" rel="noopener">[Bloomberg Oil]</a> <a href="../../wiki/oil-slumps-brent-90-65-wti-below-81-trump-iran-gold-3600-2026-12-24.html">[Wiki]</a> <a href="../../wiki/oil-brent-94-wti-84-hormuz-tanker-fires-uae-iraq-2026-12-23.html">[昨日 $93.90 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>黃金結束連三黑守穩 $3,600 關卡，惟受制 3.4% 核心 PCE 與 &gt;5% 美債殖利率</strong>：現貨金價守穩 <strong>$3,599–$3,602</strong>（COMEX 期金 +0.34% 至約 <strong>$3,619.7</strong>），受油價回吐與中國批發／央行買盤支撐，但高殖利率與強美元限制反彈。
+            <span class="supplement">🔗 來源：<a href="https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path" target="_blank" rel="noopener">[Bloomberg Gold]</a> <a href="../../wiki/oil-slumps-brent-90-65-wti-below-81-trump-iran-gold-3600-2026-12-24.html">[Wiki]</a> <a href="../../wiki/gold-3665-bloomberg-dollar-8week-streak-worst-year-since-2013-2026-12-21.html">[12/21 金價年線 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 2: 原油單日吐回 $3.25 至 $90.65 與黃金守穩 $3,600 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="布蘭特原油跌3.5%至90.65美元與黃金守穩3600美元對照">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">商品反轉座標：川普降溫＋EIA 累庫壓油價挫 3.5% → 助黃金守穩 $3,600 防線</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">油價地緣溢價急速消退</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">Brent $90.65 (-3.5%)</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">WTI $81.29 (-3.6%｜亞盤破 $81)</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">川普「無立即攻伊」＋EIA 累庫</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="330" y="70" fill="#6ee7b7" font-size="15" font-weight="700">黃金終止連三黑止穩</text>
+          <text x="330" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">現貨守 $3,599–$3,602</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">COMEX 期金 +0.34% ($3,619.7)</text>
+          <text x="330" y="148" fill="#38bdf8" font-size="13.5">中國批發與央行買盤撐下檔</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">貴金屬上檔天花板未除</text>
+          <text x="618" y="98" fill="#fde047" font-size="15.5" font-weight="700">核心 PCE 3.4%＋10Y &gt;5%</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">DXY 強鎖 21 個月高位</text>
+          <text x="618" y="148" fill="#fbbf24" font-size="13.5">鎖定 1 月 85% 升息壓抑空間</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜油市一日逆轉昨日 $94 急漲，顯示政治談話主導波動而黃金仍受制高利率天花板］</strong>油價在 24 小時內經歷「荷姆茲襲擊逼近 $94 → 川普降溫跌回 $90.65」劇烈來回；油價回落雖替黃金守住 $3,600 喘息，但核心 PCE 3.4% 與 5% 以上殖利率使無息資產反彈仍受約束。
+        </div>
+        <aside class="notes">大宗商品市場昨天出現劇烈反轉：前一天才因荷姆茲油輪起火逼近 94 美元的布蘭特原油，昨晚在川普與以色列總理艾森科特會面後表態「沒有立即攻打伊朗計畫」，加上 EIA 庫存意外增加，導致布蘭特大跌 3.5% 回到 90.65 美元、WTI 亞盤甚至跌破 81 美元。油價回落替黃金減輕通膨壓力，現貨金價守穩在 3,600 美元關卡，但受制於 3.4% 核心 PCE 與高企的美債殖利率，短線反彈空間仍然有限。</aside>
+      </section>
+
+      <!-- ═══ 第 5 頁｜全球科技算力（1/2）：SpaceX 傳 2027 砸 $2,500 億買輝達晶片 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技算力（1/2）｜SpaceX 傳 2027 砸 $2,500 億買輝達晶片，同步斥 $168 億建 Terafab 攜手 Intel</h2>
+        <ul>
+          <li>
+            <strong>2027 年擬斥資 $2,500 億採購輝達晶片，AI 算力租賃已成 SpaceX 最大營收來源</strong>：《紐時》揭 SpaceX 享有優惠價格、零組件與交付維修優先權、數十名輝達工程師進駐，近幾季獲回饋金一度逾其他客戶總和，並將算力出租予 <strong>Anthropic、Google</strong>。
+            <span class="supplement">🔗 來源：<a href="https://technews.tw/2026/12/24/spacex-250b-chips-next-year-nvidia-revenue/" target="_blank" rel="noopener">[TechNews／NYT]</a> <a href="../../wiki/spacex-250b-nvidia-chips-2027-terafab-intel-2026-12-24.html">[Wiki]</a> <a href="../../wiki/spacex-starship-double-catch-tw-leo-supply-chain-2026-12-23.html">[昨日星艦雙回收 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>短期分散導入 AMD／Groq／Cerebras 議價，長期砸 $168 億建德州 Terafab 攜 Intel 2028 量產</strong>：曾因價格摩擦暫停採購數週，並規劃 2027 中推出 Terafab 測試晶片、<strong>2028 年底量產</strong>，供應 Optimus、Cybercab 及太空 AI 資料中心。
+            <span class="supplement">🔗 來源：<a href="https://technews.tw/2026/12/24/spacex-250b-chips-next-year-nvidia-revenue/" target="_blank" rel="noopener">[TechNews／NYT]</a> <a href="../../wiki/spacex-250b-nvidia-chips-2027-terafab-intel-2026-12-24.html">[Wiki]</a> <a href="../../wiki/spacex-goldman-apollo-44b-bonds-nvidia-ai-chips-2026-11-22.html">[11/22 $440 億債券 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{星艦雙回收降本＋Saturn \$440 億發債} \longrightarrow \text{SpaceX 2027 拋 \$2,500 億輝達大單（對沖 OpenAI 卡關）} \longrightarrow \text{2027 支撐台積電／京元電測試鏈，2028 觀察 Terafab＋Intel 分流}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照｜完成 SpaceX 算力閉環、對沖 12/22 OpenAI 融資卡關，惟 2028 Intel 合作成台積電長線監測點］</strong>SpaceX 以 2,500 億美元大單與 Anthropic／Google 租賃實收替遭降評 AA- 的輝達強力護航；然而馬斯克重押 $168 億自研 Terafab 並與 Intel 製造合作，2028 年底量產後對台灣晶圓代工的高階市占競合值得長線追蹤。
+        </div>
+        <aside class="notes">科技算力主線出現重磅消息！繼前一天星艦完成雙回收後，紐約時報披露 SpaceX 計劃在 2027 年斥資約 2,500 億美元採購輝達晶片，不但享有價格與優先交付待遇、回饋金甚至超過其他所有客戶總和，AI 算力租賃給 Anthropic 與 Google 更已成為 SpaceX 最大的營收來源。這剛好對沖了 OpenAI 籌資卡關的陰霾；但同時馬斯克也與特斯拉砸 168 億美元在德州建 Terafab 攜手 Intel，預計 2028 年底量產自研晶片，為長期供應鏈埋下製造分散的變數。</aside>
+      </section>
+
+      <!-- ═══ 第 6 頁｜全球科技基建（2/2）：美國 PJM 電網缺口飆 139% 至 16.31 GW ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技基建（2/2）｜美國 PJM 電網容量缺口飆 139% 至 16.31 GW（備用率僅 8%），逼 CSP 自建電廠</h2>
+        <ul>
+          <li>
+            <strong>涵蓋美東 13 州＋DC（6,700 萬人口）之 PJM 拍賣拉警報，最快 2027 年夏季恐輪流停電</strong>：2029–2030 年度可靠容量缺口暴增 <strong>+139% 達 16.31 GW</strong>，實際備用容量率僅 <strong>8%</strong>（遠低於 <strong>20.4%</strong> 安全目標），凸顯電網基建嚴重落後 AI 算力擴張。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9959176" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/us-pjm-power-deficit-139pct-16gw-tw-heavy-electric-2026-12-24.html">[Wiki]</a> <a href="../../wiki/us-ercot-texas-180gw-ai-power-delay-wistron-honhai-quanta-2026-12-18.html">[12/18 ERCOT 180GW Wiki]</a></span>
+          </li>
+          <li>
+            <strong>PJM 監督機構（IMM）籲限新資料中心接電，強制 CSP 自建發電容量與私人變電站</strong>：科技巨頭從「買電消費者」轉型「電力基建投資者」，資本支出由純伺服器組裝加速外溢至自備電廠、微電網、超高壓變壓器與儲能。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9959176" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/us-pjm-power-deficit-139pct-16gw-tw-heavy-electric-2026-12-24.html">[Wiki]</a> <a href="../../wiki/texas-345m-nuclear-grants-x-energy-fermi-ai-power-2026-12-13.html">[12/13 德州核能 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 3: PJM 16.31 GW 容量缺口危機與 AI 基建支出轉向 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="美國PJM電網容量缺口暴增139%至16.31GW與CSP自建電力結構轉向">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">美國 AI 電力鎖喉戰：PJM 容量缺口飆 139% → 迫使 CSP 轉向自備電網與重電採購</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">PJM 2029–2030 拍賣赤字</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">缺口 +139% 達 16.31 GW</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">實際備用率 8%（目標 20.4%）</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">最快 2027 夏恐面臨輪流停電</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">IMM 建議改寫接電規則</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">限制新資料中心直接接入</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">業者須自覓新增發電容量</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">催生自備電廠／微電網／儲能</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="618" y="70" fill="#6ee7b7" font-size="15" font-weight="700">資本支出確定性贏家</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">超高壓變壓器／GIS 設備</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">韌性優於純受遞延組裝廠</text>
+          <text x="618" y="148" fill="#38bdf8" font-size="13.5">台廠訂單能見度直達 2030 年</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜繼 12/18 德州 ERCOT 延後 180GW 審查後，美東 PJM 同步告急確立「電力決定 AI 出貨上限」］</strong>全美兩大算力心臟電網同時亮紅燈，短期雖可能拖累部分伺服器機房交付節奏，卻將科技巨頭的剛性支出鎖向發電與輸配電設備，全面引爆具備北美認證的台灣重電供應鏈。
+        </div>
+        <aside class="notes">算力擴張如今卡關的不是晶片，而是電網！覆蓋美國 13 州及華府的 PJM 聯合電網最新拍賣結果顯示，2029 至 2030 年度可靠容量缺口暴增 139%、高達 16.31 GW，備用容量率掉到只剩 8%，最快明年夏天部分地區就可能輪流停電。PJM 市場監督機構已經呼籲限制新資料中心接電，逼得科技巨頭必須自建電廠與私人變電站，這把龐大的 AI 基建支出明確導流向重電設備端。</aside>
+      </section>
+
+      <!-- ═══ 第 7 頁｜台股大盤攻防（1/2）：昨跌 1,396 點失守 38,000，外資翻買百億＋夜盤漲 798 點 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台股大盤攻防（1/2）｜昨日殺破 38,000 收 37,271，外資逆勢買超 103.9 億＋夜盤狂彈 798 點</h2>
+        <ul>
+          <li>
+            <strong>12/23 現貨重挫 1,396.36 點（-3.61%）收 37,271.13，惟外資買超 103.9 億、空單減破 10 萬口</strong>：台積電 -3.73% 收 <strong>2,065 元</strong>（拖累約 640 點）、聯發科 -5.90% 收 3,510 元，生技（+4.36%）與資安逆勢抗跌；台幣止貶微升。隔夜台積 ADR +0.8%、SOX +1.75%，推升 <strong>台指期夜盤大漲 798 點（+2.14%）</strong>。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9959301" target="_blank" rel="noopener">[經濟日報／中央社]</a> <a href="../../wiki/tw-stock-plunge-1396-37271-night-futures-surge-798-2026-12-24.html">[Wiki]</a> <a href="../../wiki/tw-stock-falls-853-38667-tsmc-adr-3pct-futures-334-2026-12-23.html">[昨日失守月線 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>國安基金揭 9 次護盤繳庫 664.03 億（前 3 次淨利 186.22 億），11 月零售創史高 4,482 億</strong>：國安基金駁斥虧損傳聞（總處分利益 760 億），穩定多頭信心；經濟部 11 月零售年增 0.4%（餐飲 -1.0%），且 34 家保險業啟動台灣保險 LLM（拚 2027 Q4 初版）。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9959301" target="_blank" rel="noopener">[經濟日報／中央社]</a> <a href="../../wiki/tw-stock-plunge-1396-37271-night-futures-surge-798-2026-12-24.html">[Wiki]</a> <a href="../../wiki/tw-stock-plunge-short-selling-ban-stabilization-fund-2026-11-23.html">[國安基金機制 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{外資逢低買 103.9 億＋空單破 10 萬口} \longrightarrow \text{美中休戰＋TSMC ADR +0.8\%／NVDA +4.4\%} \longrightarrow \text{台指期夜盤強彈 798 點醞釀收復 38,000 大關}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜早盤挑戰 38,000–38,200 關卡，守穩關鍵在台積電站回 2,100 元與量能續航］</strong>夜盤大漲 798 點已提前反映約 +2.1% 修復（對應現貨約 38,050 點附近）；若早盤權值穩住 <strong>37,800–38,100</strong> 換手且外資延續回補空單，有機會逐步測試 38,500，惟須留意平安夜交投轉淡下的解套賣壓。
+        </div>
+        <aside class="notes">回到台股盤面，昨天加權指數重挫 1,396 點跌破三萬八收在 37,271 點、台積電失守 2,100 收在 2,065 元，但盤後籌碼卻出現重大轉折：外資不但沒有跟著內資殺盤，反而現貨逆勢買超 103.9 億元、期貨淨空單也回補跌破 10 萬口！搭配隔夜輝達大漲 4.4%、台積電 ADR 漲 0.8%，台指期夜盤狂漲 798 點，加上國安基金公布 9 次護盤繳庫 664 億元穩定軍心，今天早盤有望直接挑戰收復三萬八大關。</aside>
+      </section>
+
+      <!-- ═══ 第 8 頁｜台廠供應鏈落地（2/2）：台灣重電五雄北美擴產 × 京元電 392 億 AI 測試 Capex ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台廠供應鏈落地（2/2）｜台灣重電五雄北美訂單直達 2030 年 × 京元電 2027 年 392 億 Capex 留台逾八成</h2>
+        <ul>
+          <li>
+            <strong>重電五雄北美擴產迎 PJM 缺電商機</strong>：<strong>華城（1519）</strong> 切入美 17 州、北美訂單逾 <strong>200 億</strong> 至 2030 年（產能 5 萬→9 萬→2028 後 <strong>10 萬 MVA</strong>）；<strong>士電（1503）</strong> 訂單逾 <strong>600 億</strong> 至 2029–2030 年（22 億四廠鎖 230kV/345kV 已預訂）；<strong>大同（2371）</strong> 9 個月交期優勢、<strong>中興電（1513）／亞力（1514）</strong> 攻 GIS 與私人變電站。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9959176" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/us-pjm-power-deficit-139pct-16gw-tw-heavy-electric-2026-12-24.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>京元電（2449）2027 年 Capex 維持 392.03 億元（土建轉高階測試設備）</strong>：較 2026 上修峰（500 億）減 21.6%，但較原預算（393.72 億）僅微減 <strong>-0.44%</strong>；台灣母公司占 <strong>315 億（80.36%）</strong>、海外 77 億（19.64%），2026–2028 三年總支出顯著超越前三年。
+            <span class="supplement">🔗 來源：<a href="https://finance.technews.tw/2026/12/24/kyecs-capital-expenditure-to-remain-high-through-2027/" target="_blank" rel="noopener">[TechNews]</a> <a href="../../wiki/tw-kyec-2027-capex-39-2b-ai-hpc-testing-2026-12-24.html">[Wiki]</a> <a href="../../wiki/tw-umc-capex-138-9b-silicon-box-foplp-faraday-ip-2026-12-17.html">[聯電 Capex Wiki]</a> <a href="../../wiki/tw-nanya-tech-302-8b-capex-micron-three-shadows-2026-12-19.html">[南亞科 Capex Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 4: 台廠 AI 實體基建雙支柱：北美重電五雄 × 京元電 392 億測試擴產 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="台灣AI實體基建雙支柱重電五雄北美擴產與京元電392億元資本支出">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">台廠 AI 實體雙支柱：重電五雄接單至 2030 年 × 京元電 392 億（80.36% 留台）擴 AI 測試</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="42" y="70" fill="#6ee7b7" font-size="15" font-weight="700">重電雙雄：華城＆士電</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">華城 200億+｜士電 600億+</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">華城攻美 17 州、產能倍增 10 萬 MVA</text>
+          <text x="42" y="148" fill="#38bdf8" font-size="13.5">士電 22 億四廠（345kV）已預訂</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="330" y="70" fill="#38bdf8" font-size="15" font-weight="700">配電突圍：大同／亞力／中興電</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">交期優勢＋私人變電站 GIS</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">大同變壓器交期縮短至 9 個月</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">中興電／亞力搶攻自建電力配電</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">半導體測試：京元電（2449）</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">2027 Capex 392.03 億元</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">台灣 315 億（80.36%）買高階機台</text>
+          <text x="618" y="148" fill="#fbbf24" font-size="13.5">對比原預算僅 -0.44%｜三年擴張</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜聯電 1,389 億、南亞科 3,028 億後，京元電 392 億＋重電長單築起台股雙重實體護城河］</strong>當市場憂慮出口管制干擾純晶片評價時，京元電逾八成資本支出根留台灣添購 AI／HPC 高階測試機台，與華城、士電直達 2030 年的北美電力實單，共同構成最具能見度的實體落地防線。
+        </div>
+        <aside class="notes">落實到台灣供應鏈，今天兩大實體數據非常亮眼：第一在重電鏈，華城打入美國 17 州、北美訂單超過 200 億、產能要倍增到 10 萬 MVA；士電在手訂單破 600 億且 22 億第四廠還沒投產就被美客預訂，加上大同 9 個月交期優勢與亞力、中興電搶進私人變電站，訂單直達 2030 年。第二在半導體測試端，京元電昨天通過 2027 年 392.03 億元資本支出，相比原預算幾乎持平，其中超過八成（315 億元）留在台灣全力採購 AI 與 HPC 高階測試設備，呼應聯電與南亞科的擴產節奏。</aside>
+      </section>
+
+      <!-- ═══ 第 9 頁｜🔮 AI 焦點盲盒（1/2）：「百年最強級」聖嬰引爆拉美極端災情 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1547683905-f686c993aae5?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（1/2）｜「百年最強級」聖嬰引爆拉美災情：玻利維亞金礦 36 困 ＆ 巴拉圭全國災難</h2>
+        <ul>
+          <li>
+            <strong>入選理由：2027 年 1 月達峰前夕，強聖嬰提前具象化為南美礦產、農業與巴拿馬運河減載衝擊</strong>：玻利維亞官員定調本輪聖嬰強度屬「數十年甚至數百年來最強」，已從長期氣候議題轉化為跨市場航運與原物料通膨的即時尾部風險。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-el-nino-latam-disaster-bolivia-goldmine-paraguay-2026-12-24.html">[Wiki]</a> <a href="../../wiki/blindbox-met-office-2027-hottest-year-1-7c-el-nino-2026-12-10.html">[12/10 強聖嬰預警 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>核心災情數據與巴拿馬運河警告</strong>：玻利維亞索拉塔金礦遭洪水灌入致 <strong>36 名礦工受困（2 死、34 人躲通風井，180 救難員輸氧搶救）</strong>、拉巴斯北部逾 <strong>910 戶</strong> 受災；巴拉圭宣布<strong>全國氣候災難（逾 40,000 戶流離失所）</strong>；秘魯兩起土石流釀 <strong>79 死、60 失蹤</strong>；《衛報》警 <strong>巴拿馬運河已減載航運</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-el-nino-latam-disaster-bolivia-goldmine-paraguay-2026-12-24.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 I/II｜12/10 英國氣象局 +1.7°C 預警提前在南美驗證，1 月峰值衝擊正在逼近］</strong>聯合國機構預警本輪聖嬰將於 2027 年 1 月達峰並維持極強狀態數月；玻利維亞金礦、秘魯礦區與巴拉圭流域災情顯示實體供應鏈破壞已早於峰值發生。
+        </div>
+        <aside class="notes">今天的 AI 焦點盲盒關注一則衛報來自南美洲的緊急報導：玻利維亞索拉塔一座金礦遭暴雨洪水淹沒，造成 36 名礦工受困、兩人罹難；鄰國巴拉圭也因為巴拉圭河暴漲宣布進入全國氣候災難，超過 4 萬戶流離失所，秘魯與厄瓜多同樣災情慘重。官員指出這場聖嬰現象可能是數百年來最強、且明年 1 月才會達到高峰，並已直接迫使巴拿馬運河減少航運量。</aside>
+      </section>
+
+      <!-- ═══ 第 10 頁｜🔮 AI 焦點盲盒（2/2）：雙航道窒息 × 農礦通膨三線外溢風險矩陣 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（2/2）｜巴拿馬運河減載 × 荷姆茲海峽：雙航道窒息與農礦二次通膨三線外溢矩陣</h2>
+        <ul>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{2027/1 百年級聖嬰達峰前夕} \longrightarrow \text{巴拿馬運河減載＋安地斯礦區／巴拉圭農產中斷} \longrightarrow \text{疊加荷姆茲風險推升運費與農礦價格，強化 3.4\% 核心 PCE 黏性}$$
+          </li>
+        </ul>
+        <!-- SVG Chart 5: 百年級聖嬰對航道、農礦供給與核心通膨之三線外溢矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="百年最強聖嬰對巴拿馬運河雙航道與農礦通膨及Fed高利率之三線外溢矩陣">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">百年聖嬰外溢矩陣：全球雙航道窒息 × 農礦供給擾動 → 鎖死核心通膨下行空間</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">1. 全球雙航道運價風險</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">巴拿馬運河減載 × 荷姆茲</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">拉長美東—亞洲貨櫃／LNG 航程</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">墊高海運費與供應鏈交期波動</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">2. 農糧與礦產供給中斷</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">金銅礦洪災＋巴拉圭災難</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">玻利維亞／秘魯礦帶＋4 萬戶農戶</text>
+          <text x="330" y="148" fill="#fbbf24" font-size="13.5">衝擊大豆／水電與貴基本金屬</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">3. 二次通膨與利率黏性</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">呼應 12/10 +1.7°C 盲盒</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">非核心商品外溢強化 3.4% PCE</text>
+          <text x="618" y="148" fill="#38bdf8" font-size="13.5">壓縮 2027 全球央行降息彈性</text>
+        </svg>
+        <div class="callout">
+          <strong>［盲盒外溢評估 II/II｜油價雖暫退至 $90.65，但「雙航道受限＋南美農礦災損」將成 2027 Q1 通膨新變數］</strong>巴拿馬運河受聖嬰減載與中東荷姆茲緊張形成雙重瓶頸；當能源價格暫受白宮談話壓抑之際，食品、運價與安地斯礦產供給衝擊正默默墊高美國核心通膨的底部支撐。
+        </div>
+        <aside class="notes">為什麼這場南美洪災是不可忽視的金融盲盒？我們拆成三條外溢路徑：第一是全球雙航道窒息，巴拿馬運河因聖嬰限航減載，撞上中東荷姆茲海域的不穩，將推高貨櫃與原物料海運費；第二是玻利維亞、秘魯礦業帶與農業大國巴拉圭同步受創，帶來農糧與金屬供給衝擊；第三則是它直接驗證了我們 12 月 10 日預警的「2027 最熱年熱通膨」，將持續黏住明年的核心通膨與聯準會利率空間。</aside>
+      </section>
+
+      <!-- ═══ 第 11 頁｜短線催化劑雷達 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>六、短線催化劑雷達（Catalysts）｜12/24 平安夜 38,000 攻防 → 1/3＆1/10 法案期限 → 1 月聖嬰與 PJM 追蹤</h2>
+        <ul>
+          <li>
+            <strong>2026-12-24（週四平安夜）台股收復 38,000 戰 ＆ 美股 13:00 ET 提前收盤（12/25 休市）</strong>
+            <span class="supplement">📌 核心指標：台股承接夜盤 +798 點（+2.14%）與外資昨日轉買 103.9 億、空單降破 10 萬口動能，檢驗台積電（2,065 元）能否站回 2,100 元收復 38,000；美股低量窗口測試道瓊守穩 50,000 點。</span>
+            <span class="supplement">📊 台股量化影響：夜盤 +798 點對應現貨約 38,070 點；若早盤權值穩守 <strong>37,800–38,100</strong> 換手且外資續回補空單，有望上試 <strong>38,500</strong>；若平安夜量縮遇解套壓，提防回測 <strong>37,500</strong> 支撐。</span>
+          </li>
+          <li>
+            <strong>2027-01-03 新國會就職＆ 2027-01-10 附屬規則到期 ＆ 2027/1 聖嬰達峰與 PJM 限制接電審議</strong>
+            <span class="supplement">📌 核心指標：川普對 331:0 AI 晶片法案是否動用口袋否決、白宮是否同步延後 1/10 到期之黑名單 50% 附屬規則暫緩令、1 月聖嬰峰值對巴拿馬運河衝擊，以及 PJM 接電限制落地與華城／士電／京元電實單進度。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜SpaceX $2,500 億大單＆外資轉買百億 vs 核心 PCE 3.4%＆MRA 2027 回檔 21% 預警］</strong>算力硬體與北美電網擴建實單正處罕見高能見度，但高核心通膨（3.4%）與 1 月升息（85%）仍對估值形成上檔天花板；策略宜趁平安夜反彈調整結構，聚焦「北美重電五雄＋根留台灣測試鏈（京元電）」並嚴控單一政策風險部位。
+        </div>
+        <aside class="notes">最後總結平安夜與跨年兩週的三大操作座標：第一是今天週四，台股承接夜盤大漲 798 點與外資轉買超百億動能，早盤聚焦台積電能否站回 2,100 元並收復 38,000 點大關，美股則將於台北時間凌晨兩點提前收盤；第二是明年 1 月 3 日與 1 月 10 日，緊盯晶片出口法案是否遭口袋否決及 50% 附屬規則暫緩令是否延續；第三是進入明年 1 月後，追蹤百年聖嬰峰值、PJM 限制接電新規與台灣重電／測試鏈的實單放量。</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'fade',
+      width: 1200,
+      height: 720,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 1.5,
+      center: false
+    });
+  </script>
+</body>
+</html>

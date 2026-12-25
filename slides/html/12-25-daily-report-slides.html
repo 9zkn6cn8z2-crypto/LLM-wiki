@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-25 全球金融市場日報 — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css">
+  <link rel="stylesheet" href="../../assets/slides.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ 第 1 頁｜封面與今日定調 ═══ -->
+      <section class="title-slide bg-overlay"
+               data-background-image="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80"
+               data-background-color="#0b1120"
+               data-background-opacity="0.35">
+        <h1>2026-12-25 全球金融市場日報</h1>
+        <p class="subtitle">道瓊站上 50,539 點、標普收復 40 週均線對決「川普翻盤將簽 331:0 晶片法案＋新加坡週一起訴 Megaspeed＋美 10Y 殖利率 5.032%」結構戰：12/24 平安夜美股提前 13:00 ET 收盤（道瓊 +0.86%／50,539、標普 +0.71%／7,430 漲跌家數比 4:1、那指 +0.63%／25,187），資安 ETF（CIBR／HACK／BUG 年漲逾 100%）再創史高，惟川普收盤前向 NBC 突翻盤表態「不會否決、將盡快簽署」331:0 AI 晶片出口法案令 NVDA 漲幅收斂至 +0.4%、AVGO／AMD 翻黑，疊加新加坡檢方下週一（12/28）正式刑事起訴 Megaspeed 與耶誕行情連 3 年失靈警訊 × 布蘭特原油回穩報 $90.53（+48% YTD）、WTI $80.88（+40% YTD），EIA 意外累庫 +82.8 萬桶抵銷阿曼外海 2 油輪遇襲傷亡與胡塞襲沙國 Aramco 利雅德設施；美 10 年期殖利率守 5.032%（+89 bps YTD 創 2022 來最大年升）鎖定 1 月升息 85% 定價 × 川普喊台積電亞利桑那 $3,650 億、德州 $4,500 億設廠，台積電澄清依公告 AZ $2,650 億／TX $226 億為主；傑富瑞估 BIS 遠端管制威脅輝達 2027 年 $440 億營收且新華三採購額度砍半至 $10 億、走私改道歐洲 × 美能源部（DOE）12/23 擬將外國變壓器／逆變器納入國安審查（12/29 刊登聯邦公報），劍指中俄推升華城（200 億＋）、士電（2027 北美 +30%）、亞力、中興電、台達電、旭隼（35% 業務）轉單；台灣 2030 綠電搶購漲至 6.5 元/度，台積電屆時用電 400 億度（占全國 15%）恐仍缺近百億度綠電 × 川普平安夜同日驚爆數週內決定對古巴軍事行動並引爆歐盟「所有選項在桌上」與北京堅決反制盲盒</p>
+        <p class="meta" style="margin-top:1.2em">依據筆記：notes/12-25-daily-report.md ｜ 嚴格 100% 萃取自 wiki/ 今日 7 篇新條目</p>
+        <aside class="notes">2026 年 12 月 25 日耶誕節週五早報。美股昨晚平安夜提前收盤，雖然標普 500 站上 40 週均線、道瓊大漲 432 點收在 50,539 點，但收盤前不到一小時川普卻在 NBC 專訪大翻盤，宣布不會否決 331:0 晶片管制法案，讓輝達漲幅驟縮、博通與超微翻黑，還預告數週內決定是否對古巴動武！同時新加坡下週一將正式刑事起訴 Megaspeed，台灣供應鏈則聚焦美國 DOE 電網國安審查轉單與台積電 2030 年近百億度綠電缺口。</aside>
+      </section>
+
+      <!-- ═══ 第 2 頁｜宏觀定價（1/2）：道瓊 50,539＋標普站上 40 週均線 vs 川普翻盤 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（1/2）｜道瓊漲至 50,539 點、標普收復 40 週均線，川普盤尾翻盤與耶誕行情連三年失靈考驗</h2>
+        <ul>
+          <li>
+            <strong>12/24 平安夜美股提前 13:00 ET 收盤普漲 4:1，惟 IT 週漲僅 +0.6% 居末</strong>：道瓊 <strong>+0.86%（50,539.15）</strong>、標普 <strong>+0.71%（7,430.93）</strong> 站上 <strong>40 週均線</strong>（400 漲 vs 100 跌）、那指 <strong>+0.63%（25,187.15）</strong>；週漲幅能源 +3.9%、通訊 +3.8%、工業 +2.7%。日經 +0.7%（60,615）、Kospi +0.44%、BTC +2.6% 至 $48,385。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-wall-street-santa-rally-trump-to-sign-chip-bill-megaspeed-2026-12-25.html">[Wiki]</a> <a href="../../wiki/us-wall-street-dow-50k-truce-extended-pce-34pct-2026-12-24.html">[昨日返五萬 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>「耶誕老人行情」連三年失靈警訊 ＆ 川普收盤前翻盤＋資安史高</strong>：耶誕窗口（年底 5 日＋新年 2 日）已連三年收黑（2023 -0.9%／2024 -0.5%／2025 -0.1%，創 1969 來最長連敗）；資安 ETF <strong>CIBR／HACK／BUG（+100% YTD）</strong> 創史高，而川普改口將簽晶片法案令 NVDA 縮至 +0.4%、AVGO／AMD 翻黑，稀土 MP 跌 -5.36%。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-wall-street-santa-rally-trump-to-sign-chip-bill-megaspeed-2026-12-25.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 1: 12/24 平安夜美股結構與川普盤尾翻盤座標 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="12月24日美股站上40週均線與川普翻盤暨耶誕行情統計座標">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/24 平安夜盤面結構：廣度 4:1 收復 40 週均線 vs 盤尾晶片法案逆轉</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="42" y="70" fill="#6ee7b7" font-size="15" font-weight="700">美股技術與寬度修復</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">道瓊 50,539 (+0.86%)</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">標普 7,430 站上 40 週均線</text>
+          <text x="42" y="148" fill="#38bdf8" font-size="13.5">漲跌比 4:1｜資安 BUG +100% YTD</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">板塊分化與川普尾盤翻盤</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">IT 週漲僅 +0.6% 墊底</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">能源 +3.9%／通訊 +3.8% 領漲</text>
+          <text x="330" y="148" fill="#fca5a5" font-size="13.5">NVDA +0.4%｜AVGO／AMD 翻黑</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fca5a5" font-size="15" font-weight="700">耶誕行情連 3 年失靈警訊</text>
+          <text x="618" y="98" fill="#f87171" font-size="15.5" font-weight="700">2023–2025 連續負報酬</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">1969 年來最長失靈紀錄</text>
+          <text x="618" y="148" fill="#fca5a5" font-size="13.5">1999(-4%)／2007(-2.5%)前例</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜板塊輪動驗證 5% 殖利率壓抑科技評價，川普尾盤翻盤改寫節後晶片劇本］</strong>昨日道瓊靠休戰延半年衝回 50,106 點、今日續登 50,539 點，但 IT 板塊週漲僅 +0.6% 遠遜能源與工業，加上盤尾川普突改口將簽晶片法案，顯示 12/28 開盤後半導體股仍須重新定價出口管制衝擊。
+        </div>
+        <aside class="notes">宏觀與美股方面，昨晚平安夜美股提前收盤，道瓊漲 432 點站上 50,539 點，標普 500 更正式收復關鍵的 40 週均線，漲跌家數比達 4 比 1；然而背後暗藏兩大警訊：第一是科技板塊本週僅漲 0.6% 在 11 大板塊敬陪末座，且耶誕老人行情已連續三年失靈；第二是收盤前不到一小時，川普突然改口宣布不會否決 331 比 0 的 AI 晶片管制法案，讓輝達漲幅驟縮到 0.4%、博通與超微翻黑。</aside>
+      </section>
+
+      <!-- ═══ 第 3 頁｜宏觀定價（2/2）：美 10Y 殖利率守 5.032%（+89 bps YTD） ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（2/2）｜美 10 年期殖利率守 5.032%（+89 bps YTD 創 2022 來最大年升）鎖定 1 月升息 85%</h2>
+        <ul>
+          <li>
+            <strong>10 年期美債殖利率守穩 5.032%（盤中見 5.044%），年內大漲 +89 個基點創四年最大升幅</strong>：延續 11 月核心 PCE 升至 <strong>3.4%</strong>（2023/11 來新高）與整體 PCE <strong>3.8%</strong>（高於預期 3.7%）緊縮定價，12/24 美債提前 14:00 ET 收盤，30 年期報 <strong>5.436%</strong>、2 年期報 <strong>4.86%</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html" target="_blank" rel="noopener">[CNBC Yields]</a> <a href="../../wiki/oil-steady-brent-90-53-oman-houthis-us-10y-yield-503-2026-12-25.html">[Wiki]</a> <a href="../../wiki/us-wall-street-dow-50k-truce-extended-pce-34pct-2026-12-24.html">[昨日 3.4% PCE Wiki]</a></span>
+          </li>
+          <li>
+            <strong>CME 定價 2027 年 1 月升息 1 碼（至 4.25%–4.50%）機率高達 85%</strong>：無風險殖利率穩破 5% 天花板，持續壓抑高本益比與高舉債算力基建商估值，驅使資金年底輪動至能源、工業與高現金流防禦板塊。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html" target="_blank" rel="noopener">[CNBC Yields]</a> <a href="../../wiki/oil-steady-brent-90-53-oman-houthis-us-10y-yield-503-2026-12-25.html">[Wiki]</a> <a href="../../wiki/us-market-10y-yield-5pct-jolts-buffett-2026-12-02.html">[12/02 破 5% Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{核心 PCE 3.4\%（三年新高）＋1 月升息 85\% 定價} \longrightarrow \text{10Y 殖利率守 5.032\%（+89 bps YTD）} \longrightarrow \text{固化 2027 Q1 估值折現壓力與板塊防禦輪動}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照｜5.032% 殖利率與昨日 MRA 2027 Q1 回檔預警形成共振］</strong>2026 年 10 年期美債殖利率累計上行 89 個基點創 2022 年以來最嚴峻債市壓力，持續呼應昨日 Macro Risk Advisors 示警 2027 年平均 21% 回檔的 Q1 估值壓縮風險。
+        </div>
+        <aside class="notes">債市利率方面，昨天美債提前於美東下午兩點收盤，但 10 年期殖利率仍牢牢守在 5.032%，盤中甚至觸及 5.044%，今年以來累計大漲 89 個基點，創下 2022 年來最大年度升幅。在 3.4% 核心 PCE 支撐明年 1 月升息 85% 機率的背景下，這道 5% 以上的無風險利率高牆，正持續限制高估值科技股的反彈空間。</aside>
+      </section>
+
+      <!-- ═══ 第 4 頁｜大宗與避險資產：Brent $90.53（+48% YTD）vs 阿曼遇襲傷亡 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>二、大宗與避險資產｜布蘭特報 $90.53（年漲 48%）、WTI $80.88，EIA 意外累庫抵銷阿曼兩油輪遇襲傷亡</h2>
+        <ul>
+          <li>
+            <strong>油價跌勢收斂守穩 $90 關卡，全年仍上看 +40% 至 +48% 驚人漲幅</strong>：12/24 <strong>布蘭特原油微跌 -0.1%（-$0.12）報 $90.53</strong>（年漲上看 <strong>+48%</strong>）、<strong>WTI 跌 -0.5%（-$0.41）報 $80.88</strong>（年漲上看 <strong>+40%</strong>）；EIA 商業原油庫存意外大增 <strong>+82.8 萬桶至 4.233 億桶</strong>（市場原估減 -76.4 萬桶）且波斯灣出口近戰前水準。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html" target="_blank" rel="noopener">[CNBC Oil]</a> <a href="../../wiki/oil-steady-brent-90-53-oman-houthis-us-10y-yield-503-2026-12-25.html">[Wiki]</a> <a href="../../wiki/oil-slumps-brent-90-65-wti-below-81-trump-iran-gold-3600-2026-12-24.html">[昨日回吐 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>實體襲擊未歇限制油價深跌空間</strong>：UKMTO 證實週四 <strong>阿曼外海 2 艘油輪遭襲（1 起致多人傷亡）</strong>；胡塞武裝宣稱同日襲擊沙國 <strong>吉贊港、烏斯曼尼亞天然氣廠及 Saudi Aramco 利雅德設施</strong>。Energy Aspects 與 XS.com 研判只要襲擊持續，油價難見長期深跌。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html" target="_blank" rel="noopener">[CNBC Oil]</a> <a href="../../wiki/oil-steady-brent-90-53-oman-houthis-us-10y-yield-503-2026-12-25.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 2: 12/24 油市 EIA 累庫 vs 阿曼/沙國遇襲多空座標 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="12月24日國際油價布蘭特90.53美元與EIA累庫對決阿曼油輪遇襲">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">油市雙向拉鋸：EIA 累庫壓抑漲勢 vs 阿曼／沙國實物遇襲守住 $90 底線</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="42" y="70" fill="#38bdf8" font-size="15" font-weight="700">平安夜報價與年度漲幅</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">Brent $90.53 (-0.1%)</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">WTI $80.88 (-0.5%)</text>
+          <text x="42" y="148" fill="#fde047" font-size="13.5">全年累計：Brent +48%／WTI +40%</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="330" y="70" fill="#6ee7b7" font-size="15" font-weight="700">空方壓力：美庫存與出口</text>
+          <text x="330" y="98" fill="#fca5a5" font-size="15.5" font-weight="700">EIA 意外累庫 +82.8 萬桶</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">預期差近 160 萬桶（估減 76.4 萬）</text>
+          <text x="330" y="148" fill="#94a3b8" font-size="13.5">波斯灣實體出口近戰前水準</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fca5a5" font-size="15" font-weight="700">多方支撐：實體襲擊未歇</text>
+          <text x="618" y="98" fill="#f87171" font-size="15.5" font-weight="700">阿曼外海 2 油輪遇襲傷亡</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">胡塞襲沙國吉贊／烏斯曼尼亞</text>
+          <text x="618" y="148" fill="#fca5a5" font-size="13.5">Aramco 利雅德設施再遭鎖定</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜油價「有底無頂」：白宮降溫抽溢價，實物遇襲撐住 $90 關卡］</strong>儘管川普「無立即攻伊」令油價自前日 $93.90 回落，但阿曼油輪傷亡與 Aramco 利雅德設施再遭攻擊，證明能源供給尾部風險猶存，布蘭特守穩 $90（+48% YTD）亦將繼續牽制 2027 Q1 通膨回落速度。
+        </div>
+        <aside class="notes">油市昨晚呈現平盤震盪，布蘭特穩守在 90.53 美元、WTI 守在 80.88 美元，今年全年分別大漲 48% 與 40%。雖然美國 EIA 原油庫存意外增加 82.8 萬桶且波斯灣出口恢復壓抑油價，但 UKMTO 證實阿曼外海又有兩艘油輪遇襲並造成多人傷亡，胡塞武裝也宣稱襲擊沙烏地阿美利雅德設施，代表地緣底線仍緊鎖在 90 美元關卡。</aside>
+      </section>
+
+      <!-- ═══ 第 5 頁｜全球科技算力（1/2）：輝達中國風險 $440 億＋H3C 砍半＋Megaspeed 開訴 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技算力（1/2）｜輝達中國風險達 $440 億！H3C 額度砍半至 $10 億、走私改道歐洲、新加坡週一起訴 Megaspeed</h2>
+        <ul>
+          <li>
+            <strong>輝達真實中國曝險仍逾 20%，傑富瑞估 BIS 遠端管制威脅 2027 年 $440 億營收</strong>：官方中港銷售比重雖自 FY25 之 <strong>19.2% 降至 8%</strong>，但計入海外中資控制算力仍逾 <strong>20%</strong>；新華三（H3C）2027–29 年採購信用擔保額度 <strong>砍半至 $10 億美元</strong>（僅洽談 NVLink 授權）。
+            <span class="supplement">🔗 來源：<a href="https://technews.tw/2026/12/25/us-chip-export-controls-nvidia-china-uncertainty/" target="_blank" rel="noopener">[TechNews／FT]</a> <a href="../../wiki/nvidia-china-business-44b-risk-us-export-controls-2026-12-25.html">[Wiki]</a> <a href="../../wiki/spacex-250b-nvidia-chips-2027-terafab-intel-2026-12-24.html">[昨日 SpaceX $2,500 億 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>Mellanox 反壟斷重啟＋走私改道歐洲＋新加坡 12/28 刑事起訴 Megaspeed</strong>：輝達 11 月停運 H200 且北京重啟 2020 年 Mellanox 附條件審查；東南亞 5 國納管後走私已改道 <strong>歐洲轉運</strong>（僅車用晶片因台積／三星合規延誤回流），新加坡檢方將於 <strong>下週一（12/28）</strong> 正式刑事起訴 Megaspeed。
+            <span class="supplement">🔗 來源：<a href="https://technews.tw/2026/12/25/us-chip-export-controls-nvidia-china-uncertainty/" target="_blank" rel="noopener">[TechNews／FT]</a> <a href="../../wiki/nvidia-china-business-44b-risk-us-export-controls-2026-12-25.html">[Wiki]</a> <a href="../../wiki/us-wall-street-santa-rally-trump-to-sign-chip-bill-megaspeed-2026-12-25.html">[Megaspeed 起訴 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 3: 輝達中國業務結構性萎縮與合規風暴圖譜 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="輝達中國業務440億美元風險與H3C砍半及Megaspeed起訴圖譜">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">輝達中國業務四重夾擊：帳面 8% vs 真實 &gt;20% → 2027 年 $440 億營收曝險</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">傑富瑞量化營收衝擊</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">2027 曝險高達 $440 億</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">官方占比 19.2% → 8%（真實 &gt;20%）</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">11 月停運 H200｜未申請新許可</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">中國夥伴砍單與反壟斷</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">新華三額度砍半至 $10 億</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">北京重啟 Mellanox 附條件調查</text>
+          <text x="330" y="148" fill="#6ee7b7" font-size="13.5">少數亮點：車用晶片意外回流</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">跨區走私與司法落地</text>
+          <text x="618" y="98" fill="#f87171" font-size="15.5" font-weight="700">12/28 新加坡起訴 Megaspeed</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">東南亞封鎖後改道歐洲轉運</text>
+          <text x="618" y="148" fill="#38bdf8" font-size="13.5">川普轉態簽 331:0 法案強納管</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜SpaceX $2,500 億大單對沖中國 $440 億萎縮，惟司法合規風暴延燒至新加坡］</strong>昨日 SpaceX $2,500 億採購計畫雖穩住輝達美系長單底氣，但今日「傑富瑞 $440 億風險＋H3C 額度砍半＋Megaspeed 12/28 新加坡開訴＋川普將簽晶片法案」四重利空合流，壓抑輝達短期評價彈升空間。
+        </div>
+        <aside class="notes">科技算力方面，輝達的中國業務正面臨結構性收縮：雖然官方財報中港占比降到 8%，但分析師計入海外中資算力後實際曝險仍超過 20%，傑富瑞估計 2027 年高達 440 億美元營收面臨風險，核心夥伴新華三更把採購擔保額度砍半到 10 億美元。雪上加霜的是，走私集團改道歐洲轉運之外，新加坡檢方也將在下週一正式刑事起訴 Megaspeed。</aside>
+      </section>
+
+      <!-- ═══ 第 6 頁｜全球科技與台灣核心（2/2）：川普喊台積德州 $4,500 億 vs 官方澄清 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技與台灣核心（2/2）｜川普喊台積德州斥資 $4,500 億／AZ $3,650 億，台積電澄清依公告 $2,650 億／$226 億為主</h2>
+        <ul>
+          <li>
+            <strong>川普再替台積電加碼並點名台灣掌握近 100% 市場</strong>：川普 12/23 稱魏哲家「掌握近 100% 市場，這些晶片全都來自台灣」且重申美國未對返美晶片課稅，並聲稱台積電除亞利桑那投資 <strong>$3,650 億美元</strong> 外，將在德州建廠斥資 <strong>$3,650 億至 $4,500 億美元</strong>。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9961337" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-tsmc-trump-450b-texas-vs-265b-az-clarification-2026-12-25.html">[Wiki]</a> <a href="../../wiki/tsmc-texas-brazos-county-22-6b-2nm-fab-abbott-2026-12-16.html">[12/16 德州 226 億 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>台積電（2330）12/24 澄清不評論傳聞，一切依公告為主（落差 16–20 倍）</strong>：重申亞利桑那總投資維持 <strong>$2,650 億美元</strong>（含 7 月追加 $1,000 億建 2nm 及先進封裝），德州先進廠評估計畫維持 <strong>$226 億美元</strong>，駁斥德州取代亞利桑那傳聞。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9961337" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-tsmc-trump-450b-texas-vs-265b-az-clarification-2026-12-25.html">[Wiki]</a> <a href="../../wiki/tsmc-arizona-fab21-p5-265b-trump-apple-amd-broadcom-2026-12-05.html">[12/05 AZ 2,650 億 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{川普口頭放大台積美廠至 \$4,500 億＋未課關稅論} \longrightarrow \text{台積電重申 AZ \$2,650 億／TX \$226 億} \longrightarrow \text{穩住短線 FCF 與折舊預期，惟須防美國關稅施壓逼擴產}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜官方澄清守住資本支出紀律，避免市場誤計 2027–2029 海外毛利率額外稀釋］</strong>若依川普喊價 4,500 億美元設算，將遠超台積電多年總自由現金流能力；台積電即時澄清 $2,650 億／$226 億原案，有助外資於 1 月法說會前穩住折舊與毛利率模型，惟美國關稅談判施壓仍需緊盯。
+        </div>
+        <aside class="notes">台積電方面，川普又在公開場合幫台積電「口頭加碼」，說台積電在亞利桑那投資 3,650 億，德州更要投資 3,650 到 4,500 億美元，還強調魏哲家掌握全球近 100% 市場且晶片全都來自台灣。不過台積電昨天立刻低調澄清，所有投資仍以公告為準——也就是亞利桑那 2,650 億、德州評估 226 億美元，與川普喊價相差 16 到 20 倍，穩住了市場對資本支出失控的擔憂。</aside>
+      </section>
+
+      <!-- ═══ 第 7 頁｜台廠供應鏈落地（1/2）：美 DOE 電網國安審查草案台廠迎轉單 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台廠供應鏈落地（1/2）｜美能源部（DOE）擬將外國電網設備納國安審查，華城／士電／台達電／旭隼迎轉單</h2>
+        <ul>
+          <li>
+            <strong>美國 DOE 12/23 規則草案（12/29 刊登《聯邦公報》徵詢 60 天）劍指中俄變壓器與逆變器</strong>：落實川普 8/26 行政命令，美方有權阻止危及國安之外國設備採購安裝；背景為供水網攻、FBI 警 AI 自動攻擊與 FCC 7 月逆變器管制（NEMA 則籲兼顧電力供給）。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9961297" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-heavy-electric-inverters-us-doe-grid-security-review-2026-12-25.html">[Wiki]</a> <a href="../../wiki/us-pjm-power-deficit-139pct-16gw-tw-heavy-electric-2026-12-24.html">[昨日 PJM 139% 缺口 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>台廠非紅重電與逆變器雙線大進補（電池偏 IT 應用受惠有限）</strong>：<strong>華城（1519）</strong> 北美在手訂單逾 200 億、2028 後產能倍增；<strong>士電（1503）</strong> 預估 2027 北美營收年增 <strong>+30%</strong>；<strong>亞力／中興電</strong> 隨廠擴建及 GIS 搶單；陸廠陽光電源／華為受阻外溢 <strong>台達電（2308）、旭隼（6409，逆變器占 35%）、全漢（3015）</strong>。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9961297" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-heavy-electric-inverters-us-doe-grid-security-review-2026-12-25.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 4: 美國 PJM 缺電 × DOE 國安去紅引爆台灣重電與逆變器轉單矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="美國DOE電網國安審查與PJM缺電引爆台灣重電與逆變器轉單">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">雙引擎紅利：PJM 缺電 16.31 GW × DOE 12/29 國安審查 → 台廠重電＋逆變器轉單</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fbbf24" font-size="15" font-weight="700">美 DOE 國安審查草案</text>
+          <text x="42" y="98" fill="#fde047" font-size="15.5" font-weight="700">12/29 刊登聯邦公報</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">8/26 後外國變壓器／逆變器可擋</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">劍指中俄（陽光電源／華為）</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="330" y="70" fill="#6ee7b7" font-size="15" font-weight="700">非紅重電四雄（變壓器／GIS）</text>
+          <text x="330" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">士電 2027 北美 +30%</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">華城北美 200 億＋（產能倍增）</text>
+          <text x="330" y="148" fill="#38bdf8" font-size="13.5">亞力配電整合＋中興電高壓 GIS</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">逆變器轉單鏈（非紅替代）</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">台達電／旭隼／全漢</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">旭隼太陽能逆變器占比 35%</text>
+          <text x="618" y="148" fill="#94a3b8" font-size="13.5">台廠儲能電池偏 IT 受惠較低</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜量缺＋法規去紅雙重加持，受惠族群由重電四雄擴張至台達電與旭隼］</strong>昨日 PJM 16.31 GW 缺口證明美國電網「物理不夠用」，今日 DOE 草案再以國安防線封殺中俄低價產品，使具備非紅材料與北美認證的台灣重電及逆變器廠握有雙重賣方定價權。
+        </div>
+        <aside class="notes">台灣供應鏈的第一個大亮點是美國能源部的最新動作：繼昨天看到 PJM 電網容量缺口飆升 139%，美國能源部 23 日又公布草案，要把外國製變壓器與逆變器納入國安審查，劍指中國的陽光電源與華為，12 月 29 日就會刊登聯邦公報。這讓非紅供應鏈的華城、士電（明年北美營收估成長 30%）、亞力、中興電，以及逆變器大廠台達電、旭隼和全漢迎來雙重轉單紅利。</aside>
+      </section>
+
+      <!-- ═══ 第 8 頁｜台廠供應鏈落地（2/2）：台積電 2030 年恐缺近百億度綠電＋蘋果鏈抽單危機 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台廠供應鏈落地（2/2）｜2030 年 RE100 逼近引爆綠電搶購潮！台積電恐仍缺近百億度綠電，蘋果鏈現抽單危機</h2>
+        <ul>
+          <li>
+            <strong>台積電 2030 用電估達 400 億度（占全國 15%），RE60 缺口達 82 億至近百億度</strong>：2025 年用電逾 250 億度（綠電 29.4 億度），2030 年 RE60 需 <strong>240 億度綠電</strong>（超新北市 223.9 億度）；已簽約 7.3 GW 年產僅 <strong>140.4 億–158 億度</strong>（2 GW 風電＋5.3 GW 光電），存在近百億度缺口。
+            <span class="supplement">🔗 來源：<a href="https://finance.technews.tw/2026/12/25/taiwan-faces-challenges-in-closing-green-energy-gap/" target="_blank" rel="noopener">[TechNews／今周刊]</a> <a href="../../wiki/tw-tsmc-2030-green-energy-10b-kwh-shortfall-supply-chain-2026-12-25.html">[Wiki]</a> <a href="../../wiki/tw-stock-38633-morris-chang-silicon-shield-power-shortage-2026-12-10.html">[12/10 張忠謀缺電 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>台灣綠電漲至 6.5 元/度（+30%）、2028 年貨源售罄，2027 年起蘋果鏈面臨抽單測試</strong>：台灣 20% 綠電目標恐延至 <strong>2029 年</strong>，離岸風電 PPA 拉長至 30 年；蘋果要求 2030 年 100% 綠電（鴻海 75%）、部分品牌要求 <strong>2027 年交規劃否則抽單</strong>，<strong>大立光（3008）</strong> 9 月簽 12.6 億度、環球晶與聯發科急鎖量。
+            <span class="supplement">🔗 來源：<a href="https://finance.technews.tw/2026/12/25/taiwan-faces-challenges-in-closing-green-energy-gap/" target="_blank" rel="noopener">[TechNews／今周刊]</a> <a href="../../wiki/tw-tsmc-2030-green-energy-10b-kwh-shortfall-supply-chain-2026-12-25.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{台 20\% 綠電目標延至 2029 年＋PPA 漲至 6.5 元/度} \longrightarrow \text{台積電 2030 缺近百億度} \longrightarrow \text{墊高在台製造成本＋加劇二線供應商 2027 抽單風險}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜綠電成本 +30% 與百億度缺口：利多長約開發商，考驗二線蘋概與中小代工廠毛利］</strong>當大型權值（台積電、大立光、聯發科）憑藉 30 年長約能力優先掃光至 2028 年併網綠電，中小供應鏈將面臨「無綠電可買」或「被迫高價採購」兩難，2027 年 RE100 合規進度將成新分水嶺。
+        </div>
+        <aside class="notes">但台灣供應鏈也面臨一項嚴峻的本土約束——綠電缺口。由於台灣 20% 再生能源目標可能延後到 2029 年，現在 2028 年前併網的綠電已經被搶光，價格從每度 5 元漲到 6.5 元。推估到 2030 年台積電用電將占全國 15% 達 400 億度，RE60 需要 240 億度綠電，但已簽約 7.3 GW 僅能提供 140 到 158 億度，缺口接近百億度！蘋果更要求供應商明年就要提出具體規劃否則恐遭抽單，逼得大立光、聯發科都在提前掃貨。</aside>
+      </section>
+
+      <!-- ═══ 第 9 頁｜🔮 AI 焦點盲盒（1/2）：川普翻盤將簽晶片法案＋預告對古巴軍事行動 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（1/2）｜川普平安夜翻盤宣布將簽晶片法案，並預告「數週內決定對古巴軍事行動」</h2>
+        <ul>
+          <li>
+            <strong>入選理由：24 小時內「先延長休戰、後宣布簽署禁令」＋突然點燃加勒比海軍事干預倒數</strong>：白宮 12/23 方延長美中休戰半年至 2027/7/10，川普卻在 12/24 平安夜同通專訪引爆中美歐科技裂痕與對古巴動武預警。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-trump-china-chip-bill-eu-retaliation-cuba-military-2026-12-25.html">[Wiki]</a> <a href="../../wiki/us-trump-noncommittal-ai-chip-export-control-bill-pocket-veto-2026-12-23.html">[前日口袋否決 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>核心衝突：歐盟警告「所有選項在桌上」、北京誓言「堅決措施」＆ 盧比歐接觸古巴</strong>：川普承諾不否決 331:0 法案（含晶片追蹤與限制荷日盟友設備銷售維修）；歐盟執委會 Olof Gill 警告採取「必要步驟」、北京痛批濫用國安；川普並稱國務卿盧比歐已接觸古巴，古巴「不能擁有任何潛在進攻性事物」，<strong>數週內決定是否動武</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-trump-china-chip-bill-eu-retaliation-cuba-military-2026-12-25.html">[Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 I/II｜行政休戰與立法封鎖正面對撞，美中歐政治可信度與外交裂痕瞬間放大］</strong>川普先藉行政休戰安撫股市，隔日卻選擇不與國會 331:0 跨黨派共識對撞而宣布簽署法案，同時將焦點延伸至古巴政權風險，使新年開局的政策能見度大幅降低。
+        </div>
+        <aside class="notes">今天的 AI 焦點盲盒聚焦《衛報》揭露的川普平安夜雙線突襲！就在美國前一天才宣布延長美中貿易休戰半年、大家以為川普會用口袋否決擋下 331 比 0 晶片管制法案時，川普昨天突然改口說「我不會否決、會盡快簽署」，立刻引發北京警告堅決反制，連歐盟都罕見強硬表態「所有選項都在桌上」要保護 ASML 等歐洲利益。更震撼的是，川普在同一通電話還預告將在未來數週內決定是否對古巴採取軍事行動。</aside>
+      </section>
+
+      <!-- ═══ 第 10 頁｜🔮 AI 焦點盲盒（2/2）：美中休戰動搖 × 跨大西洋 ASML 裂痕 × 古巴風險矩陣 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（2/2）｜美中休戰動搖 × 跨大西洋 ASML 裂痕 × 加勒比海軍事溢價三線外溢矩陣</h2>
+        <ul>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{川普 12/24 翻盤將簽晶片法案＋數週內決策攻古巴} \longrightarrow \text{北京反制風險＋歐盟「所有選項在桌上」＋加勒比海緊張} \longrightarrow \text{動搖 7/10 休戰、擾動 ASML 設備鏈與 2027 Q1 避險溢價}$$
+          </li>
+        </ul>
+        <!-- SVG Chart 5: 川普平安夜雙重突襲三線外溢矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="川普將簽AI晶片法案與預告數週內決定對古巴動武之三線外溢矩陣">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">平安夜盲盒外溢矩陣：中美休戰受考 × 美歐 ASML 裂痕 × 古巴軍事風險重燃</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">1. 美中 7/10 休戰動搖</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">先休戰、隔日簽晶片禁令</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">北京誓言堅決措施反制</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">恐重啟稀土管制／Mellanox 開罰</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">2. 美歐設備長臂管轄衝突</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">歐盟「所有選項在桌上」</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">反對美方強制盟友限售／限維修</text>
+          <text x="330" y="148" fill="#fbbf24" font-size="13.5">牽動荷蘭 ASML／日廠 TEL 交付</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">3. 加勒比海軍事溢價</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">數週內決策對古巴動武</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">延續 12/19 突襲馬杜洛軍事線</text>
+          <text x="618" y="148" fill="#38bdf8" font-size="13.5">重疊 1 月新國會＋中東雙線風險</text>
+        </svg>
+        <div class="callout">
+          <strong>［盲盒外溢評估 II/II｜若北京重啟稀土反制或歐盟採反脅迫措施，1 月半導體鏈將迎監管震盪］</strong>休戰協議才剛以「暫停稀土管制」延長至 7 月，川普簽署全院法案可能引發北京重新評估稀土與反壟斷反制；加上古巴動武決策窗口落在明年 1 月初，年初風險資產仍須預留高波動緩衝。
+        </div>
+        <aside class="notes">我們把這顆平安夜盲盒拆成三條外溢風險路徑：第一，美國昨天才延長休戰換取中國暫停稀土管制，今天又說要簽晶片法案，大幅拉高北京重啟稀土反制或對輝達 Mellanox 開罰的機率；第二，歐盟直言「所有選項都在桌上」反對美方長臂管轄，可能衝擊荷蘭 ASML 與日本設備鏈規則協調；第三，古巴動武決策正好落在 1 月初新國會開議時點，恐在中東航道之外再度點燃西半球軍事避險溢價。</aside>
+      </section>
+
+      <!-- ═══ 第 11 頁｜短線催化劑雷達 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>六、短線催化劑雷達（Catalysts）｜12/28 Megaspeed 開訴 → 12/29 DOE 公報 → 1 月古巴決策與台積法說</h2>
+        <ul>
+          <li>
+            <strong>2026-12-28（下週一）新加坡起訴 Megaspeed ＆ 12/29（下週二）DOE 草案刊登《聯邦公報》</strong>
+            <span class="supplement">📌 核心指標：12/25 休市後下週一美股開盤重估川普簽晶片法案衝擊、新加坡起訴 Megaspeed 條文、耶誕行情第 2–7 日延續性，以及 12/29 DOE 電網國安草案正式條文（啟動 60 天徵詢）。</span>
+            <span class="supplement">📊 台股量化影響：短線電子權值（台積電／AI 伺服器）受川普簽晶片法案與輝達 $440 億中國風險壓抑易呈震盪整理；非紅電網鏈（華城、士電 +30% 北美、台達電、旭隼）與資安族群可望受 12/29 DOE 公報催化續強。</span>
+          </li>
+          <li>
+            <strong>2027 年 1 月上旬（未來數週古巴決策、1/3 新國會、台積電法說與 RE100 審查年開跑）</strong>
+            <span class="supplement">📌 核心指標：川普與盧比歐對古巴軍事選項決議、北京與歐盟對晶片法案反制動作、1 月 Fed 升息 85% 定價（10Y 5.032%），以及台積電 1 月法說對 AZ $2,650 億／TX $226 億與 2027 Capex 指引。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜標普收復 40 週均線＆DOE 轉單紅利 vs 川普簽晶片法案＆10Y 5.032% 利率牆］</strong>年底技術面修復與美國電網國安轉單提供了清晰的結構多頭標的，但 10 年期殖利率守 5.032%、川普政策反覆及耶誕行情連 3 年失靈風險猶存；配置宜嚴守「非紅電力／逆變器＋資安主線」，控管高對中曝險與未鎖綠電二線廠部位。
+        </div>
+        <aside class="notes">最後彙整耶誕節後到明年 1 月的三大關鍵催化劑：第一是下週一 12 月 28 日，新加坡檢方將正式刑事起訴 Megaspeed，同時看美股開盤如何重估川普將簽晶片法案的利空；第二是下週二 12 月 29 日，美國能源部電網國安審查草案刊登聯邦公報，將直接催化台灣重電與逆變器轉單題材；第三則是進入 1 月後緊盯古巴軍事決策、北京歐盟反制與台積電法說會。</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'fade',
+      width: 1200,
+      height: 720,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 1.5,
+      center: false
+    });
+  </script>
+</body>
+</html>
