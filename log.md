@@ -643,3 +643,19 @@
 ## [2026-12-25] note & slide | 產出 2026-12-25 全球金融市場日報與 11 頁深度漏斗簡報
 - 嚴格依據 `wiki/` 既有條目萃取產出 `notes/12-25-daily-report.md`，全篇每一論點皆標註 `[條目名稱](../wiki/xxx.html)` 來源標籤，並於文末附上待擴充外部參考文獻與 Ingest 指令。
 - 產出 11 頁宏觀到微觀深度漏斗大綱 `slides/drafts/12-25-daily-report-slides.md` 及 Reveal.js + MathJax 網頁簡報 `slides/html/12-25-daily-report-slides.html`（含封面深色金融背景圖、頁內雙標籤、五張深色內嵌 SVG 圖表【12/24 平安夜站上 40 週均線與川普翻盤暨耶誕行情座標、油市 EIA 累庫對決阿曼／沙國遇襲、輝達中國 $440 億風險與 H3C 砍半暨 Megaspeed 起訴圖譜、美 DOE 12/29 電網國安審查引爆台灣重電與逆變器轉單矩陣、川普簽晶片法案與古巴動武三線外溢矩陣】及具類型標註之 `.callout` 見解卡片）。
+
+## [2026-12-26] ingest | 匯入 2026-12-26 五大類 7 篇財經新聞（含 AI 國際焦點盲盒）
+- 執行 `scripts/fetch_candidates.py` 產出 `raw/candidates_12-26.json`（共 54 則候選新聞），依 `AGENTS.md` 第 5.5 節標準自主遴選 7 篇核心文章存檔至 `raw/`：
+  1. 美國總經與政策：`china-stocks-us-chip-curbs-rare-earth-retaliation-2026-12-26.md`
+  2. 台股大盤與核心半導體：`tw-abf-substrate-ibiden-2035-unimicron-kinsus-2026-12-26.md`
+  3. 台股大盤與核心半導體：`tw-stock-weekly-38040-emerging-cybersec-2026-12-26.md`
+  4. 前瞻科技與台廠供應鏈：`ai-safety-pace-quitting-16-researchers-rsi-regulation-2026-12-26.md`
+  5. 前瞻科技與台廠供應鏈：`kr-customs-ai-cyberattack-860k-records-leak-2026-12-26.md`
+  6. 國際匯市與大宗避險資產：`copper-lme-11500-low-332b-mining-gap-ai-grid-2026-12-26.md`
+  7. 🔮 AI 焦點盲盒：`blindbox-ny-extends-datacenter-moratorium-36mw-2027-2026-12-26.md`
+- 編譯產出對應 7 篇 `wiki/*.html` 頁面（含 MathJax LaTeX 公式渲染、標準語意標籤與跨日／跨條目雙向交叉連結），並更新 `index.html` 首頁目錄與最新日報簡報連結。
+
+## [2026-12-26] note & slide | 產出 2026-12-26 全球金融市場日報與 11 頁深度漏斗簡報
+- 嚴格依據 `wiki/` 既有條目萃取產出 `notes/12-26-daily-report.md`，全篇每一論點皆標註 `[條目名稱](../wiki/xxx.html)` 來源標籤，並於文末附上待擴充外部參考文獻與 Ingest 指令。
+- 產出 11 頁宏觀到微觀深度漏斗大綱 `slides/drafts/12-26-daily-report-slides.md` 及 Reveal.js + MathJax 網頁簡報 `slides/html/12-26-daily-report-slides.html`（含封面深色金融背景圖、頁內雙標籤、五張深色內嵌 SVG 圖表【12/25 美港休市陸股設備材料 -4% vs 稀土報復逆揚、LME 期銅回測 $11,500 vs 2050 年 $3,320 億供給缺口、AI 網攻跨國滲透韓國海關 86 萬筆與台美資安估值重估、Ibiden 滿單至 2035 引爆欣興／景碩 2027–2029 轉單矩陣、紐約州 36 MW 資料中心禁建令延至 2027 年底三線外溢矩陣】及具類型標註之 `.callout` 見解卡片）。
+
