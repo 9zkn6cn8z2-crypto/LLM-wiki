@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-28T08:30:14.203868+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Stock futures are little changed ahead of final trading week of 2026: Live updates",
+      "published_at": "2026-12-28T08:10:56+08:00",
+      "summary": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the world's top two economies.",
+      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Japan’s Factory Output Ekes Out Gains as AI Uncertainty Gathers",
+      "published_at": "2026-12-28T07:55:54+08:00",
+      "summary": "Japan’s factory output eked out gains in November, signaling some resilience among manufacturers despite uncertainty over the global artificial intelligence boom and tensions in the Middle East.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-factory-output-picks-up-despite-ai-mideast-uncertainty"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
+      "published_at": "2026-12-28T07:17:59+08:00",
+      "summary": "US Democrats, some Republicans warn against Trump attack on Cuba Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+      "published_at": "2026-12-28T07:54:57+08:00",
+      "summary": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
+      "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Bank of Israel Governor Yaron to Step Down by March",
+      "published_at": "2026-12-27T21:18:09+08:00",
+      "summary": "Bank of Israel Governor Amir Yaron said he’ll step down by March, concluding an eight-year tenure in which he helped the economy weather the Covid pandemic, elections and a multifront war.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/bank-of-israel-governor-yaron-to-step-down-by-march"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Trump won't sign China AI chip bill but will let it become law - Reuters",
+      "published_at": "2026-12-28T07:01:55+08:00",
+      "summary": "Trump won't sign China AI chip bill but will let it become law Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Trump says he will let export-control bill become law without his signature",
+      "published_at": "2026-12-28T06:58:31+08:00",
+      "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "China Completes Its US Trade-Barrier Investigations",
+      "published_at": "2026-12-27T17:31:17+08:00",
+      "summary": "China said it has completed two sets of investigations into alleged US trade barriers and has reached final conclusions on them.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-completes-us-trade-barrier-probes-set-to-release-findings"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Wild, Golden Knights search for answers amid recent struggles - Reuters",
+      "published_at": "2026-12-28T06:55:00+08:00",
+      "summary": "Wild, Golden Knights search for answers amid recent struggles Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVHZqdVdlc1VpcVJ0MzVLOWpRQkJTNHNvN3JMY2hqOGMzWi1KQkJTOW1KUkdIa2cyLUZhSmVXaks1ZHpjbjBSNW9ZR0NjNC1LWVFidW9HTHhpYWd1UDFMbzVtOHJMbnVvOHZLWWp2UkJZMVFxSGZpLTlkdW9JWkliaTMwUmMzN3JwUzNUZGlpcFVTYWsxY1ZLTW0wbFRwRU5nZGYzb05yMFp0UWVF?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+      "published_at": "2026-12-28T06:45:36+08:00",
+      "summary": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
+      "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "IC 產品出貨動能強 傑霖明年業績拚雙位數成長",
+      "published_at": "2026-12-28T01:01:17+08:00",
+      "summary": "IC設計廠傑霖（8102）展望明年，在高階與中低階IC產品預期都將展現出貨動能情況下，營運有望更上層樓，法人預期年增幅可達雙位數百分比。",
+      "url": "https://money.udn.com/money/story/11074/9964983"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "法人：台股2026年封關倒數 年底作帳行情受關注",
+      "published_at": "2026-12-28T07:54:40+08:00",
+      "summary": "美股24日主要指數多數收高，道瓊工業指數上漲432.69點，不過，費半指數下跌88.01點，台指期夜盤下跌299點。法人...",
+      "url": "https://money.udn.com/money/story/5612/9965444"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia-powered mini PC with up to 128 GB RAM and Blackwell GPU detailed ahead of launch - Notebookcheck",
+      "published_at": "2026-12-28T08:17:00+08:00",
+      "summary": "Nvidia-powered mini PC with up to 128 GB RAM and Blackwell GPU detailed ahead of launch Notebookcheck",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZFZhdUhtbnExaWtmUE1xNFpqTExqWWxrSFRIaU9LTHU1X25QQVV0dWtsTUE5c0kzWEdKQWx6NEVtZXBVSDZJc0V2VGNzSV9YRTBuT1JSbm03R2FPRnFCemZCZ09oZlhGRWZyQUoxLVZ2ZWptQXpTZXJsUFprTTFrQ1p3Q013LWR6VEhzOGZOaGxCMzJzQlNlMDdINXBnR1VzRVd0ZGN6b3JDWEZ5UG1SOVFIVDJ6cmhsa3Q2YnJsbUQwVVFTOEJTWEZqUkM?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "第一類接觸／協易機轉型高精密科技製造服務業 2027年驗收成果",
+      "published_at": "2026-12-28T00:45:25+08:00",
+      "summary": "伺服沖床大廠協易機械（4533）董事長郭雅慧表示，2027年是集團從傳統金屬成型設備商轉型為高精密科技製造服務業的關鍵驗收年，除已切入SpaceX低軌衛星供應鏈，明年3月更將推出鎖定半導體與航太市場的超高剛性沖床。以下為郭雅慧專訪紀要：",
+      "url": "https://money.udn.com/money/story/11074/9965015"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "CES 展下月6日登場 聚焦五大技術 點亮鴻海、上銀等台廠",
+      "published_at": "2026-12-28T02:43:43+08:00",
+      "summary": "2027年美國消費性電子展（CES 2027）將於美西時間2027年1月6日至9日在拉斯維加斯登場，主題為「Age of Intelligence（智慧時代）」，聚焦AI、機器人、數位健康、智慧移動和太空技術等五大技術，引爆科技業2027年開年新話題，點亮鴻海、上銀、聯發科、華通、昇達科等台廠。",
+      "url": "https://money.udn.com/money/story/5612/9965249"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Wall Street Is Paying Record Prices to Insure Nvidia and Oracle Debt - Coinpaper",
+      "published_at": "2026-12-28T08:14:48+08:00",
+      "summary": "Wall Street Is Paying Record Prices to Insure Nvidia and Oracle Debt Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaFdmbnBGc0QwUjhfZ3hVTVZDX2hwM2ZFQUxHZTFHSC1BMzhaaUp2NnRpQk93enpydFliSTM5aEhZei1JcHVzamh2d0haX1RNLUlQVTllR0hUeEROaVdGYzYydlVTNENwemR0T2NaOVExR0swMFk1bUJkZkhHX1BjM21vc0xBUnlUNTF1U1I4MWRJNEpSY3YyWmo5WTI?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "第一類接觸／協易機董座郭雅慧 打破「傳產夕陽說」",
+      "published_at": "2026-12-28T00:43:42+08:00",
+      "summary": "「傳統製造業沒有夕陽，只有不願轉型的思維。」協易機（4533）董事長郭雅慧花了十年，帶領一家以汽車、家電起家的老牌沖床廠，跨入AI伺服器、低軌衛星及氫能市場，走出傳統機械業一條截然不同的路。",
+      "url": "https://money.udn.com/money/story/11074/9965017"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "CES 展要來了 指標廠將大秀肌肉",
+      "published_at": "2026-12-28T02:37:54+08:00",
+      "summary": "2027年美國消費性電子展（CES 2027）開展倒數計時，鴻海、金寶、宏碁、華碩、微星、宏達電、智邦、擷發科、友達、群創等台灣科技指標廠都將前進拉斯維加斯，聚焦AI基礎建設解決方案、車用電子、AI PC等應用大秀肌肉。",
+      "url": "https://money.udn.com/money/story/5612/9965263"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Taiwan Semiconductor Stock Has Done the Same Thing Every January Since 2021. History Says What to Expect in 2027. - AOL.com",
+      "published_at": "2026-12-28T07:54:02+08:00",
+      "summary": "Taiwan Semiconductor Stock Has Done the Same Thing Every January Since 2021. History Says What to Expect in 2027. AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZVVNRTlhUlVnX2dERjZwXzlJZGNwMmZDdUhiZUtCSjhPY08za1NjTnI5ZDJ6aG5waVpnbzVJdUhUcXBMWFc0cjJRQk85Ti1iaDBOeHNzVlZpVnJGdW4zdTV6MFNsM2lpY2tYS09xSWMxT1hsdkN6YURzRHdSVHVjdXNTOEM2Tms?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "第一類接觸／法人：協易機股淨比低於市場平均值",
+      "published_at": "2026-12-28T00:42:56+08:00",
+      "summary": "協易機（4533）在憑藉高技術等競爭優勢，已打入SpaceX低軌衛星供應鏈，並開始貢獻營收，同時，明年還將推出新一代半導體及航太級超高剛性沖床下，市場看好未來營運表現。",
+      "url": "https://money.udn.com/money/story/11074/9965018"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "資安議題升溫 後量子密碼成為新顯學 高價 IC 設計五虎強攻 PQC",
+      "published_at": "2026-12-28T02:29:14+08:00",
+      "summary": "資安議題升溫，後量子密碼（PQC）成為科技業新顯學，股王信驊領軍，聯發科及旗下達發、瑞昱、群聯等高價IC設計五虎積極卡位PQC，大咬商機。",
+      "url": "https://money.udn.com/money/story/5612/9965240"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Nvidia Stock Forecast: Could NVDA Become a $5T Company Again? - Coinpaper",
+      "published_at": "2026-12-28T07:44:47+08:00",
+      "summary": "Nvidia Stock Forecast: Could NVDA Become a $5T Company Again? Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT3J3MFVLeVJQblU1Z2tDTFgtTW5LYzJHV21lQkotT0NuUlJsSDNGWFc5ejFGVmxkNWVpNmhoQm1ZX0xyWXZZTW9CRnRpem1LWi04N0lrbUl2XzJVTnNpWmplSmRRMHd6cFM4ZUhMM1l3aXpZMnVLSThsQ0ZKa09IMUJoTkNkTDVwbHdsQll2NDY?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "日產傳要求出資 本田評估「數 %」、豐田謹慎",
+      "published_at": "2026-12-28T08:25:15+08:00",
+      "summary": "正進行營運重建的日本汽車大廠日產汽車（Nissan）傳出已要求本田（Honda）、豐田汽車（Toyota）出資 […]",
+      "url": "https://finance.technews.tw/2026/12/28/nissan-demands-capital-investment-honda-evaluates-toyota-cautious/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "published_at": "2026-12-28T06:15:00+08:00",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "新系統藏舊介面？下一版 Windows 隱藏可解鎖的 Windows 10 安裝介面",
+      "published_at": "2026-12-28T08:20:32+08:00",
+      "summary": "下一版 Windows 預計為 Windows 11 27H2（不過也可能是 Windows 12），微軟打算 […]",
+      "url": "https://technews.tw/2026/12/28/windows-hidden-unlockable-windows-10-setup-interface/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+      "published_at": "2026-12-27T22:17:41+08:00",
+      "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "published_at": "2026-12-28T03:32:22+08:00",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "Gemini Carbon、Neon 加上密碼分析防護，防堵主流加密遭破解",
+      "published_at": "2026-12-28T08:14:07+08:00",
+      "summary": "Google 宣布在 Gemini 4 系列模型 Carbon 與 Neon 導入密碼分析防護措施，並且修訂使 […]",
+      "url": "https://infosecu.technews.tw/2026/12/28/google-adds-dedicated-safeguards-against-cryptanalysis-misuse-in-gemini/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "published_at": "2026-12-28T01:00:00+08:00",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "MIT 發表超低電壓 CMOS 物理理論：120mV 即可運作，AI 推論耗能大降 40 倍",
+      "published_at": "2026-12-28T08:10:36+08:00",
+      "summary": "麻省理工學院（MIT）研究人員發表技術論文〈Energy–reliability tradeoffs at t […]",
+      "url": "https://technews.tw/2026/12/28/cmos-mac-circuit-120mv-40x-energy-reduction/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "川普改口拒簽晶片管制法案，稱傷美中關係與美農民",
+      "published_at": "2026-12-28T08:05:52+08:00",
+      "summary": "美國總統川普今天在社群媒體貼出長文，改口說他不會簽署晶片管制法案。川普說這項法案沒必要，卻會損害美中關係，且這 […]",
+      "url": "https://technews.tw/2026/12/28/trump-rejects-chip-control-bill-us-china-relations-farmers/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "淺談死網理論：AI 正在摧毀網際網路",
+      "published_at": "2026-12-28T08:00:51+08:00",
+      "summary": "最近知名科技 YouTuber Mrwhosetheboss 最新影片〈Why the Internet is […]",
+      "url": "https://technews.tw/2026/12/28/why-the-internet-is-dying/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "綠電供不應求、客戶審查加嚴，出口商如何應對？買不到綠電恐掉單？「綠電荒」成台灣出口的新接單門檻",
+      "published_at": "2026-12-28T07:50:12+08:00",
+      "summary": "國際品牌要求供應鏈提高綠電比率，台灣綠電卻供不應求。當「買不到綠電」從 ESG 議題變成接單風險，出口商該如何 […]",
+      "url": "https://technews.tw/2026/12/28/taiwan-green-energy-shortage-exporters-order-risks/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "AI 抬高職場新人門檻！例行工作被吸收，初階職位加速「資深化」",
+      "published_at": "2026-12-28T07:40:21+08:00",
+      "summary": "人工智慧（AI）正在迅速抬高職場新人的門檻。《衛報》（The Guardian）報導，在科技、專業服務與金融等 […]",
+      "url": "https://technews.tw/2026/12/28/ai-routine-tasks-entry-level-jobs-senior-managerial/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold Falls 0.5% to $3,619.62/Ounce Amid Stronger Dollar and Rate Hike Expectations - Sahi",
+      "published_at": "2026-12-28T08:29:24+08:00",
+      "summary": "Gold Falls 0.5% to $3,619.62/Ounce Amid Stronger Dollar and Rate Hike Expectations Sahi",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzNvVXVCOGFxbWZCVVI4QnpGZE1pdUlxeDVYSmlyNU04ZFJXNWNPZjZjMFBFYzFWaXp1NnBOQXpoNTJQQzJnOXNNSDJzcWhoOEJpbDNhLTZITGFfcHVtd1htMkFrTHduMHMtd3JieXo2aURGbUo2OWZCbDRLcU1hMlE5R1JQYTNTd0lLZF81OWxZcG40ZzdjYnNUcU1FY3ZsOTN4V19tbVRWQQ?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
+      "published_at": "2026-12-28T08:06:55+08:00",
+      "summary": "Gold edged lower at the start of a holiday-shortened week as investors tracked renewed clashes in the Middle East.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "WTI and Brent Crude Oil Prices Slip and 2027 Outlook Turns Bearish on Supply-Demand and Geopolitics - FXLeaders",
+      "published_at": "2026-12-28T08:20:58+08:00",
+      "summary": "WTI and Brent Crude Oil Prices Slip and 2027 Outlook Turns Bearish on Supply-Demand and Geopolitics FXLeaders",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVm5FMFo0eDBIMXFSRUktUnhnUnJsVGg0clBpbjNfNkFfM1pmbHN0OXp5VlAxWHJYSl9EcE1tMm85ZTRXdTM2M1BlRFlUOFZfMjI4aHd2RVMyTThaMzl4NFY4SnJia2V4X2FWZjFnT21uRl9jSmN5cnpPMFFRdlYzX1g4N0MtVGlSblhOWTVTVTY1aldpdHhKbnVLNEhBc0NVT2dyUTBIQjVPZ0xuNlZuaEpMdEpPSFFqTEJ5c1dRR3JIeHdLMG5hbVhzVTVqQnVjbVdHb1YtUzJJQQ?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
+      "published_at": "2026-12-28T07:27:04+08:00",
+      "summary": "A relatively minor player in the Japan equity deals space is set to become the nation’s second-biggest underwriter of initial public offerings for 2026, beating Wall Street heavyweights like Goldman Sachs Group Inc. and Morgan Stanley, after a tough year for large deals.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "How oil gains, energy pains, global strains shaped 2026 - The Sun Nigeria",
+      "published_at": "2026-12-28T08:11:39+08:00",
+      "summary": "How oil gains, energy pains, global strains shaped 2026 The Sun Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBURmVnQmFzMVdKX2FvWnlSQU1QZ09xQktVUEVBUUlFam9GUldadmtwU3BqeC1DNU9TMkxFZkpXaHNyOVRLbEVFOE1DSF9ac3pkOHRReWV2X0hVcVRZV3RmS1RYcjZ0S3Y4Y3l4WHJaWWhhenVUeHlIUW1uTTI?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 28",
+      "published_at": "2026-12-28T07:05:58+08:00",
+      "summary": "Oil fell as the US-Iran war entered its 11th month, with President Donald Trump saying he was focused on the economic impact of the conflict against the Islamic Republic even as tanker attacks continued.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Oil Falls Amid Holiday-Thinned Trade, But May Be Supported by Mideast Tensions - WSJ",
+      "published_at": "2026-12-28T07:55:00+08:00",
+      "summary": "Oil Falls Amid Holiday-Thinned Trade, But May Be Supported by Mideast Tensions WSJ",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNEE3NjAya25PcGZPVXBxelAyTkgyTDE5cHVyV2Zic0hkeERlc0JxSUxnaHAwNlgwZEI5V0UtSHpLaUc4TktJMVNpem82cXpDYWtKZzR2ZzdzUHNrVjNmTUtkTUM3U0QwNHY5SW00QlFFZkE2YWxCMDNVWEZEeWhvSnhIdEw5NFY0TTZOWHdMWHJJN0MxaHB0ZW83aE5Kb1JJLVN6ekpSQi1HQmNEOTBJak9YOG84OU9SYjdFWkhQVl9DaWtVMzFnWmhvQTVhQUk?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Malaysia PM Anwar Faces Coalition Turmoil as Zahid Pushes for Early Elections",
+      "published_at": "2026-12-28T07:00:00+08:00",
+      "summary": "Malaysia is heading into another week of political uncertainty as a breakdown in relations between Prime Minister Anwar Ibrahim and one-time ally Ahmad Zahid Hamidi strains the ruling coalition, with a push to bring forward national elections adding to the pressure.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-pm-anwar-faces-coalition-turmoil-as-zahid-pushes-for-early-elections"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Chin Teck Plantations expects crude palm oil prices to stay elevated - KLSE Screener",
+      "published_at": "2026-12-28T07:42:00+08:00",
+      "summary": "Chin Teck Plantations expects crude palm oil prices to stay elevated KLSE Screener",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0FmYjktdm5jVXl1YUpmWW1lZXI4bW9LXzlqZmdQWTBmVk1zelM5el9QcW0yTURiZUFGNHRvOEQ2RHNrbEx2VEJkRlBKTDJ2OGp6LTV1aUJIczBGVmtLczVTZlYzYkdXY2kxcU5KaHBhVktmT3BaRWZQS1JxRXB1TzBBUTNVWThEZVdFcDd0SGQyaUJzcExIUWN1SDRSOWRFQm5EbE13bHFjZGpFTU83SksyejRqbmI0amc?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+      "published_at": "2026-12-28T03:33:03+08:00",
+      "summary": "Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.",
+      "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+      "published_at": "2026-12-28T08:01:05+08:00",
+      "summary": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the Trades Union Congress (TUC) has warned....",
+      "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal",
+      "published_at": "2026-12-28T08:01:04+08:00",
+      "summary": "Files include note on then UK PM’s meeting with Gerry Adams and Martin McGuinness about £26.5m Belfast raid Tony Blair said Sinn Féin’s Gerry Adams and Martin McGuinness knew about the 2004 Northern Bank robbery during a meeting weeks after the heist, files released to the National Archives of Ir...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says",
+      "published_at": "2026-12-28T08:01:04+08:00",
+      "summary": "Prof Steve Turner likens industry to tobacco companies and criticises successive governments’ failure to regulate junk food The food industry is fuelling the obesity epidemic by making “addictive” products that harm health, as tobacco firms did with cigarettes, the UK’s top children’s doctor has...",
+      "url": "https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
+      "published_at": "2026-12-28T07:39:54+08:00",
+      "summary": "Storm off far north coast still expected to bring heavy rainfall and the risk of flash flooding on Tuesday and possibly Wednesday A tropical low is now “unlikely” to form into Australia’s first cyclone of the season before crossing the Queensland coast on Monday, the Bureau of Meteorology says, b...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "US family killed in crash while driving wrongfully accused son home from jail",
+      "published_at": "2026-12-28T06:50:23+08:00",
+      "summary": "Two parents and two brothers in Lopez family died in New York on Wednesday after a box truck struck their car A community in Brooklyn, New York , is mourning the loss of four family members who were killed in car crash after picking up a son who had been wrongfully accused of rape and arrested, b...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+      "published_at": "2026-12-28T06:33:48+08:00",
+      "summary": "Early results give student-backed chemistry professor 80% of vote in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long...",
+      "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+      "published_at": "2026-12-28T05:47:29+08:00",
+      "summary": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox Donald Trump reportedly cast Cuba ’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during which the president a...",
+      "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Powerful storm poised to hit US east coast amid busy holiday travel season",
+      "published_at": "2026-12-28T04:55:45+08:00",
+      "summary": "Ferocious nor’easter projected to strike 14-state region with heavy rain and strong winds on the last week of the year A ferocious US east coast storm was poised to disrupt travelers returning from a holiday weekend on Monday or commuting in the year’s final week, marking another milestone in a m...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Trump Jr says campaigning for the Republican party has become ‘harder’",
+      "published_at": "2026-12-28T04:34:30+08:00",
+      "summary": "Donald Trump Jr on a podcast says he is ‘not a fan’ of the Iran war and speaks on Republican losses in the midterms Donald Trump’ s son and namesake has acknowledged that campaigning for his father’s Republican party has become “harder” – admitting that he fears sacrificing his own credibility wh...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
+      "published_at": "2026-12-28T03:29:13+08:00",
+      "summary": "Richard Earl Leary faces second-degree murder charge while mother is accused of illicitly helping him avoid police Minnesota police arrested a 32-year-old man on Saturday accused of fatally shooting a 19-year-old man during a road rage confrontation days before Christmas – along with the suspect’...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting"
+    }
+  ]
+}

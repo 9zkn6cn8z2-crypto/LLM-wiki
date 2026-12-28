@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-28 全球金融市場日報 — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css">
+  <link rel="stylesheet" href="../../assets/slides.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ 第 1 頁｜封面與今日定調 ═══ -->
+      <section class="title-slide bg-overlay"
+               data-background-image="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80"
+               data-background-color="#0b1120"
+               data-background-opacity="0.35">
+        <h1>2026-12-28 全球金融市場日報</h1>
+        <p class="subtitle">川普拒簽卻放行晶片管制法案成法（密訊警告「恐致三戰與攻台不可避免」）對決「高價 IC 設計五虎強攻 PQC＋台灣出口商綠電荒門檻＋巴爾幹塞爾維亞變天＆疑俄 GRU 爆炸」結構戰：週日晚美股期指微跌（道瓊 -0.06%~-0.10%、標普 -0.11%~-0.15%、那指 100 -0.26%~-0.29%）、週一亞盤日經 -0.36%／南韓 Kospi -1.32%，市場靜待週三（12/30）FOMC 會議紀要檢視 4.00%–4.25% 升息共識與 11 月 PCE 3.8%／核心 3.4% 黏性通膨 × 川普 12/27 於 Truth Social 改口拒簽《2026 出口管制現代化法案》（稱毀掉中國農產品採購與美中關係），卻不行使否決權任其 10 日內自動成法；Axios 揭白宮密訊共和黨警告「中國攻台變得不可避免」與北京揚言堅決反制 × 台指期夜盤跌 299 點（費半 -0.9%），台股 2026 封關倒數迎年底作帳守望 38,040 點 × 台灣高價 IC 設計五虎強攻後量子密碼（PQC）：信驊 AST2755／AST1080 導 Caliptra 2.2 已送樣、聯發科多線導入、達發 PON 2027 比重揚、瑞昱 EC 整合 NIST Kyber／Dilithium 已量產、群聯 E28／E37T 過 NIST 驗證並授權 IP × RE100 台灣認可綠電僅 6%（台電躉購 ＞90%＋半導體 CPPA 鎖量＋2026 新光電僅 800–900 MW）撞上蘋果／微軟 2030 100% 審查，揭自建 2.68 元／轉供 5.67 元／憑證 8.64 元三階成本矩陣 × DXY 守 106.1、USD/JPY 逼 ¥162 壓抑金價跌 0.5% 至 $3,619.62，以軍狂炸貝卡谷地 21 輪 vs 年末低量守油價 $89.96／$80.23 × 親歐派化學教授 Saičić 以 80%–86.6% 奪塞爾維亞總統終結 Vučić 14 年統治，疑俄 GRU 炸毀巴里奇國防化工廠（20 死 1,800 傷）引爆巴爾幹去俄化與歐陸工業破壞盲盒</p>
+        <p class="meta" style="margin-top:1.2em">依據筆記：notes/12-28-daily-report.md ｜ 嚴格 100% 萃取自 wiki/ 今日 7 篇新條目</p>
+        <aside class="notes">2026 年 12 月 28 日週一早報。本週是 2026 年最後一個交易週，昨晚全球市場迎來重大政策震撼：川普在 Truth Social 發文痛批晶片出口管制法案會毀掉美中關係與美國農民訂單、決定拒簽，但同時表態不會動用否決權，放行這項 331 比 0 通過的法案自動成法，Axios 更揭露白宮私下警告共和黨議員這將使「中國攻台變得不可避免」。在這個背景之下，週一亞股開盤承壓、台指期夜盤下跌 299 點，我們從宏觀利率、匯市商品、台股作帳與 PQC 實單、綠電門檻一路解析到巴爾幹塞爾維亞的政治變天盲盒。</aside>
+      </section>
+
+      <!-- ═══ 第 2 頁｜宏觀定價（1/2）：美股封關週期指微跌 × 亞股開低 × 週三 FOMC 紀要 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（1/2）｜美股封關週期指微跌、亞股開低承壓，市場緊盯週三（12/30）FOMC 會議紀要</h2>
+        <ul>
+          <li>
+            <strong>2026 最後交易週開局偏謹慎，週一亞股齊跌（Kospi -1.32%／日經 -0.36%）</strong>：週日晚道瓊期指跌 <strong>32–50 點（-0.06%~-0.10%）</strong>、標普期指跌 <strong>0.11%–0.15%</strong>、那指 100 期指跌 <strong>0.26%–0.29%</strong>（12/24 收盤：道瓊 50,539.15、標普 7,430.93、那指 25,187.15）；週一亞盤 <strong>Kospi -1.32%</strong>、Kosdaq -0.89%、日經 225 -0.36%。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-wall-street-final-week-futures-fomc-minutes-chip-bill-2026-12-28.html">[Wiki]</a> <a href="../../wiki/us-wall-street-santa-rally-trump-to-sign-chip-bill-megaspeed-2026-12-25.html">[12/25 平安夜 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>PCE 3.8%／核心 3.4% 黏性壓陣，週三 FOMC 紀要檢視 4.00%–4.25% 後續路徑</strong>：11 月整體 PCE +3.8%、核心 PCE +3.4% 續壓風險資產；週三公布之 12 月 FOMC 紀要將揭示升息 1 碼至 <strong>4.00%–4.25%</strong> 之內部共識，並測試標普能否打破 <strong>連續三年聖誕行情失靈</strong> 魔咒（1950 來平均 +1%+）。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-wall-street-final-week-futures-fomc-minutes-chip-bill-2026-12-28.html">[Wiki]</a> <a href="../../wiki/pimco-ai-1t-financing-ccc-credit-divergence-2027-2026-12-27.html">[PIMCO 25 年高實質殖利率 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 1: 封關週美亞股開盤座標與週三 FOMC 紀要對決 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="2026封關週美股期指與亞股開盤表現對決週三FOMC紀要座標">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">2026 封關週起跑座標：美股期指微回 × 亞股早盤走低 × 12/30 FOMC 紀要大考</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="42" y="70" fill="#38bdf8" font-size="15" font-weight="700">12/24 美股基準 &amp; 期指</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">道瓊 50,539｜標普 7,430</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">週日期指：標普 -0.15%｜那100 -0.29%</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">聖誕行情連 3 年失靈（歷史均 +1%+）</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fca5a5" font-size="15" font-weight="700">12/28 亞太週一開盤反應</text>
+          <text x="330" y="98" fill="#f87171" font-size="15.5" font-weight="700">Kospi -1.32%｜日經 -0.36%</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">Kosdaq -0.89%｜恆生期 22,727</text>
+          <text x="330" y="148" fill="#fca5a5" font-size="13.5">台指期夜盤 -299 點（費半 -0.9%）</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">通膨牆 &amp; 12/30 FOMC 紀要</text>
+          <text x="618" y="98" fill="#fde047" font-size="15.5" font-weight="700">PCE 3.8%｜核心 3.4%</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">檢驗 4.00%–4.25% 升息共識</text>
+          <text x="618" y="148" fill="#fbbf24" font-size="13.5">連動美 10Y 5.032% 與 2027 路徑</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜聖誕行情連三年失靈陰影下，週三 FOMC 紀要決定 10Y 美債 5.032% 是否再測高點］</strong>昨（12/27）PIMCO 已警告實質殖利率居 25 年高點且 CCC 級債利差逼近衰退水準；在亞股週一受晶片法案與通膨雙壓走低之際，週三 FOMC 紀要若顯露鷹派壓倒性共識，封關週高估值科技股容錯空間將進一步收窄。
+        </div>
+        <aside class="notes">進入 2026 年最後一週，週日晚間美股期指微跌，週一亞股開盤則是明顯走弱，南韓 Kospi 下挫 1.32%、日經跌 0.36%，因為費半上週跌了近 0.9%、台指期夜盤也回跌 299 點。大家都在等週三 FOMC 會議紀要，看聯準會在核心 PCE 還卡在 3.4% 的情況下，對明年 4.00% 到 4.25% 以上的升息路徑到底有多鷹派。</aside>
+      </section>
+
+      <!-- ═══ 第 3 頁｜宏觀定價（2/2）：川普拒簽卻放行《2026 出口管制現代化法案》成法 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（2/2）｜川普拒簽卻放行《2026 出口管制現代化法案》成法：政治切割難擋法制落地</h2>
+        <ul>
+          <li>
+            <strong>12/27 Truth Social 宣布拒簽卻不行使否決權，10 天後自動成為法律</strong>：川普發文痛批該法「沒有必要、嚴重損害美中關係」、「糟糕且危險」，拒絕親筆簽署；但同時明確表態 <strong>允許法案未經簽署自動生效</strong>（美國憲法規定收受後 10 日內未簽亦未否決即自動成法），涵蓋 <strong>輝達（NVDA）、Synopsys、Cadence</strong> 等晶片與 EDA 標的。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-wall-street-final-week-futures-fomc-minutes-chip-bill-2026-12-28.html">[Wiki]</a> <a href="../../wiki/us-house-331-0-passes-ai-chip-export-control-trump-desk-2026-12-22.html">[眾院 331:0 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>法制三支箭強制落地 vs 華爾街分歧定價</strong>：法案整合《AI Overwatch》（禁售 Blackwell 並賦予國會否決權）、《MATCH》（封鎖對中設備與盟友連坐）與《Chip Security》（強制位置驗證）；Yorkville Ives &amp; Co. 合夥人 Dan Ives 認為部分賣壓反應過度。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/trump-warns-chip-export-bill-ww3-taiwan-attack-inevitable-2026-12-28.html">[川普警告攻台 Wiki]</a> <a href="../../wiki/us-trump-noncommittal-ai-chip-export-control-bill-pocket-veto-2026-12-23.html">[12/23 口袋否決懸念 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{川普拒簽（對內外政治切割）＋ 不予否決（10 日自動生效）} \longrightarrow \text{Blackwell 禁售／位置追蹤／MATCH 設備連坐成法} \longrightarrow \text{輝達／EDA／設備商承壓，卻強化美國製造整機櫃壁壘}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜72 小時內自「再看看」→「將簽署」→「拒簽卻放行」三度擺盪，關鍵在「不否決」的憲政事實］</strong>川普一面用激烈字眼切割國會法案以試圖安撫北京與農業州選民，一面拒絕動用否決權（以免遭國會像 12/18 的 415 票般再次推翻）；對資本市場而言，出口管制法制化已成定局，估短線壓抑輝達／EDA 約 1%–3% 風險折價。
+        </div>
+        <aside class="notes">我們把川普過去一週對晶片法案的態度擺在一起看就非常清楚了：12/23 說再看看、12/24 平安夜突然改口說會簽、12/27 週日又發長文痛批法案糟糕危險所以拒簽——但重點在最後一句：他不會動用否決權，會讓法案在十天內自動變成法律！這等於既不想背負破壞美中關係的政治責任，又避開像之前 415 票那樣被國會推翻否決權的尷尬。</aside>
+      </section>
+
+      <!-- ═══ 第 4 頁｜匯市與大宗商品：DXY 106.1／日圓 ¥162 壓抑金價 $3,619.62 × 以軍空襲貝卡 21 輪 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>二、匯市與大宗商品｜DXY 守 106.1、日圓逼 ¥162 壓金價至 $3,619.62；以軍狂炸貝卡 21 輪 vs 油價守 $89.96</h2>
+        <ul>
+          <li>
+            <strong>強美元（DXY 106.10–106.20）＋升息預期壓抑現貨黃金跌 0.5% 至 $3,619.62，USD/JPY 逼 ¥162 紅線</strong>：高企美債殖利率（10Y 5.032%）支撐美元高檔盤堅並押注金價回落；日圓報 <strong>161.60–161.90</strong>，距離東京 <strong>¥162.00</strong> 干預警戒線僅一步之遙。
+            <span class="supplement">🔗 來源：<a href="https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28" target="_blank" rel="noopener">[Bloomberg／市場報價]</a> <a href="../../wiki/gold-3619-dxy-106-usdjpy-162-oil-90-israel-bekaa-strikes-2026-12-28.html">[Wiki]</a> <a href="../../wiki/gold-3657-dxy-21month-high-106-brent-oil-weekly-6pct-2026-12-19.html">[12/19 DXY 破 106 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>以軍 8 架戰機對黎巴嫩貝卡谷地發動 21 波空襲 vs 年末低量守油價 $89.96／$80.23</strong>：繼擊斃真主黨指揮官 Abu Issa 後，以軍週日對 Shaara Heights 轟炸 21 輪、對 Nabi Chit 首發 <strong>300 公尺撤離警告</strong>（防長 Lieberman 宣示「鐵腕先制」、真主黨警告「所有選項在桌上」）；然歲末低量與川普淡化擴大攻伊暫壓 Brent 約 <strong>$89.96</strong>、WTI 約 <strong>$80.23</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html" target="_blank" rel="noopener">[CNBC World]</a> <a href="../../wiki/gold-3619-dxy-106-usdjpy-162-oil-90-israel-bekaa-strikes-2026-12-28.html">[Wiki]</a> <a href="../../wiki/blindbox-israel-beirut-strike-ceasefire-breach-hezbollah-2026-12-27.html">[12/27 貝魯特盲盒 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 2: 年末匯市金油與中東戰火背離座標 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="強美元106.1與日圓162警戒壓抑黃金3619.62對比以軍21輪空襲貝卡與油價89.96">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/28 匯市與商品背離圖譜：強美元鎖死金價＆日圓 vs 以軍貝卡 21 輪空襲下低量壓油價</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="42" y="70" fill="#38bdf8" font-size="15" font-weight="700">強勢美元與日圓紅線</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">DXY 106.1–106.2｜¥161.9</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">美日利差緊貼 ¥162 干預紅線</text>
+          <text x="42" y="148" fill="#38bdf8" font-size="13.5">10Y 5.032%＋1 月升息定價撐盤</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">貴金屬與原油年末報價</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">黃金 $3,619.62 (-0.5%)</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">Brent ~$89.96｜WTI ~$80.23</text>
+          <text x="330" y="148" fill="#fbbf24" font-size="13.5">歲末低量暫蓋過油輪襲擊溢價</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fca5a5" font-size="15" font-weight="700">中東戰線實質擴大</text>
+          <text x="618" y="98" fill="#f87171" font-size="15.5" font-weight="700">8 戰機 21 輪炸貝卡谷地</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">首發 300m 撤離｜加薩再 10 死</text>
+          <text x="618" y="148" fill="#fca5a5" font-size="13.5">真主黨：所有選項都在桌上</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜「地緣實質升級 vs 年末低量壓價」形成危險背離，元月機構歸隊後恐迎低庫存油市補漲］</strong>對照 12/27 貝魯特停火破局盲盒與美國 2.7 億桶低 SPR，今日油價雖因假期交投清淡暫守 $89.96，但以軍對貝卡 21 波空襲已使真主黨／伊朗反擊臨界點更近；同時須緊盯 USD/JPY 一旦觸及 162.00 恐觸發日方閃電干預。
+        </div>
+        <aside class="notes">匯市與大宗商品呈現一個非常微妙的年末背離：中東那邊昨天以色列剛擊斃真主黨指揮官，今天馬上再出動 8 架戰機對貝卡谷地發動 21 波空襲；但因為歐美還處在聖誕新年假期、市場流動性非常清淡，加上美元指數強守 106.1 以上，黃金反而微跌 0.5% 到 3,619.62 美元，布蘭特原油也壓在 90 美元邊緣、日圓則緊貼 162 干預紅線。</aside>
+      </section>
+
+      <!-- ═══ 第 5 頁｜全球科技與美台地緣主線（1/2）：川普密訊警告晶片法案「恐致三戰與攻台不可避免」 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（1/2）｜川普密訊警告晶片法案「恐致三戰與攻台不可避免」：農產品掉單＋北京稀土反制</h2>
+        <ul>
+          <li>
+            <strong>Axios 揭白宮假期密訊共和黨議員：「現在攻台變得不可避免了！」</strong>：訊息痛陳美中數分鐘內從「和平、和諧、友誼」墜入「備戰狀態」，字面上恐以 <strong>第三次世界大戰（World War III）</strong> 收場，更直言過去在他任內中國絕不考慮攻台，如今「<strong>Now that attack is inevitable!</strong>」。
+            <span class="supplement">🔗 來源：<a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/" target="_blank" rel="noopener">[TechCrunch／Axios]</a> <a href="../../wiki/trump-warns-chip-export-bill-ww3-taiwan-attack-inevitable-2026-12-28.html">[Wiki]</a> <a href="../../wiki/china-stocks-us-chip-curbs-rare-earth-retaliation-2026-12-26.html">[12/26 陸股稀土反制 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>怒斥毀掉中國農產品大單、倒逼北京加速造芯，撞上商務部「堅決反制」與稀土牌</strong>：川普貼文稱法案對美農民傷害史無前例（中國備妥之農產品採購全數泡湯），且迫使中國全力造芯；北京已揚言「堅決反制」並傳研擬全面稀土禁令。
+            <span class="supplement">🔗 來源：<a href="https://technews.tw/2026/12/28/trump-rejects-chip-control-bill-us-china-relations-farmers/" target="_blank" rel="noopener">[TechNews／中央社]</a> <a href="../../wiki/trump-warns-chip-export-bill-ww3-taiwan-attack-inevitable-2026-12-28.html">[Wiki]</a> <a href="../../wiki/us-wall-street-dow-50k-truce-extended-pce-34pct-2026-12-24.html">[12/24 美中休戰 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{國會 331:0 強推晶片管制} \longrightarrow \text{川普拒簽但放行＋台海／農業政治炸彈} \longrightarrow \text{1/10 美中休戰脆化＋北京稀土限制＋台股地緣溢價升溫}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜白宮與國會裂痕＋台海言辭升溫，高 Beta 權值面臨 2%–4% 地緣折價測試，純非紅／內需防禦成避風港］</strong>12/24 美中休戰延半年才剛引爆輝達 +4.4%，僅 3 天後川普即將晶片立法與「攻台不可避免」綁定；短線外資對台股高對中曝險或設備股料偏保守，資金將加速流向美國廠務、PQC 與內需防禦鏈。
+        </div>
+        <aside class="notes">真正讓台灣市場不能輕忽的，是 Axios 與 TechCrunch 揭露的白宮密訊細節：川普私下向共和黨議員警告，這個晶片出口管制法案可能會把美中推向第三次世界大戰，甚至直接寫出原本在他任內中國絕不會攻打台灣，現在「攻擊變得不可避免了」。同時他在公開貼文大罵法案毀了中國的美國農產品採購大單、還會逼北京加速自主造芯。這讓 1 月 10 號到期的美中貿易休戰瞬間蒙上陰影。</aside>
+      </section>
+
+      <!-- ═══ 第 6 頁｜全球科技與供應鏈主線（2/2）：台灣出口商「綠電荒」RE100 僅 6% × 三階購電成本矩陣 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（2/2）｜「綠電荒」成台灣出口商新門檻！RE100 僅 6% 撞上蘋果／微軟 2030 審查</h2>
+        <ul>
+          <li>
+            <strong>供給結構卡死：RE100 在台僅 6%、台電躉購 ＞90%、大廠 20–30 年 CPPA 鎖量</strong>：2026 新增光電僅 <strong>800–900 MW</strong>、離岸風電 3 期受阻；自由綠電先遭台積電等大廠以 20–30 年長約包下，中小出口商難過信評門檻而遭結構性排擠。
+            <span class="supplement">🔗 來源：<a href="https://technews.tw/2026/12/28/taiwan-green-energy-shortage-exporters-order-risks/" target="_blank" rel="noopener">[TechNews]</a> <a href="../../wiki/tw-green-energy-shortage-exporters-re100-6pct-cost-matrix-2026-12-28.html">[Wiki]</a> <a href="../../wiki/tw-tsmc-2030-green-energy-10b-kwh-shortfall-supply-chain-2026-12-25.html">[12/25 台積綠電缺口 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>蘋果／微軟 2030 年 100% 綠電／無碳電力審查升至「合約砍單」第三層</strong>：蘋果與微軟均設下 2030 死線；未達標廠商將直接影響訂單配額，迫使出口商依「自建做滿（2.68 元）→ 轉供補量（4.3–6.3 元）→ 憑證調節（8.64 元）」高價搶電。
+            <span class="supplement">🔗 來源：<a href="https://technews.tw/2026/12/28/taiwan-green-energy-shortage-exporters-order-risks/" target="_blank" rel="noopener">[TechNews]</a> <a href="../../wiki/tw-green-energy-shortage-exporters-re100-6pct-cost-matrix-2026-12-28.html">[Wiki]</a> <a href="../../wiki/tw-nuclear-referendum-passed-semis-power-2026-11-29.html">[11/29 廢核公投 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 3: 台灣出口商三階購電成本矩陣與供給結構 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="台灣出口商綠電荒供給結構與自建2.68元至憑證8.64元成本階梯">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">台灣出口鏈「綠電荒」雙重擠壓：RE100 僅 6% 供給瓶頸 × 3.2 倍成本階梯（元／度）</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">結構鎖量與 2030 硬審查</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">RE100 僅 6%｜台電躉購 >90%</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">2026 新光電僅 800–900 MW</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">Apple／MS 2030 100% 未達恐砍單</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="330" y="70" fill="#6ee7b7" font-size="15" font-weight="700">第一／二階：自建與競標轉供</text>
+          <text x="330" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">屋頂自建 2.68 元｜經部 4.3 元</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">民間轉供均價 5.67 元／度</text>
+          <text x="330" y="148" fill="#38bdf8" font-size="13.5">台電小額短期補量 5.8–6.3 元</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">第三階：憑證與排擠效應</text>
+          <text x="618" y="98" fill="#fde047" font-size="15.5" font-weight="700">憑證＋電費飆至 8.64 元</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">龍頭 20–30 年 CPPA 先鎖單</text>
+          <text x="618" y="148" fill="#fbbf24" font-size="13.5">中小出口商成本差達 3.2 倍</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜綠電成本差達 3.2 倍，具廠房屋頂自建／長約鎖量之大廠將加速整合中小競爭者訂單］</strong>對接 12/25 台積電 2030 年仍缺近百億度綠電（市場喊價 6.5 元/度），中小出口商若落入 5.67–8.64 元購電區間將直接侵蝕毛利率，同時強化台灣廠房屋頂光電、儲能及「無碳電力（核能）」長線政策正當性。
+        </div>
+        <aside class="notes">供應鏈方面，今天 TechNews 揭露了台灣出口商最焦慮的新接單門檻——「綠電荒」。目前 RE100 會員在台灣買到的認可綠電比例只有 6%，因為超過 9 成還在台電躉購制度裡，剩餘自由市場又被台積電用 20 到 30 年的 CPPA 先包下來。面對蘋果跟微軟要求 2030 年 100% 綠電或無碳電力、否則直接砍單的壓力，中小出口商買憑證加電費一度高達 8.64 元，是自建屋頂光電 2.68 元的 3.2 倍！</aside>
+      </section>
+
+      <!-- ═══ 第 7 頁｜台廠供應鏈落地（1/2）：台股 2026 封關倒數、夜盤跌 299 點考驗 38,040 點 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台廠供應鏈落地（1/2）｜台股 2026 封關倒數四日：夜盤跌 299 點考驗 38,040 點與年底作帳行情</h2>
+        <ul>
+          <li>
+            <strong>費半挫 0.9%（-88.01 點）拖累台指期夜盤跌 299 點，封關週測三萬八支撐</strong>：雖 12/24 道瓊大漲 432.69 點、標普 +0.71%、那指 +0.63%，惟半導體與台指期夜盤回吐；加上週一亞盤 Kospi 跌 1.32%，開盤直接考驗上週五收盤 <strong>38,040 點</strong> 整數防線。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9965444" target="_blank" rel="noopener">[經濟日報／中央社]</a> <a href="../../wiki/tw-stock-2026-year-end-countdown-tx-night-minus-299-2026-12-28.html">[Wiki]</a> <a href="../../wiki/tw-stock-weekly-38040-emerging-cybersec-2026-12-26.html">[12/26 週線 38,040 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>川普法案擺盪 vs 集團＆投信年底作帳雙軌角力</strong>：距 2026 封關僅餘最後一週，法人點名年底作帳資金將集中於具高在手訂單與實質營收能見度之族群（無塵室破兆訂單、PQC IC 設計、非紅機器人）。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9965444" target="_blank" rel="noopener">[經濟日報／中央社]</a> <a href="../../wiki/tw-stock-2026-year-end-countdown-tx-night-minus-299-2026-12-28.html">[Wiki]</a> <a href="../../wiki/tw-cleanroom-semis-1t-backlog-lixiang-han-tang-marketech-2026-12-27.html">[12/27 無塵室破兆 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{費半 -0.9\% ＋ 川普晶片法案擺盪} \longrightarrow \text{台指期夜盤跌 299 點開低測 38,040 點} \longrightarrow \text{集團／投信年底作帳護盤轉向「正 FCF 實單」防禦族群}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜早盤回測 37,700–38,040 點區間，高在手訂單廠務與 PQC 晶片為撐盤關鍵］</strong>在美方出口法案雜音與 PIMCO 高利率警示下，封關週外資權值買盤料趨謹慎，指數空間仰賴內資年底作帳點火具備正自由現金流之實體產業鏈；若 38,000 點失守則防禦性下移。
+        </div>
+        <aside class="notes">回到台股大盤，上週五好不容易週線收復三萬八、收在 38,040 點，但受平安夜費半跌近 0.9% 與川普晶片法案言辭反覆影響，台指期夜盤下跌 299 點。今天進入 2026 年封關最後倒數一週，外資在假期跟政策雜音下比較觀望，短線就看內資集團與投信年底作帳能不能用破兆無塵室與 PQC 概念股穩住三萬八防線。</aside>
+      </section>
+
+      <!-- ═══ 第 8 頁｜台廠供應鏈落地（2/2）：高價 IC 設計五虎強攻後量子密碼（PQC） ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台廠供應鏈落地（2/2）｜高價 IC 設計五虎強攻後量子密碼（PQC）：信驊／聯發科／達發／瑞昱／群聯全面卡位</h2>
+        <ul>
+          <li>
+            <strong>伺服器／網通／AI PC 換機潮啟動：信驊、達發、瑞昱交出具體晶片量產與送樣進度</strong>：<strong>信驊（5274）</strong> AST2755／AST1080 支援 PQC 並導 <strong>OCP Caliptra 2.2</strong>（已送樣、2028 量產）；<strong>聯發科（2454）</strong> 手機／智慧家庭多線導入；<strong>達發（6526）</strong> 10G/25G/50G PON 今年導入、<strong>2027 比重揚</strong>；<strong>瑞昱（2379）</strong> EC 整合 <strong>NIST Kyber／Dilithium</strong> 已量產放大。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9965240" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-ic-design-5-tigers-pqc-aspeed-mediatek-phison-2026-12-28.html">[Wiki]</a> <a href="../../wiki/aspeed-ase-sigurd-slt-packaging-ast2700-2026-12-02.html">[信驊 AST2700 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>群聯（8299）通過 NIST 驗證搶賺 IP 授權金，義隆／威盛／新唐與「IP→PQC→IPC」接棒</strong>：群聯自 2023 年佈局，<strong>E28、E37T</strong> SSD 控制晶片通過 NIST 驗證量產供貨測試，並將對外授權 PQC IP 賺取權利金；朱成志點名「IP → PQC → IPC」成新多頭主軸。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9965240" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-ic-design-5-tigers-pqc-aspeed-mediatek-phison-2026-12-28.html">[Wiki]</a> <a href="../../wiki/north-korea-facestealer-ai-crypto-hacks-6-3b-binance-2026-12-27.html">[12/27 北韓 AI 網攻 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 4: 台灣高價 IC 設計五虎 PQC 產品路線圖矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="信驊聯發科達發瑞昱群聯高價IC設計五虎後量子密碼PQC量產與驗證矩陣">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">台灣 IC 設計五虎 PQC 量產地圖：從 NIST 演算法驗證到高毛利 IP 授權（2026–2028）</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="42" y="70" fill="#6ee7b7" font-size="15" font-weight="700">已量產領跑：瑞昱＆群聯</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">瑞昱 EC｜群聯 E28／E37T</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">整合 NIST Kyber／Dilithium 驗證</text>
+          <text x="42" y="148" fill="#38bdf8" font-size="13.5">群聯加碼對外授權 PQC IP 權利金</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="330" y="70" fill="#38bdf8" font-size="15" font-weight="700">網通／手機接棒：聯發科集團</text>
+          <text x="330" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">達發 10G/25G/50G PON</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">2027 導入比重續揚防惡意刷機</text>
+          <text x="330" y="148" fill="#38bdf8" font-size="13.5">聯發科手機／智慧家庭多線導入</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">AI 伺服器卡位：信驊（5274）</text>
+          <text x="618" y="98" fill="#fde047" font-size="15.5" font-weight="700">AST2755／AST1080 已送樣</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">導入 OCP Caliptra 2.2 架構</text>
+          <text x="618" y="148" fill="#fbbf24" font-size="13.5">2028 量產｜隱形：義隆／威盛／新唐</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜從「AI 破解加密威脅」兌現為台廠「NIST 驗證與 IP 授權金」實質基本面］</strong>串聯 12/06 九大巨頭加速 2027 H1 遷移 PQC、12/15 Cloudflare 提前遷移推升通寶 QB2 與昨日北韓 FaceStealer 濫用四大 AI 盜幣逾 $4 億，瑞昱與群聯已率先進入量產驗收期，信驊與達發則鎖定 2027–2028 年 AI 伺服器與光纖寬頻升級紅利。
+        </div>
+        <aside class="notes">在作帳與選股方向上，今天經濟日報整理了台灣高價 IC 設計五虎強攻「後量子密碼（PQC）」的具體戰績：瑞昱整合 NIST Kyber 與 Dilithium 的 EC 晶片已經量產放大；群聯的 E28 與 E37T 控制晶片也通過 NIST 驗證並要對外授權 PQC IP 賺權利金；達發的 10G 到 50G PON 明年比重持續拉高；股王信驊則是 AST2755 導入 Caliptra 2.2 架構已送樣客戶、瞄準 2028 年量產。</aside>
+      </section>
+
+      <!-- ═══ 第 9 頁｜🔮 AI 焦點盲盒（1/2）：塞爾維亞親歐派教授 86.6% 勝選終結 Vučić 14 年統治 × 疑俄 GRU 爆炸 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（1/2）｜塞爾維亞變天！親歐派教授 Saičić 以 80%–86.6% 勝選終結 Vučić 14 年統治</h2>
+        <ul>
+          <li>
+            <strong>入選理由：巴爾幹核心徹底去俄化，反腐學生運動橫掃親俄親中 Vučić 14 年體系</strong>：65 歲貝爾格勒大學化學教授 <strong>Radomir Saičić</strong> 獲「Student List」背書取得 <strong>86.6%</strong>（初步）／<strong>80%</strong>（選委會）壓倒性勝選，遠勝 Dačić（9%）與 Karić（4.4%）；Vučić 執政黨 SNS 棄推人選，歐盟主席 <strong>von der Leyen</strong> 立即賀電「法治與反腐勝利」。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-serbia-election-saicic-86pct-gru-defense-plant-blast-2026-12-28.html">[Wiki]</a> <a href="../../wiki/blindbox-russia-kyiv-german-embassy-nato-air-defense-2026-12-03.html">[12/03 俄襲基輔德使館 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>33% 低投票率＋看守政府權力真空，疊加 12/12 國防化工廠大爆炸（20 死 1,800 傷疑俄 GRU 所為）</strong>：選前兩週巴里奇（Barič）國營國防化工廠 <strong>Prva Iskra-Namenska Proizvodnja</strong> 爆炸釀 20 死近 1,800 傷，西方媒體指向 <strong>俄羅斯 GRU</strong> 涉案（莫斯科否認）；因 10 月國會勝選學生派尚未組閣，現由無國會支持之看守內閣執政。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-serbia-election-saicic-86pct-gru-defense-plant-blast-2026-12-28.html">[Wiki]</a> <a href="../../wiki/blindbox-spain-rightwing-victory-eu-shockwaves-2026-11-30.html">[11/30 西班牙變天 Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 I/II｜巴爾幹親俄親中堡壘一夜倒向歐盟法治，然 33% 投票率與看守內閣真空埋下元月動盪］</strong>塞爾維亞在 10 月國會與 12 月總統兩度改朝換代，徹底改寫中國一帶一路在東南歐的政商靠山與俄羅斯在巴爾幹的傳統支點，惟實權在總理與內閣，元月組閣進度決定政策轉向速度。
+        </div>
+        <aside class="notes">今天的 AI 焦點盲盒帶大家看一場改變歐洲巴爾幹版圖的選舉：長期親俄親中、統治塞爾維亞長達 14 年的強人 Vučić 體系徹底瓦解，學生運動推舉的 65 歲化學教授 Saičić 以超過 8 成得票奪下總統，歐盟執委會主席立刻發賀電。但震撼的還在後頭：選前兩週塞國國營國防化工廠剛發生造成 20 死、將近 1,800 傷的大爆炸，西方媒體更直指幕後黑手是俄羅斯軍情局 GRU。</aside>
+      </section>
+
+      <!-- ═══ 第 10 頁｜🔮 AI 焦點盲盒（2/2）：巴爾幹去俄化 × 中資礦產重審 × 歐陸軍工破壞三線外溢矩陣 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（2/2）｜塞國變天 × 疑俄 GRU 破壞：中資礦產、歐陸軍工保費與鋰電材料三線外溢矩陣</h2>
+        <ul>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{Saičić 86.6\% 勝選（歐盟法治背書）＋ 巴里奇 1,800 傷爆炸疑 GRU 涉案} \longrightarrow \text{中資一帶一路／鋰銅礦重審 ＋ 歐陸軍工特化灰色破壞風險} \longrightarrow \text{歐洲電池材料鏈重估、國防剛需與巴爾幹政治折價}$$
+          </li>
+        </ul>
+        <!-- SVG Chart 5: 塞爾維亞變天 × 疑俄 GRU 破壞三線外溢矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="塞爾維亞親歐派勝選與巴里奇國防化工廠爆炸疑俄GRU涉案之三線外溢風險矩陣">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">巴爾幹變天外溢矩陣：去俄化與歐盟反腐重審 × 疑 GRU 跨國破壞歐陸工業</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fbbf24" font-size="15" font-weight="700">1. 中資歐陸基建與鋰銅礦重審</text>
+          <text x="42" y="98" fill="#fde047" font-size="15.5" font-weight="700">一帶一路／電池材料重估</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">親歐反腐新政權對齊歐盟環評</text>
+          <text x="42" y="148" fill="#fbbf24" font-size="13.5">衝擊前朝不透明中俄能源礦約</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fca5a5" font-size="15" font-weight="700">2. 俄 GRU 混合戰破壞歐陸軍工</text>
+          <text x="330" y="98" fill="#f87171" font-size="15.5" font-weight="700">20 死 1,800 傷引爆保全溢價</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">對接 12/03 俄襲基輔德使館</text>
+          <text x="330" y="148" fill="#fca5a5" font-size="13.5">墊高歐陸化工／火藥廠保費與軍費</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">3. 看守政府權力真空考驗</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">33% 低投票率｜尚未組閣</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">國會議長代總統／看守內閣無多數</text>
+          <text x="618" y="148" fill="#38bdf8" font-size="13.5">牽動元月外資審批與巴里奇調查</text>
+        </svg>
+        <div class="callout">
+          <strong>［盲盒外溢評估 II/II｜歐陸邊陲政治與灰色安全風險同步重定價：留意歐洲電動車電池材料鏈與軍工防禦剛需］</strong>當巴爾幹最大親俄親中樞紐轉向歐盟法治審查、且俄羅斯疑似透過 GRU 針對國防化工廠發動混合戰破壞，2027 年歐元區除了面臨經濟成長壓力，更必須承受供應鏈內部安全防線與材料重審的雙重溢價。
+        </div>
+        <aside class="notes">把塞爾維亞這顆盲盒外溢到市場來看，有三層結構風險：第一，過去 Vučić 是中國在歐洲最重要的一帶一路與鋰礦、銅礦合作樞紐，也高度依賴俄氣，如今親歐反腐新政權對齊歐盟法治，過往合約恐怕面臨重審；第二，1,800 人受傷的國防化工廠爆炸若證實是俄 GRU 破壞，會直接墊高歐洲軍工與特化產線的保險成本；第三，塞國目前還處於看守內閣權力真空，元月組閣進展值得緊盯。</aside>
+      </section>
+
+      <!-- ═══ 第 11 頁｜短線催化劑雷達 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>六、短線催化劑雷達（Catalysts）｜12/28–31 封關週 ＆ DOE 公報 → 12/30 FOMC 紀要 → 元月開局</h2>
+        <ul>
+          <li>
+            <strong>2026-12-28 至 12-31（台股封關週 × 12/28 美商品貿易帳 × 12/29 DOE 電網公報刊登）</strong>
+            <span class="supplement">📌 核心指標：台指期夜盤 -299 點開盤後能否守穩 <strong>38,040 點</strong> 靠集團作帳收腳；今日美國商品貿易帳初值；明日（12/29）DOE 外國變壓器／逆變器國安審查刊登《聯邦公報》；中東真主黨／伊朗對貝卡 21 輪空襲之報復動向。</span>
+            <span class="supplement">📊 台股量化影響：高 Beta 權值與高對中曝險承壓，資金鎖定無塵室破兆廠務（亞翔／漢唐／帆宣）、PQC 五虎（瑞昱／群聯／信驊／達發／聯發科）與 DOE 受惠非紅重電（華城／士電／台達電）。</span>
+          </li>
+          <li>
+            <strong>2026-12-30（週三 FOMC 會議紀要）＆ 晶片管制法案 10 日成法大限 → 2027 年 1 月上旬驗證</strong>
+            <span class="supplement">📌 核心指標：FOMC 對 4.00%–4.25% 與 2027 路徑內部爭論（對照核心 PCE 3.4%）；法案自動生效後北京是否宣布稀土／農產品報復；元月和大／直得機器人實質出貨、塞國學生派組閣＆巴里奇 GRU 調查、USD/JPY <strong>162.00</strong> 干預紅線。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜川普「攻台不可避免」警告與 FOMC 高利率牆 vs 台股 PQC 量產＆破兆訂單實績］</strong>在美中晶片立法與地緣雙重干擾下，2026 年封關週切忌追高無現金流題材股，操作宜嚴守「正自由現金流＋低中國曝險＋非紅／PQC 剛需」核心防線，並留心低流動性下原油與 ¥162 匯市突襲風險。
+        </div>
+        <aside class="notes">最後彙整接下來一週到明年一月的催化劑雷達：本週一到週四是台股 2026 年最後四個交易日，觀察重點除了 38,040 點支撐與年底作帳，明天 12/29 還有美國 DOE 電網國安審查刊登聯邦公報；週三 12/30 則是重頭戲 FOMC 12 月會議紀要，同時檢驗晶片法案自動生效前後北京是否出招稀土反制；進入明年一月則緊盯 PQC、非紅機器人實質出貨跟日圓 162 干預紅線。</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'fade',
+      width: 1200,
+      height: 720,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 1.5,
+      center: false
+    });
+  </script>
+</body>
+</html>
