@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-29T08:30:19.190738+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
+      "published_at": "2026-12-29T00:52:31+08:00",
+      "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+      "published_at": "2026-12-29T08:21:14+08:00",
+      "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+      "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "US Merchandise-Trade Deficit Unexpectedly Widens to Record",
+      "published_at": "2026-12-28T21:32:37+08:00",
+      "summary": "The US merchandise-trade deficit unexpectedly widened to a record in November as imports of capital goods continued to surge.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-merchandise-trade-deficit-unexpectedly-widens-to-record"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "American Air suspends Cuba flights through the New Year after US strikes - Reuters",
+      "published_at": "2026-12-29T08:14:17+08:00",
+      "summary": "American Air suspends Cuba flights through the New Year after US strikes Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQejFPVEhCYXBwYjRCeEFfTlBISE5UMl90YkxaSXQ1WEc1YXJHMkJKanpHTDNfYWkxR29yVy1Qa1RxRzA0ZE9KN0oyckR1bEVDR2FSc0FqTm9lUmd6cGJ1ZU5veG1IeFM3R0h3Q0RqdmhxUHBGZ3R0RjQ1NU5sSUhqeGRWRm9ZWHdJODZZSzhDS2tJb1pVTnZJVnFNUFdyczdOMndacG1R?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "published_at": "2026-12-28T21:00:41+08:00",
+      "summary": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "S&P 500 futures slip after major averages kick off final trading week of 2026 on a losing note: Live updates",
+      "published_at": "2026-12-29T07:49:29+08:00",
+      "summary": "The three major indexes ended Monday's trading lower, beginning a holiday-shortened week in negative territory.",
+      "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Senegal Sends Tax Plan Back for Review After Committee Rejection",
+      "published_at": "2026-12-28T20:59:03+08:00",
+      "summary": "Senegal’s finance minister asked lawmakers to send a proposed overall of the nation’s tax code back to a parliamentary committee for further review, avoiding likely rejection in the National Assembly.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/senegal-sends-tax-plan-back-for-review-after-committee-rejection"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
+      "published_at": "2026-12-29T08:09:57+08:00",
+      "summary": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+      "published_at": "2026-12-29T06:49:48+08:00",
+      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "India’s Factory Output Growth Hits Over One-Year Low in November",
+      "published_at": "2026-12-28T19:50:30+08:00",
+      "summary": "India’s industrial production grew at its slowest pace in more than a year in November, missing all economists’ estimates as fewer working days during the festive season and an unfavorable base effect weighed on manufacturing activity.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-factory-output-growth-hits-over-one-year-low-in-november"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "新漢11月每股賺0.44元",
+      "published_at": "2026-12-29T00:34:08+08:00",
+      "summary": "工業電腦廠新漢（8234）昨（28）日公布今年11月簡易財務數字，歸屬母公司業主純益6,200萬元，單月每股純益（EPS）達0.44元，較去年同期由虧轉盈。",
+      "url": "https://money.udn.com/money/story/11074/9967047"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "費半漲0.84%台指期夜盤揚 投顧：台股觀察反彈力道",
+      "published_at": "2026-12-29T08:00:46+08:00",
+      "summary": "美國總統川普下令軍隊空襲古巴軍事設施，美股28日三大指數收低，不過費城半導體指數由跌轉漲，收漲0.84%，台積電ADR微...",
+      "url": "https://money.udn.com/money/story/5612/9967578"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips - PinalCentral.com",
+      "published_at": "2026-12-29T08:16:47+08:00",
+      "summary": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips PinalCentral.com",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPS01EOENuc1RYMjJOQWY5ZlVpc205VGJ1LWNfMlJNS0M5am9lTWJKWDhabGxjX1pQTW40aVRaRWx0MWpVdVBIQXdxNHh5b0ViU2NPZ1lJb2FmYmhhMEhINnJBQzJDOWZlN3FPX0I1UUJUdmg0c2QwVlhlck5hYnVJZEMzRmlmbjkwUVY4VVVabzA0RnJBTUNydUtLLTl3bzEtbDBGcXRoVU1ubmkwTmxtckpmLTRYZF9qVlV2MnhBbFFHLWJIZHRMdk5JRkZ5MURnc1NzRFZKaGRzY05GMW1zUTY1TlE5TUlqTWNUMWpra1JFVmp4UnhYdW5mdUpfbU0tNHFSSm9PNTl0dE5U?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "吉晟生打造國際核醫鏈",
+      "published_at": "2026-12-29T00:22:36+08:00",
+      "summary": "核醫藥廠吉晟生（7762）將於今（29）日以每股36.38元掛牌上櫃，斥資逾15億元興建的苗栗竹南新廠，預計明年6月完成設備進駐前準備工作，力拚明年投產，布局國際醫用放射性核種供應鏈。",
+      "url": "https://money.udn.com/money/story/11074/9967042"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "矽光子國家隊成形 從 IP 到模組端全面卡位",
+      "published_at": "2026-12-29T03:06:23+08:00",
+      "summary": "矽光子國家隊成形，台廠從上游晶片矽智財（IP）、晶片設計、晶圓製造、先進封裝，到光通訊零組件及模組端全面卡位，部分業者已率先進入量產階段，隨著AI基礎建設加速導入矽光子技術，台廠可望迎來新一波成長商機。",
+      "url": "https://money.udn.com/money/story/5612/9967279"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "2026 review: China's AI supernodes can take on Nvidia — if Huawei can find enough memory - digitimes",
+      "published_at": "2026-12-29T08:16:43+08:00",
+      "summary": "2026 review: China's AI supernodes can take on Nvidia — if Huawei can find enough memory digitimes",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUF9PbUJhMXZ0b1hzQUZldVpOU3NoSlJKdEIzdDc1WFdDVnVFWWZlcTEtcXZuWlBVZTVrUzBmSmxwaVRha0tTQnFmU2JkVVlOMFhkWE43ZVV1NVhrbURxaDJBTUtfaVZrcmRDMkNncHdPWHlKVDNBRk82OHFwWl8ySGt4X3pLb2lERldkcmhmQQ?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "大易橙明年拚賺五股本 大咬台積擴廠訂單",
+      "published_at": "2026-12-29T00:19:51+08:00",
+      "summary": "台積電法說會在即，電力工程將成法人關注新焦點！大易橙（7951）挾跨國電力工程整合優勢，大咬台積電全球擴廠電力基建訂單，瞄準台灣、美國亞利桑那州及德州等地建廠後電力配置商機，明年具挑戰賺五個股本的實力。",
+      "url": "https://money.udn.com/money/story/11074/9967156"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "矽光子鏈國產化 精密機械業跟著進化",
+      "published_at": "2026-12-29T03:05:35+08:00",
+      "summary": "AI算力競賽正改寫全球精密機械產業版圖。隨著高速光通訊、先進封裝及矽光子技術加速發展，精密機械從過去支援工業製造的基礎設備，躍升為決定AI晶片封裝良率、傳輸效率及量產能力的關鍵，帶動產業由微米級朝奈米級製造全面升級。",
+      "url": "https://money.udn.com/money/story/5612/9967282"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "韭菜翻車！櫃買市場再爆違約交割 穩懋五度、華星光二度違約",
+      "published_at": "2026-12-28T20:31:56+08:00",
+      "summary": "櫃買指數28日下跌0.47%，收288.87點，但櫃買中心今日爆出兩件違約交割，今年來櫃買市場違約交割案增加至31起。包括光通訊熱門股的穩懋（3105）以及華星光（4979），合計違約交割金額2,560萬元。其中穩懋已經是今年來第五度爆出違約交割，總違約交割金額增至2.54億元。華星光今年來則是二度違約。",
+      "url": "https://money.udn.com/money/story/11074/9967071"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "台達電砸131億加碼泰國 啟動 AI 產能關鍵布局",
+      "published_at": "2026-12-29T03:05:03+08:00",
+      "summary": "台達電集團泰國大投資。路透報導，泰國投資委員會（BOI）昨（28）日批准台達電旗下泰達電在當地新增投資136億泰銖（約3.9965億美元、新台幣131.91億元），藉此擴大其製造業務。外界分析，此投資案應為台達電集團擴大全球AI產能布局關鍵一環。",
+      "url": "https://money.udn.com/money/story/5612/9967274"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate - TheStreet",
+      "published_at": "2026-12-29T08:03:00+08:00",
+      "summary": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb21nY2Zrbngxb0NUSFJpR3VuWWtmM2RIeGlOLThyU1RRclVjMGlsUXZKdkNuXzlsRFBwY0JMR1ZMc2x1ckdYU2Fwa1BYSGxHREtyTTF6N0xfZTRzVW1ZT1RtOWd5M1BHSFZaeXg2cnNuOHRrbWcweXBIZEl1djU0UVRjcjFwY3R0cmRPUTdHOHEzVkE?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "穩懋、華星光爆違約交割 合計2560萬元",
+      "published_at": "2026-12-28T20:30:44+08:00",
+      "summary": "櫃買中心今天公告，穩懋及華星光股票交易出現投資人違約交割，個股違約總金額合計新台幣2560萬1500元。穩懋股票今年第5...",
+      "url": "https://money.udn.com/money/story/11074/9967067"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "AI 爬蟲癱瘓英國檔案館網站，使典藏機構成本攀升、公共服務受威脅",
+      "published_at": "2026-12-29T08:30:09+08:00",
+      "summary": "英國博物館、圖書館與檔案館接連因 AI 訓練資料爬蟲而網站中斷，牛津大學研究典藏庫五年來流量增加 900%。愛 […]",
+      "url": "https://infosecu.technews.tw/2026/12/29/how-ai-bad-bots-are-threatening-public-access-to-uk-cultural-archives/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "We’re starting positions in what Jim Cramer calls two generational stocks",
+      "published_at": "2026-12-29T04:06:10+08:00",
+      "summary": "Here's why Jim wanted to pull the trigger on this year's two largest IPOs on Monday morning.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "published_at": "2026-12-29T06:30:28+08:00",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "中國 DRAM 大廠長鑫存儲，被美國防部移出黑名單",
+      "published_at": "2026-12-29T08:25:41+08:00",
+      "summary": "在華府加強限制中國取得先進科技之際，美國國防部決定把中國動態隨機存取記憶體（DRAM）晶片製造商長鑫存儲（CX […]",
+      "url": "https://technews.tw/2026/12/29/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+      "published_at": "2026-12-29T04:02:19+08:00",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Can a word-guessing game keep AI under control?",
+      "published_at": "2026-12-29T05:27:00+08:00",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "AI 代理助攻入侵五個遊戲下載網站，將合法下載檔案替換成惡意程式",
+      "published_at": "2026-12-29T08:20:42+08:00",
+      "summary": "攻擊面管理平台業者 Censys 資安研究人員揭露，一名操俄語的攻擊者利用 AI 驅動的代理式滲透測試工具，入 […]",
+      "url": "https://infosecu.technews.tw/2026/12/29/attacker-uses-ai-to-hijack-five-gaming-and-software-download-sites-to-spread-windows-malware/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "published_at": "2026-12-29T01:16:45+08:00",
+      "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "published_at": "2026-12-29T04:33:01+08:00",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "2026 年全球 IPO 籌資額翻倍 Anthropic／SpaceX 占一半",
+      "published_at": "2026-12-29T08:15:45+08:00",
+      "summary": "AI 企業吸金，2026 年全球 IPO（首次公開發行）籌資額翻倍，其中美國 Anthropic、SpaceX […]",
+      "url": "https://finance.technews.tw/2026/12/29/2026-global-ipo-fundraising-double-anthropic-spacex/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Trump says he will let export control bill become law without his signature",
+      "published_at": "2026-12-28T22:21:13+08:00",
+      "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "MIT 改用柔性分子連接奈米粒子，做出前所未見的晶體結構",
+      "published_at": "2026-12-29T08:10:38+08:00",
+      "summary": "麻省理工學院（MIT）團隊最近研究，以柔軟、帶電的分子控制奈米粒子的排列方式，做出過去未曾觀察到的超晶格。這項 […]",
+      "url": "https://technews.tw/2026/12/29/a-20-year-scientific-assumption-falls-as-mit-unlocks-new-crystal-structures/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Oil Prices Today: Brent Holds Near $90 As Middle East Supply Risks Keep Traders On Edge - NDTV Profit",
+      "published_at": "2026-12-29T08:17:21+08:00",
+      "summary": "Oil Prices Today: Brent Holds Near $90 As Middle East Supply Risks Keep Traders On Edge NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPbnpIWG1BTURieHhNQjI0NndwLTB4N1F5X25IYy10UEVIVHBPTHgybXVNVlZmaE1obEQ4YURsdjQ3eHlwdHRXaXlLeEFQRi1DSGd0YkczOF9oLVBpRnkzaEFZRkprcmRZcHJraXYySWR0RkhwY2g4dGRfMFZUOW1lRlNtX2ljQmc5TVZkM09FWllGQ0xlY280YlJGNDJ0dnlMYktsTEh0VEEzWEZUdlAwWDI2MThscGRrdnU2MnEybUpSOTd6Vm4wWmdZNVQ4dDVZejA2Ukh0bWFIUUMwWnZOSUVWcG1HNU5RRXdmZjM2UkVtbkZjenVKY3dHMW9PWUdfSWUwS3U1Z0VkQdIBkgJBVV95cUxNano2U2paOHE4T3VfZHhvZ0lSUnlKV1ZyTmRSQ01CNERDWGhFODFVNGVrVDB5ZzNqNGluVlR4S1lCcWRpQmoya0l3V0VBNFhTXzRjTk5LajNnenF3ZHl3QWVlMU9BOWZlYnM4UHA2dWp2SjVJQldjakg1Nk90TEVRdGdROHM1bkMxOXJTUWswM2RiUy14RHZCLU1UTEltSmZadnltaXBOZjhhZmxyUXRnNW5BNVhJdEZEb2hIMW9oTkhzOGJnNHJRbFo2bTM0RWxXTXhsa2ttTE9CQm0wT1prVnRHZ3Exa2lLRGRrNDNReWc5ZlByME1xT0tteWtXVS1vUl9sUnpJeWJXaWh2VHMyRkFB?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Gold Edges Higher as Traders Look Beyond US Airstrikes on Cuba",
+      "published_at": "2026-12-29T08:07:45+08:00",
+      "summary": "Gold edged higher, as the dollar pared gains and investors shrugged off the impact of US strikes on Cuba.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Strong Dollar Surges on U.S. Rate Hikes and Geopolitical Conflicts - 조선일보",
+      "published_at": "2026-12-29T08:11:15+08:00",
+      "summary": "Strong Dollar Surges on U.S. Rate Hikes and Geopolitical Conflicts 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTlVzcVBFQWxxQ21qTGdJMUNxZDRhVHpRNENFZlA2WUw2cjlGRjhSRWMzV2N3WGx3c3p6SHFLMFdPN0tIRHFUa01KQ1U0eW9aaGNCSFN1R3J0SlRRZ1VnRVZEWDE2cWZFaDJ4M0dTMTdVMkx3RmxZMWRqTmY4UXBnWUVTSEZDZjlJRnNXYlNn?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 29",
+      "published_at": "2026-12-29T07:08:52+08:00",
+      "summary": "Oil steadied as US-Iran diplomacy remained deadlocked against a backdrop of sustained attacks on shipping in the Middle East.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Tech Stocks Slide as Dollar Strengthens Ahead of Fed Minutes - FXEmpire",
+      "published_at": "2026-12-29T07:27:12+08:00",
+      "summary": "Tech Stocks Slide as Dollar Strengthens Ahead of Fed Minutes FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZFdXbHZmbUhHcEwwcmxZeF9vMDFGd3BEZHdtdWFHWU10SVByRVlETjQ3a2ZRTy1qcEdlUkYzTlZWVXlZWnNmTmxUcUpnemhuNVlZOGdTNjZSdGI5TDVPalhTTkFNNVloeGpXcWlSSlpuS0VnelBRSDlyMHJyMXdvVHJ1UDJnQnZFYlhuMVpWQTlwN1djcGNXakFIX0ZsR2ZJQWZRQUo2dTdQY0xvdlRSSA?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Asian Stocks Advance as Concerns About Cuba Ease: Markets Wrap",
+      "published_at": "2026-12-29T06:17:00+08:00",
+      "summary": "Asian shares rose as initial concerns over the fallout from US airstrikes on Cuba eased. The dollar steadied after gaining on haven demand.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Crude Oil Prices Rise as Iraq Shifts Hormuz Risk, 28 Dec 2026 - CMB News",
+      "published_at": "2026-12-29T07:22:24+08:00",
+      "summary": "Crude Oil Prices Rise as Iraq Shifts Hormuz Risk, 28 Dec 2026 CMB News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQWllSlBBc1FERzJHVVhzX0dudlJYZzQ5MFRFdnVXSEFycExDOU5iaHM1S2V2YW5zZXplSVpTVWJNdmp4X2tHNFlIcGl1YndMVWRRNjBwRW05aDZCUEF5bjVXWUJKSEFSZGJJVTlpTG5CN0R1Q0l6YncyQVlrVHB1Q2VoenlaTDd1U3R6YWFGM21sRGRqQmtVN2dJaWlXY3BDc2xaNg?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "published_at": "2026-12-29T06:02:35+08:00",
+      "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Trump Says “We’re Not Finished” After US Strikes",
+      "published_at": "2026-12-29T05:40:11+08:00",
+      "summary": "President Donald Trump launched airstrikes against Cuba on Monday and threatened further military action if talks with Havana fail to yield results, marking a major escalation in the administration’s push to weaken — and potentially topple — the country’s Communist government. Kate Sullivan has m...",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-we-re-not-finished-after-us-strikes-video"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold Falls as Fed Hikes, Strong Dollar Bite - Briefs Finance",
+      "published_at": "2026-12-29T07:22:00+08:00",
+      "summary": "Gold Falls as Fed Hikes, Strong Dollar Bite Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNUVOTkFmRmo4RW8ycG53YWJXUGdycjUzS1hnRHRyTDBkNXdTOHRkNklEeHBVelZRYnd1V09sNGlXYWhFeHdQRnJfQXRQLWdtMkROdlNKM0RlaUJUZnRFb0hZUVdQdV80LXROTHptbXpWU3k1ODk1S1FKQk5yZ1FkWEcwZ2JHUC1VcnkyTFlrRnE4QQ?oc=5"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Hawthorn AFL player Jarman Impey missing after boat capsizes on Murray River",
+      "published_at": "2026-12-29T07:14:29+08:00",
+      "summary": "Hawks confirm 31-year-old defender involved in ‘serious’ accident AFL working with club and relevant authorities to support family Hawthorn AFL footballer Jarman Impey is missing after a boating accident on the Murray River, the club has confirmed. Emergency services were called to the river at T...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
+      "published_at": "2026-12-29T06:58:25+08:00",
+      "summary": "Changes allow medically retired veterans to receive retirement pay and disability pay simultaneously Donald Trump signed a major veterans benefits package into law on Monday that will extend benefits and compensation for approximately 59,000 medically retired, combat-injured veterans , their fami...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
+      "published_at": "2026-12-29T06:54:30+08:00",
+      "summary": "Total fire ban in place as BoM says hot and windy weather, dry air and high fuel loads contributing to extreme to catastrophic conditions in the two states Follow our Australia politics live blog for latest updates Victoria and South Australia are preparing for a day of catastrophic fire danger o...",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "One person killed and others injured in California Sikh temple shooting",
+      "published_at": "2026-12-29T06:39:27+08:00",
+      "summary": "Police say one suspect arrested after shooting at busy temple in French Camp on Sunday A shooting at a Sikh temple in central California has left one man dead and five others in the hospital, authorities said. The shooting was reported at the temple in French Camp shortly after 5pm on Sunday, the...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
+      "published_at": "2026-12-29T06:36:53+08:00",
+      "summary": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis Get our breaking news email , free app or daily news podcast Police are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne suburb as Vict...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+      "published_at": "2026-12-29T06:24:45+08:00",
+      "summary": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’ Get our breaking news email , free app or daily news podcast Australia has opposed Donald Trump’s missile strikes on Cuba and urged the...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "US family killed in crash while driving wrongfully accused son home from jail",
+      "published_at": "2026-12-29T05:47:30+08:00",
+      "summary": "New York officials reveal man’s brother, also killed alongside their parents, had reportedly impersonated him in rape case A community in Brooklyn, New York , is mourning after a car crash killed a man who had been wrongfully accused of rape and arrested, before being cleared and released from an...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
+      "published_at": "2026-12-29T05:19:55+08:00",
+      "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in a freezer in th...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+      "published_at": "2026-12-29T05:19:24+08:00",
+      "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba , signalling a possible push to topple the island...",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
+      "published_at": "2026-12-29T04:02:43+08:00",
+      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news email , free app or daily news podcast Protest rallies are planned in several Australian cities af...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation"
+    }
+  ]
+}
