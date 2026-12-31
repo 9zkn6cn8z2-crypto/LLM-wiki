@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-30T09:01:53.050015+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+      "published_at": "2026-12-29T22:03:05+08:00",
+      "summary": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
+      "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
+      "published_at": "2026-12-30T08:24:26+08:00",
+      "summary": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
+      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Russia Mulls Cuts to Trillions of Rubles in Refinery Payouts",
+      "published_at": "2026-12-30T00:22:52+08:00",
+      "summary": "Russia is weighing plans to curb payments to oil producers for keeping motor fuel at home as the Finance Ministry seeks to save more of the nation’s oil revenue for its depleted rainy-day reserves.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/russia-mulls-cuts-to-trillions-of-rubles-in-refinery-payouts"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
+      "published_at": "2026-12-30T08:35:40+08:00",
+      "summary": "FAA eases Cuba airspace restrictions for US airlines after military strikes Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+      "published_at": "2026-12-29T19:19:30+08:00",
+      "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "published_at": "2026-12-30T07:59:49+08:00",
+      "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Poland Extends Fuel Price Shield to Curb Rate-Hike Pressure",
+      "published_at": "2026-12-29T21:33:24+08:00",
+      "summary": "The Polish government will extend most measures designed to shield consumers against high fuel prices, a move which is set to reduce pressure on policymakers to raise interest rates in an election year.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/poland-extends-fuel-price-shield-to-curb-rate-hike-pressure"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Red Cross delivers medical supplies to Yemen's besieged Taiz - Reuters",
+      "published_at": "2026-12-30T08:22:04+08:00",
+      "summary": "Red Cross delivers medical supplies to Yemen's besieged Taiz Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWNvbnF1b0dTR240T0RkMURyTHg0M2V5Y21NSGZ2eFBlQkFhVjJ0VzBaTk9jc2laMmR0dVpkWThXZWkzb3VVYXZIRDFnQURmSDk5Q2x4Ujc4V0Z4MXFCU0tXM1RNNVB0VGs3TTBadk53WXZTaU14ek9wY2hNODg1V3Nvc1IxbjV2c1BKdTVWNXA4eHVtUUZyZDFrSkp3TFJZdERkVnJXa3B3RUVJcTRB?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Reuters",
+      "published_at": "2026-12-30T06:58:16+08:00",
+      "summary": "President Trump received information from Israeli intelligence that indicated Iran had delivered drones to Cuba, which they could use to attack the U.S.",
+      "url": "https://www.cnbc.com/2026/12/29/trump-briefed-israeli-intelligence-cuba-drone-threat.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Italy’s Senate Passes Meloni’s Final Budget Ahead of Elections",
+      "published_at": "2026-12-29T20:19:44+08:00",
+      "summary": "Italy’s Senate approved Prime Minister Giorgia Meloni’s 2027 budget, paving the way for a raft of tax breaks and incentives ahead of next year’s general election.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-s-senate-passes-meloni-s-final-budget-ahead-of-elections"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "普達系統明年營收向上",
+      "published_at": "2026-12-29T23:32:33+08:00",
+      "summary": "仁寶集團旗下工業電腦廠普達系統（6599）昨（29）日以每股21.3元掛牌上櫃，終場收21.6元、漲0.3元，漲幅1.41%。展望後市，法人預估，受惠最大客戶回流、日本與歐洲多項大型專案陸續到手，2027年營收可望較今年成長約兩成，毛利率也有機會優於今年。",
+      "url": "https://money.udn.com/money/story/11074/9969413"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "美股收黑台指期夜盤挫370點 法人：台股留意年線反壓",
+      "published_at": "2026-12-30T08:00:45+08:00",
+      "summary": "美國空襲古巴引發外界擔心美國高額軍事支出和債務問題，美國公債殖利率攀升，美股主要指數收黑，台指期夜盤下跌370點。投顧法...",
+      "url": "https://money.udn.com/money/story/5612/9969939"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 2027 in a Best-Case Scenario - The Motley Fool",
+      "published_at": "2026-12-30T09:12:00+08:00",
+      "summary": "Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 2027 in a Best-Case Scenario The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObU9Kb000NTZYRk5US2FPYkhsaG5ocWdzal9sNVRkdVNnamkxQm82dUpCRlVTWk9Pekh1ZkpDZXdtczR5NWJtbkZlR0xYT1MyT1lxTDJta0ZLUWF5QWFVSUVRLWtOX3hSMjdlbE5PN2xuTkVjdEhnUi1FMzlRdWtDQWRCeE8tUUlHWEdXVHN2NzlFT2k3RzF3eFNNN3pfM25BTkd4dGpoNlFOdDlGZUpKMWxhNFJQbUFkSFNURWxTLUZDWUZMWlVrMk1DbEpjbnU1UlRESW42bjBvd3NyQ2wwbE80eGtGVE85VThoVV9qejB3Zw?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "加百裕 BBU 擬2027量產",
+      "published_at": "2026-12-29T23:30:40+08:00",
+      "summary": "電池模組廠加百裕（3323）昨（29）日舉行法說會，展望後市，總經理林才富表示，2027年在無人機、伺服器電池備援模組（BBU）及E-Mobility等非消費性業務成長下，力拚營收年增15%，毛利率提升至14-15%。",
+      "url": "https://money.udn.com/money/story/11074/9969300"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "美 AI 三巨頭面臨集體訴訟 恐阻礙先進模型開發 牽動台廠後市",
+      "published_at": "2026-12-30T03:08:07+08:00",
+      "summary": "OpenAI、Anthropic、Meta等AI巨頭遭美國四個州提出集體訴訟，指控三家公司違反公共妨害法，忽略網路安全管理，從事「極度危險」活動，並尋求法院頒布禁制令，在獨立審查程序確認相關活動安全無虞前，禁止開發或發布更先進的AI模型。",
+      "url": "https://money.udn.com/money/story/5612/9969645"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Google's AI Chip Production to Rival NVIDIA's Next Year - 조선일보",
+      "published_at": "2026-12-30T09:09:37+08:00",
+      "summary": "Google's AI Chip Production to Rival NVIDIA's Next Year 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2xJQmNzaWNucHl3c29nNzdWQ3FjOWI1VnZKYXYzSEt1YkhZZE5yVTRhV0NGM1ozekt0R1JZZkUtaUpiZVVsUDY0T3dwNjhMV1k0X0N2XzNVZGRpODViUXhTdU10OGEzME1lNW5NS2NvX2p3T3o2VldxblBUYzFVbmcyQktaT3Zk?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "立端上月每股賺0.68元",
+      "published_at": "2026-12-29T23:29:53+08:00",
+      "summary": "工業網安龍頭立端（6245）近期股價多次達到公布注意交易標準，昨（29）日公告今年11月簡易財務數字，營收約8.62億元，年增67%，歸屬母公司業主淨利為1億元，年增達156%，每股純益0.68元。",
+      "url": "https://money.udn.com/money/story/11074/9969311"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "敲過幾下鍵盤都被記錄 Anthropic 桌面版 Claude 驚爆「間諜門」",
+      "published_at": "2026-12-30T03:05:40+08:00",
+      "summary": "Anthropic遭美國四個州集體訴訟，指控忽略網路安全管理之際，旗下大語言模型Claude驚爆「間諜門」。外媒披露，桌面版Claude暗藏玄機，被植入代號「Umber Finch」的設備掃描模組，在使用者不知情、無法關閉的情況下，連「你敲過幾下鍵盤」都被偵測得一清二楚。",
+      "url": "https://money.udn.com/money/story/5612/9969652"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Google Scales Up Chip Business to Challenge NVIDIA, Launching 700 Billion Yuan AI Computing Power \"Star Wars\" - 36Kr",
+      "published_at": "2026-12-30T09:03:41+08:00",
+      "summary": "Google Scales Up Chip Business to Challenge NVIDIA, Launching 700 Billion Yuan AI Computing Power \"Star Wars\" 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11c0VtS0psTnkzdEdlUUtNRDJwV0NHS2h3aF9PazNoaS1CX19Xc0xIamZxRzhvNTZJd3JPbnBfbGY1Y1RrSnNxajVpenN2bGhEb3U0?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "東捷資訊搶資安商機 將導入後量子密碼技術",
+      "published_at": "2026-12-29T23:28:23+08:00",
+      "summary": "東捷資訊（6697）搭上國內簡訊OTP身分驗證將退場引爆的一次性簡訊密碼及資安防護需求升級列車，宣布聯手奧登資訊（Odin Info），搶攻Okta、Gurucul等資安分析平台經銷合作，大咬相關商機，後續更將導入後量子密碼（PQC）技術，全力進攻企業零信任資安市場。",
+      "url": "https://money.udn.com/money/story/11074/9969334"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "大陸光通訊模組漲價 上漲10％至30％ 華星光、眾達等營運可望熱轉",
+      "published_at": "2026-12-30T02:50:55+08:00",
+      "summary": "中國大陸光通訊模組廠喊漲，傳出800G模組漲價至少一成，1.6T模組漲幅更上看25％～30％，業界看好，漲勢將逐步蔓延到台廠，包含華星光、眾達-KY與前鼎等相關光通訊供應鏈，營運可望熱轉。",
+      "url": "https://money.udn.com/money/story/5612/9969656"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Key facts: TSMC reportedly plans 2027 wafer hikes; Goldman lifts target; ARK buys roughly $9M - TradingView",
+      "published_at": "2026-12-30T09:00:00+08:00",
+      "summary": "Key facts: TSMC reportedly plans 2027 wafer hikes; Goldman lifts target; ARK buys roughly $9M TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaUdNRnd2bEhaSHI0OXpIRmVaeWpsR2NiYWN6M0JkUmtPTWw1MXI1Y0hIV0RFQmxmaGVKd1QycGNvalFaX1lURXJPNWdGVUQxX3c0aktXdUpLYmFxZzRtQWlaa1lnQURHZHhuYUM4Z0xlRzNTNl9DN055XzBaSHNEbkJhSUlLXzVrQ3p6UmYwU0p3WmxUVmU1aEg4VUd1Sldra1dTVXBCVzBTbjJINWJBYThGc2lQb1FsVklVczVzWXE5eU1kTTZDOTc5NnpDTXJTSWlqVHgtYlJneW5xRmRtQmFMMXgtZw?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "三星成立 1.4 奈米 One Team 團隊，全力衝刺 2029 年量產追趕台積電",
+      "published_at": "2026-12-30T09:15:23+08:00",
+      "summary": "韓國媒體近期報導指出，三星電子近期正式成立1.4奈米（SF1.4）「One Team」專案團隊，整合半導體研究 […]",
+      "url": "https://finance.technews.tw/2026/12/30/samsung-establishes-1-4nm-one-team/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+      "published_at": "2026-12-30T06:24:58+08:00",
+      "summary": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+      "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "published_at": "2026-12-30T08:02:26+08:00",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "跨年防駭最強物理防禦，日瑞穗銀行乾脆關閉網銀 54 小時",
+      "published_at": "2026-12-30T09:08:37+08:00",
+      "summary": "如果防不過駭客，那不如就拔網路線吧。 當全球金融業積極推動數位轉型，強調全年無休的金融服務時，日本瑞穗銀行卻選 […]",
+      "url": "https://infosecu.technews.tw/2026/12/30/mizuhobank-online-banking/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "published_at": "2026-12-30T05:53:43+08:00",
+      "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "published_at": "2026-12-30T07:23:56+08:00",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "古巴一直是古巴，美國動武恐為全球第五大鈷礦儲量",
+      "published_at": "2026-12-30T09:07:29+08:00",
+      "summary": "古巴共產政權自 1959 年建立以來，歷經冷戰、蘇聯解體及美國長達數十年的經濟制裁，為何美國選擇此時對古巴採取 […]",
+      "url": "https://technews.tw/2026/12/30/cuba-remains-cuba-u-s-military-intervention-could-involve-the-worlds-fifth-largest-cobalt-reserves/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "published_at": "2026-12-30T05:08:46+08:00",
+      "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "published_at": "2026-12-30T04:15:00+08:00",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "美國議員再提綠色採購法案，擬砸 1.5 兆美元扶植潔淨能源產業",
+      "published_at": "2026-12-30T09:03:29+08:00",
+      "summary": "美國民主黨眾議員 Jared Huffman 與參議員 Elizabeth Warren 近日再度提出《綠色採 […]",
+      "url": "https://technews.tw/2026/12/30/us-lawmakers-green-purchasing-bill-1-5-trillion-clean-energy/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+      "published_at": "2026-12-30T00:16:00+08:00",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "published_at": "2026-12-30T00:05:00+08:00",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "COMMENTARY: China could rescue oil again in 2027. OPEC+ may not want it to - Reuters",
+      "published_at": "2026-12-30T09:07:41+08:00",
+      "summary": "COMMENTARY: China could rescue oil again in 2027. OPEC+ may not want it to Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXczcnVJN3B5cjZwa1ZxaXlubUQya25tcFB2cmplV1RIRjFzUUt4ZXZBUXhGVXJpZDdHc0haT2wyQTNYT1Z2Z1Bqc24xZjAxV0kxTkJydXRka04xNC12dUVadmZDYk1acWlyMlptNzBOR1BoRVROUG9zd1hPQmJfaFJvSlFLLURESERaNGduT0huWDRSRnMzeWEtNTBxNVNsVHR5N1Zwdm5ucmIydjZFczZZWlVBT2c3cHRSbkhkeVI?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Modi’s Political Comeback Faces a Crucial Electoral Test in 2027",
+      "published_at": "2026-12-30T09:00:00+08:00",
+      "summary": "Indian Prime Minister Narendra Modi is entering 2027 with a political resurgence that seemed unlikely just a few months ago.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/modi-s-political-comeback-faces-a-crucial-electoral-test-in-2027"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold falls 1.5% on Dec 29 as dollar firms before Fed minutes - Nation Thailand",
+      "published_at": "2026-12-30T07:56:00+08:00",
+      "summary": "Gold falls 1.5% on Dec 29 as dollar firms before Fed minutes Nation Thailand",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IZXd0d2JYQjBYRmFhVXlaQnBFVjJlTF8tcnFJdjBBN0kyS3BOYnRabHdUQ2ZvTUJacTNtck9wc1dsbTdNbkVJb1pQcUZmb0g4cFpvN0dMcmxNQVZKMVNHeEl0dlg5RWVzNDJCWHgzM2E0bThEREE?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains",
+      "published_at": "2026-12-30T07:57:14+08:00",
+      "summary": "The dollar is wrapping up its best year since 2024 and investors are positioned for more gains ahead on expectations of a hawkish Federal Reserve and strong economic growth.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Gold Plunges More Than 1% Under Twin Pressure From Dollar and Treasuries; Annual Decline Could Be Worst Since 2013 - BigGo Finance",
+      "published_at": "2026-12-30T07:05:00+08:00",
+      "summary": "Gold Plunges More Than 1% Under Twin Pressure From Dollar and Treasuries; Annual Decline Could Be Worst Since 2013 BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ib3hHX2xDQjdSNU9pSVI4OGxGWkRQNm9MU2g1eHNrbVBWbEFPOEN1VjVuNlNQRFdWNVZaX24wYk01YnFWdzhMc0FBa0FQeWQ1eUhILUUtbjBEM1lfSExCeTB2NHQtRkstQU1idm5TNW95cnhlckE?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
+      "published_at": "2026-12-30T07:03:21+08:00",
+      "summary": "The major averages fell for a second consecutive session on Tuesday as the 10-year Treasury yield ticked higher.",
+      "url": "https://www.cnbc.com/2026/12/29/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+      "published_at": "2026-12-30T07:32:32+08:00",
+      "summary": "Gold held a decline, after concerns over the fiscal and inflationary impact of US airstrikes against Cuba pushed Treasury yields higher.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "API estimates US crude inventories jumped 8.5 million barrels - PrimeXBT",
+      "published_at": "2026-12-30T07:02:19+08:00",
+      "summary": "API estimates US crude inventories jumped 8.5 million barrels PrimeXBT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV29nUUlNME8wTndJRDYzV2lCUUdxQzVNeVRvOXc1dnJhdFdZY1RKM190dW9sZEhDSVF2LWtCZVhyT3RETWFnS2NBNW9wd210UDVEZHd6N2twSHdQaFdsbElPcjEwdTRQbTFrcnpBdV82RVZ4WC1GYmJXT3pITWM1TUY5MlZOZUpINEprVnphUlNIQQ?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+      "published_at": "2026-12-30T05:31:47+08:00",
+      "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+      "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 30",
+      "published_at": "2026-12-30T07:13:09+08:00",
+      "summary": "Oil steadied as a report showing a major rise in US stockpiles helped to offset concerns about tensions in the Middle East.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+      "published_at": "2026-12-30T08:59:01+08:00",
+      "summary": "Bureau of Meteorology records 35C at Sydney’s Observatory Hill weather station before 11am on Wednesday Get our breaking news email , free app or daily news podcast Temperatures are expected to soar past 40C in parts of New South Wales as firefighters prepare for high to extreme conditions, with...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "US and Cuba trade verbal blows in tense UN security council meeting – as it happened",
+      "published_at": "2026-12-30T08:19:55+08:00",
+      "summary": "This blog is now closed. See our full reports: US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Experts and officials question what’s next after Trump’s strikes on Cuba Within ho...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+      "published_at": "2026-12-30T08:05:50+08:00",
+      "summary": "Forced to give up her three-year-old to Irish nuns who sold him, she campaigned successfully for Philomena’s Law Philomena Lee, whose search for her son inspired an Oscar-nominated film, has died aged 93, her family said. Lee was forced to give up her three-year-old child, Anthony, to Irish nuns...",
+      "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
+      "published_at": "2026-12-30T08:00:10+08:00",
+      "summary": "PwC predicts population to rise 47,000 in 2027, the lowest this century, adding to concerns about falling ratio of workers to pensioners Britain could have more pensioners than children next year, with people aged 65 and over set to outnumber the under-18s for the first time in 2027, according to...",
+      "url": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
+      "published_at": "2026-12-30T07:41:23+08:00",
+      "summary": "Fallen trees cause deaths in storm-hit Virginia and New York, as California braces for ‘significant’ flooding States along both coasts of the US are dealing with more severe weather as a nor’easter hit the east and powerful storms target the west, bringing intense flooding and power outages. On M...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Driver dies after car erupts in flames on Sydney Habour Bridge",
+      "published_at": "2026-12-30T07:05:41+08:00",
+      "summary": "NSW police investigating after sole occupant found ‘deceased inside’ vehicle on Wednesday morning with traffic being diverted Get our breaking news email , free app or daily news podcast A driver has died in a car fire on the Sydney Harbour Bridge, with New South Wales police investigating the in...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "published_at": "2026-12-30T06:09:49+08:00",
+      "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including...",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+      "published_at": "2026-12-30T05:59:52+08:00",
+      "summary": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is likely violating the constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform sooner than the general public...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "published_at": "2026-12-30T05:44:29+08:00",
+      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+      "published_at": "2026-12-30T05:16:47+08:00",
+      "summary": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime minister, Gad...",
+      "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
+    }
+  ]
+}

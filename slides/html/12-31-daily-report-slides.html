@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-31 全球金融市場日報 — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css">
+  <link rel="stylesheet" href="../../assets/slides.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ 第 1 頁｜封面與今日定調 ═══ -->
+      <section class="title-slide bg-overlay"
+               data-background-image="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80"
+               data-background-color="#0b1120"
+               data-background-opacity="0.35">
+        <h1>2026-12-31 全球金融市場日報</h1>
+        <p class="subtitle">標普 500 現死亡交叉＋FOMC 鷹派紀要（「幾乎全體」支持 2027 續升且少數開放升逾 1 碼）對決「台股量縮收 39,075 後夜盤挫 720 點迎封關＋Google TPU 明年投片追平輝達／聯發科拚 $160 億 ASIC＋Oracle 向博通融資 $157 億買 OpenAI Jalapeño＋智邦獲 BIS 確認誤列豁免＋EIA 累庫 500 萬桶壓垮油價 3% 卻撞上胡塞襲擊沙國吉贊 40 萬桶煉油廠油輪與利雅德電廠」結構戰</p>
+        <p class="meta" style="margin-top:1.2em">依據筆記：notes/12-31-daily-report.md ｜ 嚴格 100% 萃取自 wiki/ 今日 7 篇新條目</p>
+        <aside class="notes">2026 年 12 月 31 日週四早報，今天同時是台股與美股 2026 年最後一個封關交易日。隔夜聯準會 12 月 FOMC 會議紀要全面放鷹，不僅揭露幾乎所有官員支持 2027 年繼續升息、少數甚至準備升逾 1 碼，更首度直接點名龐大 AI 企業資本支出推升需求通膨；結果壓垮美股連三黑、道瓊跌破五萬點、標普出現 50/200 日均線死亡交叉，並把台指期夜盤拖累重挫 720 點。但產業微觀結構卻出現三大突破：Google TPU 明年於台積電投片將追平輝達（聯發科拚 2027 年 160 億美元 ASIC）、甲骨文向博通融資 157 億美元採購 OpenAI 自研晶片 Jalapeño、智邦獲得美國 BIS 即刻豁免管制；能源市場則在 EIA +500 萬桶壓垮油價 3% 之際，爆出胡塞實彈擊中沙國吉贊 40 萬桶煉油廠油輪的盲盒尾部風險。今天我們用 11 頁深度漏斗逐層拆解。</aside>
+      </section>
+
+      <!-- ═══ 第 2 頁｜宏觀定價（1/2）：12/30 美股連三黑、道瓊破 50K × 標普現死亡交叉 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（1/2）｜12/30 美股連三黑、道瓊失守 50,000 點 × 標普現死亡交叉</h2>
+        <ul>
+          <li>
+            <strong>美股連續三日收低，科技與 AI 權值領跌</strong>：道瓊跌 <strong>493.43 點（-0.98%）</strong> 收 49,962.51 跌破五萬、標普跌 <strong>61.96 點（-0.84%）</strong> 收 7,331.44、那指跌 <strong>206.51 點（-0.83%）</strong> 收 24,729.82、費半跌 <strong>143.45 點（-1.49%）</strong> 收 9,491.35（SpaceX -2%、NVDA -2.46% 收 $136.67、Meta ＞-2%、TSMC ADR -0.35% vs Anthropic +2.02%）。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="https://money.udn.com/money/story/5612/9972252" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/us-wall-street-3day-loss-sp500-death-cross-fed-minutes-2026-12-31.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>標普 500 形成 50/200 DMA 死亡交叉，跨年封關亞盤清淡承壓</strong>：LPL 統計 1950 年來標普死亡交叉後 6 個月內收跌機率達 <strong>45%</strong>（一般日 30%），12 個月平均仍 +6.6%；道瓊與那指仍低於史高 8.7% 與 10.8%。12/31 日韓休市，澳股早盤跌 <strong>0.65%</strong>、恆生期指報 22,599。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-wall-street-3day-loss-sp500-death-cross-fed-minutes-2026-12-31.html">[Wiki]</a> <a href="../../wiki/us-market-core-ppi-49pct-dow-plunge-786-nasdaq100-death-cross-2026-12-16.html">[那指 100 死亡交叉 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 1: 12/30 美股連三黑、死亡交叉與跨年封關亞盤座標 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="2026年12月30日美股四大指數收盤、標普死亡交叉與亞盤封關座標">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/30 美股連三黑與技術破位座標：道瓊失守五萬點 × 標普死亡交叉擴散</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">美股四大指數連三黑</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">道瓊 49,962 (-0.98%)</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">標普 7,331 (-0.84%)｜那指 -0.83%</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">SOX 9,491 (-1.49%)｜NVDA -2.46%</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">標普 500 死亡交叉警訊</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">50 DMA &lt; 200 DMA（12/29）</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">6 個月內收跌機率 45%（均 30%）</text>
+          <text x="330" y="148" fill="#6ee7b7" font-size="13.5">12 個月平均仍 +6.6%｜全年 +7.1%</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">年線回撤與 12/31 亞盤</text>
+          <text x="618" y="98" fill="#e2e8f0" font-size="15.5" font-weight="700">日韓休市｜澳股 -0.65%</text>
+          <text x="618" y="124" fill="#cbd5e1" font-size="14">那指距史高 -10.8%｜道瓊 -8.7%</text>
+          <text x="618" y="148" fill="#6ee7b7" font-size="13.5">Anthropic +2.02%｜能源年漲 ~40%</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜死亡交叉自 12/16 那指 100 正式蔓延至標普 500 大盤，高久期權值修正壓力升溫］</strong>道瓊跌回五萬點之下且標普出現 50/200 日均線死亡交叉，歷史數據提示未來半年的震盪與回撤機率明顯高於常態，僅能源板塊（+40% YTD）與個別 AI 標的維持抗跌。
+        </div>
+        <aside class="notes">先看美股總經盤面：週三美股連三天收黑，道瓊大跌 493 點收 49,962 點再度失守五萬點大關，標普跌 0.84%、那指跌 0.83%、費半跌 1.49% 收 9,491 點；個股方面 SpaceX 跌 2%、輝達跌 2.46% 收 136.67 美元、Meta 跌逾 2%，只有 Anthropic 逆勢漲 2%。更值得警惕的是，標普 500 指數前一日正式出現 50 日均線跌破 200 日均線的死亡交叉，LPL 統計自 1950 年以來，死亡交叉出現後半年內下跌機率高達 45%，遠高於一般交易日的 30%。</aside>
+      </section>
+
+      <!-- ═══ 第 3 頁｜宏觀定價（2/2）：FOMC 鷹派紀要點名 AI 投資通膨、開放升逾 1 碼 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（2/2）｜FOMC 紀要全面放鷹：點名「AI 投資」推升通膨、開放單次升逾 1 碼</h2>
+        <ul>
+          <li>
+            <strong>「幾乎全體」支持 2027 續升息，首度將龐大 AI 資本支出定性為需求通膨引擎</strong>：12/8–9 會議一致升息至 <strong>4.00%–4.25%</strong>；紀要指出幾乎所有官員認為通膨風險上傾、基準展望需再升息，且越來越認同高通膨來自強勁總需求與 <strong>龐大的 AI 企業投資</strong>（核心 PCE <strong>3.4%</strong> vs 2% 目標，失業率約 4%）。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/us-wall-street-3day-loss-sp500-death-cross-fed-minutes-2026-12-31.html">[Wiki]</a> <a href="../../wiki/us-wall-street-10y-506-fed-minutes-tips-cuba-2026-12-30.html">[12/30 FOMC 前瞻 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>「少數」官員開放升逾 1 碼選項，CME 定價 1 月升息機率 85%</strong>：若通膨進展停滯，少數官員已準備採取 <strong>超過 1 碼</strong> 升息；市場鎖定 <strong>1/26–27 升息至 4.25%–4.50%（85%）</strong> 並押注 3–4 月續升，美債 <strong>2Y 收 4.845%（-2 bps）</strong>、<strong>10Y 守 5.064%</strong>、<strong>30Y 升至 5.479%（+2 bps）</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html" target="_blank" rel="noopener">[CNBC 美債]</a> <a href="https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/us-wall-street-3day-loss-sp500-death-cross-fed-minutes-2026-12-31.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{AI 龐大投資與強需求推升核心 PCE 3.4\%} \longrightarrow \text{FOMC 紀要預告 2027 續升（含升逾 1 碼選項），10Y 守 5.064\%} \longrightarrow \text{封殺「Fed 停升」幻想，壓抑高倍數科技股並外溢亞股}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜Carson Group 定調「通膨型成長牛市」仍在 vs FOMC 紀要將 AI Capex 視為通膨引擎且開放升逾 1 碼］</strong>紀要徹底打破市場期盼 Fed 因 AI 建設放緩而停手的預期；在 30Y 殖利率攀上 5.479% 之際，僅具實質自由現金流或壟斷定價權者方能抵禦折現率重估。
+        </div>
+        <aside class="notes">真正壓低昨天盤面的是聯準會 12 月 FOMC 會議紀要！紀要措辭非常鷹派：第一，幾乎所有官員支持 2027 年進一步升息；第二，官員形成共識，認為現在 3.4% 的核心通膨不是短暫的油價或關稅衝擊，而是來自強勁總需求跟「龐大的 AI 企業資本支出」；第三，甚至有少數官員表明，如果通膨降不下來，已準備採取「超過 1 碼」的升息幅度！結果 10 年期殖利率死守 5.064%、30 年期爬上 5.479%，1 月再升 1 碼機率維持在 85%。</aside>
+      </section>
+
+      <!-- ═══ 第 4 頁｜匯市與大宗商品：EIA +500 萬桶壓垮油價 3%、DXY 逼 107、黃金探 $3,524 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>二、匯市與大宗商品｜EIA +500 萬桶壓垮油價 3%，DXY 衝近 107（¥162.4）壓金價探 $3,524</h2>
+        <ul>
+          <li>
+            <strong>EIA 商業原油庫存 +500 萬桶（SPR 降 370 萬桶），WTI 挫 3.26% 收 $76.36、Brent 收 $87.03</strong>：截至 12/25 當週 EIA 商業庫存升至 <strong>4.283 億桶</strong>（預期減 210 萬桶，預期差逾 +700 萬桶）且美日產量創 <strong>1,419.2 萬桶</strong> 新高；惟分析師 Anas Alhajji 揭為「假動作（Head Fake）」，主因 <strong>SPR 單週釋出 370 萬桶至 2.557 億桶</strong>。市場在 2027 過剩預警下忽略沙國油輪遇襲。
+            <span class="supplement">🔗 來源：<a href="https://nationthailand.com/business/energy/40057277" target="_blank" rel="noopener">[Nation Thailand]</a> <a href="https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises" target="_blank" rel="noopener">[Bloomberg]</a> <a href="../../wiki/oil-eia-5m-build-wti-76-brent-87-gold-3524-dxy-106-9-2026-12-31.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>DXY 衝至 106.85–106.96 逼近 107，USD/JPY 守 ¥162.4、黃金挫向 $3,522–$3,540</strong>：受鷹派紀要與 10Y 5.064% 帶動，美元連三強攻向 107 關卡、日圓盤中探 <strong>¥162.79</strong>（收 ¥162.35–¥162.47）逼近 <strong>¥163 干預紅線</strong>；現貨黃金探 <strong>$3,522–$3,540</strong>（約 $3,524–$3,533 收盤），創 2013 來最差年線。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/oil-eia-5m-build-wti-76-brent-87-gold-3524-dxy-106-9-2026-12-31.html">[Wiki]</a> <a href="../../wiki/spr-1982-low-oil-hormuz-gold-jobs-2026-12-03.html">[SPR 新低 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 2: 12/31 跨資產大宗商品與匯市座標 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="2026年12月31日EIA庫存500萬桶油價跌3%、美元逼107與黃金探3524座標">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/31 油金匯定價座標：EIA +500 萬桶打趴油價 3% × 美元逼 107 壓金價探 $3,524</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="42" y="70" fill="#38bdf8" font-size="15" font-weight="700">EIA +500 萬桶壓低原油</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">WTI $76.36｜Brent $87.03</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">WTI -3.26%／Brent -2.62%</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">SPR 再減 370 萬桶至 2.557 億桶</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fca5a5" font-size="15" font-weight="700">強美元逼 107、日圓緊繃</text>
+          <text x="330" y="98" fill="#f87171" font-size="15.5" font-weight="700">DXY 106.9｜JPY ~162.4</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">盤中高見 ¥162.79 逼干預極限</text>
+          <text x="330" y="148" fill="#fca5a5" font-size="13.5">10Y 5.064%＋1 月升息 85% 支撐</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">黃金創 2013 來最差年線</text>
+          <text x="618" y="98" fill="#fde047" font-size="15.5" font-weight="700">$3,522–$3,540 多週新低</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">逼近 11/26 低點 $3,500 大關</text>
+          <text x="618" y="148" fill="#fbbf24" font-size="13.5">道富空頭情境區間 $3,250–$4,000</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜黃金兩週連破 $3,600／$3,550 逼近 $3,500 防線；SPR 較 12/03 再縮 1,480 萬桶至 2.557 億桶］</strong>商業庫存表面累庫 500 萬桶掩蓋了戰略儲備 SPR 持續失血，在今日盲盒沙國吉贊煉油廠油輪遇襲背景下，油市空頭過度定價 2027 過剩藏有反轉風險。
+        </div>
+        <aside class="notes">大宗與匯市昨天出現顯著分化：油市被 EIA 官方庫存暴增 500 萬桶徹底打趴，WTI 重挫 3.26% 收 76.36 美元、布蘭特跌 2.62% 收 87.03 美元，市場甚至無視沙國煉油廠油輪遇襲！但仔細拆解數據，這 500 萬桶很大一部分是美國戰略石油儲備 SPR 單週又放出了 370 萬桶、總量跌到 2.557 億桶的帳面挪移，這讓美國能源戰略緩衝更薄。同時在鷹派紀要下，美元指數連三漲逼近 107，日圓守在 162.4 緊貼 163 干預線，黃金則進一步下探 3,522 到 3,540 美元，確定寫下 2013 年來最差年線。</aside>
+      </section>
+
+      <!-- ═══ 第 5 頁｜全球科技主線（1/2）：Google TPU 明年投片追平輝達、Meta 轉租與去 CUDA 化 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（1/2）｜Google TPU 明年投片追平輝達，Meta 轉租產能 × AI 降低去 CUDA 門檻</h2>
+        <ul>
+          <li>
+            <strong>路透獨家：Google 2027 年 TPU 於台積電等晶圓廠投片總量將追平輝達</strong>：Google 正將自研 TPU 擴展至外部銷售與雲端出租，且輝達大客 <strong>Meta</strong> 已同意向 Google 與黑石支持之 <strong>Crux AI</strong> 租用明年大部分 Google TPU 產能。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9971946" target="_blank" rel="noopener">[經濟日報／路透]</a> <a href="../../wiki/google-tpu-tsmc-wafer-parity-nvidia-mediatek-winner-2026-12-31.html">[Wiki]</a> <a href="../../wiki/google-mediatek-tpu-v10-hbm5-base-die-emib-t-2026-11-29.html">[TPU v10 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>輝達經銷商遭逢砍單「地震」，AI 輔助編譯打破 CUDA 護城河</strong>：經銷商近月遇客戶取消訂單（因領導層動盪、國會轉運中國調查與融資收緊），且 AI 協助開發的新軟體工具降低遷移成本，AMD 與 Google 替代討論急升。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9971946" target="_blank" rel="noopener">[經濟日報／路透]</a> <a href="../../wiki/google-tpu-tsmc-wafer-parity-nvidia-mediatek-winner-2026-12-31.html">[Wiki]</a> <a href="../../wiki/nvidia-delayed-10q-sec-doj-megaspeed-jensen-1dollar-2026-12-10.html">[輝達調查 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 3: AI 晶片市占版圖地震：輝達逆風 vs Google TPU 追平投片 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="Google TPU 2027年晶圓投片追平輝達與Meta轉租及台積電聯發科受惠結構">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">AI 晶圓投片地震：Google TPU 2027 產量追平輝達，台積電通吃雙單、聯發科迎大爆發</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">輝達（NVDA）三重鬆動壓力</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">經銷商砍單＋股價 -2.46%</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">高層動盪＋國會走私調查＋融資緊</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">AI 編譯工具削弱 CUDA 綁定壁壘</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="330" y="70" fill="#38bdf8" font-size="15" font-weight="700">Google TPU 外溢大擴張</text>
+          <text x="330" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">2027 投片量追平輝達</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">Meta 簽約租用明年大部分產能</text>
+          <text x="330" y="148" fill="#38bdf8" font-size="13.5">聯手黑石支持 Crux AI 向外租賃</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="618" y="70" fill="#6ee7b7" font-size="15" font-weight="700">台積電通吃 × 聯發科大贏家</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">聯發科 2027 ASIC $160 億</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">TPU v8/v9 主力，奪 20% 市占</text>
+          <text x="618" y="148" fill="#6ee7b7" font-size="13.5">台積電通吃雙雄＋世芯／創意受惠</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜台積電靠 Google TPU 投片對沖輝達市占流失，聯發科 2027 年 AI ASIC 目標上看 $160 億］</strong>即使非輝達陣營崛起導致 NVDA 估值承壓，所有旗艦 TPU 與 ASIC 先進製程依舊高度匯聚於台積電（2330），對台積電 2027 年稼動率形成堅實雙引擎護城河。
+        </div>
+        <aside class="notes">科技主線今天有一則路透社的震撼彈：訪問十多位高層後揭露，Google 明年在台積電等晶圓廠的 TPU 投片總量，將大致追平輝達！而且輝達的原本大客戶 Meta 已經同意向 Google 跟黑石支持的 Crux AI 租用明年大部分的 TPU 產能。業界高層形容這就像一場地震，因為輝達面臨高層動盪、國會轉運調查跟融資收緊，加上現在用 AI 輔助開發的編譯工具讓企業更容易擺脫 CUDA 綁定，部分經銷商甚至已經遇到客戶砍單！對台股來說，台積電通吃兩邊投片完全免疫，而負責 TPU v8、v9 的聯發科更喊出明年 AI ASIC 營收上看 160 億美元，成為最大贏家。</aside>
+      </section>
+
+      <!-- ═══ 第 6 頁｜全球科技主線（2/2）：Oracle 向博通融資 $157 億採購 OpenAI Jalapeño ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（2/2）｜Oracle 向博通融資最高 $157 億，採購 OpenAI 推論晶片 Jalapeño</h2>
+        <ul>
+          <li>
+            <strong>供應商融資（5.5% 固定年息／5 年攤還）揭露，總採購額恐逾 $157 億</strong>：監管文件證實 <strong>Oracle</strong> 可於 <strong>2029/03/29 前</strong> 向 <strong>Broadcom</strong> 動用最高 <strong>$157 億</strong>（11/30 尚未動用），購買 OpenAI 客製推論晶片 <strong>Jalapeño</strong> 後轉租 OpenAI，支撐 5 年 <strong>$3,000 億</strong> 算力合約與 <strong>$2,630 億</strong> 租賃承諾（Abilene Stargate 已提前完工）。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/oracle-broadcom-15-7b-financing-openai-jalapeno-chips-2026-12-31.html">[Wiki]</a> <a href="../../wiki/broadcom-q4-ai-sales-soar-245pct-125b-fy27-outlook-2026-12-10.html">[博通 FY27 $1,250 億 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>Jalapeño 推論效率比肩 Blackwell × SB Energy 300 MW 部署洽談</strong>：Yole Group 評 Jalapeño（6 月發表／8 月測試）推論效率已可比肩甚至超越 Blackwell GPU；OpenAI 正洽軟銀支持之 SB Energy 租用 <strong>300 MW</strong> 園區部署 Jalapeño，全面夾擊輝達推論市占。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-openai-banks-credit-resistance-5-2b-ipo-2026-12-17.html">[OpenAI 銀行信貸阻力 Wiki]</a> <a href="../../wiki/oracle-q2-fy27-cloud-jumps-80pct-debt-135b-rpo-2026-12-15.html">[甲骨文債務 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{五大銀行團收緊 OpenAI 授信} \longrightarrow \text{博通親自提供 \$157 億（5.5\%）供應商融資買 Jalapeño} \longrightarrow \text{支撐博通 FY27 \$1,250 億 ASIC 目標並加速 AI 推論去輝達化}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照｜從銀行團抗拒 OpenAI 循環貸款到博通親上火線授信 $157 億，AI 基建進入「晶片商自辦信貸」模式］</strong>此舉在短線上維持了 Stargate 園區與台廠 800G 網通／光通訊拉貨動能，但也使博通與甲骨文的資產負債表與 OpenAI 商業化進度更緊密綁定。
+        </div>
+        <aside class="notes">除了 Google TPU，另一條去輝達化戰線來自 OpenAI 跟博通！CNBC 揭露甲骨文已經跟博通安排最高 157 億美元的供應商融資，固定年利率 5.5%、分五年按季攤還，專門用來採購 OpenAI 跟博通合作的客製化推論晶片 Jalapeño，再租回給 OpenAI 使用。這把之前銀行團拒絕擴大 OpenAI 貸款的缺口用供應商融資補了起來，也讓甲骨文順利支撐 3,000 億美元的算力合約跟高達 2,630 億美元的資料中心租賃承諾；同時 Jalapeño 的推論效率已直逼甚至超越 Blackwell，讓輝達在推論端再添強敵。</aside>
+      </section>
+
+      <!-- ═══ 第 7 頁｜台廠供應鏈落地（1/2）：台股量縮收 39,075 點、外資期空擴至 10.45 萬口、夜盤挫 720 點 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台廠供應鏈落地（1/2）｜台股量縮收 39,075 點，外資淨空單破 10.45 萬口、夜盤挫 720 點迎封關</h2>
+        <ul>
+          <li>
+            <strong>12/30 靠台積電尾盤急拉收 2,175 元收 39,075.91 點（+301.47 點），惟成交縮至 4,584 億創次低</strong>：台積電盤中低探 2,130 元後尾盤拉升 35 元（+1.64%），單檔貢獻約 <strong>276–280 點</strong> 撐住三萬九；然三大法人反手賣超 <strong>85.44 億</strong>（<strong>外資賣超 164.41 億</strong> 終止連 4 買、投信 +14.92 億、自營 +64.05 億）。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9972252" target="_blank" rel="noopener">[經濟日報／中央社]</a> <a href="../../wiki/tw-stock-39075-2day-gain-tx-night-minus-720-closing-day-2026-12-31.html">[Wiki]</a> <a href="../../wiki/tw-stock-38774-surge-904-foreign-buy-224b-tx-night-minus-370-2026-12-30.html">[12/30 台股 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>外資期貨淨空單擴大至 104,552 口，台指期夜盤挫 720 點收 38,470 點</strong>：外資空單增 1,616 口至 108,744 口、淨空單單日增 <strong>2,558 口</strong>；大華銀投信郭修誠點出轉強三大指標：<strong>(1) 量能擴增、(2) 費半重返 10,000 點、(3) 投信結帳後外資回補與空單回補</strong>。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9972252" target="_blank" rel="noopener">[經濟日報／中央社]</a> <a href="../../wiki/tw-stock-39075-2day-gain-tx-night-minus-720-closing-day-2026-12-31.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{12/30 無量拉抬 4,584 億＋外資賣 164 億／期空 10.45 萬口} \longrightarrow \text{隔夜美股鷹派紀要挫費半 1.49\%} \longrightarrow \text{夜盤重挫 720 點收 38,470，今日封關回測 38,300–38,500 支撐}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜夜盤 -720 點迫使 12/31 封關日回測 38,300–38,500 支撐，未補量逾 5,500 億難越年線 40,595］</strong>外資期現雙空（現貨 -164 億＋淨空單 10.45 萬口）反映跨年避險心態，建議封關日避開融資高槓桿追價，靜待元旦後外資回補訊號。
+        </div>
+        <aside class="notes">回到台股封關日盤前觀察：昨天台股雖然上漲 301 點收在 39,075 點，但全靠台積電尾盤硬拉 35 元收 2,175 元、單檔貢獻近 280 點撐起來的，成交量更縮水到 4,584 億元創下年度次低量！而且外資趁機翻臉賣超 164 億元，台指期淨空單一口氣擴大到 104,552 口，加上昨晚美股費半跌 1.49%，把台指期夜盤拖累大跌 720 點收在 38,470 點。今天封關日先守 38,300 到 38,500 點區間支撐，未來大盤要真正轉強，必須看到量能放大、費半站回一萬點、以及元旦後外資空單回補這三大訊號。</aside>
+      </section>
+
+      <!-- ═══ 第 8 頁｜台廠供應鏈落地（2/2）：聯發科 $160 億 ASIC × 智邦（2345）獲美 BIS 確認誤列豁免 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台廠供應鏈落地（2/2）｜聯發科拚 $160 億 AI ASIC × 智邦（2345）獲 BIS 確認誤列豁免</h2>
+        <ul>
+          <li>
+            <strong>聯發科（2454）承接 TPU v8／v9 成核心贏家，2027 年目標看 160 億美元（20% 市占）</strong>：首款資料中心 AI 加速器自 9 月小量出貨，有信心 <strong>Q4 達 $25 億營收</strong>、2027 年達目標上緣 <strong>$160 億</strong>（占整體 AI ASIC 市場約 20%），同步帶動 <strong>世芯-KY（3661）與創意（3443）</strong>。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9971946" target="_blank" rel="noopener">[經濟日報／路透]</a> <a href="../../wiki/google-tpu-tsmc-wafer-parity-nvidia-mediatek-winner-2026-12-31.html">[Wiki]</a> <a href="../../wiki/mediatek-ayar-labs-tsmc-coupe-optical-asic-2026-12-04.html">[聯發科 COUPE Wiki]</a></span>
+          </li>
+          <li>
+            <strong>智邦（2345）12 天火速平反：美 BIS ERC 一致除名華運物流別名並即刻豁免</strong>：BIS 指引確認智邦為獨立實體，即使聯邦公報尚未完成正式修訂，華運（NT$4.54 億倉儲合約）實體清單管制 <strong>即日起不適用於智邦</strong>，解除 800G/1.6T AI 交換器法遵疑慮。
+            <span class="supplement">🔗 來源：<a href="https://technews.tw/2026/12/31/accton-export-control-controversy-ends-us-bis-confirms-error/" target="_blank" rel="noopener">[TechNews]</a> <a href="../../wiki/tw-accton-bis-entity-list-error-cleared-2026-12-31.html">[Wiki]</a> <a href="../../wiki/tw-10-firms-bis-entity-list-ubitus-dejin-accton-2026-12-20.html">[12/20 BIS 十台企 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 4: 台廠雙引擎（ASIC 160億＋智邦豁免 800G 交換器） -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="聯發科TPU ASIC 160億美元成長與智邦BIS實體清單平反豁免雙引擎圖譜">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">2027 台廠非輝達結構雙引擎：聯發科 ASIC 百億放量 × 智邦 800G 交換器法遵清零</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="42" y="70" fill="#6ee7b7" font-size="15" font-weight="700">1. 聯發科（2454）TPU 飆速</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">Q4 $25B → 2027 $160B</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">承接 TPU v8/v9，奪 20% ASIC 市占</text>
+          <text x="42" y="148" fill="#38bdf8" font-size="13.5">同步帶旺台積電、世芯-KY、創意</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="330" y="70" fill="#38bdf8" font-size="15" font-weight="700">2. 智邦（2345）BIS 平反豁免</text>
+          <text x="330" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">ERC 一致同意即刻移出豁免</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">釐清華運 NT$4.54 億純租倉關係</text>
+          <text x="330" y="148" fill="#38bdf8" font-size="13.5">12 天除名解除美系 CSP 採購疑慮</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">3. 高速互連與光通訊共振</text>
+          <text x="618" y="98" fill="#fde047" font-size="15.5" font-weight="700">Jalapeño ＋ 800G 漲價</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">Oracle $157 億擴大機櫃網通拉貨</text>
+          <text x="618" y="148" fill="#6ee7b7" font-size="13.5">對接昨日 800G/1.6T 漲價 10–30%</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜聯發科 2027 $160 億 ASIC＋智邦 BIS 豁免＋昨日 800G/1.6T 光模組喊漲 10%–30%，構築台廠最具基本面護城河主線］</strong>相較大盤受制於外資期空與低量，客製化晶片（ASIC）與非紅 AI 交換器／光通訊訂單已跨入 2027 年實質放量期。
+        </div>
+        <aside class="notes">在大盤震盪築底之下，台廠今天有兩條含金量極高的基本面主線：第一是聯發科，承接 Google TPU v8、v9 專案，首款 AI 加速器已經從 9 月小量出貨，Q4 目標 25 億美元，2027 年更上看 160 億美元，拿下整體 AI ASIC 市場兩成市占；第二是網通大廠智邦，12 月 19 號才因為跟華運物流有 4.54 億租倉合約被美國商務部 BIS 誤列為實體清單別名，今天 BIS 正式公告最終用戶審查委員會一致通過把智邦移除，而且在公報正式修訂前就「立即豁免適用管制」，短短 12 天火速平反，完全掃除智邦出貨 800G AI 交換器的法遵障礙！</aside>
+      </section>
+
+      <!-- ═══ 第 9 頁｜🔮 AI 焦點盲盒（1/2）：胡塞實彈擊中沙國吉贊 40 萬桶煉油廠油輪與四處關鍵基建 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（1/2）｜胡塞實彈擊中沙國吉贊 40 萬桶煉油廠油輪，宣稱打擊利雅德電廠</h2>
+        <ul>
+          <li>
+            <strong>入選理由＆UKMTO 實彈確認：吉贊（Jazan）40 萬桶／日煉油廠外海油輪中彈</strong>：就在油價單日重挫 3% 之際，英國海事貿易行動組織（UKMTO）證實 <strong>12/30 01:46 GMT</strong> 沙國紅海沿岸 <strong>Aramco 吉贊煉油廠（日產 40 萬桶）</strong> 外海油輪遭拋射物擊中（船員安全、無漏油）；沙國聯軍證實拋射物落入吉贊省並兩度拉響防空警報。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-houthis-strike-saudi-jazan-refinery-riyadh-vision2030-2026-12-31.html">[Wiki]</a> <a href="../../wiki/oil-eia-5m-build-wti-76-brent-87-gold-3524-dxy-106-9-2026-12-31.html">[EIA 與油價 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>胡塞宣稱攻擊兩港、阿布哈機場與利雅德電廠，直刺 MBS「Vision 2030」</strong>：自 7 月戰火重啟（源自 2 月美以伊戰爭），胡塞近年多次打擊利雅德 <strong>KAFD 金融區內 Aramco 與 PIF 總部</strong>，迫使沙國加碼國防支出並衝擊外資信心（沙國財長雖稱具韌性承受長期衝突）。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-houthis-strike-saudi-jazan-refinery-riyadh-vision2030-2026-12-31.html">[Wiki]</a> <a href="../../wiki/houthis-strike-riyadh-faisaliah-tower-oil-hormuz-2026-12-07.html">[12/07 胡塞襲利雅德 Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 I/II｜市場正因 EIA +500 萬桶集體做空原油，卻忽略紅海 40 萬桶／日實質煉化樞紐已遭實彈波及］</strong>過往襲擊多停留在荷姆茲或利雅德高樓警戒，此次 UKMTO 證實 Jazan 煉油廠油輪中彈，代表紅海沿岸能源基礎設施已進入實質打擊範圍。
+        </div>
+        <aside class="notes">今天的 AI 焦點盲盒直擊一個市場嚴重錯價的盲點：就在昨晚油市因為 EIA 帳面庫存增加 500 萬桶而大跌 3%、大家集體交易明年原油供給過剩的時候，英國海事貿易行動組織 UKMTO 證實，台北時間昨天早上快十點（GMT 01:46），葉門胡塞武裝在紅海擊中了一艘停靠在沙烏地阿美吉贊煉油廠外海的油輪！吉贊煉油廠日產能高達 40 萬桶，胡塞同時還宣稱攻擊了沙國兩座港口、阿布哈機場跟首都利雅德的發電廠，過去幾個月他們更鎖定利雅德金融區內 Aramco 跟主權基金 PIF 的總部，直接威脅王儲 MBS 的 2030 願景計畫！</aside>
+      </section>
+
+      <!-- ═══ 第 10 頁｜🔮 AI 焦點盲盒（2/2）：紅海煉化遇襲對撞美 SPR 2.557 億桶低水位三線矩陣 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（2/2）｜紅海遇襲 × SPR 2.557 億桶枯竭：三線尾部外溢矩陣</h2>
+        <ul>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{胡塞擊中 Jazan（40 萬桶/日）油輪＋宣稱襲利雅德電廠} \longrightarrow \text{紅海保費與沙國國防財政雙升（對撞美 SPR 僅 2.557 億桶）} \longrightarrow \text{引爆油價錯價空頭回補、遠東航運石化成本脈衝與 PIF 科技注資放緩}$$
+          </li>
+        </ul>
+        <!-- SVG Chart 5: 胡塞襲沙國基建與美 SPR 枯竭三線尾部風險矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="胡塞襲擊沙國吉贊煉油廠油輪與利雅德電廠對油價錯價、航運保費與PIF資本三線外溢矩陣">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">紅海煉化遇襲三線外溢矩陣：油價錯價反轉 × 遠東運價／石化成本 × PIF 資本收縮</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">1. 油價錯價與 SPR 枯竭</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">美 SPR 縮至 2.557 億桶</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">44 年低點續探缺乏斷流緩衝</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">Jazan 若停擺恐觸發急劇軋空</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">2. 紅海保費與遠東成本</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">紅海＋荷姆茲雙航道夾擊</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">推升戰爭險保費與繞道天數</text>
+          <text x="330" y="148" fill="#fbbf24" font-size="13.5">壓抑亞洲航運／石化毛利預期</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">3. Vision 2030 資本排擠</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">KAFD／PIF 國防預算分流</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">沙國財長雖稱具韌性仍添疑慮</text>
+          <text x="618" y="148" fill="#38bdf8" font-size="13.5">恐間接放緩中東 AI 基建注資</text>
+        </svg>
+        <div class="callout">
+          <strong>［盲盒外溢評估 II/II｜從 12/07 利雅德地標、12/25 阿曼油輪到 12/30 吉贊煉油廠，雙航道實彈升級撞上美 SPR 創低］</strong>若 1 月吉贊損害評估惡化或 KAFD 金融區再受襲，除原油可能迅速收復 $80/$90 大關外，亦將加劇通膨黏性並進一步綁死聯準會 2027 降息空間。
+        </div>
+        <aside class="notes">把這顆盲盒延伸推演，它會從三個方向衝擊 2027 年市場：第一，美國戰略石油儲備 SPR 昨天已經降到 2.557 億桶、比 12 月初又少了一千多萬桶，幾乎沒有緩衝空間，一旦吉贊 40 萬桶煉油廠或紅海出口真的斷流，現在押注原油過剩的空頭將面臨猛烈軋空；第二，紅海跟荷姆茲海峽同時升溫，推高戰爭險保費跟遠東石化、海運成本；第三，沙國如果被迫把更多石油收入轉去打仗跟防空，主權基金 PIF 對外投資美國 AI 基建跟新創的銀彈也可能跟著放緩。</aside>
+      </section>
+
+      <!-- ═══ 第 11 頁｜短線催化劑雷達 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>六、短線催化劑雷達（Catalysts）｜12/31 封關測試 → 元旦關稅＆¥163 防線 → 1/26 FOMC 決策</h2>
+        <ul>
+          <li>
+            <strong>2026-12-31（今日）台股 2026 年封關日（夜盤 -720 點開盤測試）× 美股封關交易</strong>
+            <span class="supplement">📌 核心指標：加權指數能否守住 38,300–38,500 點並消化外資 104,552 口淨空單與 4,584 億量縮壓力；追蹤 <strong>智邦（2345）</strong> 獲 BIS 豁免後正式重訊＆法人回補，以及 <strong>聯發科（2454）</strong> TPU 題材開盤表現。</span>
+            <span class="supplement">📊 台股量化影響：夜盤重挫 720 點（收 38,470）先考驗 38,300 支撐，元旦開紅盤後須見成交量回升逾 5,500 億＋費半重返 10,000 點，方有機會挑戰年線 40,595。</span>
+          </li>
+          <li>
+            <strong>2027-01-01/03（加國 50% 關稅／新國會／紅海＆¥163）→ 01-26–27（FOMC 決議）＆ Q1 聯發科法說</strong>
+            <span class="supplement">📌 核心指標：日本財務省於 USD/JPY <strong>¥163.00</strong> 干預動作與黃金 <strong>$3,500</strong> 防線；UKMTO／沙國對吉贊 40 萬桶煉油廠損害報告；1/26–27 FOMC（85% 定價升息至 4.25%–4.50%，緊盯是否啟動「升逾 1 碼」討論）；聯發科 Q1 法說驗證 Q4 $25 億與 2027 $160 億 ASIC 進度。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜封關日逢夜盤 -720 點避險洗盤，嚴控槓桿、元旦後聚焦「ASIC 雙雄＋智邦 BIS 豁免＋800G 光通訊」］</strong>高利率環境與死亡交叉下大盤震盪難免，惟非輝達化 ASIC 擴產（台積電／聯發科／世芯／創意）與智邦 800G 交換器合規清零具明確 2027 成長能見度。
+        </div>
+        <aside class="notes">最後總結接下來幾週的關鍵催化劑：今天 12 月 31 號台股封關日，白天看台指期夜盤大跌 720 點後大盤能否守住 38,300 到 38,500 點區間，以及智邦獲 BIS 豁免與聯發科 TPU 雙利多能否逆勢抗跌；元旦假期則緊盯加拿大 50% 汽車關稅大限、1/3 美國新國會就職、日圓 163 干預線跟黃金 3,500 美元保衛戰，以及沙國吉贊煉油廠的損害評估；進入一月下旬最關鍵則是 1 月 26 到 27 號的 FOMC 會議與聯發科法說。祝大家跨年平安，元旦過後我們聚焦具實單支撐的 ASIC 跟 800G 網通光通訊主線！</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'fade',
+      width: 1200,
+      height: 720,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 1.5,
+      center: false
+    });
+  </script>
+</body>
+</html>

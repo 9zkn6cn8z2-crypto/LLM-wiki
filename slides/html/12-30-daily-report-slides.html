@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-30 全球金融市場日報 — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css">
+  <link rel="stylesheet" href="../../assets/slides.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ 第 1 頁｜封面與今日定調 ═══ -->
+      <section class="title-slide bg-overlay"
+               data-background-image="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80"
+               data-background-color="#0b1120"
+               data-background-opacity="0.35">
+        <h1>2026-12-30 全球金融市場日報</h1>
+        <p class="subtitle">美債 10Y 殖利率衝破 5.06%（10Y TIPS 創 2.884% 近月高）迎戰今晚 FOMC 紀要對決「台股強彈 904 點後夜盤回挫 370 點＋大陸光通訊模組喊漲 10%–30%＋三星成立 1.4nm One Team 拚 2029＋Google Gemini 4 遭駭催化資安與 2/9 聽證＋川普 Truth API 月費 $10 萬恐違憲」結構戰：12/29 美股連兩黑（道瓊 -0.05% 收 50,455.94、標普 -0.34% 收 7,393.40、那指 -0.62% 收 24,936.33 吐光聖誕行情、費半 -1.94% 收 9,634.80，TSMC ADR -1.56%、NVDA -1.23%、MU -4.54%、Alphabet -1.6% vs CrowdStrike／PANW +1.5%），古巴戰火點燃軍費債務與通膨憂慮令 10Y 衝破 5.06%（高見 5.11%）、2Y 守 4.86%、靜待今晚 FOMC 紀要檢視 8/19 官員喊 2027 升息 3 次分歧 × 金價連二日挫 2.6% 失守 $3,550（$3,540–$3,545 創逾月低／2013 來最差年線）、DXY 衝 106.69（BBDXY 年漲＞5% 創 2024 來最佳）／USD/JPY 逼 ¥162.7 干預紅線，API 原油庫存暴增 850 萬桶（預期 -210 萬桶）壓低 WTI 破 $80 收 $78.93、Brent 收 $89.37 × 台股 12/29 強彈 904.1 點收 38,774.44（三大法人買 378.41 億／外資 +224.44 億／量縮 5,271.72 億），隔夜夜盤挫 370 點考驗三萬八與年線 40,595 反壓（英業達砸 $2.2 億休士頓廠並處分穩懋逾 406 萬股、南茂 2.278 億入股捷創科技 7.74%）；大陸 800G 光模組漲 ≥10%、1.6T 漲 25%–30%（Marvell 60%–70%／Broadcom 20%–30% DSP 缺料）外溢華星光、眾達-KY、前鼎、波若威與達發／瑞昱 × 三星成立 SF1.4 One Team（2027/01 華城 S3 建線拚 2029 量產／4 層 GAA＋BSPDN）追趕台積電 A14（2028 量產／+15% 效能或 -30% 功耗）× Google 證實平安夜員工憑證破口致 Gemini 4 Hydrogen／Carbon 程式碼遭竊（Anthropic 同日停桌面掃描 -2.48%）、新國會 2/9 傳喚五大 AI CEO 作證 × 美聯邦法官 Oetken 裁定川普「Truth API」月收 $10 萬讓華爾街毫秒搶先讀取古巴空襲貼文極可能違憲（1/15 補充答辯）盲盒</p>
+        <p class="meta" style="margin-top:1.2em">依據筆記：notes/12-30-daily-report.md ｜ 嚴格 100% 萃取自 wiki/ 今日 7 篇新條目</p>
+        <aside class="notes">2026 年 12 月 30 日週三早報。昨日金融市場的核心矛盾在於「債市殖利率破頂壓縮風險資產」：市場擔憂美國空襲古巴將引爆長期軍費支出與財政赤字，推升美國 10 年期公債殖利率衝破 5.06%、10 年期 TIPS 實質殖利率創近月新高 2.884%。結果導致那斯達克吐光聖誕行情全數漲幅、費半重挫 1.94%、黃金連兩天大跌失守 3,550 美元，台股雖然昨日大漲 904 點收 38,774 點，但量縮僅 5,271 億且夜盤回挫 370 點。同時科技鏈傳出大陸光通訊 800G/1.6T 大漲 10%–30%、三星成立 1.4 奈米 One Team、Google Gemini 4 程式碼遭竊，而 AI 焦點盲盒則是聯邦法官裁定川普月費 10 萬美元的 Truth API 搶先餵單華爾街恐違憲！今天我們用 11 頁深度漏斗逐層剖析。</aside>
+      </section>
+
+      <!-- ═══ 第 2 頁｜宏觀定價（1/2）：12/29 美股連兩黑、費半挫 1.94% × 那指吐光聖誕行情 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（1/2）｜12/29 美股連兩黑、費半挫 1.94% 拖累那指吐光聖誕行情，資安逆揚</h2>
+        <ul>
+          <li>
+            <strong>美股連續第二日收低，科技半導體領跌</strong>：道瓊跌 <strong>25.98 點（-0.05%）</strong> 收 50,455.94、標普跌 <strong>25.57 點（-0.34%）</strong> 收 7,393.40、那指跌 <strong>154.30 點（-0.62%）</strong> 收 24,936.33 吐光上週三以來聖誕行情漲幅；<strong>費半重挫 190.28 點（-1.94%）</strong> 收 9,634.80（TSMC ADR -1.56%、NVDA -1.23%、MU -4.54%、Anthropic -2.48%、Alphabet -1.6%）。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="https://money.udn.com/money/story/5612/9969939" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/us-wall-street-10y-506-fed-minutes-tips-cuba-2026-12-30.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>資安股逆勢抗跌，週三亞盤早段跟隨拉回</strong>：CrowdStrike 與 Palo Alto Networks 逆勢上漲約 <strong>1.5%</strong>，惟三大指數仍朝連續第 4 年年線收紅邁進；週二晚標普期指跌 0.1%–0.4%、那指 100 期指跌 0.1%，週三亞盤 <strong>Kospi 跌 1.32%–1.79%</strong>、<strong>日經跌 0.22%</strong>、<strong>澳股跌 0.31%–0.32%</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-wall-street-10y-506-fed-minutes-tips-cuba-2026-12-30.html">[Wiki]</a> <a href="../../wiki/google-gemini-4-model-theft-cyber-stocks-ai-security-2026-12-30.html">[Gemini 4 資安 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 1: 12/29 美股四大指數與類股／亞盤分化座標 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="2026年12月29日美股四大指數收盤與費半／資安／亞盤分化圖譜">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/29 美股收盤座標：債息破 5.06% 壓垮費半與那指聖誕漲幅 vs 資安板塊逆勢吸金</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fbbf24" font-size="15" font-weight="700">美股三大指數連兩黑</text>
+          <text x="42" y="98" fill="#e2e8f0" font-size="15.5" font-weight="700">道瓊 50,455 (-0.05%)</text>
+          <text x="42" y="124" fill="#cbd5e1" font-size="14">標普 7,393 (-0.34%)｜那指 -0.62%</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">那指吐光 12/24 以來聖誕行情漲幅</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fca5a5" font-size="15" font-weight="700">費半領跌與權值拉回</text>
+          <text x="330" y="98" fill="#f87171" font-size="15.5" font-weight="700">SOX 9,634.80 (-1.94%)</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">TSMC ADR -1.56%｜NVDA -1.23%</text>
+          <text x="330" y="148" fill="#fca5a5" font-size="13.5">MU -4.54%｜Anthropic -2.48%</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="618" y="70" fill="#6ee7b7" font-size="15" font-weight="700">資安逆揚 vs 亞盤承壓</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">CRWD / PANW +1.5%</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">GOOGL -1.6%（Gemini 4 遭駭）</text>
+          <text x="618" y="148" fill="#fca5a5" font-size="13.5">12/30 亞盤 Kospi 領跌 1.3%–1.8%</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜那斯達克吐回聖誕行情全部漲幅，高久期科技股對 10Y 殖利率破 5.06% 敏感度急升］</strong>相較前日費半還逆勢翻紅 +0.84%，12/29 費半反手重挫 1.94% 並伴隨美光跌 4.54%，顯示年末低流動性下債息破頂正快速擠壓半導體估值。
+        </div>
+        <aside class="notes">先看美股總經盤面：週二美股連續第二天收黑，道瓊小跌 0.05%、標普跌 0.34%、那指跌 0.62%，這代表那斯達克已經把上週三聖誕行情起跑以來的漲幅全部吐光！重災區在費城半導體指數，大跌 1.94% 收 9,634 點，台積電 ADR 跌 1.56%、輝達跌 1.23%、美光更重挫 4.54%；少數逆勢抗跌的是資安股 CrowdStrike 跟 Palo Alto 上漲約 1.5%，今天早盤韓股 Kospi 也跟跌超過 1.3%。</aside>
+      </section>
+
+      <!-- ═══ 第 3 頁｜宏觀定價（2/2）：10Y 殖利率破 5.06%、10Y TIPS 創 2.884% × 今晚 FOMC 紀要 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（2/2）｜古巴戰火點燃 10Y 殖利率破 5.06%、10Y TIPS 創 2.884% 迎戰 FOMC 紀要</h2>
+        <ul>
+          <li>
+            <strong>軍費與債務憂慮推升美債殖利率與 TIPS 實質利率創 3–3.5 週新高</strong>：<strong>10 年期殖利率突破 5.06%</strong>（盤中觸 <strong>5.10%–5.11%</strong>）、<strong>2 年期守 4.86%</strong>；Tradeweb 顯示 <strong>5Y TIPS 升至 2.724%（+2.5 bps）</strong>、<strong>10Y TIPS 達 2.884%（+2.5 bps）</strong>、<strong>30Y TIPS 破 3.3%</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk" target="_blank" rel="noopener">[Bloomberg]</a> <a href="../../wiki/us-wall-street-10y-506-fed-minutes-tips-cuba-2026-12-30.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>今晚（12/30 14:00 ET）FOMC 會議紀要焦點：8/19 官員喊 2027 年升息 3 次</strong>：Fed 12 月升至 4.00%–4.25%，點陣圖中位數估明年升 2 次但 <strong>8 位官員估升 3 次</strong>；NewEdge CIO Dawson 警 2Y 破高將壓抑本益比，Dan Ives 則逆勢看多 2027 軟體（IGV）與資安（CRWD／MSFT／PLTR）。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/us-wall-street-10y-506-fed-minutes-tips-cuba-2026-12-30.html">[Wiki]</a> <a href="../../wiki/pimco-ai-1t-financing-ccc-credit-divergence-2027-2026-12-27.html">[PIMCO 實質殖利率 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{古巴戰火推升軍費赤字與通膨預期} \longrightarrow \text{10Y 殖利率破 5.06\%、10Y TIPS 達 2.884\%（2Y 守 4.86\%）} \longrightarrow \text{強化 2027 多次升息定價，壓縮高本益比科技股並待今晚 FOMC 紀要裁決}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜NewEdge 示警 2Y 4.86% 破位壓縮估值 vs Dan Ives 押注 2027 軟體／資安 AI 變現反彈］</strong>若今晚 FOMC 紀要確認 8 位官員之鷹派論述且 2Y 突破 2026 年高點，高估值權值將持續承壓；惟具企業真實付費與資安剛需標的仍獲買盤青睞。
+        </div>
+        <aside class="notes">為什麼美股會被壓下來？關鍵在債市！市場擔心美軍空襲古巴會演變成長期衝突，大幅推升軍費支出與政府債務，昨天美國 10 年期公債殖利率衝破 5.06%、盤中甚至看到 5.11%，2 年期殖利率也守在 4.86%，代表實質利率的 10 年期 TIPS 更跳升到 2.884% 創近一個月新高。今晚美東下午兩點將公布 12 月 FOMC 會議紀要，19 位官員裡有 8 位預測明年要升息三次，如果紀要語氣偏鷹，2 年期殖利率一旦突破年高，科技股本益比還會進一步受壓。</aside>
+      </section>
+
+      <!-- ═══ 第 4 頁｜匯市與大宗商品：金價失守 $3,550、DXY 衝 106.69（¥162.7）× API 原油暴增 850 萬桶 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>二、匯市與大宗商品｜金價失守 $3,550 創逾月低、美元衝 106.69（¥162.7）；API 原油暴增 850 萬桶</h2>
+        <ul>
+          <li>
+            <strong>黃金兩日挫 2.6% 失守 $3,550；DXY 衝 106.69 寫兩年最佳年線，USD/JPY 逼 ¥162.7</strong>：高實質利率與 1 月升息 <strong>85% 定價</strong> 打壓現貨黃金 12/29 再跌 <strong>1.5% 至 $3,540–$3,545</strong>（低見 $3,536，邁向 2013 年來最差年線）；BBDXY 全年漲 <strong>＞5%</strong> 創 2024 來最佳，USD/JPY 維持 <strong>¥162.5–¥162.7</strong> 緊貼 ¥163 干預極限。
+            <span class="supplement">🔗 來源：<a href="https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk" target="_blank" rel="noopener">[Bloomberg 黃金]</a> <a href="https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains" target="_blank" rel="noopener">[Bloomberg 美元]</a> <a href="../../wiki/gold-3542-dxy-106-7-usdjpy-162-7-oil-api-build-8-5m-2026-12-30.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>API 美國原油庫存暴增 850 萬桶（預期減 210 萬桶），壓低 WTI 破 $80 收 $78.93</strong>：截至 12/25 當週 API 庫存意外累庫 <strong>+850 萬桶</strong>（預期差高達 <strong>+1,060 萬桶</strong>），蓋過荷姆茲緊張使 2 月 <strong>WTI 跌 1.2% 收 $78.93</strong>、<strong>Brent 跌 0.87% 收 $89.37</strong>，靜待今晚 EIA 官方驗證。
+            <span class="supplement">🔗 來源：<a href="https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30" target="_blank" rel="noopener">[Bloomberg 原油]</a> <a href="../../wiki/gold-3542-dxy-106-7-usdjpy-162-7-oil-api-build-8-5m-2026-12-30.html">[Wiki]</a> <a href="../../wiki/state-street-gold-4000-4750-2027-central-banks-fed-2026-12-14.html">[道富黃金展望 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 2: 12/30 跨資產定價矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="2026年12月30日黃金破3550、美元106.69逼日圓162.7與API原油累庫850萬桶座標">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/30 匯市與商品定價座標：強美元＋5.06% 債息碾壓金價 vs API +850 萬桶壓低油價</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fbbf24" font-size="15" font-weight="700">黃金失守 $3,550 創逾月低</text>
+          <text x="42" y="98" fill="#fde047" font-size="15.5" font-weight="700">$3,540–$3,545 (-1.5%)</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">兩日累跌 2.6%｜恐寫 2013 來最差</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">10Y TIPS 2.884% 拉高無息持有成本</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fca5a5" font-size="15" font-weight="700">美元強鎖高檔、日圓緊繃</text>
+          <text x="330" y="98" fill="#f87171" font-size="15.5" font-weight="700">DXY 106.69｜JPY ~162.7</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">BBDXY 全年漲 ＞5%（2024 來最佳）</text>
+          <text x="330" y="148" fill="#fca5a5" font-size="13.5">歐元瑞郎最弱｜直逼 ¥163 干預紅線</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">API 累庫重擊油價失守關卡</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">WTI $78.93｜Brent $89.37</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">API +850 萬桶（預期 -210 萬桶）</text>
+          <text x="618" y="148" fill="#38bdf8" font-size="13.5">今晚 EIA 報告成多空最終驗證</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜黃金兩日連破 $3,600 與 $3,550，逼近 11/26 盤中低點 $3,500 與道富空頭區間 $3,250–$4,000］</strong>實質利率走高再次壓過地緣風險，今晚 FOMC 紀要將直接決定金價是否回測 $3,500 大關以及東京是否於 ¥163 出手阻貶。
+        </div>
+        <aside class="notes">匯市與原物料昨天出現兩大破位：第一，黃金兩天內接連跌破 3,600 跟 3,550 美元，昨天再挫 1.5% 來到 3,540 到 3,545 美元創逾一個月新低，今年恐寫下 2013 年來最差年線，因為 10Y TIPS 實質殖利率逼近 2.9% 且美元指數衝上 106.69，彭博美元指數年漲超過 5% 寫兩年最佳，日圓也緊貼 162.7 逼近 163 干預線；第二，油市昨晚被 API 庫存暴增 850 萬桶（市場原本預期減少 210 萬桶）打醒，WTI 跌破 80 美元收 78.93、布蘭特失守 90 收 89.37 美元。</aside>
+      </section>
+
+      <!-- ═══ 第 5 頁｜全球科技主線（1/2）：三星成立 1.4nm「One Team」拚 2029 量產追趕台積電 A14 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（1/2）｜三星成立 1.4nm「One Team」拚 2029 量產，對決台積電 A14（2028）</h2>
+        <ul>
+          <li>
+            <strong>三星整併研發與代工成立 SF1.4「One Team」，2027/01 華城 S3 廠建試驗線、2029 量產</strong>：目標 2027 H1 完成設備建置、H2 運作；技術延續 GAA 並將奈米片通道由 2nm 的 <strong>3 層增至 4 層</strong>、評估導入 <strong>背面供電（BSPDN）</strong>，配合特斯拉 <strong>23 兆韓元</strong> 2nm AI6 泰勒廠長約搶回 AI 客戶信心。
+            <span class="supplement">🔗 來源：<a href="https://finance.technews.tw/2026/12/30/samsung-establishes-1-4nm-one-team/" target="_blank" rel="noopener">[TechNews]</a> <a href="../../wiki/samsung-1-4nm-one-team-2029-vs-tsmc-a14-2028-2026-12-30.html">[Wiki]</a> <a href="../../wiki/tsmc-n2p-intel-nova-lake-compute-tile-outsourcing-2026-12-21.html">[英特爾 18A 轉單 N2P Wiki]</a></span>
+          </li>
+          <li>
+            <strong>台積電 A14 2027 試產、2028 量產（較 N2 +15% 效能或 -30% 功耗），續掌至少 1 年領先</strong>：分析師點出良率、量產成本與生態系才是勝負關鍵，台積電先進製程領先優勢仍難撼動。
+            <span class="supplement">🔗 來源：<a href="https://finance.technews.tw/2026/12/30/samsung-establishes-1-4nm-one-team/" target="_blank" rel="noopener">[TechNews]</a> <a href="../../wiki/samsung-1-4nm-one-team-2029-vs-tsmc-a14-2028-2026-12-30.html">[Wiki]</a> <a href="../../wiki/tw-cleanroom-semis-1t-backlog-lixiang-han-tang-marketech-2026-12-27.html">[無塵室破兆訂單 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 3: 先進製程三強 2nm -> 1.4nm 藍圖對決 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="台積電A14、三星SF1.4與英特爾18A先進製程世代競爭對照表">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">全球先進製程後 2nm 戰局：台積電 A14（2028 量產）領先三星 SF1.4（2029）至少一年</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="42" y="70" fill="#6ee7b7" font-size="15" font-weight="700">台積電 A14（1.4 奈米）</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">2027 試產 → 2028 量產</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">較 N2 效能 +15% 或功耗 -30%</text>
+          <text x="42" y="148" fill="#38bdf8" font-size="13.5">生態系成熟＋吃下 Intel 轉單 N2P</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="330" y="70" fill="#38bdf8" font-size="15" font-weight="700">三星 SF1.4「One Team」</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">2027/01 建線 → 2029 量產</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">4 層 GAA 奈米片＋評估 BSPDN</text>
+          <text x="330" y="148" fill="#38bdf8" font-size="13.5">2nm 憑特斯拉 23 兆韓元 AI6 補血</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">台鏈與跨年設備受惠</text>
+          <text x="618" y="98" fill="#fbbf24" font-size="15.5" font-weight="700">雙雄擴產驅動 Capex</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">先進設備與檢測需求延至 2029</text>
+          <text x="618" y="148" fill="#6ee7b7" font-size="13.5">無塵室五雄在手訂單已破 1 兆元</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜台積電 A14 維持 1 年代差鞏固長線 2027–2029 毛利率定價權，先進製程設備與無塵室廠務能見度延長］</strong>三星整合研發與晶圓代工顯見追趕決心，但在實際良率與客戶生態未突破前，台積電仍是 AI／HPC 旗艦晶片首選，且雙雄擴廠同步推升台灣廠務與檢測設備鏈長單。
+        </div>
+        <aside class="notes">科技主線第一條來看先進製程戰局：三星正式成立 1.4 奈米 SF1.4 One Team，把半導體研究所跟代工事業部的人力直接打通，明年 1 月起就在華城 S3 廠建置試驗產線、目標 2029 年量產，技術上把 GAA 奈米片從 3 層加到 4 層，並評估導入背面供電 BSPDN。不過對比台積電 A14 預計 2027 試產、2028 量產，效能還要較 N2 再提升 15% 或省電 30%，台積電依然領先整整一年！加上先前英特爾 18A 產能吃緊將 Nova Lake 轉單給台積電 N2P，台積電先進製程定價權依然穩固。</aside>
+      </section>
+
+      <!-- ═══ 第 6 頁｜全球科技主線（2/2）：Google Gemini 4 程式碼遭竊 × Anthropic 停測試 × 2/9 國會聽證 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（2/2）｜Google Gemini 4 兩模型程式碼遭竊 × Anthropic 停測試 × 2/9 國會大聽證</h2>
+        <ul>
+          <li>
+            <strong>Alphabet SEC 申報揭露：12/24–25 員工憑證漏洞致 Gemini 4 Hydrogen／Carbon 程式碼失竊</strong>：Google 安全團隊已阻斷測試環境存取（稱無模型竄改或客戶／訓練資料外洩），惟消息仍令 <strong>Alphabet 跌 1.6%</strong>、資安股 <strong>CrowdStrike 與 Palo Alto 逆勢漲約 1.5%</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/google-gemini-4-model-theft-cyber-stocks-ai-security-2026-12-30.html">[Wiki]</a> <a href="../../wiki/ai-safety-pace-quitting-16-researchers-rsi-regulation-2026-12-26.html">[12/26 節奏離職潮 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>Anthropic 停桌面掃描（-2.48%）× 新國會 2/9 傳喚五大 AI CEO 作證</strong>：Anthropic 同日終止自 12/15–27 對不到 10% 用戶之 Claude Desktop 防詐欺測試並刪資料；新任眾院能商委主席 Pallone 敲定 <strong>2027/02/09</strong> 傳喚 <strong>Musk、Amodei、Altman、Pichai、Zuckerberg</strong> 作證（參院 Sanders 另點名 Nadella）。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html" target="_blank" rel="noopener">[CNBC 國會聽證]</a> <a href="../../wiki/google-gemini-4-model-theft-cyber-stocks-ai-security-2026-12-30.html">[Wiki]</a> <a href="../../wiki/us-4-state-ags-sue-frontier-ai-injunction-2026-12-17.html">[4 州檢察長禁制令 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{AI 研發競速引發測試憑證漏洞與隱私反彈} \longrightarrow \text{資安指標（CRWD/PANW +1.5\%）逆勢吸金並加速 2/9 國會立法} \longrightarrow \text{結構性推升美台網安與 PQC 安全晶片預算}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照｜從韓國海關 86 萬筆外洩、北韓 FaceStealer 到 Gemini 4 遭竊，資安剛需外溢台灣網安與 PQC 鏈］</strong>2/9 聯邦聽證將與 4 州檢察長禁制令訴訟形成雙重監管壓力，同時為台灣《<a href="../../wiki/tw-stock-weekly-38040-emerging-cybersec-2026-12-26.html">數聯資安</a>》及《<a href="../../wiki/tw-ic-design-5-tigers-pqc-aspeed-mediatek-phison-2026-12-28.html">高價 IC 設計五虎 PQC</a>》提供跨年題材支撐。
+        </div>
+        <aside class="notes">第二條科技主線是前沿 AI 實驗室安全危機全面爆發：Alphabet 昨晚向 SEC 申報，駭客在平安夜利用員工憑證漏洞入侵雲端測試環境，偷走 Gemini 4 Hydrogen 跟 Gemini 4 Carbon 兩款模型版本程式碼，導致 Alphabet 下跌 1.6%，反倒激勵資安股 CrowdStrike 跟 Palo Alto 上漲 1.5%。同一天 Anthropic 也因為桌面版隱私爭議叫停測試並刪除資料、股價跌 2.48%。更關鍵的是，即將於 1 月 3 日掌管眾院的民主黨昨天敲定 2 月 9 號舉辦大聽證會，Musk、Amodei、Altman、Pichai 跟 Zuckerberg 全部點頭出席！</aside>
+      </section>
+
+      <!-- ═══ 第 7 頁｜台廠供應鏈落地（1/2）：台股無量強彈 904 點後夜盤挫 370 點考驗年線 40,595 反壓 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台廠供應鏈落地（1/2）｜台股強彈 904 點量縮 5,271 億，夜盤挫 370 點考驗年線 40,595 反壓</h2>
+        <ul>
+          <li>
+            <strong>12/29 強彈 904.1 點（+2.39%）收 38,774.44 點，三大法人買 378.41 億惟量能不足</strong>：PCB／CPO 多檔漲停，外資大買 <strong>+224.44 億</strong>、投信 <strong>+80.54 億</strong>、自營商 <strong>+73.43 億</strong>；惟成交值僅 <strong>5,271.72 億</strong> 低於 5 日均量，隔夜費半 -1.94% 拖累 <strong>台指期夜盤跌 370 點</strong>。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9969939" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-stock-38774-surge-904-foreign-buy-224b-tx-night-minus-370-2026-12-30.html">[Wiki]</a> <a href="../../wiki/tw-stock-37870-tx-night-rebound-644-sox-up-2026-12-29.html">[12/29 台股 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>台廠擴廠與股權動態：英業達砸 $2.2 億裝修休士頓廠＆處分穩懋、南茂入股捷創科技</strong>：英業達（2356）對北美增資 <strong>$6,000 萬</strong> 並投 <strong>$2.2 億</strong> 裝修休士頓 AI 伺服器廠房，同步授權處分 <strong>穩懋（3105）逾 406 萬股</strong>；南茂（8150）以 <strong>2.278 億</strong> 取得捷創科技 <strong>7.74%</strong> 股權深化測試服務。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9969939" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-stock-38774-surge-904-foreign-buy-224b-tx-night-minus-370-2026-12-30.html">[Wiki]</a> <a href="../../wiki/us-ercot-texas-180gw-ai-power-delay-wistron-honhai-quanta-2026-12-18.html">[德州 ERCOT Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{12/29 價漲量縮（5,271 億）＋ 隔夜費半 -1.94\%／TSMC ADR -1.56\%} \longrightarrow \text{夜盤回跌 370 點} \longrightarrow \text{12/30 回測三萬八與 T+2 交割壓力，未補量難越年線 40,595}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜外資回補 224 億惟量縮 5,271 億遇今日 T+2 交割測試，英業達處分逾 406 萬股對穩懋添 3%–5% 籌碼壓力］</strong>短線支撐退守 38,000–38,300 點，封關前兩日須觀察成交量能否回溫至 6,000 億以上化解年線 40,595 反壓。
+        </div>
+        <aside class="notes">回到台股盤面：昨天台股開高走高大漲 904 點收在 38,774 點，三大法人合計大買 378 億元，外資單日回補 224 億，PCB 跟 CPO 族群多檔亮燈漲停！但美中不足的是成交量只有 5,271 億，低於五日均量，隔夜費半又大跌 1.94%，把台指期夜盤拖累下跌 370 點。今天不僅面臨 12/28 早盤急殺的 T+2 交割檢驗，上檔也還有年線 40,595 點反壓。另外注意個股訊息：英業達宣布砸 2.2 億美元裝修休士頓 AI 廠房，但同時授權處分超過 406 萬股穩懋股票，對前日才爆違約的穩懋籌碼是短線考驗。</aside>
+      </section>
+
+      <!-- ═══ 第 8 頁｜台廠供應鏈落地（2/2）：大陸光通訊模組喊漲 10%–30%，DSP 缺料外溢台廠接單 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台廠供應鏈落地（2/2）｜大陸 800G／1.6T 光通訊模組喊漲 10%–30%，DSP 缺料外溢台廠</h2>
+        <ul>
+          <li>
+            <strong>上游 PCB 與 DSP 缺料引爆現貨急單漲價：800G 漲 ≥10%、1.6T 漲 25%–30%</strong>：陸廠優先保障大客戶交付致通路急單大幅調價（不同客戶不同報價）；即便部分 CSP 下修 Capex，AI 算力互連升級（單通道 100G→200G）仍支撐光通訊剛性需求。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9969656" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-optical-transceivers-china-price-hike-800g-1-6t-dsp-2026-12-30.html">[Wiki]</a> <a href="../../wiki/tw-otc-defaults-win-semis-5th-luxnet-2nd-25-6m-2026-12-29.html">[12/29 華星光違約 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>美系 DSP 雙寡頭市占 80%–100%，北美非紅轉單點火台廠模組與高速 IC</strong>：高端 DSP 由 <strong>Marvell（60%–70%）</strong> 與 <strong>Broadcom（20%–30%）</strong> 壟斷，驅動陸廠推「去 DSP」；北美 CSP 非紅採購外溢 <strong>華星光（4979）、眾達-KY（4977）、前鼎（4908）、波若威（3163）</strong> 及晶片廠 <strong>達發（6526）、瑞昱（2379）</strong>。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9969656" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-optical-transceivers-china-price-hike-800g-1-6t-dsp-2026-12-30.html">[Wiki]</a> <a href="../../wiki/tw-stock-38437-ftse-trillion-vol-foreign-buy-207b-tsmc-2125-2026-12-19.html">[華星光 11 月 EPS 0.85 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 4: 800G/1.6T 漲價與 DSP 雙寡頭外溢傳導矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="大陸800G與1.6T光通訊模組漲價10%至30%及美系DSP雙寡頭外溢台廠矩陣">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">高速光通訊漲價鏈：美系 DSP 雙寡頭瓶頸 → 陸廠急單喊漲 → 非紅轉單溢流台廠</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fbbf24" font-size="15" font-weight="700">上游瓶頸：DSP 與 PCB 缺料</text>
+          <text x="42" y="98" fill="#fde047" font-size="15.5" font-weight="700">MRVL 60–70%｜AVGO 20–30%</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">單通道 100G 邁向 200G 耗電高</text>
+          <text x="42" y="148" fill="#fbbf24" font-size="13.5">陸廠推「去 DSP」突圍美商壟斷</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="330" y="70" fill="#38bdf8" font-size="15" font-weight="700">大陸模組廠啟動調價</text>
+          <text x="330" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">800G ≥+10%｜1.6T +25–30%</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">保大客戶交付致通路急單跳漲</text>
+          <text x="330" y="148" fill="#38bdf8" font-size="13.5">AI 互連需求無視部分 Capex 微調</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="618" y="70" fill="#6ee7b7" font-size="15" font-weight="700">台廠模組與 IC 受惠陣線</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">華星光／眾達／前鼎／波若威</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">高速傳輸 DSP：達發、瑞昱</text>
+          <text x="618" y="148" fill="#6ee7b7" font-size="13.5">12/29 CPO 多檔漲停印證非紅需求</text>
+        </svg>
+        <div class="callout">
+          <strong>［觀點衝突標記｜前日華星光爆第 2 度違約交割（籌碼過度槓桿）vs 今日 800G／1.6T 漲價 10%–30% 實單周期］</strong>華星光 11 月 EPS 達 0.85 元且遇非紅漲價順風，證實基本面並無疑慮；惟光通訊股性波動劇烈，宜以現股分批操作、嚴禁高融資追價。
+        </div>
+        <aside class="notes">昨日台股 CPO 與光通訊多檔漲停背後有硬基本面撐腰！經濟日報追蹤大陸光通訊模組廠因為 PCB 跟高階數位訊號處理器 DSP 缺料，已經啟動急單漲價：800G 漲至少一成、1.6T 更漲到 25% 到 30%！原因在於單通道邁向 200G 後，全球高階 DSP 幾乎被 Marvell（市占 60%–70%）跟博通（20%–30%）兩家美商壟斷，缺貨極嚴重。在北美 CSP 轉向非紅供應鏈下，台廠華星光、眾達-KY、前鼎、波若威以及 IC 設計廠達發、瑞昱迎來 2027 漲價外溢紅利。</aside>
+      </section>
+
+      <!-- ═══ 第 9 頁｜🔮 AI 焦點盲盒（1/2）：美聯邦法官裁定川普「Truth API」月費 $10 萬恐違憲 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（1/2）｜聯邦法官裁定川普「Truth API」月費 $10 萬搶先餵單華爾街恐違憲</h2>
+        <ul>
+          <li>
+            <strong>入選理由＆憲法裁決：法官 J. Paul Oetken 直指「政府資訊壟斷」，斥「毫秒無傷」大錯特錯</strong>：曼哈頓聯邦法官 12/29 書面裁定駁回川普、白宮與幕僚（Harp／Scavino）撤案請求，援引 40 年前上訴法院判例禁止「政府對公共資訊建立壟斷」，認定允許機構搶先公眾 <strong>數毫秒</strong> 取得貼文已造成不可回復損害。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-trump-truth-api-100k-wall-street-unconstitutional-2026-12-30.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>$10 萬／月訂閱機制＆「12/28 空襲古巴」訊息差實戰印證</strong>：TMTG 自 <strong>2026 年 8 月</strong> 推出 <strong>Truth API</strong>，向華爾街機構收取高達 <strong>每月 $10 萬（年費 $120 萬）</strong> 優先存取戰爭與關稅貼文；原告（The Intercept 與 FPF）痛批就在判決前日（12/28），付費機構已搶先公眾獲悉川普轟炸古巴貼文，法官限定 <strong>1/15 前補充答辯</strong>（SEC 拒評）。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-trump-truth-api-100k-wall-street-unconstitutional-2026-12-30.html">[Wiki]</a> <a href="../../wiki/blindbox-us-airstrikes-cuba-havana-aukus-backlash-lng-2026-12-29.html">[12/29 古巴空襲 Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 I/II｜白宮政策訊號商品化遭司法重拳叫停，直擊現代演算法交易最核心的「低延遲 NLP 政治資訊流」］</strong>TMTG 雖辯稱販售高速數據在華爾街屬常態，但法官明確將「總統官方政府公告」與一般商業資訊切割，預告 1/15 後頒布限制令。
+        </div>
+        <aside class="notes">今天的 AI 焦點盲盒極具殺傷力：衛報揭露曼哈頓聯邦法官 Oetken 昨天書面裁定，川普關聯公司 TMTG 營運的「Truth API」極可能違反美國憲法第一修正案！這個從今年 8 月悄悄上線的服務，向華爾街機構收取高達每個月 10 萬美元、一年 120 萬美元的費用，讓付費的量化與高頻機構能夠比一般大眾提早「數毫秒」拿到川普關於戰爭跟關稅的貼文！最諷刺的是就在裁定前一天 12/28，付費機構已經搶先在大眾看到之前就知道川普轟炸古巴的消息。法官直接打臉白宮「毫秒無傷」的說法，要求明年 1 月 15 號前補齊答辯。</aside>
+      </section>
+
+      <!-- ═══ 第 10 頁｜🔮 AI 焦點盲盒（2/2）：Truth API 違憲三線外溢矩陣 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（2/2）｜Truth API 違憲裁定三線外溢：HFT 去特權化 × 1/3 新國會 × 資訊定罪潮</h2>
+        <ul>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{Truth API 月收 \$10 萬提供古巴空襲／關稅毫秒搶跑權} \longrightarrow \text{12/29 法官裁定恐違憲（1/15 補述）} \longrightarrow \text{迫使 HFT／LLM 資訊源去特權化、重擊 TMTG 並點燃 1/3 新國會利益衝突追查}$$
+          </li>
+        </ul>
+        <!-- SVG Chart 5: Truth API 違憲裁定三線尾部風險矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="聯邦法官裁定Truth API違憲對量化交易微結構、1/3美國新國會調查與資訊不對稱定罪三線外溢矩陣">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">Truth API 違憲外溢矩陣：演算法交易公平性 × 新國會憲政對決 × 戰爭內線定罪潮</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="42" y="70" fill="#38bdf8" font-size="15" font-weight="700">1. HFT／LLM 資訊微結構</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">月費 $10 萬 API 面臨禁令</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">迫使新聞 NLP 演算法去特權化</text>
+          <text x="42" y="148" fill="#38bdf8" font-size="13.5">減緩非正式社群盤中閃崩波動</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">2. 1/3 新國會政治追殺</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">民主黨掌眾院併案徹查</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">串聯古巴無授權開火與 415 推翻</text>
+          <text x="330" y="148" fill="#fbbf24" font-size="13.5">TMTG 商模與白宮公信力承壓</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fca5a5" font-size="15" font-weight="700">3. 戰爭資訊不對稱定罪</text>
+          <text x="618" y="98" fill="#f87171" font-size="15.5" font-weight="700">接軌 Polymarket 電信詐欺</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">SEC 拒評仍不排除後續法遵審查</text>
+          <text x="618" y="148" fill="#fca5a5" font-size="13.5">事件驅動套利交易法遵折價升溫</text>
+        </svg>
+        <div class="callout">
+          <strong>［盲盒外溢評估 II/II｜從《<a href="../../wiki/blindbox-polymarket-maduro-raid-wire-fraud-verdict-2026-12-19.html">特種兵 Polymarket 案定罪</a>》到《Truth API 違憲》，戰爭與政策資訊不對稱套利正遭全面封堵］</strong>搭配《<a href="../../wiki/blindbox-congress-overrides-trump-epstein-veto-415-lame-duck-2026-12-18.html">415 票推翻否決權</a>》，1/3 新國會就職後華府監督風暴將直接牽動 TMTG 與華爾街事件驅動資金。
+        </div>
+        <aside class="notes">把這顆 Truth API 盲盒延伸推演，它會從三個面向外溢到 2027 年市場：第一，華爾街的高頻跟 LLM 讀新聞自動交易策略，不能再靠付月費 10 萬美元買白宮毫秒搶跑權，演算法資訊流被迫去特權化；第二，1 月 3 號民主黨接掌眾議院，這份違憲裁定剛好成為新國會追查總統利益衝突與古巴未授權動武的最佳彈藥；第三，接續前幾週美軍特種兵在 Polymarket 押注突襲遭判電信詐欺有罪，戰爭決策資訊不對稱的灰色套利空間正在全面收網。</aside>
+      </section>
+
+      <!-- ═══ 第 11 頁｜短線催化劑雷達 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>六、短線催化劑雷達（Catalysts）｜12/30 T+2＆FOMC 紀要＆EIA → 1/1 關稅 → 1/15＆2/9 聽證</h2>
+        <ul>
+          <li>
+            <strong>2026-12-30（今日）台股 T+2 交割考驗＆夜盤 -370 點開盤 × 今晚 FOMC 紀要＆EIA 原油報告</strong>
+            <span class="supplement">📌 核心指標：台股能否補量突破 5,271 億並守穩三萬八（消化英業達處分穩懋逾 406 萬股與 12/28 急殺之 T+2 風險）；今晚 14:00 ET FOMC 紀要檢視 8/19 官員喊 2027 升 3 次之鷹派論點（牽動 10Y 5.06%／DXY 106.69／¥162.7／金價 $3,540）；EIA 報告檢驗 API +850 萬桶累庫真偽。</span>
+            <span class="supplement">📊 台股量化影響：夜盤回挫 370 點將先測 38,300–38,400 支撐，年線 40,595 仍須成交量回升至 6,000 億＋方可挑戰；資金聚焦具 800G／1.6T 漲價實單光通訊與資安／先進設備鏈。</span>
+          </li>
+          <li>
+            <strong>2026-12-31（台股封關）→ 2027-01-01（加國 50% 關稅）→ 01-03（新國會）→ 01-15（Truth API）→ 02-09（AI 聽證）</strong>
+            <span class="supplement">📌 核心指標：台股封關日作帳表現；1/1 川普對加拿大汽車 50% 關稅最後裁決；1/3 第 120 屆新國會對戰爭權限、晶片出口與 Truth API 之追查；1/15 Truth API 補充答辯；1 月三星 SF1.4 華城 S3 廠建線與 2/9 五大 AI 執行長國會聽證。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜10Y 殖利率破 5.06% 撞上台股無量夜盤 -370 點，封關前兩日嚴控融資槓桿、重非紅漲價實單］</strong>短線避開融資過熱且無基本面保護之高 Beta 個股，核心部位緊扣「光通訊非紅漲價（華星光／眾達-KY／達發／瑞昱）、資安 PQC 剛需與台積電先進製程擴產設備鏈」。
+        </div>
+        <aside class="notes">最後總結未來關鍵催化劑：今天 12 月 30 號週三白天緊盯台股在夜盤下跌 370 點後的開盤承接力道與 12/28 急殺的 T+2 交割考驗；今天晚上重頭戲則是美東下午兩點的 FOMC 12 月會議紀要以及 EIA 原油庫存報告，直接裁決美債 10Y 5.06%、日圓 162.7 干預線跟黃金 3,500 美元防線。跨年後則依序迎來 1/1 加拿大 50% 汽車關稅期限、1/3 美國新國會就職、1/15 Truth API 法院補充答辯，以及 2 月 9 號五大 AI 巨頭執行長國會聽證。封關倒數兩天，建議嚴控融資水位、抱緊具實質漲價與非紅轉單支撐的標的。</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'fade',
+      width: 1200,
+      height: 720,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 1.5,
+      center: false
+    });
+  </script>
+</body>
+</html>
