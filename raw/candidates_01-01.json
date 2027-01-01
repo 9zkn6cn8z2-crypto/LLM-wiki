@@ -1,0 +1,558 @@
+{
+  "generated_at": "2027-01-01T08:31:26.925158+08:00",
+  "window_hours": 24,
+  "total_candidates": 54,
+  "category_stats": {
+    "1_us_macro": {
+      "label": "美國總經與政策",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": []
+    },
+    "2_tw_semis": {
+      "label": "台股大盤與核心半導體",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 產經證券",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "3_tech_supply_chain": {
+      "label": "前瞻科技與台廠供應鏈",
+      "target_pick": 2,
+      "candidate_count": 12,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "中央社 科技",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "4_fx_commodities": {
+      "label": "國際匯市與大宗避險資產",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "MarketWatch Top Stories",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "5_ai_blindbox": {
+      "label": "AI 國際焦點盲盒",
+      "target_pick": 1,
+      "candidate_count": 10,
+      "fallback_48h_used": false,
+      "feed_errors": [
+        {
+          "source": "BBC Business",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "BBC World",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "中央社 國際",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Business",
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "published_at": "2027-01-01T05:18:13+08:00",
+      "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+      "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
+      "published_at": "2027-01-01T07:47:54+08:00",
+      "summary": "The New Year's Eve vote allows Trump's proposal to move forward just before the new Democratic Congress is sworn in",
+      "url": "https://www.cnbc.com/2026/12/31/planning-commission-approves-trumps-dc-golf-course-despite-opposition.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "US to Kick Off New Year With a Shrinking Population, Census Says",
+      "published_at": "2027-01-01T01:48:48+08:00",
+      "summary": "The Census Bureau’s US population clock is set to start ticking backwards heading into 2027, a rare event stemming from a decline in international immigration.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-kick-off-new-year-with-a-shrinking-population-census-says"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern - Reuters",
+      "published_at": "2027-01-01T08:15:14+08:00",
+      "summary": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "published_at": "2027-01-01T07:22:08+08:00",
+      "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Escasez de gasolina en Cuba afecta los envíos de ayuda desde EE.UU.",
+      "published_at": "2027-01-01T01:17:52+08:00",
+      "summary": "Las exportaciones estadounidenses a Cuba alcanzan su nivel más alto en décadas, pero la escasez de gasolina dificulta la distribución de alimentos y medicamentos en la isla.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/escasez-de-gasolina-en-cuba-afecta-los-envios-de-ayuda-desde-ee-uu"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "Trump-backed golf course wins approval as allies rush to reshape Washington - Reuters",
+      "published_at": "2027-01-01T07:39:48+08:00",
+      "summary": "Trump-backed golf course wins approval as allies rush to reshape Washington Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcFFqM0RSVkJtN1lzaE96UE91QVBwd1BScWUyRE9XR09NNkhsUlpnZElzWmFBa3NwcHpUUzMzd0hUZDRiSmx6RHVidEkzMXpqSmk0NVVTQkdHUHp6empVeTVFeHZnTi1UX3BST1FtTnpxaV9aR05uSEZ2VGFFWVpjSmNEU3dXRldqUHk3R2dJNlJuUkE1MzRIUkI4R0lWNUV4LXc?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Bloomberg Economics",
+      "title": "Holiday Shopping Spending and US Consumer Resilience in 2026: Big Take Podcast",
+      "published_at": "2027-01-01T01:00:00+08:00",
+      "summary": "Through high gas prices, stubborn inflation and a low-hire, low-fire job market, Americans spent big across income levels this year. What was behind all that resilience? On today’s Big Take podcast, host Sarah Holder hits the streets to talk to holiday shoppers about how the economic vibes square...",
+      "url": "https://www.bloomberg.com/news/audio/2026-12-31/holiday-shopping-spending-and-us-consumer-resilience-in-2026-big-take-podcast"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "Reuters (Google News 24h)",
+      "title": "World welcomes 2027 with fireworks and hopes for peace - Reuters",
+      "published_at": "2027-01-01T07:30:44+08:00",
+      "summary": "World welcomes 2027 with fireworks and hopes for peace Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5"
+    },
+    {
+      "category": "1_us_macro",
+      "category_label": "美國總經與政策",
+      "source": "CNBC Top Stories",
+      "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
+      "published_at": "2027-01-01T05:03:49+08:00",
+      "summary": "Investors are bracing themselves for a rough start to the new year, until they get some clarity on a few fronts.",
+      "url": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "聯亞目標價 大摩從2,850元降至2,000元",
+      "published_at": "2026-12-31T23:58:22+08:00",
+      "summary": "摩根士丹利證券（大摩）釋出報告指出，聯亞（3081）受惠AI算力基礎建設擴張，成長動能強勁，但股價已反映大多數利多，因此將目標價從2,850元下調到2,000元，投資評等為「中立」，且基於資源重新分配，終止追蹤研究聯亞。",
+      "url": "https://money.udn.com/money/story/11074/9973824"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "微軟挺機器人 預測全球出貨量突破10萬台 台廠再賺一波",
+      "published_at": "2027-01-01T03:41:00+08:00",
+      "summary": "AI產業戰火將從虛擬世界延伸至實體世界。微軟AI執行長蘇萊曼（Mustafa Suleyman）發布15項預測，當中引起矚目的是，2027年全球人形機器人出貨量將突破10萬台，成為規模化商用重要轉折點。隨人形機器人市場規模放大，台廠迎來新商機，達明、新漢與研華等後市看旺。",
+      "url": "https://money.udn.com/money/story/5612/9974068"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock? - Nasdaq",
+      "published_at": "2027-01-01T08:05:00+08:00",
+      "summary": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock? Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVW1GZDV4QjlVUnlpME5EYkpoMkRBSXVlME1WSEVSSGtPV2tXcHozM3pIdm81TGYyeGZVd1R2Y0NVbU5ubTFocS0yNGVadlV2endSMnh2SlBxa0xiY0xST1BZMVlSUFhXaE82YzJMUkkwTTE0RVZxY3BVeXE2MVlTdWI0NGVlNGl6TmZNZEEzM0dIXzFZTjBPdjI2aGcyNnloNy1CWEFuazhvbUZYb2c?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "安葆搶市 將設合資公司",
+      "published_at": "2026-12-31T23:55:05+08:00",
+      "summary": "電力系統整合服務商安葆（7792）董事會昨（31）日通過將新設立合資公司案，並授權董事長全權處理。同時通過張禎雲出任總管理中心副總經理。展望2027年，安葆將隨著主要客戶海內外擴產腳步，赴歐美拓展電力系統整合服務業務，挹注營運成長。",
+      "url": "https://money.udn.com/money/story/11074/9973826"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "微軟示警AI恐失控 網攻擴大",
+      "published_at": "2027-01-01T03:39:10+08:00",
+      "summary": "微軟AI執行長蘇萊曼（Mustafa Suleyman）看旺人形機器人後市之際，同步示警2027年恐爆發重大AI失控事件，網攻規模與影響也將進一步擴大。",
+      "url": "https://money.udn.com/money/story/5612/9974083"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Hyperscale Data's Michigan Site Adds NVIDIA B300 Servers as Shares Slip - BigGo Finance",
+      "published_at": "2027-01-01T08:05:00+08:00",
+      "summary": "Hyperscale Data's Michigan Site Adds NVIDIA B300 Servers as Shares Slip BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MbVhOSTU0X2ZFdE56MVhlZk01R0FtUmt2Ui1YMTdsQ3Bhck5xeGxmbjJ4YUp5OVM1TEV5UjhWQ0pGMkU1Y3JyT09zR24zOS13d3YwX1VSay1zbHBPLTVsQjNqNHVkR0NmZEZKMERQSWZJbHZyZ1E?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "能率攻資安 推加密平台",
+      "published_at": "2026-12-31T23:53:27+08:00",
+      "summary": "能率（5392）集團搶攻資安商機，旗下宏羚與佳能轉投資資安廠商誠雲科技宣布，推出自主研發的「WinNexus PQC」加密平台搶市。",
+      "url": "https://money.udn.com/money/story/11074/9973827"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "馬斯克衝高階算力 宣布已部署120萬顆Blackwell晶片 台鏈嗨",
+      "published_at": "2027-01-01T03:38:31+08:00",
+      "summary": "SpaceX執行長馬斯克宣布，旗下已有逾120萬顆輝達Blackwell晶片投入運行，其中100萬顆為GB300。這意味AI大咖為算力軍備競賽，建置高階伺服器需求再升級，法人看好，鴻海、廣達、緯創等AI伺服器代工大廠可望受惠。",
+      "url": "https://money.udn.com/money/story/5612/9974069"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "SpaceX reportedly set to spend $250 billion on Nvidia chips in 2027 - Crypto Briefing",
+      "published_at": "2027-01-01T07:50:03+08:00",
+      "summary": "SpaceX reportedly set to spend $250 billion on Nvidia chips in 2027 Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KcnFHQVJqLUd6aFA4UkNkRzB3ZkVtSkhGZ1k1Y1dKSk82b0JnMGN4bVI2alB5NzVhMG1wVC1QSUU1ZFFDb1N2dXVoQjE1ME81M1VHVVVMNEhLR2FNbmZWd05ZTkZsSTdqME0yc2dJV0JVS0xkVEtjcExB?oc=5"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 證券台股",
+      "title": "南俊斥資3.9億 越南蓋廠",
+      "published_at": "2026-12-31T23:25:40+08:00",
+      "summary": "南俊國際（6584）昨（31）日公告，簽訂3.91億元建廠工程案，興建越南自有廠房，預定2027年底投產。隨著輝達（NVIDIA）Vera Rubin等新產品在2027年第1季出貨，第1季業績可望優於2026年第4季。",
+      "url": "https://money.udn.com/money/story/11074/9973868"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "經濟日報 產經",
+      "title": "台灣環保節能教父 台達電鄭崇華辭世",
+      "published_at": "2027-01-01T03:20:31+08:00",
+      "summary": "台達電昨（31）日公告，創辦人暨榮譽董事長鄭崇華於2026年12月30日辭世，享耆壽92歲。這位被業界尊稱為「環保節能教父」的企業家，始終以創新為驅動，貫徹「環保、節能、愛地球」的使命，走過半世紀的電力革命，如今為台灣科技界留下一道溫柔卻再難複製的身影，令人無限追思。",
+      "url": "https://money.udn.com/money/story/5612/9974038"
+    },
+    {
+      "category": "2_tw_semis",
+      "category_label": "台股大盤與核心半導體",
+      "source": "Google News (TSMC / Nvidia)",
+      "title": "Dowagiac data center update: NVIDIA, sound barriers and resident response - WNDU",
+      "published_at": "2027-01-01T07:33:00+08:00",
+      "summary": "Dowagiac data center update: NVIDIA, sound barriers and resident response WNDU",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2ZZVWh4X3dqWHI0dHlFUU9ONFJvN0c4MU44SWhiaFZwOXF2R3hGN1VtS1lqaGdVcU5vSE10eDFxYTlUNjVnM2R6THRnd3Z2WnFDWjJEaEFNMnEtMnRBb1ZiOU1CdlRRQnFRdVZHWWRMOWZwSXh2U1hyMnBpOFl1bUVBQkxVS3d4S0puU0RMOV9TN0pLb1JOTExfdGtTSXdBeGfSAbYBQVVfeXFMTTFobXY2a18xQXJjaVN2cXI1a2JhUlVTYWZTaUstUHFKTzIyZ25Yd0ItY0VsQnN2XzM1ZEtPUjBFVDRoU0RSc0FZY0xzWDVvR0hQU2MxcFJuYmFQdFh6d1EyTks5Q0JPd0JGSWotZGRWNTFoRmhmSzBsNDhYN0hXX2NVME9XQjdYMVFHei11UkpVQ1p3U1JwN2F4U3J6Z3VzX0Ewal9zeXNWWW44a0lYcnYxZXdxWFE?oc=5"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "腹部脂肪較多與肺癌風險較高有關聯，BMI 卻看不出差異",
+      "published_at": "2027-01-01T08:30:36+08:00",
+      "summary": "美國研究團隊比較 1,170 名肺癌高風險者，發現肺癌患者的腹部脂肪面積較大，BMI 卻與未罹癌者相近；小鼠實 […]",
+      "url": "https://technews.tw/2027/01/01/hidden-belly-fat-may-weaken-the-lungs-natural-defenses-against-cancer/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+      "published_at": "2027-01-01T01:37:44+08:00",
+      "summary": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
+      "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "AI is coming up with math that even experts find strange",
+      "published_at": "2027-01-01T03:27:58+08:00",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "全球 31 家設備商恐失血 284 億美元！美新法逼歐日 150 天內站隊，堵死中國先進封裝與記憶體生路",
+      "published_at": "2027-01-01T08:00:11+08:00",
+      "summary": "「我不會簽署《出口管制現代化法案》，因為它沒必要，而且會對我們與中國的關係造成嚴重傷害。」美國時間 2026 […]",
+      "url": "https://technews.tw/2027/01/01/accton-technology-among-victims-of-us-chip-export-controls/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "What to know before giving personal AI agents access to your data or money",
+      "published_at": "2027-01-01T01:00:01+08:00",
+      "summary": "Personal AI agents are making consumers' and workers' lives easier — even as AI experts raise red flags over privacy, errors and accountability.",
+      "url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechCrunch AI",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "published_at": "2027-01-01T02:30:00+08:00",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "新理論模型指早期宇宙重力塌縮曾短暫形成「天然時光機」，最終穩定為宇宙弦",
+      "published_at": "2027-01-01T00:00:58+08:00",
+      "summary": "墨西哥瓜達拉哈拉大學理論物理學家 Jaime Mendoza Hernández 在最新論文中提出數學模型，顯 […]",
+      "url": "https://technews.tw/2027/01/01/early-universe-time-machine/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "CNBC Technology",
+      "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "published_at": "2026-12-31T11:26:20+08:00",
+      "summary": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
+      "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "古巴下令美國外交官離境，美軍遠征海上基地艦將為撤離後盾",
+      "published_at": "2026-12-31T18:13:52+08:00",
+      "summary": "美軍 12 月 28 日凌晨空襲古巴哈瓦那港海軍造船廠後，古巴隨即宣布與美國斷交，並要求美國外交人員離境，雖然 […]",
+      "url": "https://technews.tw/2026/12/31/us-navys-esb-uss-williams-will-provide-options-for-the-situation-in-cuba/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "美晶片管制法將上路，路透揭中國晶片廠仰賴外國設備面臨挑戰",
+      "published_at": "2026-12-31T18:10:11+08:00",
+      "summary": "美國新晶片出口管制措施即將上路，路透社檢視企業紀錄的結果，中國晶片製造商高度仰賴外國設備與技術專業支援，突顯北 […]",
+      "url": "https://technews.tw/2026/12/31/us-chip-controls-china-foundries-foreign-equipment-challenges/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "土耳其通知美國 S-400 已離境，重返 F-35 計畫露曙光",
+      "published_at": "2026-12-31T17:22:47+08:00",
+      "summary": "土耳其國防部昨日宣布，從俄羅斯購買的 S-400 長程防空系統已離開土耳其，相關通知也已送交美國國防部長赫格塞 […]",
+      "url": "https://technews.tw/2026/12/31/turkey-confirmed-its-s-400s-have-left-the-country/"
+    },
+    {
+      "category": "3_tech_supply_chain",
+      "category_label": "前瞻科技與台廠供應鏈",
+      "source": "TechNews 科技新報",
+      "title": "核二、核三重啟下一步，帶你認識核燃料棒",
+      "published_at": "2026-12-31T17:01:15+08:00",
+      "summary": "核二、核三廠再運轉程序持續推進，除了安全檢查及運轉執照換發，核燃料採購也是影響核電廠重啟時程的關鍵。不過，全球 […]",
+      "url": "https://technews.tw/2026/12/31/nuclear-plants-safety-checks-fuel-rods-purchase/"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "South Korea lifts gasoline price cap, retains diesel limits - upi",
+      "published_at": "2027-01-01T08:20:18+08:00",
+      "summary": "South Korea lifts gasoline price cap, retains diesel limits upi",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRzZfVFJKRkRyNGxfRW5YRWVfUXpOQUZOSktvbmMwTmFsY18yNGNNVkV6WVVGOXZNOE5PMHBtNjlvRGZIbnB5b3JVMW4tcjcyUndVTXEteXlFbUF0dkg5Q2NuTHdfd2lmX0tPMl83b0hmcF9oN3dHZEVzWDdZNWxmZkJyRXV2STdMSDMwdnZzbXc0QTgydWh4bVR3d9IBoAFBVV95cUxNZUtveEtfVEdtRWNXZ2hCMHRYUGFtNDZ2WThqWkN3bFFCR1RQWXhmTnlXYTdpUUViUVpTa3dZNUtvdDhOd0w5N2c2QkVLV3JfUnhtZnJ3MkpidUVWWC00b0JfcjhPUTZiaHl3Smt4enkyVEdVZ1JUTlBqV3BKUHcyOEZqQ0tBWUZIa0JreUZ5VDBuRjlpT1hxNjFmcGFXcHdX?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
+      "published_at": "2027-01-01T08:28:12+08:00",
+      "summary": "Wall Street set to wrap up a winning 2026 despite heading for a four-day losing streak in the final week of the year.",
+      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
+      "published_at": "2027-01-01T07:00:05+08:00",
+      "summary": "Chief economist Lou Crandall recalls the day he saw the stock market crash in 1987 and how that led him to propose to his wife. Listen to his full conversation on this episode of Odd Lots with Tracy Alloway and Joe Wiesenthal. (Source: Bloomberg)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Libya's Oil Revival Faces a Crisis of Confidence - Crude Oil Prices Today | OilPrice.com",
+      "published_at": "2027-01-01T08:00:00+08:00",
+      "summary": "Libya's Oil Revival Faces a Crisis of Confidence Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMmwzT1pQc21BM2ZHMi0xQ1hYZG5XY1FTaXdkMXFfQkQwZzJxcWU2MVZlRWprTGpuTnNJQ3ZBMW5FR1M2MXpfNU9qSldua0lpelp3aTN3Wm0wbEFrQ2VDdjJsWE0yeXlfT3FpdTBBbGdBbVRWR1BxSGlZbTc5aERyV01iT3o3VVFWVXpmOHNYeE1zRFpM0gGaAUFVX3lxTE9BQkRsUmx0bHJ6c0pEZTNhaU1rZE54dVdjRHFnVER2MEp1cHdVcF9TSXVGMy1RampZQjk0dVpMMkFSQkpVZThQR3hXYWpEV0tsaUtJdnBkY29Qd04zYWptMDJBT2liWDg4NlNrSUlRMU1FYWJGYkhwV3FhVDRma1hNOWttQ1g2WHRhUXAyYzJCVGdteXdNTm9OZlE?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
+      "published_at": "2027-01-01T05:44:04+08:00",
+      "summary": "The “bear market in diversification” continues to live up to its name.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins - Nasdaq",
+      "published_at": "2027-01-01T07:19:00+08:00",
+      "summary": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMDZscGptNnh0cTJOR2wtbGIyQXZMeW44cEFKc2FSWHhzbHRWaFgwdk1UaE1BQlZ2N0lKYWl0WFk3OHBBSUh6dkFyRkIzcUFrdDVoME9Id0t0ZVBWV3F5V2VoZFhsLTROTGhDZzBWX0hPaEhQZC1TMm52d2tMU2swSXgzd0lqTTBvN1BpS1o4X2gyTDJOSUlGRWdSa2pUb19qNTFDSllVanhFNlE5SkE?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "Stocks Slide as Oil Surges on Fresh War Worries",
+      "published_at": "2027-01-01T05:42:53+08:00",
+      "summary": "US stocks and Treasuries tumbled as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027. The S&P 500 Index fell 0.9% to notch a four-month losing streak,...",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Google News (Gold / Oil / Forex)",
+      "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears - Nasdaq",
+      "published_at": "2027-01-01T07:04:00+08:00",
+      "summary": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUnk1YklweERtaWo1WDI1MS1ycE1DWkRhamJwRFBDTmtKaFAwU0ZEbkVMWWlETXd0MkpSU0k5ZEpDLWJ5dWxhZDdqV0ZvWEpOX2RpWnNrTkstN3BlUzRrSU1DRm5HZVktb2dVVm9WZDZwVm1CUEt3NTM3YVd0dS1adVRIWFdkamhYckpB?oc=5"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "CNBC World",
+      "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
+      "published_at": "2027-01-01T06:58:21+08:00",
+      "summary": "Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025.",
+      "url": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html"
+    },
+    {
+      "category": "4_fx_commodities",
+      "category_label": "國際匯市與大宗避險資產",
+      "source": "Bloomberg Markets",
+      "title": "'Concerned' Over Trump's Pressure on AI Trade, says Gary Gensler",
+      "published_at": "2027-01-01T04:43:19+08:00",
+      "summary": "The S&P 500 is on track for a historically weak year-end. The gauge was down about 1.5% month-to-date as of midday; if it closes out the month with a decline, it will be the first time the S&P 500 dropped in September, October, November and December in data back to 1941. Equities were in line for...",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Potentially catastrophic new year storm bears down on California",
+      "published_at": "2027-01-01T08:19:54+08:00",
+      "summary": "Evacuation orders issued as forecasters warn of ‘life-threatening’ floods, heavy snow rain and even tornadoes Southern California is ringing in the new year while facing a potentially catastrophic rainstorm, with forecasters warning of “life-threatening” flooding risk from Los Angeles to San Dieg...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "New Traitors contestants include professional poker player and wrestler",
+      "published_at": "2027-01-01T08:01:04+08:00",
+      "summary": "Cast of BBC show’s fifth series, which starts on New Year’s Day, also includes a farmer and a metal fabricator who is deaf A professional poker player, a farmer and a wrestler are among the 23 contestants taking part in the fifth series of the BBC’s hit show The Traitors , which starts on New Yea...",
+      "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+      "published_at": "2027-01-01T07:30:03+08:00",
+      "summary": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise Andy Burnham has said his government has “done the talking” as he put tackling the cost of living crisis at the heart of his plans for 2027. In his first new year m...",
+      "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "published_at": "2027-01-01T07:20:27+08:00",
+      "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada ,...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+      "published_at": "2027-01-01T06:48:10+08:00",
+      "summary": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will also serve as acting US ambassador to the United Nations. The announcement com...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+      "published_at": "2027-01-01T06:45:18+08:00",
+      "summary": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour h...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
+      "published_at": "2027-01-01T06:14:26+08:00",
+      "summary": "Killer – found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle – was given new identity Mary Bell, who was convicted of killing two small children in the 1960s, has died aged 69. Bell, Britain’s youngest female killer, was 11 when she was found guilty in December...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "published_at": "2027-01-01T04:27:00+08:00",
+      "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following a US s...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
+      "published_at": "2027-01-01T03:04:51+08:00",
+      "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Huge crowds defied grim weather to gather around Sydney Harbour to celebrate the new y...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks"
+    },
+    {
+      "category": "5_ai_blindbox",
+      "category_label": "AI 國際焦點盲盒",
+      "source": "The Guardian World",
+      "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+      "published_at": "2027-01-01T02:24:38+08:00",
+      "summary": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined a...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2027-01-01 全球金融市場日報 — LLM 研究知識庫</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/black.min.css">
+  <link rel="stylesheet" href="../../assets/slides.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ 第 1 頁｜封面與今日定調 ═══ -->
+      <section class="title-slide bg-overlay"
+               data-background-image="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1600&q=80"
+               data-background-color="#0b1120"
+               data-background-opacity="0.35">
+        <h1>2027-01-01 全球金融市場日報</h1>
+        <p class="subtitle">無耶誕行情＋美股連四黑封關（10Y 殖利率暴彈破 5.2%、1 月升息定價 87%）對決「美擬再襲伊朗引爆油價飆 7%＋15% 精煉銅關稅狂拉銅期貨 10%＋加拿大汽車關稅升至 35%＋馬斯克部署 120 萬顆 Blackwell 護盤台股封關收 38,835 點（全年漲 9,871 點）＋大摩砍聯亞目標價至 2,000 元＋美晶片新法元旦生效恐令 31 家設備商失血 $284 億＋2026 加密竊盜飆 3 倍創 $100 億與 NSA 急催 PQC＋強聖嬰引爆南加州百年跨年風暴 80 萬棟建築警示」結構戰</p>
+        <p class="meta" style="margin-top:1.2em">依據筆記：notes/01-01-daily-report.md ｜ 嚴格 100% 萃取自 wiki/ 今日 7 篇新條目</p>
+        <aside class="notes">2027 年 1 月 1 日元旦早報。昨晚 2026 年美股最後一個交易日正式出現連續四年無耶誕行情的連四黑收盤，10 年期美債殖利率單日暴升逾 14 個基點衝破 5.2%，因為紐約時報揭露白宮正考量對伊朗發動新一輪大規模軍事打擊、油價飆漲 6%–7%，加上川普同日祭出 15% 精煉銅關稅與 35% 加拿大汽車關稅，點燃商品與輸入性通膨。相對地，台股昨日封關日展現強勁韌性，下探 38,490 點後收 38,835 點、全年狂漲 9,871 點，馬斯克更自曝已運行 120 萬顆輝達 Blackwell 晶片力挺鴻海與緯創營收；但美國晶片管制新法今天元旦正式生效，SemiAnalysis 預估 31 家設備商恐失血 284 億美元，而盲盒則直擊強聖嬰引爆南加州百年跨年暴雨與龍捲風。今天用 12 頁深度漏斗完整解析。</aside>
+      </section>
+
+      <!-- ═══ 第 2 頁｜宏觀定價（1/2）：12/31 美股連四黑封關 × 10Y 殖利率飆逾 14 bps ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（1/2）｜12/31 美股連四黑無耶誕行情，10Y 殖利率飆逾 14 bps、寬度背離創 1990 來新高</h2>
+        <ul>
+          <li>
+            <strong>2026 歲末連四黑收官，終止連三年雙位數漲幅</strong>：道瓊跌 <strong>441.73 點（-0.88%）</strong> 收 49,520.78（+3% YTD）、標普跌 <strong>0.90%</strong> 收 7,265.61（+6.1% YTD）、那指跌 <strong>0.96%</strong> 收 24,493.17（+5.4% YTD）；封關週那指跌 <strong>2.8%</strong>、連四年缺席耶誕行情，標普維持 50/200 DMA 死亡交叉（6 個月收跌機率 <strong>45%</strong>）。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC 封關]</a> <a href="https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html" target="_blank" rel="noopener">[CNBC 展望]</a> <a href="../../wiki/wall-street-2026-close-oil-iran-copper-15pct-tariff-yield-surge-2027-01-01.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>10Y 殖利率單日急彈 &gt;14 bps 破 5.2%，區域銀行與房建雙破底</strong>：區域銀行 ETF（<strong>KRE</strong>，-8% YTD）創 2025/11 新低、房屋建築 ETF（<strong>ITB</strong>，-16%+ YTD）創 2023/11 三年低；AI 高估值股 Anthropic 挫逾 <strong>6%</strong>、CoreWeave -4%。Bespoke 揭 2026 年標普有 <strong>84 日</strong> 與多數個股反向（1990 均值 24 日之 3.5 倍）。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/wall-street-2026-close-oil-iran-copper-15pct-tariff-yield-surge-2027-01-01.html">[Wiki]</a> <a href="../../wiki/us-wall-street-3day-loss-sp500-death-cross-fed-minutes-2026-12-31.html">[死亡交叉 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 1: 12/31 美股封關、10Y 殖利率破 5.2% 與寬度背離座標 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="2026年12月31日美股封關四大重點、10年期美債殖利率飆升與市場寬度極端分化座標">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/31 美股歲末封關座標：連四黑無耶誕行情 × 10Y 破 5.2% 擊沉利率敏感股</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">美股連四黑封關（YTD）</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">道瓊 49,520 (+3% YTD)</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">標普 7,265 (+6.1%)｜那指 (+5.4%)</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">標普死亡交叉：6M 跌率 45%</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">長債飆升與破底族群</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">10Y 單日 +14+ bps 破 5.2%</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">KRE 創 1 年低｜ITB 創 3 年低</text>
+          <text x="330" y="148" fill="#fca5a5" font-size="13.5">Anthropic -6%+｜CoreWeave -4%</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">極端集中度與波克夏</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">84 日與多數個股反向</text>
+          <text x="618" y="124" fill="#cbd5e1" font-size="14">1990 來均值 24 日之 3.5 倍</text>
+          <text x="618" y="148" fill="#6ee7b7" font-size="13.5">BRK 執行長回購全年 +16%</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜10Y 殖利率自前日 5.064% 單日急彈逾 14 bps 衝破 5.2%，正式終結標普連三年雙位數年漲幅］</strong>華頓教授 Jeremy Siegel 示警油價與 AI 建置通膨恐迫使 Fed 緊縮過度，進而擠壓消費與房建／區域銀行信用。
+        </div>
+        <aside class="notes">先看美股 2026 年最後一天的結算：道瓊再跌 441 點收 49,520 點、標普跌 0.90% 收 7,265 點、那指跌 0.96% 收 24,493 點，寫下連續四天收黑，連續第四年沒有耶誕行情！標普全年漲幅縮水到 6.1%，終止前三年雙位數漲勢。更關鍵的是 10 年期美債殖利率單日狂飆超過 14 個基點、直接衝破 5.2%，把區域銀行 ETF KRE 打到一年多新低、房屋建築 ETF ITB 打到三年多新低，Anthropic 也重挫超過 6%。</aside>
+      </section>
+
+      <!-- ═══ 第 3 頁｜宏觀定價（2/2）：1 月升息定價衝 87% vs 高盛／Apollo × 加拿大 35% 汽車關稅 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>一、宏觀定價（2/2）｜1 月升息定價衝 87%（年內 3 碼）vs 高盛／Apollo 分歧 × 加拿大 35% 汽車關稅</h2>
+        <ul>
+          <li>
+            <strong>FedWatch 1 月升息機率升至 87%，遠期定價 11 月升至 4.75%–5.00%</strong>：市場預期 1/26–27 升 1 碼至 4.25%–4.50%（87%）、3 月再升（66%）且 11 月前共升 3 碼；相對地，<strong>高盛（Jan Hatzius）</strong> 預估僅 1 月升 1 碼並於 <strong>11 月降息</strong>、<strong>Apollo（Torsten Slok）</strong> 認 AI 阻礙自然降溫使 Fed 免升息、<strong>JPMorgan</strong> 估 Q4 GDP 由 4.3% 驟降至 <strong>2%</strong>，靜待 1/8 非農（<strong>+8 萬人 est</strong> vs 11 月 -6,000 人）。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html" target="_blank" rel="noopener">[CNBC 展望]</a> <a href="https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC 封關]</a> <a href="../../wiki/us-2027-outlook-no-santa-death-cross-canada-35pct-tariff-2027-01-01.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>川普援引第 232 條款將加拿大汽車與零件關稅調高至 35%（避開 50% 威脅）</strong>：符合 USMCA 僅課「非美內容價值」，公報發布後一週內生效；川普第二任已藉 232 條款涵蓋 <strong>14 項產品</strong>（另有 3 項調查中），加總理 Mark Carney 痛批違約並誓言迅速反制（同日中國延長加國油菜籽／海產免稅至 2028 底）。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html" target="_blank" rel="noopener">[CNBC 關稅]</a> <a href="../../wiki/us-2027-outlook-no-santa-death-cross-canada-35pct-tariff-2027-01-01.html">[Wiki]</a> <a href="../../wiki/us-wall-street-cuba-strikes-record-trade-deficit-fomc-2026-12-29.html">[12/29 逆差與關稅 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{232 條款汽車（35\%）＋精煉銅（15\%）關稅落地} \longrightarrow \text{墊高輸入性成本，推升 1 月升息機率至 87\%（年內 3 碼）} \longrightarrow \text{1/8 非農（+8 萬人）與 ISM 將裁決 5.2\% 殖利率與高盛 11 月降息論之勝負}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［觀點衝突標記｜市場定價 2027 年升息 3 碼至 5.00% vs 高盛預估 11 月降息、Apollo 認 AI 放緩免升息］</strong>在 JPMorgan 預警 Q4 GDP 成長腰斬至 2% 下，下週 1/8 的 12 月非農就業報告（+80,000 人 vs 上月 -6,000 人）將成為多空定價重估的關鍵分水嶺。
+        </div>
+        <aside class="notes">在聯準會與關稅戰線上，市場對 1 月 26 到 27 號 FOMC 升息 1 碼的機率進一步拉升到 87%，並定價今年 11 月前總共升息 3 碼到 4.75%–5.00%。但華爾街大行出現劇烈分歧：高盛 Jan Hatzius 預測 1 月是最後一升、11 月就會開始降息；Apollo 首席經濟學家 Torsten Slok 更直言 AI 建置障礙將放緩經濟使 Fed 無需升息；摩根大通也估計美國 Q4 GDP 會從 4.3% 掉到 2%。同日川普簽署公告將加拿大汽車關稅從 25% 調高到 35%，雖然低於先前威脅的 50%，但搭配精煉銅關稅依然推升貿易戰與通膨緊張，下週五 1 月 8 號的非農報告將是開年第一道裁判。</aside>
+      </section>
+
+      <!-- ═══ 第 4 頁｜匯市與大宗商品：美擬再襲伊朗油價飆 7% × 15% 精煉銅關稅狂拉銅期貨 10% ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>二、匯市與大宗商品｜美擬再襲伊朗引爆油價飆 7%（WTI $80.88）× 15% 銅關稅狂拉銅期貨 10%</h2>
+        <ul>
+          <li>
+            <strong>《紐時》揭白宮權衡再襲伊朗，Brent 飆 ~7%、WTI 漲近 6% 站回 $80.88</strong>：美伊結束 10 個月戰事談判觸礁、伊朗外長嗆「準備好開戰」，逆轉前日 EIA +500 萬桶跌勢（Brent 盤中 $89.31 續向 $90+），聯合航空／美國航空挫逾 <strong>2%</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/wall-street-2026-close-oil-iran-copper-15pct-tariff-yield-surge-2027-01-01.html">[Wiki]</a> <a href="../../wiki/oil-eia-5m-build-wti-76-brent-87-gold-3524-dxy-106-9-2026-12-31.html">[昨日 EIA +500 萬桶 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>精煉銅 15% 關稅（2028 倍增至 30%）元旦生效，美銅飆 10%–11%、LME 彈至 $12,321.50</strong>：Freeport-McMoRan 飆 <strong>12%–13%+</strong>、Teck +6%、Glencore +5.5%。<strong>美元全年漲逾 8%</strong>（DataTrek）；亞股全年 <strong>Kospi +23%（距高點仍 -40%）</strong>、<strong>日經 +21%+</strong> vs <strong>恆生 -11%+</strong>、<strong>滬深 300 -14%</strong>（中國 12 月 PMI 49.5 連三月萎縮）。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html" target="_blank" rel="noopener">[CNBC]</a> <a href="../../wiki/wall-street-2026-close-oil-iran-copper-15pct-tariff-yield-surge-2027-01-01.html">[Wiki]</a> <a href="../../wiki/copper-lme-11500-low-332b-mining-gap-ai-grid-2026-12-26.html">[銅價低點 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 2: 12/31 跨資產反轉圖譜（油價 V 轉、銅關稅飆漲與美元亞股分化） -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="2026年12月31日原油飆漲7%、精煉銅15%關稅引爆銅價暴走與美元亞股年度表現座標">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">12/31 大宗與匯市大反轉：伊朗戰訊拉升油價 7% × 15% 銅關稅點燃銅期貨 10%</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">原油 24 小時 V 轉暴衝</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">Brent +7%｜WTI $80.88 (+6%)</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">美擬再襲伊朗＋伊朗稱準備開戰</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">UAL／AAL 航空股重挫逾 2%</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">15% 精煉銅關稅（2028 年 30%）</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">美銅飆 10–11%｜LME $12,321</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">自 12/26 低點 $11,500 強彈逾 7%</text>
+          <text x="330" y="148" fill="#6ee7b7" font-size="13.5">FCX 飆 12–13%+｜Glencore +5.5%</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">強美元與亞股 2026 收官</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">美元年漲 &gt;8%｜日經 +21%+</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">Kospi +23%（距高點仍 -40%）</text>
+          <text x="618" y="148" fill="#fca5a5" font-size="13.5">恆生 -11%+｜滬深 300 -14%</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜昨日盲盒與石油解析才示警美國 SPR 僅剩 2.557 億桶低緩衝，今日伊朗戰訊即引爆 Brent 7% 空頭回補］</strong>同時川普對精煉銅課徵 15%→30% 階梯關稅，直接墊高 AI 資料中心電網配線成本並牽動台廠線纜／重電報價。
+        </div>
+        <aside class="notes">大宗商品市場昨天出現戲劇性大逆轉！前一天油價才因為 EIA 累庫 500 萬桶大跌 3%，但我們昨天特別提醒美國戰略儲備 SPR 只剩 2.557 億桶、空頭過度定價非常危險——結果昨天紐約時報披露白宮正在考慮對伊朗發動新一輪重大軍事打擊，布蘭特原油單日暴漲約 7%、WTI 漲近 6% 重返 80.88 美元！更震撼的是，川普突然宣布 1 月 1 號起對進口精煉銅課徵 15% 關稅、明年翻倍到 30%，引爆美國銅期貨單日飆漲 10% 到 11%、LME 銅重返 12,321 美元，礦業股 Freeport 狂漲逾 12%！</aside>
+      </section>
+
+      <!-- ═══ 第 5 頁｜全球科技主線（1/2）：美晶片管制法案元旦生效——31 家設備商失血 $284 億、逼歐日 150 天站隊 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（1/2）｜美晶片管制法元旦自動生效：31 家設備商恐失血 $284 億、逼歐日 150 天站隊</h2>
+        <ul>
+          <li>
+            <strong>三合一法案元旦自動成法，SemiAnalysis 估 2028 年 31 家設備商 $284 億營收風險</strong>：川普未簽署亦未否決使法案生效（2027 年 $115 億、2028 年 $284 億風險）；納管浸潤式 DUV 與先進封裝 <strong>TSV／混合鍵合／熱壓鍵合</strong> 設備及既有維修更新，限歐日（ASML／TEL／SCREEN）<strong>150 天內跟進</strong> 否則跨境納管。
+            <span class="supplement">🔗 來源：<a href="https://technews.tw/2027/01/01/accton-technology-among-victims-of-us-chip-export-controls/" target="_blank" rel="noopener">[TechNews／今周刊]</a> <a href="../../wiki/us-chip-act-31-equip-makers-28-4b-150day-china-fabs-2027-01-01.html">[Wiki]</a> <a href="../../wiki/us-match-act-china-fabs-umc-psmc-orders-tw-equip-2026-12-10.html">[MATCH Act Wiki]</a></span>
+          </li>
+          <li>
+            <strong>路透揭中國晶圓廠設備死穴：343 台 ASML 機台斷維風險 × 國產浸潤式年產僅 5 台</strong>：中芯北京廠 2021 年 ASML 機台重置成本飆近 <strong>60%（5.16 億→8.21 億人民幣／$1.23 億）</strong>；TEL 塗佈顯影市占高達 <strong>91%</strong>（上海積塔 11/27 新下單 5 台恐難派員），江蘇大摩被迫拆二手設備取料。
+            <span class="supplement">🔗 來源：<a href="https://technews.tw/2026/12/31/us-chip-controls-china-foundries-foreign-equipment-challenges/" target="_blank" rel="noopener">[TechNews／路透]</a> <a href="../../wiki/us-chip-act-31-equip-makers-28-4b-150day-china-fabs-2027-01-01.html">[Wiki]</a> <a href="../../wiki/trump-warns-chip-export-bill-ww3-taiwan-attack-inevitable-2026-12-28.html">[12/28 川普放行法案 Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 3: 美新法 31 家設備商 $284 億衝擊 vs 中國晶圓廠設備死穴 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="美國出口管制現代化法案31家設備商284億美元營收風險與中國晶圓廠設備依賴死穴">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">美晶片管制新法元旦生效：31 家設備商 $284 億曝險 × 中芯／積塔外國設備斷鏈死穴</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">SemiAnalysis 設備商失血</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">2027 $115B → 2028 $284B</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">31 家廠含 ASML／TEL／AMAT</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">150 天過渡期逼歐日同步立法</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">中國晶圓廠依賴實證（路透）</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">343 台 ASML｜TEL 91% 市占</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">中芯機台重置成本飆 +60%</text>
+          <text x="330" y="148" fill="#fca5a5" font-size="13.5">中國國產浸潤式年產僅約 5 台</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="618" y="70" fill="#6ee7b7" font-size="15" font-weight="700">封鎖目標與台廠外溢</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">封死 TSV／混合鍵合／HBM</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">150 天內引發中國設備搶貨潮</text>
+          <text x="618" y="148" fill="#38bdf8" font-size="13.5">強化聯電／力積電／台積非紅轉單</text>
+        </svg>
+        <div class="callout">
+          <strong>［跨日對照｜川普 12/28 放行成法 vs 12/29 國防部 1260H 技術移出長鑫，國會透過《MATCH Act》設備與維修封鎖更具殺傷力］</strong>短期 150 天過渡期將催生中國搶貨潮，中長期則須防範設備股營收折價與漢唐／帆宣陸單收斂。
+        </div>
+        <aside class="notes">科技主線今天最重大的政策里程碑，就是川普沒簽名也沒否決的美國《出口管制現代化法案》在元旦正式自動生效！SemiAnalysis 估算全球 31 家半導體設備商 2027 年有 115 億美元、2028 年高達 284 億美元營收面臨風險，法案直接封鎖浸潤式 DUV 跟先進封裝的 TSV、混合鍵合設備與維修服務，還給歐日 150 天站隊期限。路透社查了五十多份中國企業紀錄更證實中國的死穴：過去進口約 343 台 ASML 浸潤式機台，中芯北京廠機台重置成本已經暴增 60% 到 8.21 億人民幣，東京威力科創塗佈顯影更掌握全球 91% 市占，而中國國產浸潤式今年估計只做得出來 5 台。</aside>
+      </section>
+
+      <!-- ═══ 第 6 頁｜全球科技主線（2/2）：2026 加密竊盜飆 3 倍創 $100 億 × NSA 急催遷移 PQC ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>三、全球科技主線（2/2）｜2026 加密竊盜飆 3.3 倍創 $100 億（北韓 $70 億）× NSA 急催遷移 PQC</h2>
+        <ul>
+          <li>
+            <strong>2026 加密駭客損失創史高：DefiLlama $90.6 億（3.33x）／Chainalysis $100 億</strong>：南韓 NIS 估北韓竊取約 <strong>$70 億</strong>（含 10 月 <strong>幣安 $63 億</strong> 案，DOJ 已追回逾 $29 億）；TRM Labs 指軟體漏洞攻擊 <strong>暴增 4 倍</strong>（AI 加速尋隙），傳統銀行於 <strong>台灣、星、印、印尼</strong> 亦失竊 <strong>$2,000 萬</strong>，BTC 年跌 <strong>42% 至 $51,010.50</strong>。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html" target="_blank" rel="noopener">[CNBC 加密駭客]</a> <a href="../../wiki/crypto-hack-losses-10b-2026-dprk-7b-ai-pqc-risks-2027-01-01.html">[Wiki]</a> <a href="../../wiki/north-korea-facestealer-ai-crypto-hacks-6-3b-binance-2026-12-27.html">[北韓 FaceStealer Wiki]</a></span>
+          </li>
+          <li>
+            <strong>NSA 聯手四機構點名三類脆弱演算法，急催加速升級後量子密碼（PQC）</strong>：繼 Anthropic 發現密碼數學弱點與《<a href="../../wiki/google-gemini-4-model-theft-cyber-stocks-ai-security-2026-12-30.html">Gemini 4 遭竊</a>》，NSA 12/30 晚間點名三類演算法（含數位簽章）須立即緩解（Cloudflare CEO：「Not a drill」）；NEC 主任 Hassett 稱 SWAT 團隊已壓低急性風險，美網安股 PANW（-2%）／Okta（-3%）高檔小幅回吐。
+            <span class="supplement">🔗 來源：<a href="https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html" target="_blank" rel="noopener">[CNBC NSA PQC]</a> <a href="../../wiki/crypto-hack-losses-10b-2026-dprk-7b-ai-pqc-risks-2027-01-01.html">[Wiki]</a> <a href="../../wiki/tw-ic-design-5-tigers-pqc-aspeed-mediatek-phison-2026-12-28.html">[IC 五虎 PQC Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{AI 加速漏洞攻擊（加密失竊 \$100 億／波及台灣銀行）＋NSA 點名三類脆弱演算法} \longrightarrow \text{2027 企業與金融業強制升級硬體 PQC} \longrightarrow \text{直接賦予台灣資安股與 IC 設計五虎剛性訂單}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照｜從 12/27 北韓 FaceStealer、12/30 Gemini 4 遭竊到今日 NSA 點名三類演算法，解釋台股封關日資安與 PQC 網通族群集體漲停之底層邏輯］</strong>傳統質因數分解公鑰安全性動搖已成官方共識，2027 年網安與硬體 PQC 替換預算具備強勁政策推力。
+        </div>
+        <aside class="notes">數位安全方面今天有兩組驚人數字：第一，CNBC 引述 DefiLlama 跟 Chainalysis 報告，2026 年加密貨幣竊盜總損失飆升超過 3 倍到 100 億美元歷史新高，其中北韓就搶走約 70 億美元、光幣安一案就占 63 億美元，而且軟體漏洞攻擊暴增 4 倍，甚至波及台灣、新加坡等四國傳統銀行出現兩千萬美元未授權轉帳，比特幣今年重挫 42% 跌到 51,010 美元。第二，美國國家安全局 NSA 前晚聯手四大聯邦機構發布緊急清單，鎖定包含數位簽章在內的三類最脆弱演算法要求立即緩解、加速遷移到後量子密碼 PQC，連 Cloudflare 執行長都喊這不是演習！這直接替台灣 PQC 跟資安股帶來最強政策順風。</aside>
+      </section>
+
+      <!-- ═══ 第 7 頁｜台廠供應鏈落地（1/3）：台股封關收 38,835 點（全年漲 9,871 點），智邦漲停領軍突圍 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台廠供應鏈落地（1/3）｜台股 2026 封關收 38,835 點（全年 +9,871 點），智邦漲停領軍突圍</h2>
+        <ul>
+          <li>
+            <strong>下探 38,490 點即湧買盤，量回升至 5,356.59 億寫史上最大年漲點</strong>：12/31 頂住夜盤 -720 點低探 38,490 點後終場收 <strong>38,835.27 點（-240.64 點／-0.62%）</strong>，全年累計大漲 <strong>9,871.67 點（+34.08%）</strong>（Q4 回檔 -18.99%）；三大法人賣超 <strong>214.15 億（外資 -214.71 億）</strong>，台積電收 2,150 元（-25 元／全年 +38.71%）、聯發科 3,740 元（+0.54%）、台達電 1,115 元（+2.29%）。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5607/9973060" target="_blank" rel="noopener">[經濟日報封關]</a> <a href="https://money.udn.com/money/story/5607/9973293" target="_blank" rel="noopener">[經濟日報籌碼]</a> <a href="../../wiki/musk-1-2m-blackwell-gb300-tw-closing-38835-server-chain-2027-01-01.html">[Wiki]</a></span>
+          </li>
+          <li>
+            <strong>智邦（2345）漲停 1,875 元領軍四大強勢族群逆勢噴出</strong>：受惠 BIS 豁免，智邦強鎖漲停貢獻大盤 32 點（網通類股 +2.88%，智易／閎暉／友勁齊漲停）；資安 <strong>中華資安（7765）飆 854 元天價漲停</strong>、PQC／IPC（威強電／宸曜）、中國管制外溢機器人（和大／直得／全球傳動）及 <strong>1/15 開標 321.9 億無人機軍工</strong>（亞航／晟田）全面漲停。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5607/9973213" target="_blank" rel="noopener">[經濟日報網通]</a> <a href="../../wiki/musk-1-2m-blackwell-gb300-tw-closing-38835-server-chain-2027-01-01.html">[Wiki]</a> <a href="../../wiki/tw-accton-bis-entity-list-error-cleared-2026-12-31.html">[智邦豁免 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{夜盤 -720 點早盤破低至 38,490 觸及 38,300–38,500 買盤} \longrightarrow \text{成交量回補至 5,356 億收斂跌幅} \longrightarrow \text{內資聚焦 BIS 豁免網通、NSA PQC 資安、非紅機器人與 321.9 億軍工}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［跨日對照｜精準驗證昨日 12/31 封關戰略預判：低點 38,490 守住 38,300–38,500 支撐帶，智邦（2345）如期飆漲停、聯發科（2454）收紅］</strong>外資封關仍賣超 214.71 億元，2027 開紅盤焦點轉向觀察外資期現貨是否跟進回補。
+        </div>
+        <aside class="notes">回到台股 2026 年最後一個交易日表現：前夜台指期夜盤大跌 720 點，昨天早盤開低一度殺到 38,490 點，精準踩進我們前天預估的 38,300 到 38,500 點支撐帶就止跌回升，終場只小跌 240 點收在 38,835 點，成交量也回溫到 5,356 億元，全年累計狂漲 9,871 點刷新紀錄！更重要的是盤面結構非常健康：前天剛拿到美國 BIS 豁免的智邦昨天直接跳空走高鎖住漲停 1,875 元，中華資安飆上 854 元天價漲停，PQC 概念、機器人跟 321.9 億元無人機軍工股全部百花齊放。</aside>
+      </section>
+
+      <!-- ═══ 第 8 頁｜台廠供應鏈落地（2/3）：馬斯克 120 萬顆 Blackwell（百萬顆 GB300）× 鴻海緯創創高 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台廠供應鏈落地（2/3）｜馬斯克部署 120 萬顆 Blackwell（百萬顆 GB300）推升鴻海緯創創高</h2>
+        <ul>
+          <li>
+            <strong>SpaceX 已運行逾 120 萬顆 Blackwell 晶片，其中 100 萬顆為高階 GB300</strong>：馬斯克親自糾正 Epoch AI 算力榜（Colossus 2 原估相當 150 萬顆 H100），並已獲亞利桑那州 <strong>$500 億 Colossus 3</strong> 初步核准；算力租賃已成 SpaceX 高獲利業務，徹底打破市場對 AI 基建降溫之疑慮。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9974069" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/musk-1-2m-blackwell-gb300-tw-closing-38835-server-chain-2027-01-01.html">[Wiki]</a> <a href="../../wiki/spacex-250b-nvidia-chips-2027-terafab-intel-2026-12-24.html">[SpaceX $2,500 億 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>台系 AI 伺服器 ODM 三雄實績驗證：鴻海年破 10 兆、緯創單月史高</strong>：<strong>鴻海（2317）</strong> 11 月合併營收 <strong>1.26 兆元（+49.33% YoY）</strong>、前 11 月 <strong>10.23 兆元（+41.44% YoY）</strong> 成台灣首家破 10 兆企業；<strong>緯創（3231）</strong> 11 月營收 <strong>5,608.66 億元</strong> 創單月新高（Q4 攀峰、2027 續創高），同步帶旺 <strong>廣達（2382）</strong>。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/5612/9974069" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/musk-1-2m-blackwell-gb300-tw-closing-38835-server-chain-2027-01-01.html">[Wiki]</a> <a href="../../wiki/google-tpu-tsmc-wafer-parity-nvidia-mediatek-winner-2026-12-31.html">[Google TPU Wiki]</a></span>
+          </li>
+        </ul>
+        <!-- SVG Chart 4: SpaceX 百萬顆 GB300 算力里程碑與台系 ODM 營收驗證 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="SpaceX 120萬顆Blackwell與100萬顆GB300算力部署對鴻海緯創廣達營收帶動圖">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">百萬顆高階 GPU 紀元：SpaceX 運行 120 萬顆 Blackwell × 台系 AI 伺服器 ODM 營收破紀錄</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="42" y="70" fill="#38bdf8" font-size="15" font-weight="700">SpaceX 算力部署實績</text>
+          <text x="42" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">&gt;120 萬顆 Blackwell 運行</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">含 100 萬顆 GB300（超標兌現）</text>
+          <text x="42" y="148" fill="#38bdf8" font-size="13.5">亞利桑那 Colossus 3 擬投 $500 億</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#6ee7b7" stroke-width="1.5" />
+          <text x="330" y="70" fill="#6ee7b7" font-size="15" font-weight="700">鴻海（2317）破 10 兆里程碑</text>
+          <text x="330" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">前 11 月 10.23 兆 (+41.4%)</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">11 月營收 1.26 兆（+49.33% YoY）</text>
+          <text x="330" y="148" fill="#6ee7b7" font-size="13.5">台灣首家年營收突破 10 兆企業</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="618" y="70" fill="#fbbf24" font-size="15" font-weight="700">緯創（3231）× 廣達（2382）</text>
+          <text x="618" y="98" fill="#fde047" font-size="15.5" font-weight="700">緯創 11 月 5,608.66 億史高</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">法人看 Q4 攀峰、2027 續創高</text>
+          <text x="618" y="148" fill="#6ee7b7" font-size="13.5">對沖 NVDA 單一客戶砍單雜音</text>
+        </svg>
+        <div class="callout">
+          <strong>［台股量化影響估算｜馬斯克百萬顆 GB300 運行實績直接為鴻海（2317）與緯創（3231）2027 Q1 淡季不淡提供基本面錨點］</strong>即便 Google TPU 分流部分 CSP 算力，SpaceX 龐大 GPU 租賃擴張仍確保台系整機櫃代工龍頭稼動率維持高檔。
+        </div>
+        <aside class="notes">昨天市場擔憂 Google TPU 搶走輝達訂單，但馬斯克馬上端出硬核數據穩定軍心：他在 X 上親自糾正研究機構 Epoch AI 的排行榜，宣布 SpaceX 已經有超過 120 萬顆 Blackwell 晶片正在運行，而且裡面高達 100 萬顆是最新的 GB300！這也完美解釋為什麼台系伺服器三雄營收這麼猛：鴻海 11 月營收 1.26 兆、前 11 月突破 10.23 兆成為台灣第一家十兆級企業；緯創 11 月也創下 5,608 億單月歷史新高，2027 年開紅盤基本面錨點非常扎實。</aside>
+      </section>
+
+      <!-- ═══ 第 9 頁｜台廠供應鏈落地（3/3）：大摩砍聯亞（3081）目標價至 2,000 元並終止追蹤 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>四、台廠供應鏈落地（3/3）｜大摩砍聯亞（3081）目標價至 2,000 元並終止追蹤：矽光子估值校準</h2>
+        <ul>
+          <li>
+            <strong>目標價大砍 29.8%（2,850→2,000 元／中立）並終止追蹤，基於 2027E EPS 50x P/E</strong>：大摩肯定聯亞 Q3 營收 <strong>15.6 億（+183% YoY）</strong>、毛利率 <strong>58.6%</strong>、營益率 <strong>49.4%</strong>（CW 雷射占 80%–85%），預估 EPS <strong>2026 20.98 → 2027 39.59 → 2028 71.65 元</strong>，惟認股價已反映多數預期且對 AI 支出敏感。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/11074/9973824" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-landmark-3081-ms-target-cut-2000-silicon-photonics-2027-01-01.html">[Wiki]</a> <a href="../../wiki/tw-optical-transceivers-china-price-hike-800g-1-6t-dsp-2026-12-30.html">[光通訊喊漲 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>1.6T 量產、3.2T 驗證與兩年 2.5 倍擴產 vs 四大風險（30 億 CB 稀釋）</strong>：聯亞簽下美系 <strong>2027–30 供貨長約</strong> 與日系 <strong>2026–29 InP 載板合約</strong>，2027 與 2028 產能將各年增 <strong>2.5 倍</strong>；惟須防範 InP 載板／設備延遲、陸廠競爭、客戶自建磊晶及 <strong>30 億元 CB 股權稀釋</strong>。
+            <span class="supplement">🔗 來源：<a href="https://money.udn.com/money/story/11074/9973824" target="_blank" rel="noopener">[經濟日報]</a> <a href="../../wiki/tw-landmark-3081-ms-target-cut-2000-silicon-photonics-2027-01-01.html">[Wiki]</a> <a href="../../wiki/tw-otc-defaults-win-semis-5th-luxnet-2nd-25-6m-2026-12-29.html">[櫃買違約交割 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{1.6T 量產與兩年 2.5x 擴產推升股價提前定價} \longrightarrow \text{10Y 殖利率衝破 5.2\% 壓抑高本益比容忍度} \longrightarrow \text{大摩設定 50x P/E 天花板砍目標價至 2,000 元，促矽光子族群轉向估值紀律篩選}$$
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜大摩給予 2027E 50x P/E 下修聯亞目標價近三成，短線降溫純題材追價；矽光子主線建議嚴盯 1.6T／CPO 實質毛利兌現與 CB 稀釋時程］</strong>
+        </div>
+        <aside class="notes">在火熱的矽光子族群上，摩根士丹利跨年夜投下了一顆冷靜彈：大摩雖然大幅肯定聯亞基本面——第三季營收年增 183%、營益率高達 49.4%，1.6T 已經量產、3.2T 驗證中，還簽了美系四年供貨長約與日系磷化銦基板長約，預估 2027 與 2028 年產能各暴增 2.5 倍、EPS 從 20.98 跳到 71.65 元；但大摩認為股價已反映大部分利多，給予明年 50 倍本益比把目標價從 2,850 元大砍近三成到 2,000 元並宣布終止追蹤，同時點出 30 億可轉債稀釋跟設備延遲風險。在美債殖利率突破 5.2% 的環境下，高本益比題材股確實需要更嚴格的估值紀律。</aside>
+      </section>
+
+      <!-- ═══ 第 10 頁｜🔮 AI 焦點盲盒（1/2）：強聖嬰暖海溫引爆南加州百年跨年風暴與 Altadena 龍捲風 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（1/2）｜強聖嬰暖海溫引爆南加州百年跨年風暴與 75mph 龍捲風</h2>
+        <ul>
+          <li>
+            <strong>入選理由＆百年紀錄突破：玫瑰花車（80 萬觀眾）近 140 年首延、Altadena 現 75mph 龍捲風</strong>：就在市場焦點全押伊朗油價與關稅之際，NWS 定調「極端且罕見」之跨年大氣河風暴重擊洛杉磯至聖地牙哥與灣區，迫使帕薩迪納玫瑰花車遊行首度延期，迪士尼元旦早閉、優勝美地封園、101 公路淹水與 Ventura 土石流爆發。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-socal-catastrophic-storm-el-nino-tornado-800k-evac-2027-01-01.html">[Wiki]</a> <a href="../../wiki/blindbox-el-nino-latam-disaster-bolivia-goldmine-paraguay-2026-12-24.html">[12/24 拉美聖嬰 Wiki]</a></span>
+          </li>
+          <li>
+            <strong>量化災情規模：大洛杉磯逾 80 萬棟建築列撤離警示 × SFO 破 1945 年單小時雨量紀錄</strong>：洛杉磯郡警長確認 200 處強制撤離、全郡 <strong>逾 800,000 棟住宅與商業建築</strong> 處於撤離警告區；<strong>舊金山國際機場（SFO）錄得單小時 1.5 英吋強降雨改寫 1945 年以來紀錄</strong>，加州多地累積雨量已達常態 <strong>200%</strong>，科學家明確歸因「<strong>強聖嬰現象</strong>」推升加州外海創紀錄暖水溫。
+            <span class="supplement">🔗 來源：<a href="https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year" target="_blank" rel="noopener">[The Guardian]</a> <a href="../../wiki/blindbox-socal-catastrophic-storm-el-nino-tornado-800k-evac-2027-01-01.html">[Wiki]</a> <a href="../../wiki/blindbox-met-office-2027-hottest-year-1-7c-el-nino-2026-12-10.html">[2027 聖嬰高溫 Wiki]</a></span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［盲盒外溢評估 I/II｜過去市場僅把聖嬰視為農礦或巴拿馬運河變數，1/1 強聖嬰極端災害已正面登陸美國最大州經濟體］</strong>80 萬棟商業與住宅建築置於洪水土石流威脅下，且直接波及 SFO 國際航空樞紐。
+        </div>
+        <aside class="notes">今天的 AI 焦點盲盒把視角從華爾街戰火拉回一場被低估的物理巨災：受強聖嬰現象與加州外海創紀錄暖海溫驅動，一場百年罕見的跨年大氣河風暴正正面重擊美國經濟核心加州！NWS 證實洛杉磯北部 Altadena 出現時速 75 英里的龍捲風，吸引 80 萬人的帕薩迪納玫瑰花車遊行寫下近 140 年來首度跨年延期，整個大洛杉磯有超過 80 萬棟住宅與商業建築被列入撤離警告範圍；北邊的舊金山國際機場 SFO 更創下 1945 年有紀錄以來最濕潤的單小時降雨紀錄，加州多地累積雨量已經達到常態的兩倍！</aside>
+      </section>
+
+      <!-- ═══ 第 11 頁｜🔮 AI 焦點盲盒（2/2）：強聖嬰物理災損登陸加州三線外溢矩陣 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>五、🔮 AI 焦點盲盒（2/2）｜強聖嬰災損登陸加州：產險、SFO 空運與聖嬰通膨三線外溢矩陣</h2>
+        <ul>
+          <li>
+            <strong>因果傳導鏈</strong>：$$\text{強聖嬰暖海溫引爆南加州極端風暴與龍捲風（80 萬棟警示／SFO 破 1945 紀錄）} \longrightarrow \text{加州房地產土石流索賠＋美西海空物流延誤} \longrightarrow \text{美國產險／再保 Q1 巨災損失攀升，加劇物理氣候通膨}$$
+          </li>
+        </ul>
+        <!-- SVG Chart 5: 強聖嬰南加州風暴三線外溢矩陣 -->
+        <svg viewBox="0 0 880 180" width="100%" height="180" aria-label="南加州跨年極端風暴對美國產險再保、SFO航空物流與雙半球聖嬰實體通膨的三線外溢矩陣">
+          <rect width="880" height="180" fill="#0f172a" rx="8" />
+          <text x="28" y="28" fill="#f8fafc" font-size="16" font-weight="700">南加州跨年巨災三線外溢矩陣：產險再保理賠 × SFO 貨運延誤 × 雙半球聖嬰通膨</text>
+          <rect x="28" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5" />
+          <text x="42" y="70" fill="#fca5a5" font-size="15" font-weight="700">1. 美國產險／再保巨災衝擊</text>
+          <text x="42" y="98" fill="#f87171" font-size="15.5" font-weight="700">&gt;80 萬棟建築撤離警示</text>
+          <text x="42" y="124" fill="#e2e8f0" font-size="14">土石流與龍捲風推升 Q1 賠付</text>
+          <text x="42" y="148" fill="#fca5a5" font-size="13.5">疊加 ITB 房建 ETF 破三年低壓力</text>
+          <rect x="316" y="44" width="276" height="120" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="330" y="70" fill="#fbbf24" font-size="15" font-weight="700">2. SFO 與美西物流／消費停擺</text>
+          <text x="330" y="98" fill="#fde047" font-size="15.5" font-weight="700">SFO 破 1945 年雨量紀錄</text>
+          <text x="330" y="124" fill="#e2e8f0" font-size="14">干擾跨太平洋伺服器／晶片空運</text>
+          <text x="330" y="148" fill="#fbbf24" font-size="13.5">玫瑰花車延期與迪士尼早閉傷消費</text>
+          <rect x="604" y="44" width="248" height="120" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="618" y="70" fill="#38bdf8" font-size="15" font-weight="700">3. 雙半球強聖嬰物理通膨</text>
+          <text x="618" y="98" fill="#6ee7b7" font-size="15.5" font-weight="700">12/24 拉美 → 1/1 美國本土</text>
+          <text x="618" y="124" fill="#e2e8f0" font-size="14">加州 200% 雨量 vs 巴拿馬減載</text>
+          <text x="618" y="148" fill="#38bdf8" font-size="13.5">結構性干擾聯準會降溫路徑</text>
+        </svg>
+        <div class="callout">
+          <strong>［盲盒外溢評估 II/II｜對接 12/24 拉美金礦／巴拿馬運河災情與 12/10 英國氣象局 +1.7°C 預警，實體氣候災害已成為 Fed 模型外之持續性供給干擾］</strong>須緊盯本週加州週五巔峰強降雨後之保費、公用事業與空運準點率數據。
+        </div>
+        <aside class="notes">我們把這顆盲盒的三條外溢路徑拆解出來：第一，大洛杉磯 80 萬棟建築面臨土石流與洪水威脅，繼去年野火之後再度考驗加州產險與再保業的 Q1 巨災準備金，進一步墊高美國居住與保險成本通膨；第二，舊金山國際機場創 81 年暴雨紀錄加上南加州 101 公路淹水，將直接干擾美西海空貨運及台灣高階伺服器、晶片空運的準點率；第三，這與我們 12 月 24 號追蹤的拉美洪災、巴拿馬運河減載形成雙半球聖嬰共振，代表實體氣候巨災已經變成貨幣政策模型之外的結構性供給干擾。</aside>
+      </section>
+
+      <!-- ═══ 第 12 頁｜短線催化劑雷達 ═══ -->
+      <section
+        data-background-image="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=1600&q=80"
+        data-background-opacity="0.08">
+        <h2>六、短線催化劑雷達（Catalysts）｜1/1 銅／晶片法生效 → 1/8 非農（+8 萬）→ 1/15 軍工＆1/26 FOMC</h2>
+        <ul>
+          <li>
+            <strong>2027-01-01 至 01-04｜精煉銅 15% 關稅＆《MATCH Act》元旦生效 × 台美新年開紅盤</strong>
+            <span class="supplement">📌 核心指標：15% 精煉銅關稅對電網／線纜成本傳導；歐日 150 天晶片站隊倒數與陸廠搶貨；台灣開紅盤能否延續智邦（2345）／鴻海（2317）／中華資安動能並消化外資 12/31 賣超 214.7 億壓力；加國 35% 汽車關稅公報發布日。</span>
+            <span class="supplement">📊 台股量化影響：外資封關賣超 214.7 億且美 10Y 破 5.2% 壓抑聯亞等高本益比股，短線大盤守 38,490 支撐，資金集中「GB300 實單 ODM＋BIS 豁免網通＋NSA PQC 資安」。</span>
+          </li>
+          <li>
+            <strong>2027-01-03 至 01-27｜美新國會就職 × 1/5 ISM × 1/8 非農（+8 萬人 est）→ 1/15 無人機＆1/26 FOMC</strong>
+            <span class="supplement">📌 核心指標：1/8 12 月非農（+80,000 人 est vs 11 月 -6,000 人，失業率 4.1%）裁決 1/26–27 FOMC 87% 升息定價與高盛 11 月降息論之勝負；追蹤美伊衝突油價 $80/$90、加州風暴災損與 1/15 台軍備局 321.9 億無人機開標。</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>［台股量化影響估算｜美 10Y 殖利率破 5.2% 與伊朗油價急彈形成開年逆風，配置宜控槓桿，聚焦具 2027 實單護城河之 GB300 ODM（鴻海／緯創）、智邦（2345）與 PQC 資安剛需］</strong>
+        </div>
+        <aside class="notes">最後彙整開年最關鍵的短線催化劑日程：今天 1 月 1 號元旦，精煉銅 15% 關稅跟美國《出口管制現代化法案》雙雙生效，加拿大 35% 汽車關稅也將在一週內正式啟動；下週一開始台美新年開紅盤，台股重點看能否守穩昨天低點 38,490 點並延續智邦、鴻海、緯創跟資安 PQC 族群的領漲力道；下週美國將陸續公布 1/5 ISM 製造業與 1/8 十二月非農就業報告，市場預期反彈到新增 8 萬人，將直接裁決 1 月底 FOMC 87% 升息定價的走向；一月中旬則鎖定 1 月 15 號台灣軍備局 321.9 億元無人機招標開標。祝大家 2027 新年快樂、投資順利！</aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'fade',
+      width: 1200,
+      height: 720,
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 1.5,
+      center: false
+    });
+  </script>
+</body>
+</html>
